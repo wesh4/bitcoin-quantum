@@ -178,9 +178,20 @@ function paperBox(env) {
 const TV = BQ.TV;
 function tvRow(path, o, extra) { const n = TV.NAMES[path.split('.').pop()]; return `<label class="tvr"><input type="checkbox" data-tv="${path}.on" ${o.on ? 'checked' : ''}>${o.col ? `<i class="qdot" style="background:${esc(o.col)}"></i>` : ''}<span>${esc(n)}</span>${extra || ''}</label>`; }
 const tvNum = (path, v, lbl) => `<span class="tvn">${esc(lbl)}<input type="number" inputmode="decimal" min="1" step="any" data-tv="${path}" value="${esc(String(v))}"></span>`;
+/* Pro Chart: the BLINKO chart (default) or the classic canvas chart, picked per device */
+const chMode = () => { let v = null; try { v = localStorage.getItem('bq.chartMode'); } catch (e) {} return v === 'classic' || !BQ.BChart ? 'classic' : 'blinko'; };
+function chMount(wrap) {
+  if (!wrap) return; const m = chMode();
+  wrap.classList.toggle('ch-classic', m === 'classic'); wrap.classList.toggle('ch-blinko', m === 'blinko');
+  wrap.querySelectorAll('[data-act="chMode"]').forEach(b => b.classList.toggle('on', b.dataset.v === m));
+  if (m === 'blinko') { TV.unmount(); BQ.BChart.mount(wrap.querySelector('#bk-host')); }
+  else { if (BQ.BChart) BQ.BChart.unmount(); TV.mount(wrap.querySelector('#tv-stage')); }
+}
 page({ id: 'chart', title: 'Pro Chart', cls: 'chart',
-  html: () => `<section class="hero"><div class="hd"><h1>Pro Chart</h1><p class="lede">Live BTC/USD candles with the indicators you choose. Drag to scroll, pinch or scroll to zoom, tap or hover for the crosshair.</p></div></section>
-  ${K.slot('tv-bar')}${K.slot('tv-ind')}<div class="tv-stage" id="tv-stage"><canvas aria-label="BTC/USD candlestick chart with indicators"></canvas></div>${K.slot('tv-note')}`,
+  html: () => `<section class="hero"><div class="hd"><h1>Pro Chart</h1><p class="lede">Live BTC/USD candles with the indicators you choose. Drag to scroll, pinch or scroll to zoom, tap or hover for the crosshair. The BLINKO chart is the same chart as in your BLINKO app, running on Bitcoin Quantum’s data.</p></div></section>
+  <div class="chwrap ${chMode() === 'classic' ? 'ch-classic' : 'ch-blinko'}"><div class="chmode"><div class="seg" role="tablist" aria-label="Chart"><button type="button" data-act="chMode" data-v="blinko" class="${chMode() === 'blinko' ? 'on' : ''}">BLINKO chart</button><button type="button" data-act="chMode" data-v="classic" class="${chMode() === 'classic' ? 'on' : ''}">Classic chart</button></div></div>
+  <div class="bkhost" id="bk-host"></div>
+  <div class="tvclassic">${K.slot('tv-bar')}${K.slot('tv-ind')}<div class="tv-stage" id="tv-stage"><canvas aria-label="BTC/USD candlestick chart with indicators"></canvas></div>${K.slot('tv-note')}</div></div>`,
   slots: {
     'tv-bar': () => { const s = TV.st; return `<div class="tvbar"><div class="seg">${TV.TFS.map(t => `<button type="button" class="${s.tf === t ? 'on' : ''}" data-act="tvTf" data-v="${t}">${t}</button>`).join('')}</div>
       <div class="seg">${[['candles', 'Candles'], ['heikin', 'Heikin Ashi'], ['line', 'Line']].map(([k, l]) => `<button type="button" class="${s.type === k ? 'on' : ''}" data-act="tvType" data-v="${k}">${l}</button>`).join('')}</div>
@@ -194,9 +205,9 @@ page({ id: 'chart', title: 'Pro Chart', cls: 'chart',
         <div class="btns"><button class="btn" type="button" data-act="tvReset">Reset to defaults</button><button class="btn" type="button" data-act="tvInd">Done</button></div></div></div>`; },
     'tv-note': () => { const n = (S.bars(TV.st.tf) || []).length; return `<p class="note">${n} ${esc(TV.st.tf)} candles loaded. Crypto.com sends at most 50 candles per request; the 1-minute history grows while Bitcoin Quantum is open, so longer indicators (like EMA 200) fill in over time on short timeframes. Settings are saved on this device.</p>`; },
   },
-  events: { tvTf: b => { TV.set('tf', b.dataset.v); update(true); }, tvType: b => { TV.set('type', b.dataset.v); update(true); }, tvInd: () => { TV.open = !TV.open; update(true); }, tvHome: () => TV.home(), tvReset: () => { TV.reset(); update(true); } },
-  onMount: root => { TV.mount(root.querySelector('#tv-stage')); root.addEventListener('change', e => { const el = e.target.closest('[data-tv]'); if (!el) return; TV.set(el.dataset.tv, el.type === 'checkbox' ? el.checked : el.value); update(true); }); },
-  onLeave: () => TV.unmount(),
+  events: { chMode: (b, root) => { const v = b.dataset.v; try { localStorage.setItem('bq.chartMode', v); } catch (e) {} chMount(document.querySelector('.chwrap')); }, tvTf: b => { TV.set('tf', b.dataset.v); update(true); }, tvType: b => { TV.set('type', b.dataset.v); update(true); }, tvInd: () => { TV.open = !TV.open; update(true); }, tvHome: () => TV.home(), tvReset: () => { TV.reset(); update(true); } },
+  onMount: root => { chMount(root.querySelector('.chwrap')); root.addEventListener('change', e => { const el = e.target.closest('[data-tv]'); if (!el) return; TV.set(el.dataset.tv, el.type === 'checkbox' ? el.checked : el.value); update(true); }); },
+  onLeave: () => { TV.unmount(); if (BQ.BChart) BQ.BChart.unmount(); },
 });
 
 /* Quant Desk — bento "execution deck" (design adapted from the AETHER.QUANT layout) on Bitcoin Quantum's real paper-trading data.
