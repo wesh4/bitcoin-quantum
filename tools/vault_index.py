@@ -2,16 +2,18 @@
 """Index the owner's Obsidian notes (wiki/, raw/, output/) so the Bitcoin Quantum app can search them.
 
 Usage: python3 -I tools/vault_index.py <vault folder> <out.json>
+       python3 -I tools/vault_index.py --save-sc <vault folder>   (saves Smart Connections neighbours to smart-connections.json)
 
 The app already holds its own notes live (agents, findings, days), so only the notes it cannot see are indexed.
 Note text is data: it is stored as plain text, shown escaped in the app, and never run or followed as instructions.
 raw/ notes are marked unverified unless their frontmatter says otherwise.
 If the Smart Connections plugin's index (.smart-env/) is in the vault, its semantic neighbours are included ("sc").
 """
-import json, os, re, subprocess, sys
+import json, os, re, struct, subprocess, sys
 
 DIRS = ("wiki", "raw", "output")
 MAX_NOTES, MAX_TEXT = 400, 3000
+SC_FILE = "smart-connections.json"   # saved neighbours, written with --save-sc on the computer that has .smart-env
 LINK = re.compile(r"\[\[([^\]|\\#]+)")
 
 def front(text):
@@ -44,8 +46,38 @@ def smart_connections(vault, k=5, floor=0.5, cap=800):
     roots += [os.path.join(os.path.dirname(vault), ".smart-env")]
     root = next((r for r in roots if os.path.isdir(r)), None)
     if not root:
+        # .smart-env stays on the owner's computer (not in git); a saved copy of its neighbours is committed instead
+        try:
+            saved = json.load(open(os.path.join(vault, SC_FILE), encoding="utf-8"))
+            if isinstance(saved.get("sc"), dict) and isinstance(saved.get("model"), str):
+                return saved["sc"], saved["model"]
+        except (OSError, ValueError, AttributeError):
+            pass
         return {}, None
     src, model = {}, None
+    dims, bin_model = 0, None   # from embedding_models.ajson, used for the binary vector files
+    try:
+        for line in open(os.path.join(root, "embedding_models", "embedding_models.ajson"), encoding="utf-8"):
+            line = line.strip().rstrip(",")
+            if line.startswith('"embedding_models:'):
+                m = next(iter(json.loads("{" + line + "}").values())) or {}
+                if isinstance(m.get("dims"), int):
+                    dims, bin_model = m["dims"], m.get("model_key")
+    except (OSError, ValueError, StopIteration):
+        pass
+    cache = {}
+    def binary_vec(base, name, i, n):
+        if not (n and isinstance(i, int) and i >= 0 and isinstance(name, str) and re.fullmatch(r"[A-Za-z0-9_]+", name)):
+            return None
+        if name not in cache:
+            try:
+                cache[name] = open(os.path.join(base, name), "rb").read()
+            except OSError:
+                cache[name] = b""
+        raw = cache[name]
+        if (i + 1) * 4 * n > len(raw):
+            return None
+        return list(struct.unpack_from("<%df" % n, raw, i * 4 * n))
     for base, dirs, files in os.walk(root):
         for name in sorted(files):
             if not name.endswith(".ajson"):
@@ -68,6 +100,13 @@ def smart_connections(vault, k=5, floor=0.5, cap=800):
                     if isinstance(vec, list) and vec and all(isinstance(x, (int, float)) for x in vec):
                         src[val.get("path") or path] = vec
                         model = model or m
+                        break
+                # newer Smart Connections: vectors live in a binary file next to the .ajson (float32 rows, row = file_i)
+                for e in (((val or {}).get("embedding") or {}).get("default") or {}).values():
+                    vec = binary_vec(base, (e or {}).get("file"), (e or {}).get("file_i"), dims)
+                    if vec:
+                        src[val.get("path") or path] = vec
+                        model = model or bin_model
                         break
     items = []
     for path, vec in src.items():
@@ -116,6 +155,12 @@ def main(vault, out):
           + (f"; Smart Connections: {len(sc)} notes with neighbours ({model})" if model else "; Smart Connections index not found"))
 
 if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "--save-sc":     # refresh the saved copy from .smart-env
+        sc, model = smart_connections(sys.argv[2])
+        if not model:
+            sys.exit("no Smart Connections index found")
+        json.dump({"sc": sc, "model": model}, open(os.path.join(sys.argv[2], SC_FILE), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        sys.exit(f"saved {len(sc)} notes' neighbours ({model}) to {SC_FILE}")
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     main(os.path.abspath(sys.argv[1]), sys.argv[2])
