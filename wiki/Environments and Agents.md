@@ -11,11 +11,14 @@ weighted by trust from [[Agent Memory]].
 - Hurst agent (h5): persistence vs mean reversion.
 - Anomaly detection agent (x5): robust z-scores for jumps, volume, range, spread.
 - Directional forecasting agent (d5): ridge model on the environment's own 1-minute history.
+- Fade · RSI 70m (fr5) and Fade · Range 240m (fg5): bet against a stretched 70-minute RSI / 4-hour range position, only
+  on their strongest half / fifth of signals. Promoted from the [[Engine Tournament 2026-12-05|Engine Tournament]].
 
 ## 15-Minute Market (`E15`)
 Volatility Forecast (vf15), Momentum Analysis (mo15), Trend Persistence (tp15), Volume Confirmation (vc15),
 Liquidity Analysis (la15), Statistical Regime (sr15, 2-state HMM), Price Distribution (pd15, nearest-neighbour
-analogs), Forecast Validation (fv15, audits calibration), and the 15-minute forecast model (dm15, ridge).
+analogs), Forecast Validation (fv15, audits calibration), and the 15-minute forecast model (dm15, ridge). Fade · RSI 70m (fr15) and Fade · Range 60m (fg15) come from the
+[[Engine Tournament 2026-12-05|Engine Tournament]].
 
 ## Day-Trading Terminal (`ED`)
 Agents A–J: Intraday Trend, Momentum, Volume Profile, VWAP, Support & Resistance, Volatility Regime,

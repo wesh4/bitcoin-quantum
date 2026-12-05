@@ -5,7 +5,7 @@ Start here. Claude reads this page and the pages it links before working on the 
 ## The project
 - [[Architecture]]: how the app is built, file by file.
 - [[Data Sources]]: where every number comes from.
-- [[Environments and Agents]]: the three forecasting environments and their 25 agents.
+- [[Environments and Agents]]: the three forecasting environments and their 29 agents.
 - [[Agent Memory]]: how agents are scored and trusted, and how that reaches this vault.
 - [[Learning Loop]]: findings, testing on later data, and how the vault feeds back into the bot; the app's What Obsidian Is Learning page.
 - [[Quantum City]]: the city view of the agents.

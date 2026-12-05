@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-05: Owner approved the tournament winners: four fade agents added (fr5, fg5 in 5m; fr15, fg15 in 15m), their tournament record seeded into memory (`memory/seed`, historical, judged by later live days), and an Engine Tournament page added. See [[Engine Tournament 2026-12-05]].
 - 2026-12-05: Engine Tournament (`tools/tournament.py`): 78 candle engines per horizon on 6 months of Binance 1-minute BTC, train/validation/holdout. Fading recent moves at 5m and 15m held up on the holdout (52–54%); nothing reliable at 1h/4h. Report: `output/Engine Tournament 2026-12-05.md`.
 - 2026-12-05: Trust now falls back to each agent's overall record (2.5 SE, ~25 records) when no regime or session record qualifies (3 SE, ~300 records). The owner chose this over lowering the 30-call minimum, which alone would have changed nothing. See [[Agent Memory]].
 - 2026-12-05: Smart Connections links reach the bot: `vault_index.py` reads the plugin's newer binary vector files and falls back to `smart-connections.json` (saved on `main`, 57 notes), because the cloud sync can't see the iMac's `.smart-env`. Imported into `kb/vault`.

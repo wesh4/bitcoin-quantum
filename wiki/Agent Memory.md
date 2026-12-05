@@ -9,6 +9,9 @@ Code: `memory.js`. Tests: `tests/memory.test.js`.
   direction. It needs 30 scored forecasts. An agent's **overall record** in its environment moves trust at 2.5 standard
   errors from 50% (about 25 such records, so they fill fast). A record in one regime or session overrides it at 3 standard
   errors (about 300 such records are tested, so the bar is higher). Findings stay per condition.
+- **Historical seed** (`memory/seed`): the Engine Tournament's validation + holdout calls for the four fade agents count in
+  their records and trust (not in "forecasts scored"). For findings the seed sits before every live day, so it can form a
+  hypothesis but only later live days can confirm or reject it.
 - Every forecast also stores `cf0`, its confidence without memory, so the effect can be measured.
 - Memory can be switched off or erased in Settings.
 - **Known limitation:** regime and session are scored separately, so a strong effect in one shows up weakly in the other.
