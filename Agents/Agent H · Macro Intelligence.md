@@ -14,3 +14,6 @@ _No scored forecasts yet._
 
 ## Lessons
 _None yet: no condition is clearly better or worse than a coin flip._
+
+## Findings
+_None yet._
