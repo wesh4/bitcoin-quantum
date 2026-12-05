@@ -14,6 +14,7 @@ Start here. Claude reads this page and the pages it links before working on the 
 ## The owner
 - [[Owner Rules]]: standing instructions. These outrank defaults.
 - [[Log]]: what changed, when and why.
+- [[How to Use This Brain]]: day-to-day use of this vault.
 
 ## Written by the app
 - [[Bitcoin Quantum]]: the agent-memory hub, synced daily from the live app.
