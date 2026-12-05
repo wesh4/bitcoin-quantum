@@ -31,6 +31,10 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   console.log('after injected record:', JSON.stringify(r2));
   await p.evaluate(() => { location.hash = 'agents'; }); await p.clock.runFor(2000);
   await p.screenshot({ path: path.join(S, 'agents-live.png'), fullPage: false });
+  await p.evaluate(() => { location.hash = 'pm'; }); await p.clock.runFor(4000);
+  const pm = await p.evaluate(() => ({ state: BQ.PM.state, note: BQ.PM.note, s5: BQ.PM.stats('5m'), s15: BQ.PM.stats('15m'), cells: document.querySelectorAll('.pmc').length, l5: document.querySelector('#pm-l5').innerText.split('\n').slice(0, 14), score: document.querySelector('#pm-score').innerText.split('\n').slice(0, 4), docs: Object.keys(window.__db).filter(k => k.startsWith('pm/')) }));
+  console.log('prediction markets:', JSON.stringify(pm, null, 1));
+  await p.screenshot({ path: path.join(S, 'pm.png'), fullPage: true });
   await p.evaluate(() => { location.hash = 'tour'; }); await p.clock.runFor(3000);
   await p.evaluate(() => document.querySelector('[data-act="trChk"]').click()); await p.clock.runFor(3000);
   const tour = await p.evaluate(() => ({ prom: document.querySelector('#tr-prom').innerText.split('\n').slice(0, 6), chk: document.querySelector('#tr-chk').innerText.split('\n').slice(0, 6), board: document.querySelector('#tr-board').innerText.split('\n').slice(0, 4), seedRec: BQ.Mem.record('5m', 'fr5', 'all') }));

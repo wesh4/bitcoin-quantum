@@ -16,6 +16,9 @@
     // Twelve Data shape: semicolon text, newest first, ~0.17% above Crypto.com like the real feeds
     get_time_series: i => { const end = Math.floor(now() / 60000) - 1, rows = ['datetime;open;high;low;close']; for (let m = end; m > end - (i.outputsize || 30); m--) { const k = 1.0017, o = priceAtMin(m - 1) * k, c = priceAtMin(m) * k; rows.push([new Date(m * 60000).toISOString().slice(0, 19).replace('T', ' '), o, Math.max(o, c), Math.min(o, c), c].join(';')); } return { result: rows.join('\n') }; },
     'get-crypto-news': () => ({ news: [] }),
+    // Polymarket US line (Blinko line connector): window, price to beat at the window's open, odds leaning with the price
+    get_line: i => { const w = i.market === '15m' ? 15 : 5, t0 = Math.floor(now() / (w * 60000)) * w * 60000, ptb = priceAtMin(t0 / 60000 - 1), p = last(), pp = priceAtMin(t0 / 60000 - w - 1);
+      const up = Math.max(0.03, Math.min(0.97, 0.5 + (p - ptb) / ptb * 400)); return { asset: 'btc', market: i.market, window_start: iso(t0), window_end: iso(t0 + w * 60000), seconds_left: Math.round((t0 + w * 60000 - now()) / 1000), price: p, price_to_beat: ptb, price_to_beat_status: 'official (Polymarket US)', up_price: up, down_price: 1 - up, up_chance: up, market_open: true, previous: { price_to_beat: pp, settlement_price: ptb, result: ptb > pp ? 'UP' : 'DOWN' } }; },
   };
   const mcp = { callTool: async (srv, tool, input) => { await new Promise(r => setTimeout(r, 20)); const f = tools[tool]; if (!f) throw Object.assign(new Error('no tool ' + tool), { code: 'tool_error' }); return { payload: JSON.parse(JSON.stringify(f(input || {}))) }; } };
   const store = window.__db = {};

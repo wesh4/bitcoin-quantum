@@ -765,6 +765,31 @@ page({ id: 'perf', title: 'Performance & Backtesting',
   events: { bt: async b => { if (stash.btBusy) return; const env = b.dataset.env; stash.btBusy = { env, p: 0 }; update(true); try { stash.bt = await X.backtest(env, p => { stash.btBusy.p = p; }); } catch (e) { stash.bt = { note: 'Backtest failed: ' + e.message }; } stash.btBusy = null; update(true); } },
 });
 
+/* Prediction Markets: Polymarket US Bitcoin Up/Down lines (Blinko line connector) next to the bot's own calls */
+const PMk = () => BQ.PM;
+const pmCell = (r, m) => { const u = r.up0, has = fin(u), g = has ? Math.round(120 * u) : 0, bg = has ? `hsla(${g},70%,${28 + 18 * ab(u - 0.5) * 2}%,${0.35 + 0.65 * ab(u - 0.5) * 2})` : 'rgba(255,255,255,0.04)';
+  const bot = fin(r.bot) ? (r.bot > 0.5 ? '▲' : r.bot < 0.5 ? '▼' : '·') : '', res = r.res === 'UP' ? 'u' : r.res === 'DOWN' ? 'd' : '';
+  const tip = `${U.hm(r.t0)} ${m} · crowd ${has ? U.pct(u, 0) + ' UP' : '—'} · bot ${fin(r.bot) ? U.pct(r.bot, 0) + ' UP' : '—'} · result ${r.res || 'open'}`;
+  return `<i class="pmc ${res}" title="${esc(tip)}" style="background:${bg}"><b>${esc(bot)}</b></i>`; };
+page({ id: 'pm', title: 'Prediction Markets', cls: 'pmpage',
+  html: () => `<section class="hero"><div class="hd"><h1>Prediction Markets</h1><p class="lede">Polymarket US Bitcoin Up/Down markets open and close on the same 5- and 15-minute windows as Bitcoin Quantum. Each window, the crowd's odds at the open are set beside the bot's own call, and both are scored on Polymarket's official result. Read-only: nothing is traded.</p></div>${K.slot('pm-note')}</section>
+  <div class="cols">${K.card('5-minute line', K.slot('pm-l5'))}${K.card('15-minute line', K.slot('pm-l15'))}</div>
+  ${K.card('Crowd vs bot', K.slot('pm-score'), { sub: 'Last 7 days. Crowd = Polymarket odds in the first 90 seconds of the window. Bot = UP share of the forecast Bitcoin Quantum issued at the open. A call is UP above 50%.' })}
+  ${K.card('Heat map', K.slot('pm-heat'), { sub: 'Newest first. Colour = crowd odds at the open (green UP, red DOWN, brighter = more sure). ▲/▼ = the bot’s call. Underline = the official result (green UP, red DOWN).' })}`,
+  slots: {
+    'pm-note': () => { const P = PMk(); return P ? `<p class="${P.state === 'live' ? 'lede' : 'note'}">${esc(P.note)}${P.okAt ? ' · updated ' + esc(tago(P.okAt)) : ''}</p>` : ''; },
+    'pm-l5': () => pmLine('5m'), 'pm-l15': () => pmLine('15m'),
+    'pm-score': () => { const P = PMk(); if (!P) return ''; return K.table(['Market', 'Windows settled', 'Crowd right', 'Bot right', 'Disagreed', 'When they disagreed, bot right'], ['5m', '15m'].map(m => { const s = P.stats(m, 7), r = x => (x.n ? { v: U.pct(x.hit / x.n, 1) + ' of ' + x.n, c: sgnCls(x.hit / x.n - 0.5) } : '—');
+      return [m, String(s.n), r(s.crowd), r(s.bot), String(s.dis), s.dis ? { v: U.pct(s.disBot / s.dis, 0) + ' of ' + s.dis, c: sgnCls(s.disBot / s.dis - 0.5) } : '—']; })) + `<p class="note">The crowd sees the live price too, so later in a window its odds lean towards the obvious answer; only the opening odds are compared. Statistical comparison, not financial advice.</p>`; },
+    'pm-heat': () => { const P = PMk(); if (!P) return ''; return ['5m', '15m'].map(m => { const rs = P.recent(m, m === '5m' ? 72 : 48); return `<h4>${m}</h4><div class="pmgrid">${rs.length ? rs.map(r => pmCell(r, m)).join('') : '<p class="note">No windows recorded yet.</p>'}</div>`; }).join(''); },
+  },
+});
+function pmLine(m) {
+  const P = PMk(), L = P && P.line[m]; if (!L) return K.wait(P && P.state === 'blocked' ? P.note : 'Waiting for the Polymarket line…');
+  const gap = L.price - L.ptb, en = m === '5m' ? E.E5 : E.E15, c = en && en.cur, botUp = P.botUp(m, L.t0), botNow = c && c.t0 === L.t0 && c.P ? c.P[0] / (c.P[0] + c.P[2]) : NaN, rc = P.win[m].get(L.t0), left = Math.max(0, Math.round((L.t1 - U.now()) / 1000));
+  return K.kv([['Window', U.hm(L.t0) + ' → ' + U.hm(L.t1) + ' · ' + Math.floor(left / 60) + 'm ' + String(left % 60).padStart(2, '0') + 's left'], ['BRTI price', U.usd(L.price, 2)], ['Price to beat', U.usd(L.ptb, 2) + (L.status ? ' · ' + L.status : '')], ['Above / below the line', (gap >= 0 ? '+' : '') + U.usd(gap, 2), sgnCls(gap)], ['Crowd now', U.pct(L.up, 1) + ' UP · ' + U.pct(1 - L.up, 1) + ' DOWN', sgnCls(L.up - 0.5)], ['Crowd at the open', rc && fin(rc.up0) ? U.pct(rc.up0, 1) + ' UP (' + rc.up0s + 's in)' : 'not caught', rc && fin(rc.up0) ? sgnCls(rc.up0 - 0.5) : ''], ['Bot at the open', fin(botUp) ? U.pct(botUp, 1) + ' UP' : 'no forecast for this window', fin(botUp) ? sgnCls(botUp - 0.5) : ''], fin(botNow) && ['Bot now (revised)', U.pct(botNow, 1) + ' UP', sgnCls(botNow - 0.5)]]);
+}
+
 /* Engine Tournament: results of tools/tournament.py (database kb/tournament) and the promoted fade agents */
 const TOUR = { doc: null, at: 0, hz: '5m', chk: null, busy: false };
 async function tourLoad() { if (TOUR.at && Date.now() - TOUR.at < 30 * MIN) return; TOUR.at = Date.now(); try { const d = BQ.Store && BQ.Store.ok ? await BQ.Store.get('kb/tournament') : null; if (d && d.horizons) { TOUR.doc = d; update(true); } } catch (e) {} }
@@ -833,14 +858,14 @@ function update(force) {
 }
 
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
-const NAVL = { tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
+const NAVL = { pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
 const NAVK = { m5: '#27d3f5', m15: '#a78bfa', day: '#ff9f43', city: '#3ee0c8', chart: '#27d3f5', brain: '#ff5a4e' };
-const ICO = { more: 'M4 6h16M4 12h16M4 18h16', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
+const ICO = { more: 'M4 6h16M4 12h16M4 18h16', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
   city: 'M3 21h18M5 21V9l5-3v15M10 21V4l9 5v12M13 11h3M13 15h3', brain: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M5 7.5h14M5 16.5h14M12 12m-1.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0', compare: 'M8 3v18M16 3v18M3 8h5M16 16h5', tracker: 'M3 12h4l3-8 4 16 3-8h4', agents: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-2-5.6-5-6.5', options: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
   vol: 'M2 12c3-8 5-8 8 0s5 8 8 0c1-2.5 2-4 4-4', liq: 'M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z', structure: 'M4 20l5-8 4 5 7-13M16 4h4v4', models: 'M7 7h10v10H7zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3', perf: 'M4 20h16M7 16v-5M12 16V6M17 16v-8', config: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z' };
 const ico = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[id] || ICO.overview}"/></svg>`;
 const navA = (id, short) => `<a href="#${id}" data-nav="${id}"${NAVK[id] ? ` style="--k:${NAVK[id]}"` : ''}>${ico(id)}<span>${esc(short || NAVL[id])}</span>${NAVK[id] && !short ? '<i></i>' : ''}</a>`;
-const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'm5', 'm15', 'day']], ['Intelligence', ['city', 'brain', 'agents', 'compare']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
+const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'm5', 'm15', 'day', 'pm']], ['Intelligence', ['city', 'brain', 'agents', 'compare']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
 function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div><b>Bitcoin Quantum</b><small>BTC intelligence terminal</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;
