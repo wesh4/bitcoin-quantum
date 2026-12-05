@@ -16,6 +16,11 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
     ledger: ['5m', '15m', 'day'].map(e => e + ' ' + L.list(e).length + ' issued / ' + L.done(e).length + ' done'), withCf0: L.list('5m').filter(f => f.cf0 !== undefined).length + '/' + L.list('5m').length,
     mem: BQ.Mem.note, memDocs: Object.keys(window.__db).filter(k => k.startsWith('memory/')), trustSample: E.E5.agents.filter(a => a.dir).map(a => a.id + ' ×' + E.trust('5m', a.id, E.E5.cur.regime ? E.E5.cur.regime.code : 'NM').toFixed(2)).join(' ') }; });
   console.log(JSON.stringify(r, null, 1));
+  const bf = await p.evaluate(() => { const B = BQ.Backfill, m = BQ.M.m1, j = m.findIndex(b => !b.bf); const seam = j > 0 ? Math.abs(Math.log(m[j].o / m[j - 1].c)) : NaN; return { state: B.state, note: B.note, filled: B.n, scale: B.scale, seamJump: seam }; });
+  console.log('backfill:', JSON.stringify(bf));
+  if (!(bf.filled > 500)) errs.push('backfill filled too few bars');
+  if (!(Math.abs(bf.scale * 1.0017 - 1) < 0.0005)) errs.push('backfill price level not matched to Crypto.com');
+  if (!(bf.seamJump < 0.004)) errs.push('price jump at the backfill seam');
   // inject a strong track record to prove trust reaches the live engines
   const r2 = await p.evaluate(() => { const rg = BQ.E.E5.cur.regime.code; BQ.Mem.days['20991231'] = { n: 400, c: { ['5m|l5|rg:' + rg]: [400, 300] } }; BQ.Mem.rebuild(); BQ.E.tick(); const c = BQ.E.E5.cur; return { trustL5: BQ.E.trust('5m', 'l5', rg).toFixed(2), conf: c.conf, conf0: c.conf0, lessons: BQ.Mem.lessons.length }; });
   console.log('after injected record:', JSON.stringify(r2));

@@ -13,7 +13,8 @@
     get_trades: () => ({ data: Array.from({ length: 150 }, (_, k) => ({ timestamp: iso(now() - k * 300), price: last(), qty: 0.01 + rnd() * 0.3, side: rnd() < 0.5 ? 'BUY' : 'SELL' })) }),
     get_book: () => { const p = last(); return { data: [{ bids: Array.from({ length: 50 }, (_, k) => [p - 1 - k * 2, 0.1 + rnd()]), asks: Array.from({ length: 50 }, (_, k) => [p + 1 + k * 2, 0.1 + rnd()]) }] }; },
     get_candlestick: i => { const m = tf[i.timeframe] || 1; return { data: candles(m, m === 1 ? 300 : 300) }; },
-    get_time_series: () => ({ values: [] }),
+    // Twelve Data shape: semicolon text, newest first, ~0.17% above Crypto.com like the real feeds
+    get_time_series: i => { const end = Math.floor(now() / 60000) - 1, rows = ['datetime;open;high;low;close']; for (let m = end; m > end - (i.outputsize || 30); m--) { const k = 1.0017, o = priceAtMin(m - 1) * k, c = priceAtMin(m) * k; rows.push([new Date(m * 60000).toISOString().slice(0, 19).replace('T', ' '), o, Math.max(o, c), Math.min(o, c), c].join(';')); } return { result: rows.join('\n') }; },
     'get-crypto-news': () => ({ news: [] }),
   };
   const mcp = { callTool: async (srv, tool, input) => { await new Promise(r => setTimeout(r, 20)); const f = tools[tool]; if (!f) throw Object.assign(new Error('no tool ' + tool), { code: 'tool_error' }); return { payload: JSON.parse(JSON.stringify(f(input || {}))) }; } };

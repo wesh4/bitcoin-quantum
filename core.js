@@ -297,10 +297,17 @@ const Backfill = BQ.Backfill = {
       for (const line of txt.split(/\r?\n/)) { const a = line.split(/[;,]/); if (a.length < 5 || !/^\d{4}-\d\d-\d\d/.test(a[0])) continue; const t = Date.parse(a[0].trim().replace(' ', 'T') + 'Z'), o = +a[1], h = +a[2], l = +a[3], c = +a[4]; if (U.fin(t) && o > 0 && h > 0 && l > 0 && c > 0) rows.push({ t, o, h, l, c }); }
       if (!rows.length) { const j = find(typeof p === 'string' ? (() => { try { return JSON.parse(p); } catch (e) { return null; } })() : p, o => Array.isArray(o.values)); if (j) for (const v of j.values) { const t = Date.parse(String(v.datetime).replace(' ', 'T') + 'Z'); if (U.fin(t)) rows.push({ t, o: +v.open, h: +v.high, l: +v.low, c: +v.close }); } }
       if (!rows.length) throw Object.assign(new Error('No candles in the answer'), { code: 'tool_error' });
+      // Twelve Data averages several exchanges, so its level differs slightly from Crypto.com's (about 0.2%). Match it using the
+      // minutes both sources have, so the seam between filled-in and live bars is not mistaken for a price jump.
+      const rat = []; for (const c of rows) { const i = U.bsearch(M.m1, c.t); const b = i >= 0 ? M.m1[i] : null; if (b && b.api && !b.bf && U.fin(b.c) && b.c > 0) rat.push(b.c / c.c); }
+      rat.sort((x, y) => x - y); const k = rat.length >= 5 ? rat[rat.length >> 1] : 1;
+      if (Math.abs(k - 1) >= 0.03) throw Object.assign(new Error('Twelve Data and Crypto.com prices disagree by ' + (100 * Math.abs(k - 1)).toFixed(1) + '%; history not filled'), { code: 'tool_error' });
+      if (k !== 1) for (const c of rows) { c.o *= k; c.h *= k; c.l *= k; c.c *= k; }
+      this.scale = k; this.overlap = rat.length;
       const now = U.now(); let got = 0;
       for (const c of rows) { if (c.t + MIN > now - 60000) continue; const i = U.bsearch(M.m1, c.t); if (i >= 0) continue; const b = newBar(c.t); Object.assign(b, { o: c.o, h: c.h, l: c.l, c: c.c, v: 0, vq: 0, api: 0, bf: 1, live: 0, bv: null, sv: null, fin: 1, ct: c.t + MIN }); M.m1.splice(-(i + 1), 0, b); got++; }
       if (got) { M.ver++; if (M.m1.length > 20000) M.m1.splice(0, M.m1.length - 20000); }
-      this.n += got; this.at = Date.now(); this.state = 'ok'; this.note = `${got} one-minute bars filled from Twelve Data`; Bus.emit('backfill', { n: got, total: rows.length });
+      this.n += got; this.at = Date.now(); this.state = 'ok'; this.note = `${got} one-minute bars filled from Twelve Data` + (this.overlap >= 5 ? ` (prices matched to Crypto.com over ${this.overlap} shared minutes, ×${k.toFixed(4)})` : ''); Bus.emit('backfill', { n: got, total: rows.length });
     } catch (e) { const code = (e && e.code) || 'error'; this.state = 'error'; this.at = Date.now(); this.note = ({ server_not_connected: 'The Twelve Data (“candles”) connector is not connected', consent_required: 'Allow the Twelve Data connector to backfill history', approval_required: 'Allow the Twelve Data connector to backfill history', not_in_manifest: 'Twelve Data backfill is turned off for this page' })[code] || 'History backfill failed (' + code + ')'; Bus.emit('backfill.err', { code }); }
     finally { this.busy = false; }
   },
