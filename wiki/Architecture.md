@@ -10,6 +10,7 @@ through claude.ai connectors and history is saved in the artifact's database. Se
 | `quant.js` | `BQ.Q` | Pure maths: statistics, GARCH, HMM, ridge regression, Hurst. No DOM. |
 | `core.js` | `BQ.U`, `BQ.M`, `BQ.S`, `BQ.Feed`, `BQ.Bus`, `BQ.Store` | Live Crypto.com feed, market state, candle store, event bus, database storage. |
 | `news.js` | | Bitcoin headlines from CoinGecko, shown as published, never rated bullish or bearish. |
+| `pm.js` | `BQ.PM` | Polymarket US Bitcoin Up/Down lines; crowd odds at each window's open vs the bot's call, scored on the official result (`pm/day-*`). |
 | `engines.js` | `BQ.E` | The three forecasting environments and their agents. See [[Environments and Agents]]. |
 | `memory.js` | `BQ.Mem` | Agent scoring, trust and the Obsidian notes. See [[Agent Memory]]. |
 | `analytics.js` | `BQ.X` | Comparison engine, performance stats, backtests, options and quant analytics. |
