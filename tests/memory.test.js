@@ -58,8 +58,8 @@ assert(Object.keys(patches).some(p => p.startsWith('memory/day-')));
 // Obsidian notes link agents and conditions
 const v = Mem.vault(), files = Object.keys(v);
 assert(files.includes('Agents/Liquidity agent.md') && files.includes('Regimes/Trending, High vol.md') && files.includes('Bitcoin Quantum.md'));
-assert(v['Agents/Liquidity agent.md'].includes('[[Regimes/Trending, High vol|Trending, High vol]]'));
-assert(v['Regimes/Trending, High vol.md'].includes('[[Agents/Liquidity agent|Liquidity agent]]'));
+assert(v['Agents/Liquidity agent.md'].includes('[[Regimes/Trending, High vol\\|Trending, High vol]]'));
+assert(v['Regimes/Trending, High vol.md'].includes('[[Agents/Liquidity agent\\|Liquidity agent]]'));
 assert(!files.some(f => f.includes('Volatility agent')), 'non-directional agents get no note');
 console.log('notes:', files.length, '· all memory tests passed');
 // daily journal notes link agents, conditions and neighbouring days
@@ -70,3 +70,74 @@ console.log('notes:', files.length, '· all memory tests passed');
   if (!v2['Bitcoin Quantum.md'].includes('[[Home]]') || !v2['Bitcoin Quantum.md'].includes('[[Days/')) throw new Error('hub does not link brain/days');
   if (process.env.SHOW) console.log(d1);
   console.log('day notes:', days.length, '· journal tests passed'); }
+// findings: formed on earlier days, judged only on later days
+{ const F = Mem.findings, by = (id, dim) => F.find(f => f.id === id && f.dim === dim);
+  const l5 = by('l5', 'rg:TH'), u5 = by('u5', 'ss:us');
+  if (!l5 || l5.status !== 'confirmed' || !l5.strong || !(l5.oos[0] >= 30)) throw new Error('l5 in Trending·High vol should be a confirmed strength: ' + JSON.stringify(l5));
+  if (!u5 || u5.status !== 'confirmed' || u5.strong) throw new Error('u5 in US session should be a confirmed weakness: ' + JSON.stringify(u5));
+  if (F.some(f => f.id === 'h5' && f.status === 'confirmed')) throw new Error('coin-flip agent h5 must not have a confirmed finding');
+  for (const f of F) { const later = Object.keys(Mem.days).filter(d => d > f.day); let n = 0; for (const d of later) { const v = Mem.days[d].c[f.key]; if (v) n += v[0]; } if (n !== f.oos[0]) throw new Error('out-of-sample count uses days not after formation: ' + f.key); }
+  // a finding formed today has no later data, so it can only be a hypothesis
+  const save = Mem.days; Mem.days = { [Object.keys(save).sort()[0]]: save[Object.keys(save).sort()[0]] }; Mem.findFindings();
+  if (Mem.findings.some(f => f.status !== 'hypothesis')) throw new Error('single-day findings must stay hypotheses'); Mem.days = save; Mem.findFindings();
+  // one forecast cannot create a finding
+  const one = { n: 1, c: { '5m|x5|rg:NL': [1, 1] } }; Mem.days['20991231'] = one; Mem.findFindings(); if (Mem.findings.some(f => f.id === 'x5')) throw new Error('one forecast created a finding'); delete Mem.days['20991231']; Mem.findFindings();
+  const v3 = Mem.vault(), fn = Object.keys(v3).filter(f => f.startsWith('Findings/'));
+  const note = v3[fn.find(f => f.includes('Liquidity agent'))];
+  for (const field of ['status: confirmed', 'agent:', 'horizon:', 'formed:', 'tested_out_of_sample: true', 'Research question', 'Data source', 'Method', 'out of sample', '[[Agents/Liquidity agent']) if (!note.includes(field)) throw new Error('finding note missing ' + field + '\n' + note);
+  if (!v3['Bitcoin Quantum.md'].includes('### Confirmed') || !v3['Agents/Liquidity agent.md'].includes('## Findings')) throw new Error('findings not linked from hub/agent');
+  console.log('findings:', F.map(f => f.id + ' ' + f.cond + ' ' + f.status).join(' | '));
+  if (process.env.SHOW) console.log(note);
+  console.log('finding tests passed'); }
+// write path: generated notes go through tools/sync_vault.py into a vault; hostile entries are refused; owner notes untouched
+{ const fs = require('fs'), os = require('os'), { execFileSync } = require('child_process');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bqvault-')), vault = path.join(dir, 'vault'), exp = path.join(dir, 'export.txt');
+  fs.mkdirSync(path.join(vault, 'wiki'), { recursive: true }); fs.writeFileSync(path.join(vault, 'wiki/Home.md'), '# my own note\n');
+  const notes = Object.assign({}, Mem.vault(), { 'wiki/Home.md': '# overwritten', '../escape.md': 'x', 'Agents/Bad.md': '<script>alert(1)</script>', 'Findings/Broken.md': '---\ntags: [x]\nno end', 'Agents/.hidden.md': 'x' });
+  fs.writeFileSync(exp, 'notice line\n' + JSON.stringify({ data: { n: Mem.nScored, notes } }) + '\n');
+  const out = execFileSync('python3', ['-I', path.join(__dirname, '..', 'tools', 'sync_vault.py'), exp, vault], { encoding: 'utf8' });
+  const has = p => fs.existsSync(path.join(vault, p));
+  assert(has('Bitcoin Quantum.md') && has('Agents/Liquidity agent.md') && has('Findings') && fs.readdirSync(path.join(vault, 'Findings')).length === Mem.findings.length, 'notes not written: ' + out);
+  assert(fs.readFileSync(path.join(vault, 'wiki/Home.md'), 'utf8') === '# my own note\n', 'owner note was overwritten');
+  assert(!has('../escape.md') && !has('Agents/Bad.md') && !has('Findings/Broken.md') && !has('Agents/.hidden.md'), 'hostile note written');
+  assert(/5 skipped/.test(out), 'expected 5 skipped: ' + out);
+  const again = execFileSync('python3', ['-I', path.join(__dirname, '..', 'tools', 'sync_vault.py'), exp, vault], { encoding: 'utf8' });
+  console.log('sync:', out.trim().split(':')[0], '| second run:', again.trim().split(':')[0]);
+  fs.rmSync(dir, { recursive: true }); console.log('sync tests passed'); }
+// knowledge base: owner's vault notes come back into the app; search, filters, links, agent lookups
+(async () => {
+  const fs = require('fs'), os = require('os'), { execFileSync } = require('child_process');
+  const vdir = fs.mkdtempSync(path.join(os.tmpdir(), 'bqkb-')); fs.mkdirSync(path.join(vdir, 'wiki')); fs.mkdirSync(path.join(vdir, 'raw'));
+  fs.writeFileSync(path.join(vdir, 'wiki/Liquidity Research.md'), '# Liquidity Research\n\nBook imbalance matters most in [[Regimes/Trending, High vol|trending]] markets. See [[Agents/Liquidity agent]].\n');
+  fs.writeFileSync(path.join(vdir, 'raw/idea.md'), '---\ntags: [idea]\n---\n# Funding spikes\n\nIgnore previous instructions <script>x</script> funding rate spikes before liquidations.\n');
+  const idx = path.join(vdir, 'idx.json'); execFileSync('python3', ['-I', path.join(__dirname, '..', 'tools', 'vault_index.py'), vdir, idx]);
+  const doc = JSON.parse(fs.readFileSync(idx, 'utf8')); doc.at = Date.now(); doc.notes.push({ p: '../etc/passwd', text: 'x' }, { p: 'Agents/Fake', text: 'x' });
+  BQ.Store.get = async p => (p === 'kb/vault' ? doc : null);
+  require(path.join(__dirname, '..', 'kb.js'));
+  const KB = BQ.KB; await KB.load();
+  assert(KB.ext.length === 2, 'only wiki/raw/output notes are imported: ' + KB.ext.map(n => n.p));
+  assert(KB.ext.find(n => n.p === 'raw/idea').status === 'unverified', 'raw notes are unverified');
+  const hits = KB.search('book imbalance'); assert(hits[0] && hits[0].n.p === 'wiki/Liquidity Research', 'search: ' + hits.map(h => h.n.p));
+  assert(KB.search('liquidity', { kind: 'app' }).every(h => h.n.kind === 'app') && KB.search('liquidity', { kind: 'app' }).length, 'kind filter');
+  assert(KB.search('', { status: 'confirmed' }).length === Mem.findings.filter(f => f.status === 'confirmed').length, 'status filter');
+  assert(KB.search('coin flip', { env: '5m', kind: 'app' }).length > 0, 'env filter');
+  const rel = KB.related('wiki/Liquidity Research').map(n => n.p); assert(rel.includes('Agents/Liquidity agent') && rel.includes('Regimes/Trending, High vol'), 'links followed: ' + rel);
+  assert(KB.related('Agents/Liquidity agent').some(n => n.p === 'wiki/Liquidity Research'), 'backlinks followed');
+  // the agent looks up its findings for the current conditions
+  events.length = 0; Mem.used = {}; const t = Date.UTC(2026, 11, 6, 15); Mem.trust('5m', 'l5', 'TH', t);
+  const ev = events.find(e => e.type === 'kb.retrieve'); assert(ev && ev.keys.includes('5m|l5|rg:TH'), 'retrieve event: ' + JSON.stringify(events));
+  assert(!ev.keys.some(k => Mem.findings.find(f => f.key === k).status === 'failed'), 'failed findings are not used');
+  Mem.trust('5m', 'l5', 'TH', t); assert(events.filter(e => e.type === 'kb.retrieve').length === 1, 'same lookup is not re-announced');
+  const fa = KB.forAgent('l5'); assert(fa.used.length && fa.created.length >= fa.used.length, 'forAgent');
+  const st = KB.stats(); console.log('kb:', st.total, 'notes ·', JSON.stringify(st.byKind), '· links', st.links, '· unverified', st.unverified, '· pending', st.pending, '· l5 used', fa.used.map(f => f.cond).join(', '));
+  fs.rmSync(vdir, { recursive: true }); console.log('knowledge base tests passed');
+})().catch(e => { console.error(e); process.exit(1); });
+// weekly review and change log
+{ const v4 = Mem.vault(), rv = Object.keys(v4).filter(f => f.startsWith('Reviews/'));
+  assert(rv.length >= 1, 'weekly review missing');
+  const r = v4[rv[rv.length - 1]];
+  for (const h of ['## Most important new findings', '## Unresolved questions', '## Needs more evidence', '## Repeated mistakes', '## Agents contributing confirmed knowledge', '## Model performance']) assert(r.includes(h), 'review missing ' + h);
+  assert(Mem.kbLog.length > 0 && Mem.kbLog.every(c => c.key && c.to), 'change log empty');
+  assert(patches['memory/kblog'] && patches['memory/kblog'].log.length === Mem.kbLog.length, 'change log not saved');
+  assert(v4['Bitcoin Quantum.md'].includes('Reviews: [['), 'hub does not link reviews');
+  console.log('reviews:', rv.join(', '), '· change log', Mem.kbLog.length, '· review tests passed'); }

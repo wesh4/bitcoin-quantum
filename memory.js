@@ -17,6 +17,9 @@ const NMIN = 30;      // scored forecasts before a record may change trust or be
 const ZSIG = 3;       // a record changes trust or becomes a lesson only when its hit rate is ≥ 3 standard errors from 50%
                       // (about 25 agents × 13 conditions are tested at once, so 2 would flag coin-flip agents by chance)
 const KEEP = 120;     // days of daily summaries loaded at start
+const ZHYP = 2;       // a record becomes a hypothesis at ≥ 2 standard errors from 50% (with ≥ NMIN forecasts)
+const ZCONF = 2;      // …and is confirmed only if forecasts made AFTER that day (never used to form it) are again ≥ 2 SE the same way
+const HZN = { '5m': '5 minutes', '15m': '15 minutes', day: 'intraday' };
 
 const rgName = c => (c && c.length === 2 && TRN[c[0]] && VON[c[1]] ? TRN[c[0]] + ' · ' + VON[c[1]] : null);
 const session = t => { const h = new Date(t).getUTCHours(); return h < 7 ? 'asia' : h < 13 ? 'eu' : h < 21 ? 'us' : 'late'; };
@@ -63,6 +66,7 @@ const Mem = BQ.Mem = {
     this.cells = cells; this.nScored = n; this.at = Date.now();
     const tt = {}; for (const k in cells) tt[k] = multOf(cells[k]); this.trustTab = tt;
     this.findLessons();
+    this.findFindings();
     this.state = n ? 'ok' : 'empty';
     this.note = n ? `${n} resolved forecasts scored across ${Object.keys(this.days).length} day${Object.keys(this.days).length === 1 ? '' : 's'}.` : 'No resolved forecasts with a direction yet. Memory fills as forecasts resolve while the app is open.';
     if (BQ.Bus) BQ.Bus.emit('memory', { n });
@@ -72,9 +76,21 @@ const Mem = BQ.Mem = {
      different from a coin flip (1 when neither is). Taking one, not both, avoids counting the same weakness twice. */
   trust(env, id, rg, t) {
     if (!this.on()) return 1;
+    this.consult(env, id, rg, t);
     const b = env + '|' + id + '|', a = this.cells[b + 'rg:' + rg], s = this.cells[b + 'ss:' + session(t || U.now())];
     const za = a ? Math.abs(zOf(a)) : 0, zs = s ? Math.abs(zOf(s)) : 0;
     return (za >= zs ? this.trustTab[b + 'rg:' + rg] : this.trustTab[b + 'ss:' + session(t || U.now())]) || 1;
+  },
+  /* the agent looks up its own findings for the current regime and session before its reading is weighed; failed ones are
+     skipped. The lookup is recorded (BQ.KB.forAgent) and announced when it changes, so the city shows real retrievals. */
+  used: {}, kbLog: [],
+  consult(env, id, rg, t) {
+    const ss = 'ss:' + session(t || U.now()), keys = (this.findings || []).filter(f => f.env === env && f.id === id && f.status !== 'failed' && (f.dim === 'rg:' + rg || f.dim === ss)).map(f => f.key);
+    const prev = this.used[id];
+    if (prev && prev.keys.join() === keys.join()) { prev.at = Date.now(); return keys; }
+    this.used[id] = { keys, at: Date.now() };
+    if (keys.length && BQ.Bus) BQ.Bus.emit('kb.retrieve', { id, env, keys });
+    return keys;
   },
   record(env, id, dim) { const v = this.cells[env + '|' + id + '|' + dim]; return v ? { n: v[0], hits: v[1], rate: v[1] / v[0], shrunk: shrunk(v), z: zOf(v), mult: multOf(v) } : { n: 0, hits: 0, rate: NaN, shrunk: 0.5, z: 0, mult: 1 }; },
   dims() { return { rg: Object.keys(TRN).flatMap(t => Object.keys(VON).map(v => t + v)), ss: Object.keys(SSN) }; },
@@ -94,21 +110,47 @@ const Mem = BQ.Mem = {
     this.booted = true;
   },
 
+  /* ---------- findings: hypotheses formed on past days, judged only on later days (walk-forward, no look-ahead) ----------
+     A record turns into a hypothesis on the first day its running total reaches NMIN forecasts and ZHYP standard errors.
+     Only forecasts from the days after that are used to test it: confirmed if they lean the same way by ZCONF, failed if
+     they lean the other way (or not at all) after NMIN of them, otherwise it stays a hypothesis that needs more evidence.
+     One forecast can never create or settle a finding. Findings are recomputed from the daily records, so nothing is lost. */
+  findFindings() {
+    const dks = Object.keys(this.days).sort(), cum = {}, born = {}, out = [], prev = this.fnd || {};
+    for (const dk of dks) { const c = this.days[dk].c; for (const k in c) { if (k.endsWith('|all')) continue; const v = cum[k] || (cum[k] = [0, 0]); v[0] += c[k][0]; v[1] += c[k][1]; if (!born[k] && v[0] >= NMIN && Math.abs(zOf(v)) >= ZHYP) born[k] = { day: dk, ins: v.slice(), sign: Math.sign(zOf(v)) }; } }
+    for (const k in born) {
+      const b = born[k], oos = [0, 0]; for (const dk of dks) if (dk > b.day) { const v = this.days[dk].c[k]; if (v) { oos[0] += v[0]; oos[1] += v[1]; } }
+      const zo = zOf(oos) * b.sign, status = oos[0] < NMIN ? 'hypothesis' : zo >= ZCONF ? 'confirmed' : zo <= 0 ? 'failed' : 'hypothesis';
+      const [env, id, dim] = k.split('|'), a = BQ.E && BQ.E.AG[id];
+      out.push({ key: k, env, id, dim, name: a ? a.name : id, cond: this.dimName(dim), day: b.day, strong: b.sign > 0, status, ins: b.ins, oos, zIns: zOf(b.ins), zOos: zOf(oos) });
+    }
+    const rank = { confirmed: 0, hypothesis: 1, failed: 2 }; out.sort((x, y) => rank[x.status] - rank[y.status] || Math.abs(y.zIns) - Math.abs(x.zIns));
+    const now = {}; for (const f of out) now[f.key] = f.status; this.fnd = now; this.findings = out;
+    if (this.fBooted) for (const f of out) {
+      const ch = !prev[f.key] ? { type: 'kb.finding', from: null } : prev[f.key] !== f.status ? { type: 'kb.validate', from: prev[f.key] } : null; if (!ch) continue;
+      this.kbLog.push({ t: Date.now(), key: f.key, from: ch.from, to: f.status }); if (this.kbLog.length > 500) this.kbLog.splice(0, this.kbLog.length - 500);
+      if (BQ.Store && BQ.Store.ok) BQ.Store.patch('memory/kblog', {}, { log: this.kbLog });
+      if (BQ.Bus) BQ.Bus.emit(ch.type, { id: f.id, env: f.env, key: f.key, from: ch.from, status: f.status });
+    }
+    this.fBooted = true;
+    return out;
+  },
+
   /* ---------- Obsidian notes: one note per agent, condition and environment, linked with [[wikilinks]] ---------- */
   vault() {
     const AG = (BQ.E && BQ.E.AG) || {}, notes = {}, d = this.dims(), pct = x => (Number.isFinite(x) ? Math.round(100 * x) + '%' : '—');
     const agentFile = a => 'Agents/' + a.name.replace(/[\\/:*?"<>|#^[\]]/g, '-'), condFile = dim => (dim.startsWith('rg:') ? 'Regimes/' : 'Sessions/') + this.dimName(dim).replace(/ · /g, ', ');
-    const link = p => '[[' + p + '|' + p.split('/').pop() + ']]';
+    const link = p => '[[' + p + '|' + p.split('/').pop() + ']]', tl = p => '[[' + p + '\\|' + p.split('/').pop() + ']]'; // tl: inside a table the | must be escaped
     const agents = Object.values(AG).filter(a => a.dir);
     for (const a of agents) {
       const all = this.record(a.env, a.id, 'all'), rows = ['| Condition | Forecasts | Right | Trust |', '|---|---|---|---|'];
-      for (const dim of [...d.rg.map(x => 'rg:' + x), ...d.ss.map(x => 'ss:' + x)]) { const r = this.record(a.env, a.id, dim); if (r.n) rows.push(`| ${link(condFile(dim))} | ${r.n} | ${pct(r.rate)} | ×${r.mult.toFixed(2)} |`); }
+      for (const dim of [...d.rg.map(x => 'rg:' + x), ...d.ss.map(x => 'ss:' + x)]) { const r = this.record(a.env, a.id, dim); if (r.n) rows.push(`| ${tl(condFile(dim))} | ${r.n} | ${pct(r.rate)} | ×${r.mult.toFixed(2)} |`); }
       const ls = this.lessons.filter(l => l.id === a.id);
       notes[agentFile(a) + '.md'] = `---\ntags: [agent, ${a.env}]\nscored: ${all.n}\n---\n# ${a.name}\n\n${a.role}\n\nEnvironment: ${link('Environments/' + ENVN[a.env])}\n\nOverall: right ${pct(all.rate)} of ${all.n} scored forecasts.\n\n${rows.length > 2 ? rows.join('\n') : '_No scored forecasts yet._'}\n\n## Lessons\n${ls.length ? ls.map(l => '- ' + l.txt).join('\n') : '_None yet: no condition is clearly better or worse than a coin flip._'}\n`;
     }
     for (const dim of [...d.rg.map(x => 'rg:' + x), ...d.ss.map(x => 'ss:' + x)]) {
       const rs = agents.map(a => [a, this.record(a.env, a.id, dim)]).filter(([, r]) => r.n).sort((x, y) => y[1].shrunk - x[1].shrunk);
-      notes[condFile(dim) + '.md'] = `---\ntags: [${dim.startsWith('rg:') ? 'regime' : 'session'}]\n---\n# ${this.dimName(dim)}\n\n${rs.length ? '| Agent | Forecasts | Right | Trust |\n|---|---|---|---|\n' + rs.map(([a, r]) => `| ${link(agentFile(a))} | ${r.n} | ${pct(r.rate)} | ×${r.mult.toFixed(2)} |`).join('\n') : '_No scored forecasts in this condition yet._'}\n`;
+      notes[condFile(dim) + '.md'] = `---\ntags: [${dim.startsWith('rg:') ? 'regime' : 'session'}]\n---\n# ${this.dimName(dim)}\n\n${rs.length ? '| Agent | Forecasts | Right | Trust |\n|---|---|---|---|\n' + rs.map(([a, r]) => `| ${tl(agentFile(a))} | ${r.n} | ${pct(r.rate)} | ×${r.mult.toFixed(2)} |`).join('\n') : '_No scored forecasts in this condition yet._'}\n`;
     }
     // daily journal: what each agent got right that day and which conditions it traded in, linked both ways
     const dayKeys = Object.keys(this.days).filter(k => this.days[k].n).sort(), recent = {}, dn = k => 'Days/' + k.slice(0, 4) + '-' + k.slice(4, 6) + '-' + k.slice(6);
@@ -117,17 +159,53 @@ const Mem = BQ.Mem = {
       for (const k in c) { const [env, id, dim] = k.split('|'); if (dim === 'all') { const a = AG[id]; if (a && a.dir) { rows.push([a, c[k]]); (recent[id] || (recent[id] = [])).push(dk); } } else cond[dim] = (cond[dim] || 0) + c[k][0]; }
       rows.sort((x, y) => y[1][1] / y[1][0] - x[1][1] / x[1][0]);
       const nav = [i ? link(dn(dayKeys[i - 1])) : null, link('Bitcoin Quantum'), i < dayKeys.length - 1 ? link(dn(dayKeys[i + 1])) : null].filter(Boolean).join(' · ');
-      notes[dn(dk) + '.md'] = `---\ntags: [day]\nscored: ${this.days[dk].n}\n---\n# ${dn(dk).slice(5)}\n\n${nav}\n\n${this.days[dk].n} resolved forecasts scored.\n\n## Agents\n| Agent | Environment | Calls | Right |\n|---|---|---|---|\n${rows.map(([a, v]) => `| ${link(agentFile(a))} | ${link('Environments/' + ENVN[a.env])} | ${v[0]} | ${pct(v[1] / v[0])} |`).join('\n')}\n\n## Conditions\n${Object.keys(cond).sort((x, y) => cond[y] - cond[x]).map(dim => `- ${link(condFile(dim))}: ${cond[dim]} agent calls`).join('\n') || '_None._'}\n`;
+      notes[dn(dk) + '.md'] = `---\ntags: [day]\nscored: ${this.days[dk].n}\n---\n# ${dn(dk).slice(5)}\n\n${nav}\n\n${this.days[dk].n} resolved forecasts scored.\n\n## Agents\n| Agent | Environment | Calls | Right |\n|---|---|---|---|\n${rows.map(([a, v]) => `| ${tl(agentFile(a))} | ${tl('Environments/' + ENVN[a.env])} | ${v[0]} | ${pct(v[1] / v[0])} |`).join('\n')}\n\n## Conditions\n${Object.keys(cond).sort((x, y) => cond[y] - cond[x]).map(dim => `- ${link(condFile(dim))}: ${cond[dim]} agent calls`).join('\n') || '_None._'}\n`;
     });
     for (const a of agents) if (recent[a.id] && notes[agentFile(a) + '.md']) notes[agentFile(a) + '.md'] += `\n## Recent days\n${recent[a.id].slice(-7).reverse().map(dk => '- ' + link(dn(dk))).join('\n')}\n`;
-    for (const env of ENVS) notes['Environments/' + ENVN[env] + '.md'] = `---\ntags: [environment]\n---\n# ${ENVN[env]}\n\n${agents.filter(a => a.env === env).map(a => '- ' + link(agentFile(a))).join('\n')}\n`;
-    notes['Bitcoin Quantum.md'] = `# Bitcoin Quantum — agent memory\n\nUpdated ${new Date(this.at || Date.now()).toISOString()} · ${this.nScored} resolved forecasts scored.\n\n${ENVS.map(e => '- ' + link('Environments/' + ENVN[e])).join('\n')}\n\nBrain: [[Home]] · Days: ${dayKeys.slice(-14).reverse().map(dk => link(dn(dk))).join(' · ') || '_none yet_'}\n\n## Strongest lessons\n${this.lessons.slice(0, 15).map(l => '- ' + l.txt).join('\n') || '_None yet._'}\n\n## How this works\nAn agent is scored when it took a side (reading ≥ 0.10) on a forecast that resolved UP or DOWN. Records start from ${PRIOR} imaginary forecasts at 50%, and only change trust after ${NMIN} real ones, and only when the hit rate is at least ${ZSIG} standard errors away from 50% (so luck alone rarely moves it). Trust ranges from ×0.5 to ×1.5 and weights how much an agent counts in the agreement and confidence of each forecast; it never changes the forecast model's direction.\n`;
+    // findings: one note each, with the research record the owner asked for; linked from the agent, condition, environment and hub
+    const fdate = dk => dk.slice(0, 4) + '-' + dk.slice(4, 6) + '-' + dk.slice(6), fl = f => link(fFile(f)), byStatus = st => (this.findings || []).filter(f => f.status === st);
+    const fFile = f => 'Findings/' + (f.name + ' in ' + f.cond.replace(/ · /g, ', ') + ' (' + f.env + ')').replace(/[\\/:*?"<>|#^[\]]/g, '-');
+    for (const f of this.findings || []) {
+      const a = AG[f.id], rate = v => (v[0] ? pct(v[1] / v[0]) : '—');
+      const verdict = f.status === 'confirmed' ? 'Confirmed on later forecasts that were not used to form it.' : f.status === 'failed' ? 'Failed: later forecasts did not repeat it. Kept as a record of what did not hold.' : f.oos[0] >= NMIN ? 'Needs more evidence: later forecasts lean the same way, but not clearly enough yet.' : `Waiting for evidence: ${f.oos[0]} of ${NMIN} later forecasts so far.`;
+      notes[fFile(f) + '.md'] = `---\ntags: [finding, ${f.status}, ${f.env}${f.dim.startsWith('rg:') ? ', regime' : ', session'}]\nstatus: ${f.status}\nagent: "${f.name}"\nenvironment: ${f.env}\nhorizon: ${HZN[f.env]}\ncondition: "${f.cond}"\nformed: ${fdate(f.day)}\ntested_out_of_sample: ${f.oos[0] > 0}\nconfidence_z: ${f.zIns.toFixed(2)}\nupdated: ${new Date(this.at || Date.now()).toISOString()}\n---\n# ${f.name}: ${f.strong ? 'better' : 'worse'} than a coin flip in ${f.cond}\n\n**Status:** ${f.status}. ${verdict}\n\n| Field | Value |\n|---|---|\n| Agent | ${a ? tl(agentFile(a)) : f.name} |\n| Environment | ${tl('Environments/' + ENVN[f.env])} (horizon: ${HZN[f.env]}) |\n| Condition | ${tl(condFile(f.dim))} |\n| Research question | Does this agent point the right way more (or less) often than 50% in this condition? |\n| Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |\n| Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached ${NMIN}+ forecasts and ${ZHYP}+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |\n| Evidence when formed (${fdate(f.day)}) | right ${rate(f.ins)} of ${f.ins[0]} (z = ${f.zIns.toFixed(2)}) |\n| Evidence since (out of sample) | right ${rate(f.oos)} of ${f.oos[0]}${f.oos[0] ? ' (z = ' + f.zOos.toFixed(2) + ')' : ''} |\n| Confirmation rule | ${NMIN}+ later forecasts, ${ZCONF}+ standard errors the same way |\n\nSee also: [[Bitcoin Quantum]] · ${fdate(f.day) && link(dn(f.day))}\n`;
+    }
+    const fSect = list => (list.length ? list.map(f => `- ${fl(f)} · ${f.status}`).join('\n') : '_None yet._');
+    for (const a of agents) if (notes[agentFile(a) + '.md']) notes[agentFile(a) + '.md'] += `\n## Findings\n${fSect((this.findings || []).filter(f => f.id === a.id))}\n`;
+    for (const dim of [...d.rg.map(x => 'rg:' + x), ...d.ss.map(x => 'ss:' + x)]) { const fs = (this.findings || []).filter(f => f.dim === dim); if (fs.length) notes[condFile(dim) + '.md'] += `\n## Findings\n${fSect(fs)}\n`; }
+    for (const env of ENVS) notes['Environments/' + ENVN[env] + '.md'] = `---\ntags: [environment]\nhorizon: ${HZN[env]}\n---\n# ${ENVN[env]}\n\nAgents:\n${agents.filter(a => a.env === env).map(a => '- ' + link(agentFile(a))).join('\n')}\n\n## Findings in this environment\n${fSect((this.findings || []).filter(f => f.env === env))}\n\nFindings from one environment are never applied to another without being tested there.\n`;
+    // what changed in the brain each day (from the findings change log)
+    const fByKey = k => (this.findings || []).find(f => f.key === k), chTxt = c => { const f = fByKey(c.key); return f ? `${link(fFile(f))}: ${c.from ? c.from + ' → ' : 'new, '}${c.to}` : null; };
+    for (const dk of dayKeys) { const ch = this.kbLog.filter(c => U.dayKey(c.t) === dk).map(chTxt).filter(Boolean); if (ch.length && notes[dn(dk) + '.md']) notes[dn(dk) + '.md'] += `\n## Research\n${[...new Set(ch)].slice(0, 30).map(x => '- ' + x).join('\n')}\n`; }
+    // model performance per environment, from the existing scoring (analytics X.stats): skill, calibration, by regime, by day
+    const perf = [], X = BQ.X, f3 = x => (Number.isFinite(x) ? x.toFixed(3) : '—');
+    if (X && X.stats && BQ.Ledger) for (const env of ENVS) {
+      let st; try { st = X.stats(env); } catch (e) { st = null; } if (!st || !st.n) continue;
+      const byDay = {}; for (const r of st.rows) { const k = U.dayKey(r.t1 || r.t0); const g = byDay[k] || (byDay[k] = { n: 0, br: 0, br0: 0 }); g.n++; g.br += r.br; g.br0 += r.br0; }
+      const ci = st.dirCI || [];
+      notes['Performance/' + ENVN[env] + '.md'] = `---\ntags: [performance, ${env}]\nenvironment: ${env}\nhorizon: ${HZN[env]}\nforecasts: ${st.n}\nupdated: ${new Date().toISOString()}\n---\n# Performance: ${ENVN[env]}\n\n${link('Environments/' + ENVN[env])} · [[Bitcoin Quantum]]\n\n**Verdict:** ${st.verdict} (${st.n} resolved, ${st.minN} needed).\n\n| Measure | Model | No-edge baseline |\n|---|---|---|\n| Brier score (lower is better) | ${f3(st.brier)} | ${f3(st.brier0)} |\n| Log loss | ${f3(st.ll)} | ${f3(st.ll0)} |\n| Brier skill vs climatology | ${pct(st.bss)} | 0% |\n| Calibration error (ECE) | ${f3(st.ece)} | — |\n| Direction right (UP/DOWN outcomes) | ${pct(st.dirAcc)} of ${st.dirN}${ci.length ? ' (95% CI ' + pct(ci[0]) + '–' + pct(ci[1]) + ')' : ''} | 50% |\n| Skill z vs baseline | ${f3(st.z)} | — |\n\n## By market condition\n${(st.byReg || []).map(g => `- ${g.name}: skill ${pct(g.skill)} on ${g.n} forecasts`).join('\n') || '_None yet._'}\n\n## Over time (skill vs baseline per day)\n${Object.keys(byDay).sort().slice(-14).map(k => `- ${notes[dn(k) + '.md'] ? link(dn(k)) : dn(k).slice(5)}: ${pct(1 - byDay[k].br / byDay[k].br0)} on ${byDay[k].n}`).join('\n')}\n\nScored walk-forward: each forecast is fixed when issued and scored only after its window closes.\n`;
+      perf.push(env);
+    }
+    // weekly review: only for weeks with findings activity or scored forecasts
+    const wk = dk => { const d = new Date(Date.UTC(+dk.slice(0, 4), +dk.slice(4, 6) - 1, +dk.slice(6))); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return U.dayKey(d.getTime()); };
+    const weeks = [...new Set(dayKeys.map(wk))].sort().slice(-8), reviews = [];
+    for (const w of weeks) {
+      const inW = dk => wk(dk) === w, days = dayKeys.filter(inW), n = days.reduce((t, k) => t + this.days[k].n, 0), fs = this.findings || [];
+      const formed = fs.filter(f => inW(f.day)).sort((a, b) => Math.abs(b.zIns) - Math.abs(a.zIns)), ch = this.kbLog.filter(c => inW(U.dayKey(c.t)) && c.from);
+      const failedBy = {}; for (const f of fs.filter(f => f.status === 'failed')) failedBy[f.name] = (failedBy[f.name] || 0) + 1;
+      const contrib = {}; for (const f of fs.filter(f => f.status === 'confirmed')) contrib[f.name] = (contrib[f.name] || 0) + 1;
+      if (!n && !formed.length && !ch.length) continue;
+      const file = 'Reviews/Week of ' + dn(w).slice(5); reviews.push(file);
+      notes[file + '.md'] = `---\ntags: [review, weekly]\nweek_of: ${dn(w).slice(5)}\nscored: ${n}\n---\n# Weekly review: week of ${dn(w).slice(5)}\n\n[[Bitcoin Quantum]] · ${days.map(k => link(dn(k))).join(' · ')}\n\n${n} resolved forecasts scored this week.\n\n## Most important new findings\n${formed.slice(0, 8).map(f => `- ${fl(f)} · ${f.status} (z ${f.zIns.toFixed(1)})`).join('\n') || '_None this week._'}\n\n## Verdicts this week\n${ch.map(chTxt).filter(Boolean).slice(0, 20).map(x => '- ' + x).join('\n') || '_None this week._'}\n\n## Unresolved questions (waiting for later data)\n${fs.filter(f => f.status === 'hypothesis' && f.oos[0] < NMIN).slice(0, 10).map(f => `- ${fl(f)}: ${f.oos[0]} of ${NMIN} later forecasts`).join('\n') || '_None._'}\n\n## Needs more evidence\n${fs.filter(f => f.status === 'hypothesis' && f.oos[0] >= NMIN).slice(0, 10).map(f => `- ${fl(f)}: leaning the same way, z ${f.zOos.toFixed(1)} on ${f.oos[0]} later forecasts`).join('\n') || '_None._'}\n\n## Repeated mistakes (findings that failed)\n${Object.entries(failedBy).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v} failed finding${v === 1 ? '' : 's'}`).join('\n') || '_None._'}\n\n## Agents contributing confirmed knowledge\n${Object.entries(contrib).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v} confirmed`).join('\n') || '_None yet._'}\n\n## Model performance\n${perf.map(e => '- ' + link('Performance/' + ENVN[e])).join('\n') || '_Not enough resolved forecasts yet._'}\n`;
+    }
+    notes['Bitcoin Quantum.md'] = `---\ntags: [index]\n---\n# Bitcoin Quantum — master index\n\nUpdated ${new Date(this.at || Date.now()).toISOString()} · ${this.nScored} resolved forecasts scored.\n\n${ENVS.map(e => '- ' + link('Environments/' + ENVN[e])).join('\n')}\n\nBrain: [[Home]] · Performance: ${perf.map(e => link('Performance/' + ENVN[e])).join(' · ') || '_not enough forecasts yet_'} · Reviews: ${reviews.slice(-4).reverse().map(link).join(' · ') || '_none yet_'} · Days: ${dayKeys.slice(-14).reverse().map(dk => link(dn(dk))).join(' · ') || '_none yet_'}\n\n## Findings\nTested on later data before they count. [[Home]] has the rules.\n\n### Confirmed\n${fSect(byStatus('confirmed'))}\n\n### Hypotheses (unverified)\n${fSect(byStatus('hypothesis'))}\n\n### Failed (kept as mistakes and lessons)\n${fSect(byStatus('failed'))}\n\n## Strongest lessons\n${this.lessons.slice(0, 15).map(l => '- ' + l.txt).join('\n') || '_None yet._'}\n\n## How this works\nAn agent is scored when it took a side (reading ≥ 0.10) on a forecast that resolved UP or DOWN. Records start from ${PRIOR} imaginary forecasts at 50%, and only change trust after ${NMIN} real ones, and only when the hit rate is at least ${ZSIG} standard errors away from 50% (so luck alone rarely moves it). Trust ranges from ×0.5 to ×1.5 and weights how much an agent counts in the agreement and confidence of each forecast; it never changes the forecast model's direction.\n`;
     return notes;
   },
   saveVault() { if (BQ.Store && BQ.Store.ok) BQ.Store.patch('memory/vault', {}, { at: Date.now(), n: this.nScored, notes: this.vault() }); this.vaultAt = Date.now(); },
 
   async load() {
-    const S = BQ.Store; if (S && S.ok) for (const d of S.days(KEEP)) { const doc = await S.get('memory/day-' + d); if (doc && doc.c) { S.known.add('memory/day-' + d); this.days[d] = { n: doc.n || 0, c: doc.c }; } }
+    const S = BQ.Store; if (S && S.ok) { const lg = await S.get('memory/kblog'); if (lg && Array.isArray(lg.log)) this.kbLog = lg.log.slice(-500); }
+    if (S && S.ok) for (const d of S.days(KEEP)) { const doc = await S.get('memory/day-' + d); if (doc && doc.c) { S.known.add('memory/day-' + d); this.days[d] = { n: doc.n || 0, c: doc.c }; } }
     this.rebuild(); this.seen = new Set(this.lessons.map(l => l.key + l.strong)); // lessons known at start are not announced again
   },
   async clear() { const S = BQ.Store; for (const d of Object.keys(this.days)) if (S) await S.del('memory/day-' + d); this.days = {}; this.seen.clear(); this.rebuild(); },

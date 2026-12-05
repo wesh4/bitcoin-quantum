@@ -432,5 +432,6 @@ BQ.boot = async () => {
     if (BQ.News) await BQ.News.load();
   }
   if (BQ.Mem) BQ.Mem.start();
+  if (BQ.KB) BQ.KB.start();
 };
 })();

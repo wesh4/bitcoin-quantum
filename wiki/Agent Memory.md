@@ -15,8 +15,8 @@ Code: `memory.js`. Tests: `tests/memory.test.js`.
 The app writes its memory as linked notes (`memory/vault`, refreshed every 10 minutes): one per agent, regime,
 session and environment, plus a journal note per day (`Days/YYYY-MM-DD`) that links every agent that took a side that
 day, how often it was right, and the regimes and sessions it traded in. Agent notes link back to their last 7 days, and
-the hub links the last 14 days and [[Home]]. An hourly scheduled task exports them with `tools/sync_vault.py` and pushes them to the `main` branch,
-into `Agents/`, `Regimes/`, `Sessions/`, `Environments/`, `Days/` and [[Bitcoin Quantum]]. Obsidian Git then pulls them
+the hub links the last 14 days and [[Home]]. A daily scheduled task (22:13 UTC) exports them with `tools/sync_vault.py` and pushes them to the `main` branch,
+into `Agents/`, `Regimes/`, `Sessions/`, `Environments/`, `Days/`, `Findings/`, `Performance/`, `Reviews/` and [[Bitcoin Quantum]]. Obsidian Git then pulls them
 onto the owner's devices.
 
 Related: [[Environments and Agents]], [[Quantum City]] (trust bars on the Agent Operations Center).

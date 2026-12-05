@@ -25,6 +25,7 @@ const DEPTS = [
   { k: 'liq', name: 'Liquidity Analysis', col: '#20d49a', i: 3, j: 1, style: 'twin', blurb: 'Order book, trade flow, microprice, Hawkes excitation, VPIN and Kyle’s lambda.' },
   { k: 'opt', name: 'Options Exchange', col: '#f5c542', i: 0, j: 2, style: 'exchange', blurb: 'Statistical volatility surface, SABR fit and Dupire local volatility. No agents live here: the surface engine runs when Options Analytics is open.' },
   { k: 'val', name: 'Model Validation Center', col: '#c4f25a', i: 1, j: 2, style: 'validation', blurb: 'Forecast ledger and resolution, calibration audits, anomaly detection and walk-forward model checks.' },
+  { k: 'kb', name: 'Knowledge Center', col: '#f0abfc', i: 3, j: 2, style: 'library', blurb: 'The Obsidian brain. Findings formed from agent records and tested on later forecasts, the owner’s vault notes brought back in by the brain sync, and every lookup an agent makes before its reading is weighed. Built in the park.' },
   { k: 'day', name: 'Day-Trading Floor', col: '#ff9f43', i: 2, j: 2, style: 'floor', blurb: 'Intraday trend, momentum, volume profile, VWAP, support and resistance, sessions and the day-trading forecast.' },
 ];
 const PARK = { i: 3, j: 2 };
@@ -37,6 +38,7 @@ const PROCS = [
   { id: 'backfill', dept: 'data', name: 'Twelve Data backfill', at: [2.2, 6.3], desc: 'Fills missing one-minute history from your Twelve Data connector, price-matched to Crypto.com.' },
   { id: 'store', dept: 'data', name: 'Artifact database', at: [6.3, 6.3], desc: 'Saves the forecast ledger, settings, paper trades and agent memory.' },
   { id: 'news', dept: 'mac', name: 'CoinGecko newswire', at: [6.6, 6.4], desc: 'Bitcoin headlines through your CoinGecko connector.' },
+  { id: 'kb', dept: 'kb', name: 'Obsidian brain', at: [6.4, 6.4], desc: 'Findings (hypothesis → confirmed or failed on later data), the vault notes imported from Obsidian, and agent lookups.' },
   { id: 'memory', dept: 'ops', name: 'Agent memory', at: [6.4, 6.4], desc: 'Scores each agent by regime and session from resolved forecasts and sets its trust.' },
   { id: 'opt', dept: 'opt', name: 'Surface engine', at: [6.2, 6.2], keys: ['opt'], desc: 'Builds the statistical vol surface, SABR and Dupire grids (runs while Options Analytics is open).' },
   { id: 'volc', dept: 'vol', name: 'Volatility engine', at: [6.6, 6.6], keys: ['vol', 'g1m', 'g5m', 'g30', 'rvh1m'], desc: 'GARCH fits and volatility analytics.' },
@@ -136,6 +138,12 @@ Bus.on(e => {
     case 'memory': touch('memory', `${e.n} resolved forecasts scored`); flash('ops', D.ops.col, 1500); break;
     case 'memory.lesson': if (C.agents[e.id]) { const msg = e.strong ? 'Lesson: trusted more here' : 'Lesson: trusted less here'; trip(e.id, { kind: 'learn', to: 'memory', env: e.env, msg }); comm(e.id, 'memory', e.txt || msg, e.env); }
       touch('memory', e.txt || 'new lesson'); flash('ops', e.strong ? '#20d49a' : '#ff4d6a', 3000); break;
+    // the Obsidian brain: real lookups, new findings, verdicts on later data, vault imports
+    case 'kb.retrieve': if (C.agents[e.id]) { const n = (e.keys || []).length; trip(e.id, { kind: 'retrieve', to: 'kb', env: e.env, msg: `Looked up ${n} finding${n === 1 ? '' : 's'} for these conditions` }); touch('kb', `${nameOf(e.id).split(' · ').pop()} looked up ${n} finding${n === 1 ? '' : 's'}`); } break;
+    case 'kb.finding': if (C.agents[e.id]) { trip(e.id, { kind: 'finding', to: 'kb', env: e.env, msg: e.status === 'hypothesis' ? 'New hypothesis filed' : 'New finding filed (' + e.status + ')' }); } touch('kb', 'new ' + (e.status === 'hypothesis' ? 'hypothesis' : e.status + ' finding') + ' filed'); flash('kb', D.kb.col, 2500); break;
+    case 'kb.validate': { const ok = e.status === 'confirmed', bad = e.status === 'failed'; if (C.agents[e.id] && (ok || bad)) trip(e.id, { kind: 'judged', to: 'ledger', env: e.env, msg: ok ? 'Finding confirmed on later data' : 'Finding contradicted by later data' });
+      touch('kb', `finding ${e.from} → ${e.status}`); flash('kb', ok ? '#20d49a' : bad ? '#ff4d6a' : D.kb.col, 3000); break; }
+    case 'kb.index': touch('kb', `${e.n} vault notes indexed · ${e.live} app notes`); if (e.n) packet('data', 'kb', D.kb.col); flash('kb', D.kb.col, 1500); break;
     case 'feed': {
       const k = e.key || ''; if (k.startsWith('news-')) { touch('news'); break; }
       touch('feed', k, e.ms); const to = FEEDTO[k]; if (to && (!lastPkt[k] || now - lastPkt[k] > 1500)) { lastPkt[k] = now; packet('data', to, D[to].col); } break;
@@ -156,7 +164,7 @@ const WORK = { res: 'Researching', val: 'Analyzing', vol: 'Analyzing', liq: 'Ana
 function stateOf(ca, now) {
   const a = ca.a, en = ENG(a.env);
   if (ca.phase === 'go' || ca.phase === 'back') return 'Walking';
-  if (ca.phase === 'at') return ca.trip.kind === 'learn' ? 'Learning' : ca.trip.kind === 'report' || ca.trip.kind === 'validate' ? 'Reporting' : 'Communicating';
+  if (ca.phase === 'at') return ca.trip.kind === 'retrieve' || ca.trip.kind === 'finding' ? 'Researching' : ca.trip.kind === 'learn' || ca.trip.kind === 'judged' ? 'Learning' : ca.trip.kind === 'report' || ca.trip.kind === 'validate' ? 'Reporting' : 'Communicating';
   if (a.out.err) return 'Error';
   if (!a.ranAt) return 'Offline';
   if (now - a.ranAt > 20000) return 'Idle';
@@ -167,7 +175,7 @@ function stateOf(ca, now) {
 }
 C.stateOf = id => { const ca = C.agents[id]; return ca ? stateOf(ca, Date.now()) : '—'; };
 const ACTIVE = new Set(['Walking', 'Communicating', 'Reporting', 'Learning', 'Thinking', 'Researching', 'Analyzing', 'Working', 'Completed']);
-const TRIPTXT = { deliver: t => 'Delivering its reading to ' + nameOf(t.to), report: () => 'Reporting to the Orchestrator', validate: () => 'Walk-forward validation at the Forecast ledger', learn: () => 'Reviewing its track record at Agent memory' };
+const TRIPTXT = { deliver: t => 'Delivering its reading to ' + nameOf(t.to), report: () => 'Reporting to the Orchestrator', validate: () => 'Walk-forward validation at the Forecast ledger', learn: () => 'Reviewing its track record at Agent memory', retrieve: () => 'Looking up its findings at the Knowledge Center', finding: () => 'Filing a new finding at the Knowledge Center', judged: () => 'Its finding was judged on later data' };
 C.taskOf = id => {
   const ca = C.agents[id]; if (!ca) return ''; const a = ca.a, en = ENG(a.env), st = stateOf(ca, Date.now());
   if (ca.trip && ca.phase !== 'home') return `${(TRIPTXT[ca.trip.kind] || TRIPTXT.report)(ca.trip)} — ${ca.trip.msg}`;
@@ -206,7 +214,7 @@ function step(dt, now) {
       ca.walk += dt * 3.2 * ca.v;
       if (!ca.path.length) {
         ca.v = 0;
-        if (ca.phase === 'go') { ca.phase = 'at'; ca.dwellUntil = now + 4200; bubble(ca.id, ca.trip.msg, ca.trip.kind === 'deliver' ? 'comm' : ca.trip.kind === 'learn' ? (/more/.test(ca.trip.msg) ? 'ok' : 'err') : 'report', 4200); if (ca.trip.to === 'orch') bubble('orch', `${nameOf(ca.id).split(' · ').pop()}: ${ca.trip.msg}`, 'comm', 4200); }
+        if (ca.phase === 'go') { ca.phase = 'at'; ca.dwellUntil = now + 4200; bubble(ca.id, ca.trip.msg, ca.trip.kind === 'deliver' ? 'comm' : ca.trip.kind === 'learn' || ca.trip.kind === 'judged' ? (/more|confirmed/.test(ca.trip.msg) ? 'ok' : 'err') : ca.trip.kind === 'retrieve' || ca.trip.kind === 'finding' ? 'comm' : 'report', 4200); if (ca.trip.to === 'orch') bubble('orch', `${nameOf(ca.id).split(' · ').pop()}: ${ca.trip.msg}`, 'comm', 4200); }
         else { ca.phase = 'home'; ca.trip = null; ca.doneUntil = now + 2500; ca.done++; C.stats.trips++; }
       }
     } else if (ca.phase === 'at' && now >= ca.dwellUntil) { ca.phase = 'back'; ca.path = route(ca.pos, ca.trip.spot.dept, ca.home, ca.dept); }
@@ -365,8 +373,9 @@ const MASS = {
   exchange: [['b', 0, 0, 4.4, 4.4, 0, 3.0, 'w'], ['b', -0.05, -0.05, 4.45, 4.45, 3.0, 3.45, 'S'], ['b', 0.4, 0.4, 4.0, 4.0, 3.45, 4.2, 'g']],
   validation: [['b', 0, 0, 4.2, 4.2, 0, 2.6, 'ws'], ['b', 1.0, 1.0, 3.2, 3.2, 2.6, 3.4, 'g']],
   floor: [['b', 0, 0, 4.6, 4.6, 0, 1.9, 'ws']],
+  library: [['b', 0, 0, 4.0, 4.0, 0, 1.6, 'ws'], ['c', 2.0, 2.0, 1.5, 1.6, 3.0, 'g']],
 };
-const HEIGHT = { tower: 10.4, institute: 5.8, observatory: 4.2, datacenter: 3.6, lab: 4.3, hq: 7.4, ops: 4.6, twin: 4.8, exchange: 4.2, validation: 4.4, floor: 2.4 };
+const HEIGHT = { tower: 10.4, institute: 5.8, observatory: 4.2, datacenter: 3.6, lab: 4.3, hq: 7.4, ops: 4.6, twin: 4.8, exchange: 4.2, validation: 4.4, floor: 2.4, library: 4.4 };
 const ORIGIN = k => { const b = blk(k); return { X0: b.x + 0.6, Y0: b.y + 0.6 }; };
 function deptAct(k, now) { const ag = C.deptAgents(k); const n = ag.filter(ca => ACTIVE.has(stateOf(ca, now))).length; return ag.length ? n / ag.length : PROCS.some(p => p.dept === k && now - C.procs[p.id].lastAt < 60000) ? 0.7 : 0.08; }
 /* shadows: the base footprint plus its copy shifted away from the sun by height × k, unioned into one fill */
@@ -419,6 +428,14 @@ const DECOR = {
   twin: () => {},
   exchange: () => {},
   validation: (X0, Y0, col, now) => { const fl = C.flashes.val, on = fl && fl.until > now, c = P(X0 + 2.1, Y0 + 2.1, 4.2), k = on ? fl.col : rgbS(PAL.clay, 0.95); g.strokeStyle = k; g.lineWidth = 3.4 * V.z; g.lineCap = 'round'; g.beginPath(); g.moveTo(c[0] - 9 * V.z, c[1]); g.lineTo(c[0] - 3 * V.z, c[1] + 6 * V.z); g.lineTo(c[0] + 10 * V.z, c[1] - 8 * V.z); g.stroke(); g.lineCap = 'butt'; },
+  library: (X0, Y0, col, now) => { // the brain: one node per kind of note, linked; size = how many notes of that kind; pulses on real brain events
+    const K = BQ.KB, st = K && K.state !== 'init' ? K.stats() : null, kinds = ['app', 'wiki', 'raw', 'output'], z = 3.2, cx = X0 + 2.0, cy = Y0 + 2.0;
+    const pts = kinds.map((k, i) => { const a = i / kinds.length * TAU + 0.4, n = st ? st.byKind[k] || 0 : 0; return { p: P(cx + Math.cos(a) * 1.0, cy + Math.sin(a) * 1.0, z + 0.6), n }; }), top = P(cx, cy, z + 1.1);
+    const ag = age('kb'), lit = ag < 2500 ? 1 - ag / 2500 : 0;
+    for (const q of pts) line(q.p, top, rgba(col, 0.35 + 0.5 * lit), Math.max(1, 1.4 * V.z));
+    for (const q of pts) { g.fillStyle = q.n ? rgba(col, 0.85) : rgbS(PAL.clay, 0.7); g.beginPath(); g.arc(q.p[0], q.p[1], (1.6 + Math.min(3, Math.log1p(q.n))) * V.z, 0, TAU); g.fill(); }
+    g.fillStyle = lit ? '#fff' : rgba(col, 0.95); g.beginPath(); g.arc(top[0], top[1], (2.6 + 2 * lit) * V.z, 0, TAU); g.fill();
+  },
   floor: (X0, Y0) => { for (let i = 0; i < 7; i++) { const hz = E.ED.hz && E.ED.hz[i], e = hz && hz.P ? hz.P[0] - hz.P[2] : 0, x = X0 + 0.6 + i * 0.55, y = Y0 + 2.3, b = P(x, y, 1.9), t = P(x, y, 1.9 + 0.15 + cl(ab(e) * 6, 0, 1.2)); line(b, t, e >= 0 ? '#3fbf8a' : '#e0645c', Math.max(2, 4 * V.z)); } },
 };
 
@@ -427,7 +444,7 @@ const TREES = [], LAMPS = [];
 (() => {
   const spots = [[0.25, 7.75], [4.9, 7.8], [7.8, 0.25], [7.8, 4.9]];
   for (const d of DEPTS) { const b = blk(d.k); spots.forEach((s, n) => { if (rnd(d.k, n) < 0.8) TREES.push({ x: b.x + s[0], y: b.y + s[1], s: 0.8 + rnd(d.k, n + 9) * 0.45, k: d.k + n }); }); }
-  const pb = blkIJ(PARK.i, PARK.j); for (let n = 0; n < 16; n++) { const x = pb.x + 0.6 + rnd('park', n) * 6.8, y = pb.y + 0.6 + rnd('park', n + 50) * 6.8; if (Math.hypot(x - pb.x - 4.6, y - pb.y - 3.4) < 2.0) continue; TREES.push({ x, y, s: 0.8 + rnd('park', n + 99) * 0.6, k: 'p' + n }); }
+  const pb = blkIJ(PARK.i, PARK.j); for (let n = 0; n < 16; n++) { const x = pb.x + 0.6 + rnd('park', n) * 6.8, y = pb.y + 0.6 + rnd('park', n + 50) * 6.8; if (Math.hypot(x - pb.x - 6.4, y - pb.y - 6.4) < 1.4 || (x - pb.x < 5.4 && y - pb.y < 5.4)) continue; TREES.push({ x, y, s: 0.8 + rnd('park', n + 99) * 0.6, k: 'p' + n }); }
   for (let i = 0; i <= 4; i++) for (let j = 0; j <= 3; j++) LAMPS.push({ x: i * 10 + 1 - 0.85, y: j * 10 + 1 - 0.85 });
 })();
 function board() {
@@ -447,7 +464,7 @@ function board() {
   g.setLineDash([]);
   // park: lawn and pond (no department, not clickable)
   const pb = blkIJ(PARK.i, PARK.j); poly([P(pb.x + 0.3, pb.y + 0.3), P(pb.x + 7.7, pb.y + 0.3), P(pb.x + 7.7, pb.y + 7.7), P(pb.x + 0.3, pb.y + 7.7)], rgbS(PAL.grass, 1));
-  const pc = P(pb.x + 4.6, pb.y + 3.4, 0); g.fillStyle = rgbS(PAL.water, 1); g.beginPath(); g.ellipse(pc[0], pc[1], 1.6 * TW / Math.SQRT2 * V.z, 1.2 * TH / Math.SQRT2 * V.z, 0, 0, TAU); g.fill(); g.strokeStyle = `rgba(255,255,255,${0.15 + 0.25 * L.day})`; g.stroke();
+  const pc = P(pb.x + 6.4, pb.y + 6.4, 0); g.fillStyle = rgbS(PAL.water, 1); g.beginPath(); g.ellipse(pc[0], pc[1], 1.0 * TW / Math.SQRT2 * V.z, 0.8 * TH / Math.SQRT2 * V.z, 0, 0, TAU); g.fill(); g.strokeStyle = `rgba(255,255,255,${0.15 + 0.25 * L.day})`; g.stroke();
   // lawns in each lot corner
   for (const d of DEPTS) { const b = blk(d.k); poly([P(b.x + 0.1, b.y + 5.2), P(b.x + 0.6, b.y + 5.2), P(b.x + 0.6, b.y + 7.9), P(b.x + 0.1, b.y + 7.9)], rgbS(PAL.grass, 0.95)); poly([P(b.x + 5.2, b.y + 0.1), P(b.x + 7.9, b.y + 0.1), P(b.x + 7.9, b.y + 0.6), P(b.x + 5.2, b.y + 0.6)], rgbS(PAL.grass, 0.95)); }
 }

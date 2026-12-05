@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-05: Learning loop built ([[Learning Loop]]). Findings are tested walk-forward; the vault is imported back into the bot (`kb/vault`, `kb.js`) with search. Added the Knowledge Center in [[Quantum City]], plus `Performance/` and `Reviews/` notes. The sync writes only the app's own folders and validates Markdown. Sync stays daily: the hourly version could not push.
 - 2026-12-05: Vault opened in Obsidian on the iMac (folder `brain`, synced with Obsidian Git). Added [[How to Use This Brain]].
 
 - 2026-12-05: Brain set up. Added `CLAUDE.md` (read-the-wiki rule + Karpathy guidelines) and the `raw/`, `wiki/`,

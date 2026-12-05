@@ -10,6 +10,10 @@ Notes the app no longer produces are removed; files that are not notes (.obsidia
 import json, os, re, sys
 
 SAFE = re.compile(r"^[A-Za-z0-9 ,.'()&_\-·]+$")
+# The app may only write its own notes: these folders and the hub note. The owner's wiki/, raw/ and output/ are never touched.
+APP_DIRS = ("Agents", "Regimes", "Sessions", "Environments", "Days", "Findings", "Performance", "Reviews")
+HUB = "Bitcoin Quantum.md"
+MAX_NOTES = 3000
 
 def load(export):
     for line in open(export, encoding="utf-8"):
@@ -27,16 +31,28 @@ def load(export):
 
 def safe_path(p):
     parts = p.split("/")
-    return (p.endswith(".md") and 1 <= len(parts) <= 3 and not p.startswith("/")
+    return (p.endswith(".md") and not p.startswith("/")
+            and (p == HUB or (len(parts) == 2 and parts[0] in APP_DIRS))
             and all(x and x not in (".", "..") and not x.startswith(".") and SAFE.match(x) for x in parts))
+
+def valid_md(text):
+    """Plain Markdown only: closed frontmatter, no HTML scripts or embedded code that Obsidian plugins could run."""
+    if not isinstance(text, str) or len(text) > 200_000 or "\x00" in text:
+        return False
+    if text.startswith("---\n") and "\n---\n" not in text[4:]:
+        return False
+    low = text.lower()
+    return not any(bad in low for bad in ("<script", "<iframe", "javascript:", "```dataviewjs", "```js-engine", "<%"))
 
 def main(export, vault):
     data = load(export)
     vault = os.path.abspath(vault)
     os.makedirs(vault, exist_ok=True)
     wanted, skipped = set(), []
+    if len(data["notes"]) > MAX_NOTES:
+        sys.exit(f"refusing: {len(data['notes'])} notes is more than {MAX_NOTES}")
     for rel, text in data["notes"].items():
-        if not safe_path(rel) or not isinstance(text, str) or len(text) > 200_000:
+        if not safe_path(rel) or not valid_md(text):
             skipped.append(rel)
             continue
         dest = os.path.abspath(os.path.join(vault, rel))

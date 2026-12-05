@@ -457,9 +457,17 @@ function qEv(e) {
     case 'backfill.err': return [`History backfill failed (${e.code})`, 'data'];
     case 'memory': return [`Agent memory rescored ${e.n} resolved forecast${e.n === 1 ? '' : 's'}`, 'ops'];
     case 'memory.lesson': return [`${N(e.id)}: ${e.txt || (e.strong ? 'trusted more' : 'trusted less')}`, 'ops'];
+    case 'kb.retrieve': return [`${N(e.id)} looked up ${(e.keys || []).length} of its findings for the current conditions`, 'kb'];
+    case 'kb.finding': return [`New ${e.status === 'hypothesis' ? 'hypothesis' : 'finding (' + e.status + ')'}: ${kbF(e.key)}`, 'kb'];
+    case 'kb.validate': return [`Finding ${e.from} → ${e.status} on later data: ${kbF(e.key)}`, 'kb'];
+    case 'kb.index': return [`Obsidian brain loaded: ${e.n} vault notes imported, ${e.live} app notes`, 'kb'];
     default: return [e.type, 'cmd'];
   }
 }
+const kbF = key => { const f = BQ.Mem && (BQ.Mem.findings || []).find(x => x.key === key); return f ? `${f.name} ${f.strong ? 'better' : 'worse'} than a coin flip in ${f.cond} (${f.env})` : key; };
+let kbQ = '', kbKind = '', kbStatus = '';
+const kbStatusPill = st => `<em class="kbst ${esc(st)}">${esc(st)}</em>`;
+function kbList(list, n) { return list.length ? `<ul class="qfeed">${list.slice(0, n).map(x => `<li><time>${esc(x.kind || '')}</time><span><b>${esc(x.title)}</b> ${kbStatusPill(x.status)}<br><small>${esc(x.p)}</small></span></li>`).join('')}</ul>` : '<p class="note">Nothing yet.</p>'; }
 function qFeed(list, n) { const rows = list.slice(0, n); if (!rows.length) return '<p class="note">No events yet. Events appear as the engines run.</p>'; return `<ul class="qfeed">${rows.map(e => { const [t, k] = qEv(e); return `<li><time>${esc(U.time(e.t))}</time><span>${qDot(k)}${esc(t)}</span></li>`; }).join('')}</ul>`; }
 function qComms(list) { if (!list.length) return '<p class="note">No communications yet. They happen when a forecast is issued, a model retrains or headlines arrive.</p>'; return `<ul class="qfeed">${list.map(c => `<li><time>${esc(U.time(c.t))}</time><span><b>${esc(City.nameOf(c.from))}</b> → <b>${esc(City.nameOf(c.to))}</b>: ${esc(c.txt)}</span></li>`).join('')}</ul>`; }
 /* department dashboards: every figure is read from the live engines, agents, feeds and memory */
@@ -491,6 +499,12 @@ function qDept(k) {
     case 'val': { const done = ['5m', '15m'].flatMap(env => (BQ.Ledger ? [...BQ.Ledger.rows[env].values()] : []).filter(f => f.st === 'done')).sort((a, b) => a.t1 - b.t1).slice(-24), w = done.filter(f => f.win).length;
       return qKpis([['Resolved this session', String(BQ.Bus.counts.resolved || 0)], ['Beat baseline (last ' + done.length + ')', done.length ? U.pct(w / done.length, 0) : '—'], ['Open forecasts', String(qOpen('5m') + qOpen('15m') + qOpen('day'))]])
         + (done.length ? `<div class="qdots" role="img" aria-label="${w} of ${done.length} recent forecasts beat the baseline">${done.map(f => `<i class="${f.win ? 'w' : 'l'}" title="${esc(f.env)} ${esc(U.time(f.t1))}"></i>`).join('')}</div>` : ''); }
+    case 'kb': { const KB = BQ.KB, Mm = BQ.Mem; if (!KB) return ''; const st = KB.stats(), fs = (Mm && Mm.findings) || [], acts = BQ.Bus.log.filter(e => /^kb\./.test(e.type)).slice(0, 6);
+      const byAgent = {}; for (const f of fs) byAgent[f.name] = (byAgent[f.name] || 0) + 1;
+      return qKpis([['Indexed notes', String(st.total)], ['Unverified', String(st.unverified + st.pending)], ['Confirmed findings', String(fs.filter(f => f.status === 'confirmed').length)]])
+        + K.kv([['App notes (live)', String(st.byKind.app || 0)], ['Vault notes (Obsidian)', `${(st.byKind.wiki || 0) + (st.byKind.raw || 0) + (st.byKind.output || 0)} · ${KB.note}`], ['Pending validation', `${st.pending} hypotheses waiting for later data`], ['Failed findings (kept)', String(fs.filter(f => f.status === 'failed').length)], ['Links between notes', String(st.links)]])
+        + '<h4>Knowledge by agent</h4>' + (Object.keys(byAgent).length ? K.kv(Object.entries(byAgent).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([k, v]) => [k, v + ' finding' + (v === 1 ? '' : 's')])) : '<p class="note">No findings yet: an agent needs 30+ scored forecasts that lean clearly one way in a regime or session.</p>')
+        + '<h4>Recently updated</h4>' + kbList(st.recent, 5) + '<h4>Brain activity</h4>' + qFeed(acts, 6); }
     case 'day': { const hz = E.ED.hz || []; return qKpis([['Assessment', (E.ED.cur && E.ED.cur.assess) || '—'], ['Day regime', qRg('day')], ['Open forecasts', String(qOpen('day'))]]) + hz.slice(0, 7).map(z => qProb(z.lbl, z.P)).join(''); }
     default: return '';
   }
@@ -501,7 +515,8 @@ page({ id: 'city', title: 'Quantum City', cls: 'city',
   <div class="qc-ctl"><button type="button" data-qc="in" aria-label="Zoom in">+</button><button type="button" data-qc="out" aria-label="Zoom out">−</button><button type="button" data-qc="rl" aria-label="Rotate left">⟲</button><button type="button" data-qc="rr" aria-label="Rotate right">⟳</button><button type="button" data-qc="home" aria-label="Show the whole city">⌂</button></div>
   <p class="qc-hint">Drag to pan · pinch or scroll to zoom · tap an agent or building</p></div>
   <aside class="qc-side">${K.card('Inspector', K.slot('qc-sel'), { cls: 'qc-insp' })}${K.card('City status', K.slot('qc-dash'))}</aside></div>
-  <div class="cols">${K.card('Live activity', K.slot('qc-feed'), { sub: 'Real engine, feed and agent events since this page was opened.' })}${K.card('Departments', K.slot('qc-depts'))}</div>`,
+  <div class="cols">${K.card('Live activity', K.slot('qc-feed'), { sub: 'Real engine, feed and agent events since this page was opened.' })}${K.card('Departments', K.slot('qc-depts'))}</div>
+  ${K.card('Knowledge search', `<div class="kbbar"><input id="kb-q" type="search" placeholder="Search the brain: agents, findings, regimes, your notes…" aria-label="Search the knowledge base"><select id="kb-kind" aria-label="Source"><option value="">All sources</option><option value="app">Bot notes</option><option value="wiki">Wiki</option><option value="raw">Your inbox (raw)</option><option value="output">Reports</option></select><select id="kb-st" aria-label="Status"><option value="">Any status</option><option>confirmed</option><option>hypothesis</option><option>failed</option><option>unverified</option><option>reference</option></select></div>` + K.slot('qc-kb'), { sub: 'Bot notes are live from agent memory; vault notes come from your Obsidian brain through the sync. Every result shows its source note.' })}`,
   slots: {
     'qc-dash': () => { const s = City.summary(), ago = s.tickAt ? U.dur(Date.now() - s.tickAt) + ' ago' : 'not started';
       return K.kv([['Total agents', String(s.total)], ['Active', String(s.active) + (s.walking ? ` · ${s.walking} walking` : '')], ['Idle or offline', String(s.idle)], ['Waiting for data', String(s.waiting)],
@@ -519,14 +534,19 @@ page({ id: 'city', title: 'Quantum City', cls: 'city',
       const ca = City.agents[sel.id]; if (!ca) return btns(); const a = ca.a, o = a.out, st = City.stateOf(ca.id), mine = BQ.Bus.log.filter(e => e.id === ca.id || e.model === ca.id || (e.contrib && e.contrib.some(c => c.id === ca.id))).slice(0, 6);
       return `<div class="qpanel"><button class="qclose" type="button" data-act="qcClear" aria-label="Close">×</button><div class="qh">${qDot(ca.dept)}${esc(a.name)}</div><p class="qmeta">${esc(City.D[ca.dept].name)} · ${esc(QENV[a.env])} environment</p>${qPill(st)}<p class="qtask"><b>Current task:</b> ${esc(City.taskOf(ca.id))}</p>` + (a.dir && ca.hist.length > 1 ? `<div class="qkpi qtrend"><span>Reading, last ${Math.round(ca.hist.length * 2 / 60 * 10) / 10 || 1} min</span>${qSpark(ca.hist, City.ENVC[a.env])}</div>` : '')
         + K.kv([['Reading', a.dir ? qS(o.s) : 'not directional'], ['Confidence', a.dir ? U.pct(o.c, 0) : '—'], ['Last run', a.ranAt ? U.dur(Date.now() - a.ranAt) + ' ago' : 'not yet'], ['Runs this session', String(a.runs || 0)], ['Run time', fin(a.ms) ? (a.ms < 0.1 ? 'under 0.1 ms' : a.ms.toFixed(1) + ' ms') : '—'], ['Tasks completed', String(ca.done) + ' trips'], ['Trust now (agent memory)', a.dir ? '×' + City.trustOf(ca.id).toFixed(2) : '—']].concat((o.m || []).slice(0, 5)))
+        + (a.dir && BQ.KB ? (() => { const k = BQ.KB.forAgent(ca.id); return `<h4>Knowledge</h4>` + K.kv([['Findings it created', k.created.length ? k.created.map(f => `${f.cond} (${f.status})`).join(' · ') : 'none yet'], ['Findings it used last', k.used.length ? k.used.map(f => f.cond).join(' · ') + (k.usedAt ? ' · ' + U.dur(Date.now() - k.usedAt) + ' ago' : '') : 'none for the current conditions'], ['Its note', k.note ? k.note + '.md' : '—']]); })() : '')
         + `<p class="note">${esc(o.txt || '')}</p><h4>Communication history</h4>` + qComms(City.comms.filter(c => c.from === ca.id || c.to === ca.id).slice(0, 8)) + '<h4>Recent activity</h4>' + qFeed(mine, 6)
         + btns(`<button class="btn" type="button" data-act="qcFollow">${City.follow ? 'Stop following' : 'Follow'}</button><a class="btn" href="#agents">AI Agent Center</a>`) + '</div>';
     },
     'qc-feed': () => qFeed(BQ.Bus.log.filter(e => e.type !== 'agent.online'), 40),
+    'qc-kb': () => { const KB = BQ.KB; if (!KB) return ''; const hits = KB.search(kbQ, { kind: kbKind, status: kbStatus, limit: 12 });
+      if (!hits.length) return `<p class="note">${kbQ ? 'No notes match.' : 'No notes yet.'} ${esc(KB.note)}</p>`;
+      return `<ul class="qfeed kbres">${hits.map(h => { const rel = KB.related(h.n.p).slice(0, 4); return `<li><time>${esc(h.n.kind)}</time><span><b>${esc(h.n.title)}</b> ${kbStatusPill(h.n.status)}<br><small>${esc(h.n.p)}.md</small><br>${esc(h.snip)}${rel.length ? `<br><small>Linked: ${rel.map(r => esc(r.title)).join(' · ')}</small>` : ''}</span></li>`; }).join('')}</ul>`; },
     'qc-depts': () => `<ul class="qlist">${City.DEPTS.map(d => { const ag = City.deptAgents(d.k), act = ag.filter(ca => !['Idle', 'Offline', 'Waiting', 'Error'].includes(City.stateOf(ca.id))).length; return `<li><button type="button" data-act="qcSel" data-t="b" data-id="${esc(d.k)}"><span>${qDot(d.k)}${esc(d.name)}</span><small>${ag.length ? `${act} of ${ag.length} agents active` : 'process only'}</small></button></li>`; }).join('')}</ul>`,
   },
   events: { qcSel: b => City.select(b.dataset.id === 'orch' ? { t: 'o', id: 'orch' } : { t: b.dataset.t, id: b.dataset.id }, true), qcFollow: () => City.toggleFollow(), qcClear: () => City.select(null) },
-  onMount: root => { const wrap = root.querySelector('.qc-wrap'); let at = 0, last = ''; City.onSelect = () => { const key = City.sel ? City.sel.t + City.sel.id : ''; if (wrap) { wrap.classList.toggle('qc-has-sel', !!City.sel); if (key && key !== last) { wrap.classList.add('qc-anim'); clearTimeout(at); at = setTimeout(() => wrap.classList.remove('qc-anim'), 400); } } last = key; update(true); }; if (wrap) wrap.classList.toggle('qc-has-sel', !!City.sel); City.mount(root.querySelector('#qc-stage')); },
+  onMount: root => { const q = root.querySelector('#kb-q'), kd = root.querySelector('#kb-kind'), ks = root.querySelector('#kb-st'); if (q) { q.value = kbQ; kd.value = kbKind; ks.value = kbStatus; const go = () => { kbQ = q.value; kbKind = kd.value; kbStatus = ks.value; update(true); }; q.addEventListener('input', go); kd.addEventListener('change', go); ks.addEventListener('change', go); }
+    const wrap = root.querySelector('.qc-wrap'); let at = 0, last = ''; City.onSelect = () => { const key = City.sel ? City.sel.t + City.sel.id : ''; if (wrap) { wrap.classList.toggle('qc-has-sel', !!City.sel); if (key && key !== last) { wrap.classList.add('qc-anim'); clearTimeout(at); at = setTimeout(() => wrap.classList.remove('qc-anim'), 400); } } last = key; update(true); }; if (wrap) wrap.classList.toggle('qc-has-sel', !!City.sel); City.mount(root.querySelector('#qc-stage')); },
   onLeave: () => { City.onSelect = null; City.unmount(); },
 });
 
