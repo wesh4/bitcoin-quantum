@@ -1,0 +1,14 @@
+# Publishing and Testing
+
+- **Source of truth:** GitHub `wesh4/bitcoin-quantum`. Work happens on the `claude/agent-memory` branch.
+  `main` holds the vault notes the daily sync writes.
+- **Artifact:** slug `704bf4f9-238d-40bf-9a7c-4b6515edde36` on claude.ai. It is republished from these files
+  (multi-file publish, files not listed are kept).
+
+## Tests (run after every major change)
+- `node tests/memory.test.js`
+- `NODE_PATH=$(npm root -g) node tests/simulate.js`: the whole app in headless Chromium on a simulated market.
+  `tests/mock-claude.js` stands in for the connectors and database.
+- A smoke test visits all 17 pages, on desktop and phone.
+
+Order: test → commit → push → publish → tell the owner what changed. See [[Owner Rules]].
