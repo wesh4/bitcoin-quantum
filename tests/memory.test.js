@@ -148,6 +148,51 @@ console.log('notes:', files.length, '· all memory tests passed');
     assert(G.nodes.filter(x => x.g !== 'hub').every(x => Math.abs(Math.hypot(x.x, x.y, x.z) - 1) < 1e-9), 'notes sit on the sphere');
     G.select('Agents/Liquidity agent'); assert(G.sel && G.neighbors(G.sel).some(y => y.p === 'Regimes/Trending, High vol'), 'select and neighbours');
     console.log('brain:', sh.lines[0], '|', sw.lines.find(l => l.startsWith('Best')), '· graph', G.nodes.length, 'notes', G.edges.length, 'links · brain tests passed'); }
+  // END-TO-END: retrieve a note → brief an agent → research → finding → save to the vault with links → retrieve it next time
+  { const say = (...a) => console.log('  e2e:', ...a);
+    const b1 = KB.retrieve('5m', 'l5', 'TH', 'us');
+    say('1 briefing for Liquidity agent: notes', JSON.stringify(b1.notes.map(n => n.p + ' (' + n.why + ')')));
+    assert(b1.notes.some(n => n.p === 'wiki/Liquidity Research'), 'the owner note on liquidity is retrieved');
+    const fnd = Mem.findings.find(f => f.key === '5m|l5|rg:TH');
+    say('2 research: Liquidity agent in Trending · High vol: in-sample', fnd.ins[1] + '/' + fnd.ins[0], 'later days', fnd.oos[1] + '/' + fnd.oos[0], '→', fnd.status);
+    assert(fnd && fnd.status === 'confirmed' && b1.use.includes(fnd.key), 'finding formed, verified on later data, and handed to the agent');
+    const v5 = Mem.vault(), fn = Object.keys(v5).find(k => k.startsWith('Findings/Liquidity agent in Trending, High vol'));
+    const vd = fs.mkdtempSync(path.join(os.tmpdir(), 'bqe2e-')), ex = path.join(vd, 'export.jsonl'); fs.writeFileSync(ex, JSON.stringify({ data: { notes: v5, n: Mem.nScored } }) + '\n');
+    const so = execFileSync('python3', ['-I', path.join(__dirname, '..', 'tools', 'sync_vault.py'), ex, vd]).toString().trim();
+    const note = fs.readFileSync(path.join(vd, fn), 'utf8');
+    say('3 saved to vault:', so, '→', fn);
+    say('  frontmatter knowledge:', (note.match(/^knowledge: .*/m) || [])[0], '· related:', JSON.stringify((note.split('## Related research')[1] || '').match(/\[\[[^\]]+\]\]/g)));
+    assert(/^knowledge: verified$/m.test(note) && note.includes('## Related research') && note.includes('[[wiki/Liquidity Research|'), 'finding saved as verified and linked to the related owner note');
+    assert(fs.existsSync(path.join(vd, 'Performance/Learning Pipeline.md')) && v5['Bitcoin Quantum.md'].includes('[[Performance/Learning Pipeline|'), 'pipeline note written and linked from the hub');
+    // reuse: the agent used the finding on a forecast that then resolved
+    const row = rows.find(r => r.rg === 'TH' && r.o !== 1 && Math.abs(r.a.l5) >= 10); BQ.Ledger.rows = { '5m': new Map([[row.id, row]]) };
+    Mem.used.l5 = { keys: [fnd.key], at: Date.now() }; Mem.onForecast({ id: row.id, env: '5m', contrib: [{ id: 'l5' }] }); Mem.onResolved({ id: row.id, env: '5m', o: row.o });
+    say('4 reuse tally for the finding [used, agent right]:', JSON.stringify(Mem.reuse[fnd.key]));
+    assert(Mem.reuse[fnd.key] && Mem.reuse[fnd.key][0] === 1, 'reuse recorded');
+    KB._live = null; const b2 = KB.retrieve('5m', 'l5', 'TH', 'us'), hit = KB.search('liquidity trending', { kind: 'app' }).find(h => h.n.p.startsWith('Findings/'));
+    say('5 next task: finding handed to the agent again:', b2.use.includes(fnd.key), '· searchable as', hit && hit.n.p, '(' + (hit && hit.n.status) + ')');
+    assert(b2.use.includes(fnd.key) && hit && /reuse/i.test(hit.n.text), 'the new finding, with its reuse record, is retrieved in the next task');
+    const P = Mem.pipeline(); say('6 pipeline:', P.why);
+    // the stuck case: with real-sized data no record reaches 30 calls, and the reason says so
+    const keepCells = Mem.cells, keepF = Mem.findings; Mem.cells = { '5m|l5|all': [17, 11], '5m|l5|rg:TM': [17, 11], 'day|dI|ss:asia': [10, 1] }; Mem.findings = [];
+    const P0 = Mem.pipeline(); Mem.cells = keepCells; Mem.findings = keepF; say('7 stuck case:', P0.why);
+    assert(/No record has reached 30 calls yet\. The largest is Liquidity agent in Trending · Normal vol \(5-Minute Market\) with 17 of 30/.test(P0.why), 'stuck reason');
+    // Smart Connections: its index (.smart-env/*.ajson) becomes semantic neighbours the app retrieves
+    const se = path.join(vdir, '.smart-env', 'multi'); fs.mkdirSync(se, { recursive: true });
+    const v = (x, y, z) => ({ 'TaylorAI/bge-micro-v2': { vec: [x, y, z] } });
+    fs.writeFileSync(path.join(se, 'a.ajson'), ['"smart_sources:brain/wiki/Liquidity Research.md": ' + JSON.stringify({ path: 'brain/wiki/Liquidity Research.md', embeddings: v(1, 0.1, 0) }) + ',',
+      '"smart_sources:brain/Agents/Liquidity agent.md": ' + JSON.stringify({ path: 'brain/Agents/Liquidity agent.md', embeddings: v(0.9, 0.2, 0) }) + ',',
+      '"smart_sources:brain/raw/idea.md": ' + JSON.stringify({ path: 'brain/raw/idea.md', embeddings: v(0, 0, 1) }) + ',', '"smart_blocks:brain/raw/idea.md#x": {"vec":[1]},'].join('\n'));
+    execFileSync('python3', ['-I', path.join(__dirname, '..', 'tools', 'vault_index.py'), vdir, idx]);
+    const d2 = JSON.parse(fs.readFileSync(idx, 'utf8')); d2.at = Date.now(); BQ.Store.get = async p => (p === 'kb/vault' ? d2 : null); await KB.load();
+    const sem = KB.similar('Agents/Liquidity agent', 3);
+    say('8 Smart Connections neighbours of Agents/Liquidity agent:', JSON.stringify(sem.map(r => [r.n.p, r.score, r.via])), '· model', KB.scModel);
+    assert(sem[0] && sem[0].n.p === 'wiki/Liquidity Research' && sem[0].via === 'semantic' && !sem.some(r => r.n.p === 'raw/idea'), 'semantic neighbours from the Smart Connections index');
+    BQ.E.AG.dI = { id: 'dI', env: 'day', name: 'Agent I · Multi-Timeframe Confirmation', role: 'EMA direction on 5m, 15m, 1h, 4h and daily bars', dir: true };
+    const bd = KB.retrieve('day', 'dI', 'TH', 'us'); delete BQ.E.AG.dI; assert(!bd.notes.some(n => n.p.startsWith('Findings/') && !n.p.endsWith('(day)')), 'no cross-environment findings: ' + bd.notes.map(n => n.p));
+    const b3 = KB.retrieve('5m', 'l5', 'TH', 'us'); assert(b3.notes.some(n => n.why.includes('semantic neighbour')), 'agent briefing uses Smart Connections');
+    say('9 metrics:', JSON.stringify(KB.counts));
+    fs.rmSync(vd, { recursive: true }); console.log('end-to-end learning test passed'); }
   fs.rmSync(vdir, { recursive: true }); console.log('knowledge base tests passed');
 })().catch(e => { console.error(e); process.exit(1); });
 // weekly review and change log

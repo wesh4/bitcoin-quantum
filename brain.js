@@ -102,10 +102,13 @@ const G = {
     for (const x of nodes) if (x.g === 'hub') Object.assign(x, { x: 0, y: 0, z: 0 });
     const edges = [], seen = new Set();
     for (const a of nodes) for (const l of a.n.links) { const b = byP[l]; if (!b || b === a) continue; const k = a.p < b.p ? a.p + '\n' + b.p : b.p + '\n' + a.p; if (seen.has(k)) continue; seen.add(k); edges.push([a, b]); a.deg++; b.deg++; }
+    // suggested connections: notes close in content (or Smart Connections neighbours) that are not linked; drawn dashed, never written as links
+    let sim = 0; for (const a of nodes) { if (a.g === 'hub' || a.g === 'Days') continue; for (const r of KB.similar(a.p, 2, 0.35)) { const b = byP[r.n.p]; if (!b || b === a || b.g === 'Days') continue; const k = a.p < b.p ? a.p + '\n' + b.p : b.p + '\n' + a.p; if (seen.has(k)) continue; seen.add(k); edges.push([a, b, r.via]); sim++; } }
+    this.nSim = sim;
     const keep = this.sel && byP[this.sel.p];
     Object.assign(this, { nodes, edges, byP, builtAt: Date.now(), sel: keep || null });
   },
-  stats() { const by = {}; for (const x of this.nodes) by[x.g] = (by[x.g] || 0) + 1; return { notes: this.nodes.length, links: this.edges.length, by }; },
+  stats() { const by = {}; for (const x of this.nodes) by[x.g] = (by[x.g] || 0) + 1; return { notes: this.nodes.length, links: this.edges.length - (this.nSim || 0), similar: this.nSim || 0, by }; },
   neighbors(x) { return x ? this.edges.filter(e => e[0] === x || e[1] === x).map(e => (e[0] === x ? e[1] : e[0])) : []; },
   select(p) {
     const x = p ? this.byP[p] : null; this.sel = x || null;
@@ -215,7 +218,7 @@ const G = {
     // read-out
     g.font = '500 10px "IBM Plex Mono", ui-monospace, monospace'; g.fillStyle = 'rgba(160,255,200,0.75)'; g.textBaseline = 'top';
     const fs = (BQ.Mem && BQ.Mem.findings) || [];
-    g.fillText(`NOTES ${this.nodes.length}  ·  LINKS ${this.edges.length}  ·  FINDINGS ${fs.length} (${fs.filter(f => f.status === 'confirmed').length} CONFIRMED)`, 10, 10);
+    g.fillText(`NOTES ${this.nodes.length}  ·  LINKS ${this.edges.length - (this.nSim || 0)}  ·  SIMILAR ${this.nSim || 0}  ·  FINDINGS ${fs.length} (${fs.filter(f => f.status === 'confirmed').length} CONFIRMED)`, 10, 10);
     g.fillText(`SCORED ${(BQ.Mem && BQ.Mem.nScored) || 0}  ·  ${this.still ? 'MOTION REDUCED' : 'DRAG TO TURN · SCROLL TO ZOOM'}`, 10, 24);
   },
   /* an arc from a to b that rises above the hull */
@@ -229,10 +232,10 @@ const G = {
     for (const e of this.edges) {
       const [a, b] = e; if (a.g === 'hub' || b.g === 'hub' || !pick(e)) continue;
       const on = near.has(a) && near.has(b) && (near.has(this.sel) ? (a === this.sel || b === this.sel) : (a === this.hov || b === this.hov));
-      g.globalAlpha = on ? 0.95 : focus ? alpha * 0.35 : alpha; g.strokeStyle = COL[a.g]; g.lineWidth = on ? 1.8 : 0.8;
+      g.globalAlpha = (on ? 0.95 : focus ? alpha * 0.35 : alpha) * (e[2] ? 0.8 : 1); g.strokeStyle = e[2] ? (e[2] === 'semantic' ? '#e9d5ff' : '#9fb3c8') : COL[a.g]; g.lineWidth = on ? 1.8 : 0.8; g.setLineDash(e[2] ? [3, 4] : []);
       const m = this.arc(a, b, 0.5).c; g.beginPath(); g.moveTo(a.q.x, a.q.y); g.quadraticCurveTo(m.x, m.y, b.q.x, b.q.y); g.stroke();
     }
-    g.globalAlpha = 1;
+    g.globalAlpha = 1; g.setLineDash([]);
   },
   dot(g, x, alpha, near, focus) {
     const q = x.q, r = (2 + Math.min(5, Math.sqrt(x.deg))) * q.k, c = COL[x.g], a = alpha * (focus && !near.has(x) ? 0.35 : 1);
