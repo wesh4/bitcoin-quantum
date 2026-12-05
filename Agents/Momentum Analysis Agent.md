@@ -1,6 +1,6 @@
 ---
 tags: [agent, 15m]
-scored: 7
+scored: 8
 ---
 # Momentum Analysis Agent
 
@@ -8,13 +8,13 @@ Multi-horizon returns (5–60 min), RSI and MACD on 5-minute bars
 
 Environment: [[Environments/15-Minute Market|15-Minute Market]]
 
-Overall: right 43% of 7 scored forecasts.
+Overall: right 50% of 8 scored forecasts.
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
-| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 2 | 50% | ×1.00 |
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 3 | 67% | ×1.00 |
 | [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 5 | 40% | ×1.00 |
-| [[Sessions/Asia session\|Asia session]] | 6 | 50% | ×1.00 |
+| [[Sessions/Asia session\|Asia session]] | 7 | 57% | ×1.00 |
 | [[Sessions/US session\|US session]] | 1 | 0% | ×1.00 |
 
 ## Lessons

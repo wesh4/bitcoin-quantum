@@ -3,7 +3,7 @@ tags: [performance, 15m]
 environment: 15m
 horizon: 15 minutes
 forecasts: 1
-updated: 2026-12-05T06:18:47.204Z
+updated: 2026-12-05T06:53:34.679Z
 ---
 # Performance: 15-Minute Market
 

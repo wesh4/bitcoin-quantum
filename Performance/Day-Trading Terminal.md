@@ -3,7 +3,7 @@ tags: [performance, day]
 environment: day
 horizon: intraday
 forecasts: 2
-updated: 2026-12-05T06:18:47.204Z
+updated: 2026-12-05T06:53:34.679Z
 ---
 # Performance: Day-Trading Terminal
 

@@ -3,7 +3,7 @@ tags: [index]
 ---
 # Bitcoin Quantum — master index
 
-Updated 2026-12-05T06:18:47.202Z · 10 resolved forecasts scored.
+Updated 2026-12-05T06:53:34.678Z · 11 resolved forecasts scored.
 
 - [[Environments/5-Minute Market|5-Minute Market]]
 - [[Environments/15-Minute Market|15-Minute Market]]

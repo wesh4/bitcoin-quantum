@@ -1,6 +1,6 @@
 ---
 tags: [agent, 15m]
-scored: 3
+scored: 4
 ---
 # Volume Confirmation Agent
 
@@ -8,12 +8,13 @@ Checks whether volume supports the move: relative volume, up/down volume, OBV
 
 Environment: [[Environments/15-Minute Market|15-Minute Market]]
 
-Overall: right 33% of 3 scored forecasts.
+Overall: right 50% of 4 scored forecasts.
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 1 | 100% | ×1.00 |
 | [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 3 | 33% | ×1.00 |
-| [[Sessions/Asia session\|Asia session]] | 3 | 33% | ×1.00 |
+| [[Sessions/Asia session\|Asia session]] | 4 | 50% | ×1.00 |
 
 ## Lessons
 _None yet: no condition is clearly better or worse than a coin flip._
