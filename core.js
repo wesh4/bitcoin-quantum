@@ -202,7 +202,7 @@ function mergeM1(list) {
 const SPEED = { fast: 1, normal: 1.7, saver: 3 };
 const I = (n, extra) => () => Object.assign({ instrument_name: n }, extra || {});
 /* ---------- event bus: real engine, feed and agent events (drives Quantum City; nothing is synthesized) ---------- */
-const QUIET = { feed: 1, compute: 1 };
+const QUIET = { feed: 1, compute: 1, store: 1 };
 const Bus = BQ.Bus = {
   log: [], subs: new Set(), n: 0, counts: {},
   emit(type, d) {
@@ -382,7 +382,7 @@ const Store = BQ.Store = {
           const ref = this.db.doc(path);
           if (!this.known.has(path)) { const s = await ref.get(); if (!s.exists) await ref.set(Object.assign({}, p.init, p.patch)); else await ref.update(p.patch); this.known.add(path); }
           else await ref.update(p.patch);
-          this.writes++;
+          this.writes++; Bus.emit('store', { path });
         } catch (e) { this.err(e); if (e && (e.code === 'unavailable' || !e.code)) { const q = this.pend.get(path); if (q) deepMerge(p.patch, q.patch); this.pend.set(path, p); } }
         finally { this.busy.delete(path); }
       })();

@@ -440,21 +440,56 @@ function qEv(e) {
     case 'waiting': return [`${QENV[e.env]} engine waiting: ${e.need}`, e.env === 'day' ? 'day' : 'pred'];
     case 'news': return [`${e.n} new Bitcoin headline${e.n === 1 ? '' : 's'} from CoinGecko`, 'mac'];
     case 'news.err': return [`CoinGecko headline call failed (${e.code})`, 'mac'];
-    case 'feed.err': return [`Crypto.com ${e.key} call failed (${e.code})`, 'cmd'];
+    case 'feed.err': return [`Crypto.com ${e.key} call failed (${e.code})`, 'data'];
     case 'desk': return [e.msg, 'cmd'];
-    case 'backfill': return [`History backfill: ${e.n} one-minute bars filled from Twelve Data`, 'res'];
-    case 'backfill.err': return [`History backfill failed (${e.code})`, 'res'];
+    case 'backfill': return [`History backfill: ${e.n} one-minute bars filled from Twelve Data`, 'data'];
+    case 'backfill.err': return [`History backfill failed (${e.code})`, 'data'];
+    case 'memory': return [`Agent memory rescored ${e.n} resolved forecast${e.n === 1 ? '' : 's'}`, 'ops'];
+    case 'memory.lesson': return [`${N(e.id)}: ${e.txt || (e.strong ? 'trusted more' : 'trusted less')}`, 'ops'];
     default: return [e.type, 'cmd'];
   }
 }
 function qFeed(list, n) { const rows = list.slice(0, n); if (!rows.length) return '<p class="note">No events yet. Events appear as the engines run.</p>'; return `<ul class="qfeed">${rows.map(e => { const [t, k] = qEv(e); return `<li><time>${esc(U.time(e.t))}</time><span>${qDot(k)}${esc(t)}</span></li>`; }).join('')}</ul>`; }
 function qComms(list) { if (!list.length) return '<p class="note">No communications yet. They happen when a forecast is issued, a model retrains or headlines arrive.</p>'; return `<ul class="qfeed">${list.map(c => `<li><time>${esc(U.time(c.t))}</time><span><b>${esc(City.nameOf(c.from))}</b> → <b>${esc(City.nameOf(c.to))}</b>: ${esc(c.txt)}</span></li>`).join('')}</ul>`; }
+/* department dashboards: every figure is read from the live engines, agents, feeds and memory */
+const qSpark = (vals, col, w = 120, h = 26) => { const v = (vals || []).filter(fin); if (v.length < 2) return ''; const lo = Math.min(...v), hi = Math.max(...v), r = hi - lo || 1; return `<svg class="qspark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="${esc(col)}" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke" points="${v.map((x, i) => `${(i / (v.length - 1) * w).toFixed(1)},${(h - 2 - (x - lo) / r * (h - 4)).toFixed(1)}`).join(' ')}"/></svg>`; };
+const qKpis = rows => `<div class="qkpis">${rows.map(([l, v, sub]) => `<div class="qkpi"><span>${esc(l)}</span><b${/[a-z]{3}/.test(v) && String(v).length > 9 ? ' class="t"' : ''}>${esc(v)}</b>${sub || ''}</div>`).join('')}</div>`;
+const qProb = (lbl, p) => `<div class="qprob"><span>${esc(lbl)}</span>${p ? `<div class="qpb" role="img" aria-label="${esc(pp(p))}"><i style="width:${(p[0] * 100).toFixed(1)}%;background:var(--up)"></i><i style="width:${(p[1] * 100).toFixed(1)}%;background:var(--neu)"></i><i style="width:${(p[2] * 100).toFixed(1)}%;background:var(--dn)"></i></div><small>${U.pct(p[0], 0)} up · ${U.pct(p[2], 0)} down</small>` : '<small>no live forecast yet</small>'}</div>`;
+const qAgo = t => (t ? U.dur(Date.now() - t) + ' ago' : 'not yet');
+const qRg = env => { try { const c = env === 'day' ? E.regimeDay() : (env === '5m' ? E.E5 : E.E15).cur.regime.code; return c ? (BQ.Mem ? BQ.Mem.dimName('rg:' + c) : c) : '—'; } catch (e) { return '—'; } };
+const qOpen = env => (BQ.Ledger ? [...BQ.Ledger.rows[env].values()].filter(f => f.st === 'open').length : 0);
+const qHist = id => (City.agents[id] ? City.agents[id].hist : []);
+const QLINK = { pred: ['#m5', '5-Minute Market'], res: ['#models', 'Quantitative Models'], mac: ['#day', 'Day-Trading Terminal'], data: ['#config', 'Settings'], vol: ['#vol', 'Volatility Intelligence'], cmd: ['#overview', 'Overview'], ops: ['#agents', 'AI Agent Center'], liq: ['#liq', 'Liquidity Analytics'], opt: ['#options', 'Options Analytics'], val: ['#perf', 'Performance & Backtesting'], day: ['#day', 'Day-Trading Terminal'] };
+function qDept(k) {
+  const P5 = E.E5.cur, P15 = E.E15.cur, out = id => (AG[id] ? AG[id].out : {}), pr = id => City.procs[id] || {};
+  switch (k) {
+    case 'pred': return qKpis([['5-minute call', (P5 && P5.call) || '—'], ['15-minute call', (P15 && P15.call) || '—'], ['Open forecasts', String(qOpen('5m') + qOpen('15m'))]]) + qProb('5-minute', P5 && P5.P) + qProb('15-minute', P15 && P15.P);
+    case 'res': { const H = out('h5').H; return qKpis([['Hurst (5m)', fin(H) ? H.toFixed(3) : '—', qSpark(qHist('h5'), City.D.res.col)], ['5-minute regime', qRg('5m')], ['15-minute regime', qRg('15m')]]) + K.kv([['Model lab', pr('lab').lastAt ? `last ran ${qAgo(pr('lab').lastAt)} · ${pr('lab').n} runs` : 'not run this session']]); }
+    case 'mac': { if (!NW.on()) return newsGate() || ''; const m = NW.metrics(); return qKpis([['Headlines, last hour', m.has ? String(m.n60) : '—'], ['News flow', m.has ? String(m.level) : '—'], ['Day regime', qRg('day')]]) + (m.has ? newsList(NW.latest(4)) : `<p class="note">${esc(NW.note || 'Waiting for headlines.')}</p>`); }
+    case 'data': { const F = BQ.Feed, B = BQ.Backfill, S = BQ.Store; return qKpis([['Feed calls', String(F.calls || 0)], ['Latency', fin(F.lat) && F.lat ? Math.round(F.lat) + ' ms' : '—', qSpark(pr('feed').hist, City.D.data.col)], ['Feed errors', String(F.errs || 0)]])
+      + K.kv([['Crypto.com feed', F.note || F.state], ['History backfill', B ? (B.note || B.state) : '—'], ['Artifact database', S ? `${S.state}${S.writes ? ' · ' + S.writes + ' writes' : ''}` : '—']]); }
+    case 'ops': { const Mm = BQ.Mem; if (!Mm) return ''; const rows = City.list.map(ca => ({ ca, t: City.trustOf(ca.id) })), up = rows.filter(r => r.t > 1.02), dn = rows.filter(r => r.t < 0.98);
+      const top = rows.filter(r => ab(r.t - 1) > 0.02).sort((a, b) => ab(b.t - 1) - ab(a.t - 1)).slice(0, 8);
+      return qKpis([['Forecasts scored', String(Mm.nScored || 0)], ['Trusted more now', String(up.length)], ['Trusted less now', String(dn.length)]])
+        + (top.length ? '<h4>Trust in the current regime</h4>' + K.kv(top.map(r => [r.ca.a.name, '×' + r.t.toFixed(2)])) : `<p class="note">${esc(Mm.note || '')} Every agent is at ×1.00 until its record in a regime or session is statistically clear.</p>`)
+        + (Mm.lessons && Mm.lessons.length ? '<h4>Lessons</h4><ul class="qfeed">' + Mm.lessons.slice(0, 4).map(l => `<li><time>${esc(l.env)}</time><span>${esc(l.txt)}</span></li>`).join('') + '</ul>' : ''); }
+    case 'vol': { const o = out('v5'); return qKpis([['σ per 5 minutes', fin(o.sig) ? (o.sig * 100).toFixed(3) + '%' : '—'], ['Vol reading', qS(o.s), qSpark(qHist('v5'), City.D.vol.col)], ['Engine runs', String(pr('volc').n || 0)]]); }
+    case 'cmd': { const s = City.summary(); return qKpis([['Cycles', String(s.ticks)], ['Last cycle', qAgo(s.tickAt)], ['Agents active', `${s.active} of ${s.total}`]]) + K.kv([['5-minute engine', P5 ? (P5.waiting || 'running · ' + (P5.call || '')) : '—'], ['15-minute engine', P15 ? (P15.waiting || 'running · ' + (P15.call || '')) : '—'], ['Day-trading engine', E.ED.cur ? (E.ED.cur.waiting || 'running · ' + (E.ED.cur.assess || '')) : '—']]); }
+    case 'liq': { const o = out('l5'); return qKpis([['Book reading', qS(o.s), qSpark(qHist('l5'), City.D.liq.col)], ['Flow reading (15m)', qS(out('la15').s)], ['Flow engine runs', String(pr('liqc').n || 0)]]); }
+    case 'opt': return qKpis([['Surface engine', pr('opt').lastAt ? qAgo(pr('opt').lastAt) : 'idle'], ['Runs', String(pr('opt').n || 0)], ['BTC', fin(BQ.M.price) ? U.usd(BQ.M.price) : '—']]) + '<p class="note">The surface engine only runs while Options Analytics is open.</p>';
+    case 'val': { const done = ['5m', '15m'].flatMap(env => (BQ.Ledger ? [...BQ.Ledger.rows[env].values()] : []).filter(f => f.st === 'done')).sort((a, b) => a.t1 - b.t1).slice(-24), w = done.filter(f => f.win).length;
+      return qKpis([['Resolved this session', String(BQ.Bus.counts.resolved || 0)], ['Beat baseline (last ' + done.length + ')', done.length ? U.pct(w / done.length, 0) : '—'], ['Open forecasts', String(qOpen('5m') + qOpen('15m') + qOpen('day'))]])
+        + (done.length ? `<div class="qdots" role="img" aria-label="${w} of ${done.length} recent forecasts beat the baseline">${done.map(f => `<i class="${f.win ? 'w' : 'l'}" title="${esc(f.env)} ${esc(U.time(f.t1))}"></i>`).join('')}</div>` : ''); }
+    case 'day': { const hz = E.ED.hz || []; return qKpis([['Assessment', (E.ED.cur && E.ED.cur.assess) || '—'], ['Day regime', qRg('day')], ['Open forecasts', String(qOpen('day'))]]) + hz.slice(0, 7).map(z => qProb(z.lbl, z.P)).join(''); }
+    default: return '';
+  }
+}
 page({ id: 'city', title: 'Quantum City', cls: 'city',
   html: () => `<section class="hero"><div class="hd"><h1>Quantum City</h1><p class="lede">Every Bitcoin Quantum agent as a character in its department. They move only when the engines actually do something: delivering readings for a forecast, reporting to Central Command, retraining or hitting an error.</p></div></section>
   <div class="qc-wrap"><div class="qc-stage" id="qc-stage"><canvas id="qc-cv" aria-label="Quantum City: interactive isometric view of the agents"></canvas>
   <div class="qc-ctl"><button type="button" data-qc="in" aria-label="Zoom in">+</button><button type="button" data-qc="out" aria-label="Zoom out">−</button><button type="button" data-qc="rl" aria-label="Rotate left">⟲</button><button type="button" data-qc="rr" aria-label="Rotate right">⟳</button><button type="button" data-qc="home" aria-label="Show the whole city">⌂</button></div>
   <p class="qc-hint">Drag to pan · pinch or scroll to zoom · tap an agent or building</p></div>
-  <aside class="qc-side">${K.card('Inspector', K.slot('qc-sel'))}${K.card('City status', K.slot('qc-dash'))}</aside></div>
+  <aside class="qc-side">${K.card('Inspector', K.slot('qc-sel'), { cls: 'qc-insp' })}${K.card('City status', K.slot('qc-dash'))}</aside></div>
   <div class="cols">${K.card('Live activity', K.slot('qc-feed'), { sub: 'Real engine, feed and agent events since this page was opened.' })}${K.card('Departments', K.slot('qc-depts'))}</div>`,
   slots: {
     'qc-dash': () => { const s = City.summary(), ago = s.tickAt ? U.dur(Date.now() - s.tickAt) + ' ago' : 'not started';
@@ -465,22 +500,22 @@ page({ id: 'city', title: 'Quantum City', cls: 'city',
       const sel = City.sel; if (!sel) return '<p class="note">Tap an agent or a building in the city, or pick a department below.</p>';
       const btns = (x) => `<div class="btns">${x || ''}<button class="btn" type="button" data-act="qcClear">Close</button></div>`;
       if (sel.t === 'o') { const s = City.summary(), rec = City.comms.filter(c => c.to === 'orch').slice(0, 8);
-        return `<div class="qh">${qDot('cmd')}Orchestrator <small>master clock · process</small></div>${qPill(Date.now() - s.tickAt < 2500 ? 'Working' : 'Idle')}<p class="note">${esc(City.PR.orch.desc)}</p>` + K.kv([['Last cycle', s.tickAt ? U.dur(Date.now() - s.tickAt) + ' ago' : '—'], ['Cycles this session', String(s.ticks)], ['5-minute engine', E.E5.cur ? (E.E5.cur.waiting || 'running · ' + (E.E5.cur.call || '')) : '—'], ['15-minute engine', E.E15.cur ? (E.E15.cur.waiting || 'running · ' + (E.E15.cur.call || '')) : '—'], ['Day-trading engine', E.ED.cur ? (E.ED.cur.waiting || 'running · ' + (E.ED.cur.assess || '')) : '—']]) + '<h4>Reports received</h4>' + qComms(rec) + btns(); }
+        return `<button class="qclose" type="button" data-act="qcClear" aria-label="Close">×</button><div class="qh">${qDot('cmd')}Orchestrator <small>master clock · process</small></div>${qPill(Date.now() - s.tickAt < 2500 ? 'Working' : 'Idle')}<p class="note">${esc(City.PR.orch.desc)}</p>` + K.kv([['Last cycle', s.tickAt ? U.dur(Date.now() - s.tickAt) + ' ago' : '—'], ['Cycles this session', String(s.ticks)], ['5-minute engine', E.E5.cur ? (E.E5.cur.waiting || 'running · ' + (E.E5.cur.call || '')) : '—'], ['15-minute engine', E.E15.cur ? (E.E15.cur.waiting || 'running · ' + (E.E15.cur.call || '')) : '—'], ['Day-trading engine', E.ED.cur ? (E.ED.cur.waiting || 'running · ' + (E.ED.cur.assess || '')) : '—']]) + '<h4>Reports received</h4>' + qComms(rec) + btns(); }
       if (sel.t === 'b') { const d = City.D[sel.id], ags = City.deptAgents(sel.id), procs = City.deptProcs(sel.id), ids = new Set(ags.map(a => a.id).concat(procs.map(p => p.id)));
-        return `<div class="qh">${qDot(sel.id)}${esc(d.name)}</div><p class="note">${esc(d.blurb)}</p><h4>Agents (${ags.length})</h4>` + (ags.length ? `<ul class="qlist">${ags.map(ca => `<li><button type="button" data-act="qcSel" data-t="a" data-id="${esc(ca.id)}"><span>${esc(ca.a.name)}</span>${qPill(City.stateOf(ca.id))}<small>${esc(qS(ca.a.out.s))} · conf ${esc(U.pct(ca.a.out.c, 0))}</small></button></li>`).join('')}</ul>` : '<p class="note">No agents are assigned here.</p>')
+        return `<div class="qpanel"><button class="qclose" type="button" data-act="qcClear" aria-label="Close">×</button><div class="qh">${qDot(sel.id)}${esc(d.name)}</div><p class="note">${esc(d.blurb)}</p>` + qDept(sel.id) + (ags.length ? `<h4>Agents (${ags.length})</h4>` : '') + (ags.length ? `<ul class="qlist">${ags.map(ca => `<li><button type="button" data-act="qcSel" data-t="a" data-id="${esc(ca.id)}"><span>${esc(ca.a.name)}</span>${qPill(City.stateOf(ca.id))}<small>${esc(qS(ca.a.out.s))} · conf ${esc(U.pct(ca.a.out.c, 0))}</small></button></li>`).join('')}</ul>` : '')
           + (procs.length ? '<h4>Processes</h4>' + K.kv(procs.map(p => [p.name, p.id === 'orch' ? (Date.now() - (E.tickAt || 0) < 2500 ? 'running' : 'idle') : p.lastAt ? `last ran ${U.dur(Date.now() - p.lastAt)} ago · ${p.n} runs${p.txt ? ' · ' + p.txt : ''}` : 'not run this session'])) : '')
-          + '<h4>Recent communications</h4>' + qComms(City.comms.filter(c => ids.has(c.from) || ids.has(c.to)).slice(0, 6)) + btns(); }
+          + '<h4>Recent communications</h4>' + qComms(City.comms.filter(c => ids.has(c.from) || ids.has(c.to)).slice(0, 6)) + btns(QLINK[sel.id] ? `<a class="btn" href="${QLINK[sel.id][0]}">${esc(QLINK[sel.id][1])}</a>` : '') + '</div>'; }
       const ca = City.agents[sel.id]; if (!ca) return btns(); const a = ca.a, o = a.out, st = City.stateOf(ca.id), mine = BQ.Bus.log.filter(e => e.id === ca.id || e.model === ca.id || (e.contrib && e.contrib.some(c => c.id === ca.id))).slice(0, 6);
-      return `<div class="qh">${qDot(ca.dept)}${esc(a.name)}</div><p class="qmeta">${esc(City.D[ca.dept].name)} · ${esc(QENV[a.env])} environment</p>${qPill(st)}<p class="qtask"><b>Current task:</b> ${esc(City.taskOf(ca.id))}</p>`
-        + K.kv([['Reading', a.dir ? qS(o.s) : 'not directional'], ['Confidence', a.dir ? U.pct(o.c, 0) : '—'], ['Last run', a.ranAt ? U.dur(Date.now() - a.ranAt) + ' ago' : 'not yet'], ['Runs this session', String(a.runs || 0)], ['Run time', fin(a.ms) ? (a.ms < 0.1 ? 'under 0.1 ms' : a.ms.toFixed(1) + ' ms') : '—'], ['Tasks completed', String(ca.done) + ' trips']].concat((o.m || []).slice(0, 5)))
+      return `<div class="qpanel"><button class="qclose" type="button" data-act="qcClear" aria-label="Close">×</button><div class="qh">${qDot(ca.dept)}${esc(a.name)}</div><p class="qmeta">${esc(City.D[ca.dept].name)} · ${esc(QENV[a.env])} environment</p>${qPill(st)}<p class="qtask"><b>Current task:</b> ${esc(City.taskOf(ca.id))}</p>` + (a.dir && ca.hist.length > 1 ? `<div class="qkpi qtrend"><span>Reading, last ${Math.round(ca.hist.length * 2 / 60 * 10) / 10 || 1} min</span>${qSpark(ca.hist, City.ENVC[a.env])}</div>` : '')
+        + K.kv([['Reading', a.dir ? qS(o.s) : 'not directional'], ['Confidence', a.dir ? U.pct(o.c, 0) : '—'], ['Last run', a.ranAt ? U.dur(Date.now() - a.ranAt) + ' ago' : 'not yet'], ['Runs this session', String(a.runs || 0)], ['Run time', fin(a.ms) ? (a.ms < 0.1 ? 'under 0.1 ms' : a.ms.toFixed(1) + ' ms') : '—'], ['Tasks completed', String(ca.done) + ' trips'], ['Trust now (agent memory)', a.dir ? '×' + City.trustOf(ca.id).toFixed(2) : '—']].concat((o.m || []).slice(0, 5)))
         + `<p class="note">${esc(o.txt || '')}</p><h4>Communication history</h4>` + qComms(City.comms.filter(c => c.from === ca.id || c.to === ca.id).slice(0, 8)) + '<h4>Recent activity</h4>' + qFeed(mine, 6)
-        + btns(`<button class="btn" type="button" data-act="qcFollow">${City.follow ? 'Stop following' : 'Follow'}</button><a class="btn" href="#agents">AI Agent Center</a>`);
+        + btns(`<button class="btn" type="button" data-act="qcFollow">${City.follow ? 'Stop following' : 'Follow'}</button><a class="btn" href="#agents">AI Agent Center</a>`) + '</div>';
     },
     'qc-feed': () => qFeed(BQ.Bus.log.filter(e => e.type !== 'agent.online'), 40),
     'qc-depts': () => `<ul class="qlist">${City.DEPTS.map(d => { const ag = City.deptAgents(d.k), act = ag.filter(ca => !['Idle', 'Offline', 'Waiting', 'Error'].includes(City.stateOf(ca.id))).length; return `<li><button type="button" data-act="qcSel" data-t="b" data-id="${esc(d.k)}"><span>${qDot(d.k)}${esc(d.name)}</span><small>${ag.length ? `${act} of ${ag.length} agents active` : 'process only'}</small></button></li>`; }).join('')}</ul>`,
   },
   events: { qcSel: b => City.select(b.dataset.id === 'orch' ? { t: 'o', id: 'orch' } : { t: b.dataset.t, id: b.dataset.id }, true), qcFollow: () => City.toggleFollow(), qcClear: () => City.select(null) },
-  onMount: root => { City.onSelect = () => update(true); City.mount(root.querySelector('#qc-stage')); },
+  onMount: root => { const wrap = root.querySelector('.qc-wrap'); let at = 0, last = ''; City.onSelect = () => { const key = City.sel ? City.sel.t + City.sel.id : ''; if (wrap) { wrap.classList.toggle('qc-has-sel', !!City.sel); if (key && key !== last) { wrap.classList.add('qc-anim'); clearTimeout(at); at = setTimeout(() => wrap.classList.remove('qc-anim'), 400); } } last = key; update(true); }; if (wrap) wrap.classList.toggle('qc-has-sel', !!City.sel); City.mount(root.querySelector('#qc-stage')); },
   onLeave: () => { City.onSelect = null; City.unmount(); },
 });
 
