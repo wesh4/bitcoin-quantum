@@ -12,3 +12,4 @@ Newest first. One line per change.
 - 2026-12-05: Backfill now matches Twelve Data prices to Crypto.com before filling ([[Data Sources]]).
 - 2026-12-05: [[Agent Memory]] added, with daily sync of notes to this vault.
 - 2026-12-05: The hub note links every market condition. New app page "What Obsidian Is Learning" (hour/day/week summary and a 3D brain graph); see [[Learning Loop]].
+- 2026-12-05: Fixed the 5-minute engine (it crashed on read-only forecasts loaded from the database). Agent briefings, reuse tracking, the Learning Pipeline note, keyword similarity and a Smart Connections index reader added; see [[Learning Loop]].

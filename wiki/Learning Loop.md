@@ -44,7 +44,29 @@ The app's **What Obsidian Is Learning** page (`brain.js`, sidebar under Intellig
   Drag to turn, scroll to zoom, tap a light to read the note and jump along its links. Pulses run along links when an
   agent looks up a finding or a forecast resolves.
 
+## Agent briefings (retrieval)
+At the start of every forecast window each agent is briefed from the brain (`BQ.KB.retrieve`, `kb.js`):
+- **Findings to use:** its own non-failed findings for the current regime and session. These are the only knowledge that
+  changes its weight (trust).
+- **Past mistakes:** its failed findings.
+- **Context notes:** the owner's notes (wiki, raw, output) on its topics first, then the app's findings, performance and
+  reviews, then notes most similar to its own agent note. Topics come from the agent's role: volatility, liquidity,
+  momentum, trend, volume, regime, validation (performance notes for validation agents), session, macro, anomaly.
+- When a forecast that used a finding resolves, the agent's call is scored against it (`Mem.reuse`): "reused successfully".
+
+## Smart Connections
+The Smart Connections plugin runs only inside Obsidian on the iMac; the app can't call it. Its index (`.smart-env/`) is
+read by `tools/vault_index.py` when it is in the synced folder: each note's closest notes by Smart Connections' own
+embeddings are sent to the app (`kb/vault` → `sc`) and used before keyword similarity. Today the index sits at the top of
+the iMac vault, outside the synced `brain` folder, so the app uses keyword (TF-IDF) similarity until that changes.
+Similar-but-unlinked notes are drawn as dashed lines in the app's brain graph; they are never written into notes.
+
+## Measuring it
+`Performance/Learning Pipeline` (and the app's What Obsidian Is Learning page) shows the funnel from scored forecasts to
+verified findings, where it is waiting, the records closest to a finding (knowledge gaps), retrieval counts, reuse, and
+evidence-based proposals. Proposals are never applied without the owner's approval.
+
 ## Not built yet
 - **Agent-vs-agent disagreement notes:** the ledger keeps each forecast's readings, but pairwise disagreement isn't analysed yet.
 - **Experiments notes:** proposals with isolated test results.
-- **Semantic search:** it would need a new dependency. Search is keyword plus filters and links.
+- **Semantic search inside the app:** queries are keyword-based; semantic neighbours come only from Smart Connections' index once synced.
