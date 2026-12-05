@@ -1,6 +1,6 @@
 ---
 tags: [agent, 15m]
-scored: 6
+scored: 10
 ---
 # 15-minute forecast model
 
@@ -8,13 +8,15 @@ Ridge model on 5-minute bars; the environment’s own brain
 
 Environment: [[Environments/15-Minute Market|15-Minute Market]]
 
-Overall: right 50% of 6 scored forecasts.
+Overall: right 50% of 10 scored forecasts.
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
-| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 2 | 50% | ×1.00 |
+| [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 1 | 0% | ×1.00 |
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 5 | 60% | ×1.00 |
 | [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 4 | 50% | ×1.00 |
 | [[Sessions/Asia session\|Asia session]] | 5 | 60% | ×1.00 |
+| [[Sessions/Europe session\|Europe session]] | 4 | 50% | ×1.00 |
 | [[Sessions/US session\|US session]] | 1 | 0% | ×1.00 |
 
 ## Lessons

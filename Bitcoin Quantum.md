@@ -3,13 +3,13 @@ tags: [index]
 ---
 # Bitcoin Quantum — master index
 
-Updated 2026-12-05T06:53:34.678Z · 11 resolved forecasts scored.
+Updated 2026-12-05T08:05:00.813Z · 37 resolved forecasts scored.
 
 - [[Environments/5-Minute Market|5-Minute Market]]
 - [[Environments/15-Minute Market|15-Minute Market]]
 - [[Environments/Day-Trading Terminal|Day-Trading Terminal]]
 
-Brain: [[Home]] · Performance: [[Performance/15-Minute Market|15-Minute Market]] · [[Performance/Day-Trading Terminal|Day-Trading Terminal]] · Reviews: [[Reviews/Week of 2026-11-30|Week of 2026-11-30]] · Days: [[Days/2026-12-05|2026-12-05]] · [[Days/2026-12-04|2026-12-04]]
+Brain: [[Home]] · Performance: [[Performance/5-Minute Market|5-Minute Market]] · [[Performance/15-Minute Market|15-Minute Market]] · [[Performance/Day-Trading Terminal|Day-Trading Terminal]] · Reviews: [[Reviews/Week of 2026-11-30|Week of 2026-11-30]] · Days: [[Days/2026-12-05|2026-12-05]] · [[Days/2026-12-04|2026-12-04]]
 
 ## Market conditions
 Every condition the agents are scored in, including ones with no forecasts yet.

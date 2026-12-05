@@ -3,4 +3,8 @@ tags: [regime]
 ---
 # Trending · Low vol
 
-_No scored forecasts in this condition yet._
+| Agent | Forecasts | Right | Trust |
+|---|---|---|---|
+| [[Agents/Hurst agent\|Hurst agent]] | 2 | 50% | ×1.00 |
+| [[Agents/Microstructure agent\|Microstructure agent]] | 2 | 0% | ×1.00 |
+| [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 2 | 0% | ×1.00 |

@@ -2,29 +2,31 @@
 tags: [performance, 15m]
 environment: 15m
 horizon: 15 minutes
-forecasts: 1
-updated: 2026-12-05T06:53:34.679Z
+forecasts: 4
+updated: 2026-12-05T08:05:00.814Z
 ---
 # Performance: 15-Minute Market
 
 [[Environments/15-Minute Market|15-Minute Market]] · [[Bitcoin Quantum]]
 
-**Verdict:** Insufficient sample (1/60) (1 resolved, 60 needed).
+**Verdict:** Insufficient sample (4/60) (4 resolved, 60 needed).
 
 | Measure | Model | No-edge baseline |
 |---|---|---|
-| Brier score (lower is better) | 0.477 | 0.502 |
-| Log loss | 0.705 | 0.732 |
-| Brier skill vs climatology | -27% | 0% |
-| Calibration error (ECE) | 0.019 | — |
-| Direction right (UP/DOWN outcomes) | 100% of 1 (95% CI 21%–100%) | 50% |
-| Skill z vs baseline | 0.000 | — |
+| Brier score (lower is better) | 0.494 | 0.503 |
+| Log loss | 0.729 | 0.738 |
+| Brier skill vs climatology | -15% | 0% |
+| Calibration error (ECE) | 0.022 | — |
+| Direction right (UP/DOWN outcomes) | 75% of 4 (95% CI 30%–95%) | 50% |
+| Skill z vs baseline | 0.410 | — |
 
 ## By market condition
-- Random walk: skill 5% on 1 forecasts
-- Normal volatility: skill 5% on 1 forecasts
+- Random walk: skill 6% on 3 forecasts
+- Normal volatility: skill 4% on 2 forecasts
+- Low volatility: skill 0% on 2 forecasts
+- Mean-reverting: skill -10% on 1 forecasts
 
 ## Over time (skill vs baseline per day)
-- [[Days/2026-12-05|2026-12-05]]: 5% on 1
+- [[Days/2026-12-05|2026-12-05]]: 2% on 4
 
 Scored walk-forward: each forecast is fixed when issued and scored only after its window closes.
