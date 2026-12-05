@@ -62,3 +62,11 @@ assert(v['Agents/Liquidity agent.md'].includes('[[Regimes/Trending, High vol|Tre
 assert(v['Regimes/Trending, High vol.md'].includes('[[Agents/Liquidity agent|Liquidity agent]]'));
 assert(!files.some(f => f.includes('Volatility agent')), 'non-directional agents get no note');
 console.log('notes:', files.length, '· all memory tests passed');
+// daily journal notes link agents, conditions and neighbouring days
+{ const v2 = Mem.vault(), days = Object.keys(v2).filter(f => f.startsWith('Days/')).sort(), d1 = v2[days[1]];
+  if (days.length < 5 || !/^Days\/\d{4}-\d\d-\d\d\.md$/.test(days[0])) throw new Error('day notes missing: ' + days);
+  if (!d1.includes('[[' + days[0].slice(0, -3) + '|') || !d1.includes('[[Agents/') || !d1.includes('[[Regimes/') || !d1.includes('[[Sessions/')) throw new Error('day note not linked:\n' + d1);
+  if (!Object.entries(v2).some(([f, t]) => f.startsWith('Agents/') && t.includes('## Recent days') && t.includes('[[Days/'))) throw new Error('agent notes do not link days');
+  if (!v2['Bitcoin Quantum.md'].includes('[[Home]]') || !v2['Bitcoin Quantum.md'].includes('[[Days/')) throw new Error('hub does not link brain/days');
+  if (process.env.SHOW) console.log(d1);
+  console.log('day notes:', days.length, '· journal tests passed'); }
