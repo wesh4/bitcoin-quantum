@@ -158,7 +158,7 @@ function dataCard() {
 
 /* Environment pages: shared prediction panel pieces */
 function predPanel(en, extra) {
-  const c = en.cur; if (!c || c.waiting) return K.wait(c ? c.waiting : 'Starting the ' + en.name + ' engine…');
+  const c = en.cur; if (!c && en.err) return `<p class="errt">The ${esc(en.name)} engine stopped on an error: ${esc(en.err)}. It retries every second.</p>`; if (!c || c.waiting) return K.wait(c ? c.waiting : 'Starting the ' + en.name + ' engine…');
   const w = en.win, iss = w && w.issued;
   return `<div class="callrow"><span class="callbig ${callCls(c.call)}">${esc(c.call)}</span><span class="note">Confidence ${c.conf}/100 · ${confWord(c.conf)}</span></div>${K.big3(c.P)}
   ${K.kv([['Forecast window', U.time(c.t0) + ' → ' + U.time(c.t1)], ['Forecast starting price', U.usd(c.start) + (c.sConf ? '' : ' (provisional — exchange candle pending)')], ['Forecast expiration', U.time(c.t1) + ' · in ' + U.dur(c.t1 - U.now())],
@@ -274,7 +274,7 @@ page({ id: 'm5', title: '5-Minute Market', cls: 'env5',
   ${K.card('Specialized agents', K.slot('m5-agents', 'agents'))}
   <div class="cols">${K.card('Calibration (UP and DOWN events)', K.fig('m5-cal', 270))}${K.card('Performance', K.slot('m5-perf'))}</div>${K.card('Prediction history', K.slot('m5-hist'))}`,
   slots: {
-    'm5-dash': () => { const c = E.E5.cur; if (!c) return K.wait(); const v = AG.v5.out, l = AG.l5.out, lb = M.m1[M.m1.length - 1], f60 = S.flow(60000), rel = fin(c.start) ? M.price - c.start : NaN;
+    'm5-dash': () => { const c = E.E5.cur; if (!c) return E.E5.err ? `<p class="errt">Engine error: ${esc(E.E5.err)}</p>` : K.wait(); const v = AG.v5.out, l = AG.l5.out, lb = M.m1[M.m1.length - 1], f60 = S.flow(60000), rel = fin(c.start) ? M.price - c.start : NaN;
       return [K.tile('Live BTC/USD', U.usd(M.price), M.t24 ? '24h ' + U.spct(M.t24.chg, 2) : ''), K.tile('Five-minute starting price', U.usd(c.start), c.sConf ? 'exchange 1-min open' : 'provisional'), K.tile('Current vs start', fin(rel) ? (rel >= 0 ? '+' : '−') + U.usd(ab(rel)) : '—', fin(c.rel) ? U.sbps(c.rel, 1) : '', fin(rel) ? (rel >= 0 ? 'u' : 'd') : ''),
         K.tileH('Time remaining', esc(U.dur(c.t1 - U.now())), null, 'tm') + '', K.tile('Expected volatility', U.pct(c.sig, 3), '≈ ' + U.usd(c.sig * M.price, 0) + ' (1σ, 5 min)'), K.tile('Forecast confidence', (c.conf ?? '—') + '/100', confWord(c.conf || 0)),
         K.tile('Market regime', c.regime ? c.regime.trend : '—', c.regime ? c.regime.vol : ''), K.tile('Model agreement', U.pct(c.agreeF, 0), `${c.agree} agree · ${c.disagree} disagree`), K.tile('Current volume', lb ? U.num(U.vol(lb), 3) + ' BTC' : '—', f60.n + ' trades / min'),

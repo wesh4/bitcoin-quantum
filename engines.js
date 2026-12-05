@@ -716,9 +716,13 @@ E.fokkerPlanck = (c, now) => {
 };
 
 /* ---------- master clock ---------- */
+/* an engine that keeps failing saves its error (message and stack, no market data) so it can be diagnosed from outside the page */
+const diagAt = {};
+function diag(en, e) { const k = en.id + '|' + e.message; if (diagAt[k] && Date.now() - diagAt[k] < 10 * MIN) return; diagAt[k] = Date.now();
+  if (BQ.Store && BQ.Store.ok) BQ.Store.patch('diag/engine-' + en.id, {}, { at: Date.now(), msg: String(e.message).slice(0, 300), stack: String(e.stack || '').slice(0, 1500), ticks: E.ticks }); }
 E.tick = () => {
   if (!M.ready) return; const now = U.now(); E.tickAt = Date.now(); E.ticks = (E.ticks || 0) + 1;
-  for (const en of [E.E5, E.E15, E.ED]) { try { en.update(now); } catch (e) { console.warn('[BQ engine]', en.id, e); en.err = e.message; } }
+  for (const en of [E.E5, E.E15, E.ED]) { try { en.update(now); en.err = null; } catch (e) { console.warn('[BQ engine]', en.id, e); en.err = e.message; diag(en, e); } }
   try { Paper.tick(now); } catch (e) { console.warn(e); }
   if (BQ.X && BQ.X.tick) { try { BQ.X.tick(now); } catch (e) { console.warn('[BQ analytics]', e); } }
 };
