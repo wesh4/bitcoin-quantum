@@ -60,6 +60,9 @@ const v = Mem.vault(), files = Object.keys(v);
 assert(files.includes('Agents/Liquidity agent.md') && files.includes('Regimes/Trending, High vol.md') && files.includes('Bitcoin Quantum.md'));
 assert(v['Agents/Liquidity agent.md'].includes('[[Regimes/Trending, High vol\\|Trending, High vol]]'));
 assert(v['Regimes/Trending, High vol.md'].includes('[[Agents/Liquidity agent\\|Liquidity agent]]'));
+// the hub links every condition, including ones with no forecasts yet, so the graph shows the whole map
+{ const d = Mem.dims(), hub = v['Bitcoin Quantum.md'], cf = Object.keys(v).filter(f => /^(Regimes|Sessions)\//.test(f));
+  assert(cf.length === d.rg.length + d.ss.length && cf.every(f => hub.includes('[[' + f.slice(0, -3) + '|')), 'hub misses a condition'); }
 assert(!files.some(f => f.includes('Volatility agent')), 'non-directional agents get no note');
 console.log('notes:', files.length, '· all memory tests passed');
 // daily journal notes link agents, conditions and neighbouring days
