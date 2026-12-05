@@ -13,7 +13,7 @@ const ENVS = ['5m', '15m', 'day'];
 const ENVN = { '5m': '5-Minute Market', '15m': '15-Minute Market', day: 'Day-Trading Terminal' };
 const SPAN = { hour: 3600e3, day: 86400e3, week: 7 * 86400e3 };
 const LBL = { hour: 'the last hour', day: 'the last 24 hours', week: 'the last 7 days' };
-const NMIN = 30, ZSIG = 3;
+const NMIN = 30, ZSIG = 2.5;   // these verdicts judge an agent's overall record, as memory.js does at ZALL
 const fin = x => typeof x === 'number' && isFinite(x);
 const zOf = (hit, n) => (n ? (hit / n - 0.5) / Math.sqrt(0.25 / n) : 0);
 const verdictOf = (hit, n) => { const z = zOf(hit, n); return n < NMIN ? `too few calls to tell (${n} of ${NMIN})` : z >= ZSIG ? 'clearly better than a coin flip' : z <= -ZSIG ? 'clearly worse than a coin flip' : 'not clearly different from a coin flip'; };

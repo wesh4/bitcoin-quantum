@@ -16,6 +16,8 @@ const PRIOR = 20;     // pseudo-forecasts at 50% that every record starts from (
 const NMIN = 30;      // scored forecasts before a record may change trust or become a lesson
 const ZSIG = 3;       // a record changes trust or becomes a lesson only when its hit rate is ≥ 3 standard errors from 50%
                       // (about 25 agents × 13 conditions are tested at once, so 2 would flag coin-flip agents by chance)
+const ZALL = 2.5;     // an agent's overall record (one per agent and environment, about 25 tested) changes trust at ≥ 2.5 SE;
+                      // it fills several times faster than a single condition, and is used when no condition record qualifies
 const KEEP = 120;     // days of daily summaries loaded at start
 const ZHYP = 2;       // a record becomes a hypothesis at ≥ 2 standard errors from 50% (with ≥ NMIN forecasts)
 const ZCONF = 2;      // …and is confirmed only if forecasts made AFTER that day (never used to form it) are again ≥ 2 SE the same way
@@ -43,7 +45,7 @@ function summarize(rows) { const c = {}; let n = 0; for (const f of rows) { cons
 /* ---------- statistics on one record ---------- */
 const shrunk = v => (v[1] + PRIOR / 2) / (v[0] + PRIOR);
 const zOf = v => (v[0] ? (v[1] / v[0] - 0.5) / Math.sqrt(0.25 / v[0]) : 0);
-const multOf = v => (v && v[0] >= NMIN && Math.abs(zOf(v)) >= ZSIG ? Math.max(0.5, Math.min(1.5, 1 + 4 * (shrunk(v) - 0.5))) : 1);
+const multOf = (v, zMin = ZSIG) => (v && v[0] >= NMIN && Math.abs(zOf(v)) >= zMin ? Math.max(0.5, Math.min(1.5, 1 + 4 * (shrunk(v) - 0.5))) : 1);
 
 const Mem = BQ.Mem = {
   days: {},         // dayKey → { n, c } (persisted summaries, including days no longer in the ledger)
@@ -64,7 +66,7 @@ const Mem = BQ.Mem = {
     const cells = {}; let n = 0;
     for (const d in this.days) { const s = this.days[d]; n += s.n; for (const k in s.c) { const v = cells[k] || (cells[k] = [0, 0]); v[0] += s.c[k][0]; v[1] += s.c[k][1]; } }
     this.cells = cells; this.nScored = n; this.at = Date.now();
-    const tt = {}; for (const k in cells) tt[k] = multOf(cells[k]); this.trustTab = tt;
+    const tt = {}; for (const k in cells) tt[k] = multOf(cells[k], k.endsWith('|all') ? ZALL : ZSIG); this.trustTab = tt;
     this.findLessons();
     this.findFindings();
     this.state = n ? 'ok' : 'empty';
@@ -73,13 +75,15 @@ const Mem = BQ.Mem = {
   },
 
   /* trust multiplier for an agent now: from whichever of its current-regime and current-session records is more clearly
-     different from a coin flip (1 when neither is). Taking one, not both, avoids counting the same weakness twice. */
+     different from a coin flip. Taking one, not both, avoids counting the same weakness twice. When neither condition
+     record qualifies, the agent's overall record in this environment is used (1 when that doesn't qualify either). */
   trust(env, id, rg, t) {
     if (!this.on()) return 1;
     this.consult(env, id, rg, t);
     const b = env + '|' + id + '|', a = this.cells[b + 'rg:' + rg], s = this.cells[b + 'ss:' + session(t || U.now())];
     const za = a ? Math.abs(zOf(a)) : 0, zs = s ? Math.abs(zOf(s)) : 0;
-    return (za >= zs ? this.trustTab[b + 'rg:' + rg] : this.trustTab[b + 'ss:' + session(t || U.now())]) || 1;
+    const cond = za >= zs ? this.trustTab[b + 'rg:' + rg] : this.trustTab[b + 'ss:' + session(t || U.now())];
+    return cond && cond !== 1 ? cond : this.trustTab[b + 'all'] || 1;
   },
   /* the agent looks up its own findings for the current regime and session before its reading is weighed; failed ones are
      skipped. The lookup is recorded (BQ.KB.forAgent) and announced when it changes, so the city shows real retrievals. */
@@ -132,11 +136,11 @@ const Mem = BQ.Mem = {
   findLessons() {
     const out = [];
     for (const k in this.cells) {
-      const v = this.cells[k], [env, id, dim] = k.split('|'); if (v[0] < NMIN || dim === 'all') continue;
-      const z = zOf(v); if (Math.abs(z) < ZSIG) continue;
+      const v = this.cells[k], [env, id, dim] = k.split('|'); if (v[0] < NMIN) continue;
+      const z = zOf(v); if (Math.abs(z) < (dim === 'all' ? ZALL : ZSIG)) continue;
       const a = BQ.E && BQ.E.AG[id], name = a ? a.name : id, strong = z > 0;
-      out.push({ key: k, env, id, dim, name, cond: this.dimName(dim), n: v[0], rate: v[1] / v[0], z, mult: multOf(v), strong,
-        txt: `${name} was right ${Math.round(100 * v[1] / v[0])}% of ${v[0]} times in ${this.dimName(dim)} (${ENVN[env]}) — ${strong ? 'trusted more' : 'trusted less'} there.` });
+      out.push({ key: k, env, id, dim, name, cond: this.dimName(dim), n: v[0], rate: v[1] / v[0], z, mult: multOf(v, dim === 'all' ? ZALL : ZSIG), strong,
+        txt: `${name} was right ${Math.round(100 * v[1] / v[0])}% of ${v[0]} times ${dim === 'all' ? 'overall' : 'in ' + this.dimName(dim)} (${ENVN[env]}) — ${strong ? 'trusted more' : 'trusted less'}${dim === 'all' ? ' wherever no condition record says otherwise' : ' there'}.` });
     }
     out.sort((a, b) => Math.abs(b.z) - Math.abs(a.z)); this.lessons = out;
     for (const l of out) if (!this.seen.has(l.key + l.strong)) { this.seen.add(l.key + l.strong); if (this.at && BQ.Bus && this.booted) BQ.Bus.emit('memory.lesson', { id: l.id, env: l.env, txt: l.txt, strong: l.strong }); }
@@ -238,7 +242,7 @@ const Mem = BQ.Mem = {
     // the learning pipeline: what has been learned, where it is waiting, what agents retrieve and reuse
     { const P = this.pipeline(), K = BQ.KB ? BQ.KB.counts : null, ru = Object.values(this.reuse).reduce((t, v) => [t[0] + v[0], t[1] + v[1]], [0, 0]);
       notes['Performance/Learning Pipeline.md'] = `---\ntags: [performance, learning]\nupdated: ${new Date().toISOString()}\nfindings: ${P.findings}\n---\n# Learning pipeline\n\n[[Bitcoin Quantum]] · [[Learning Loop]]\n\n**Where it stands:** ${P.why}\n\n## Funnel\n| Stage | Count |\n|---|---|\n| Forecasts scored | ${P.scored} |\n| Agent calls scored | ${P.calls} |\n| Records (agent × condition) | ${P.records} |\n| Records with ${NMIN}+ calls | ${P.ready} |\n| … of those ${ZHYP}+ SE from a coin flip | ${P.readySig} |\n| Findings (hypotheses formed) | ${P.findings} |\n| Tested on later data | ${P.tested} |\n| Verified (confirmed) | ${P.confirmed} |\n| Rejected (failed) | ${P.failed} |\n| Duplicate findings | 0 (one finding per agent, condition and environment) |\n\n## Closest to a finding (knowledge gaps)\n${P.closest.map(r => `- ${r.name} in ${link(condFile(r.dim))} (${ENVN[r.env]}): ${r.n} of ${NMIN} calls, right ${pct(r.rate)}`).join('\n') || '_None._'}\n\n${P.gaps} records have between ${Math.round(NMIN / 3)} and ${NMIN - 1} calls.\n\n## Retrieval\n${K ? `| Measure | Count |\n|---|---|\n| Knowledge searches (agent briefings) | ${K.searches} |\n| Items retrieved | ${K.retrieved} |\n| Notes given as context | ${K.context} |\n| Findings used in weighting | ${K.findings} |\n| Past mistakes recalled | ${K.mistakes} |\n| Semantic (Smart Connections) neighbours | ${K.semantic} |\n| Findings reused on scored forecasts | ${ru[0]} (agent right ${ru[0] ? pct(ru[1] / ru[0]) : '—'}) |` : '_Not available._'}\n\nCounted since ${K && K.since ? new Date(K.since).toISOString().slice(0, 10) : '—'}. Prose notes are context; only findings change an agent's weight.\n\n## Proposed improvements (need the owner's approval)\n${this.proposals().map(x => `- **${x.title}** Evidence: ${x.evidence} Test before adopting: ${x.test}`).join('\n') || '_None: no weakness has enough evidence yet. Proposals appear only from confirmed findings or performance measured on enough forecasts._'}\n\nNothing here is applied automatically.\n`; }
-    notes['Bitcoin Quantum.md'] = `---\ntags: [index]\n---\n# Bitcoin Quantum — master index\n\nUpdated ${new Date(this.at || Date.now()).toISOString()} · ${this.nScored} resolved forecasts scored.\n\n${ENVS.map(e => '- ' + link('Environments/' + ENVN[e])).join('\n')}\n\nBrain: [[Home]] · [[Performance/Learning Pipeline|Learning pipeline]] · Performance: ${perf.map(e => link('Performance/' + ENVN[e])).join(' · ') || '_not enough forecasts yet_'} · Reviews: ${reviews.slice(-4).reverse().map(link).join(' · ') || '_none yet_'} · Days: ${dayKeys.slice(-14).reverse().map(dk => link(dn(dk))).join(' · ') || '_none yet_'}\n\n## Market conditions\nEvery condition the agents are scored in, including ones with no forecasts yet.\n\nRegimes: ${d.rg.map(x => link(condFile('rg:' + x))).join(' · ')}\n\nSessions: ${d.ss.map(x => link(condFile('ss:' + x))).join(' · ')}\n\n## Findings\nTested on later data before they count. [[Home]] has the rules.\n\n### Confirmed\n${fSect(byStatus('confirmed'))}\n\n### Hypotheses (unverified)\n${fSect(byStatus('hypothesis'))}\n\n### Failed (kept as mistakes and lessons)\n${fSect(byStatus('failed'))}\n\n## Strongest lessons\n${this.lessons.slice(0, 15).map(l => '- ' + l.txt).join('\n') || '_None yet._'}\n\n## How this works\nAn agent is scored when it took a side (reading ≥ 0.10) on a forecast that resolved UP or DOWN. Records start from ${PRIOR} imaginary forecasts at 50%, and only change trust after ${NMIN} real ones, and only when the hit rate is at least ${ZSIG} standard errors away from 50% (so luck alone rarely moves it). Trust ranges from ×0.5 to ×1.5 and weights how much an agent counts in the agreement and confidence of each forecast; it never changes the forecast model's direction.\n`;
+    notes['Bitcoin Quantum.md'] = `---\ntags: [index]\n---\n# Bitcoin Quantum — master index\n\nUpdated ${new Date(this.at || Date.now()).toISOString()} · ${this.nScored} resolved forecasts scored.\n\n${ENVS.map(e => '- ' + link('Environments/' + ENVN[e])).join('\n')}\n\nBrain: [[Home]] · [[Performance/Learning Pipeline|Learning pipeline]] · Performance: ${perf.map(e => link('Performance/' + ENVN[e])).join(' · ') || '_not enough forecasts yet_'} · Reviews: ${reviews.slice(-4).reverse().map(link).join(' · ') || '_none yet_'} · Days: ${dayKeys.slice(-14).reverse().map(dk => link(dn(dk))).join(' · ') || '_none yet_'}\n\n## Market conditions\nEvery condition the agents are scored in, including ones with no forecasts yet.\n\nRegimes: ${d.rg.map(x => link(condFile('rg:' + x))).join(' · ')}\n\nSessions: ${d.ss.map(x => link(condFile('ss:' + x))).join(' · ')}\n\n## Findings\nTested on later data before they count. [[Home]] has the rules.\n\n### Confirmed\n${fSect(byStatus('confirmed'))}\n\n### Hypotheses (unverified)\n${fSect(byStatus('hypothesis'))}\n\n### Failed (kept as mistakes and lessons)\n${fSect(byStatus('failed'))}\n\n## Strongest lessons\n${this.lessons.slice(0, 15).map(l => '- ' + l.txt).join('\n') || '_None yet._'}\n\n## How this works\nAn agent is scored when it took a side (reading ≥ 0.10) on a forecast that resolved UP or DOWN. Records start from ${PRIOR} imaginary forecasts at 50%, and only change trust after ${NMIN} real ones. An agent's overall record in its environment changes its trust when the hit rate is at least ${ZALL} standard errors away from 50%; a record in one regime or session overrides that at ${ZSIG} (so luck alone rarely moves either). Trust ranges from ×0.5 to ×1.5 and weights how much an agent counts in the agreement and confidence of each forecast; it never changes the forecast model's direction.\n`;
     return notes;
   },
   saveVault() { if (BQ.Store && BQ.Store.ok) { BQ.Store.patch('memory/vault', {}, { at: Date.now(), n: this.nScored, notes: this.vault() }); BQ.Store.patch('memory/kbstats', {}, { at: Date.now(), stats: BQ.KB ? BQ.KB.counts : {}, reuse: this.reuse }); } this.vaultAt = Date.now(); },
@@ -257,5 +261,5 @@ const Mem = BQ.Mem = {
     this.load().then(() => this.saveVault()).catch(e => console.warn('[BQ memory]', e));
   },
 };
-Mem._t = { score, summarize, shrunk, zOf, multOf, session, NMIN, PRIOR, ZSIG };
+Mem._t = { score, summarize, shrunk, zOf, multOf, session, NMIN, PRIOR, ZSIG, ZALL };
 })();

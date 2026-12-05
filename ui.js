@@ -78,7 +78,7 @@ function memPanel() {
   const ls = Mm.lessons;
   const tiles = `<div class="tiles">${K.tile('Scored forecasts', String(Mm.nScored), 'resolved UP or DOWN')}${K.tile('Lessons learned', String(ls.length), 'clear strengths or weaknesses')}${K.tile('Memory', Mm.on() ? 'On' : 'Off', Mm.on() ? 'weights agent agreement' : 'turn on in Settings')}</div>`;
   const body = ls.length ? `<ul class="notes">${ls.slice(0, 12).map(l => `<li><span class="${l.strong ? 'u' : 'd'}">${l.strong ? '▲' : '▼'}</span> ${esc(l.txt)}</li>`).join('')}</ul>`
-    : `<p class="note">${esc(Mm.note)} An agent needs ${Mm._t.NMIN} scored forecasts in a market regime or session, and a hit rate clearly away from 50%, before it is trusted more or less there.</p>`;
+    : `<p class="note">${esc(Mm.note)} An agent needs ${Mm._t.NMIN} scored forecasts, overall or in one market regime or session, and a hit rate clearly away from 50%, before it is trusted more or less.</p>`;
   return tiles + body;
 }
 
@@ -559,7 +559,7 @@ page({ id: 'brain', title: 'What Obsidian Is Learning', cls: 'obpage',
   <section class="card obcard"><h3>The brain<span class="r">${K.slot('ob-legend-n')}</span></h3><p class="sub">Every light is a note, every beam a [[link]], dashed lines join notes similar in content that are not linked (suggestions, never written into your notes), the red core is the Bitcoin Quantum hub. Drag to turn, tap a light to open the note. Pulses run along the links when an agent looks up a finding or a forecast resolves.</p>
   <div class="ob-stage" id="ob-stage"></div>${K.slot('ob-legend')}${K.slot('ob-sel')}</section>
   ${K.card('What it learned', K.slot('ob-per') + K.slot('ob-sum'))}
-  <div class="cols">${K.card('Agents in this period', K.slot('ob-ag'), { sub: 'Calls are readings of at least 0.10 on forecasts that resolved up or down. Trust only changes after 30 calls in one condition, at 3 standard errors.' })}${K.card('Findings and brain activity', K.slot('ob-fd'))}</div>
+  <div class="cols">${K.card('Agents in this period', K.slot('ob-ag'), { sub: 'Calls are readings of at least 0.10 on forecasts that resolved up or down. Trust changes after 30 calls: overall at 2.5 standard errors, or in one condition at 3.' })}${K.card('Findings and brain activity', K.slot('ob-fd'))}</div>
   ${K.card('Learning pipeline', K.slot('ob-pipe'), { sub: 'Where learning stands, and exactly where it is waiting. Evidence rules are fixed: 30 calls in one condition and 2 standard errors to form a finding, then later-day data to verify or reject it.' })}
   <div class="cols">${K.card('Knowledge retrieval', K.slot('ob-ret'), { sub: 'Each agent is briefed from the brain at the start of every forecast window. Only findings change its weight; notes are context.' })}${K.card('Agent briefings', K.slot('ob-brief'))}</div>
   ${K.card('Brain status', K.slot('ob-st'))}`,

@@ -48,6 +48,17 @@ BQ.cfg.memory.on = false; assert.strictEqual(Mem.trust('5m', 'l5', 'TH', asiaT),
 // small samples never move trust
 const few = { env: '5m', t0, st: 'done', o: 0, rg: 'TL', a: { h5: 40 } }; BQ.Ledger = { done: env => (env === '5m' ? rows.concat([few]) : []) }; Mem.rebuild();
 assert.strictEqual(Mem.record('5m', 'h5', 'rg:TL').mult, 1);
+// merged buckets: the overall record sets trust (at 2.5 SE) when no condition record qualifies; a qualifying condition overrides it
+{
+  const keep = [Mem.cells, Mem.trustTab], T = Mem._t, cells = { '5m|d5|all': [100, 63], '5m|d5|ss:us': [40, 26], '5m|x5|all': [100, 63], '5m|x5|rg:NM': [60, 15], '5m|q5|all': [100, 58] };
+  Mem.cells = cells; Mem.trustTab = {}; for (const k in cells) Mem.trustTab[k] = T.multOf(cells[k], k.endsWith('|all') ? T.ZALL : T.ZSIG);
+  assert(T.zOf(cells['5m|d5|all']) > T.ZALL && T.zOf(cells['5m|d5|all']) < T.ZSIG, 'test record sits between the two bars');
+  assert(Mem.trust('5m', 'd5', 'TL', usT) > 1.1, 'overall record (2.6 SE) moves trust when the US-session record (1.9 SE) cannot');
+  assert(Mem.trust('5m', 'x5', 'NM', usT) < 0.9, 'a clearly weak condition record overrides a good overall record');
+  assert(Mem.trust('5m', 'x5', 'TL', usT) > 1.1, '…but only in that condition');
+  assert.strictEqual(Mem.trust('5m', 'q5', 'TL', usT), 1, 'overall record under 2.5 SE leaves trust alone');
+  [Mem.cells, Mem.trustTab] = keep;
+}
 // lessons: the two real effects are found; the coin-flip agent produces none
 const ids = new Set(Mem.lessons.map(l => l.id + '|' + l.dim));
 console.log('lessons:', Mem.lessons.map(l => l.txt));
