@@ -41,3 +41,6 @@ Start at `wiki/Home.md`.
 A daily scheduled task exports that document, runs the script and pushes the notes to `main`
 (`Agents/`, `Regimes/`, `Sessions/`, `Environments/`, `Bitcoin Quantum.md`). To read them in Obsidian, clone this
 repository on your computer, open the folder as a vault, and let the Obsidian Git plugin pull it.
+
+In the app, **What Obsidian Is Learning** (`brain.js`) summarizes what the bot learned in the last hour, day or week
+and draws the brain as a 3D station you can turn and open notes from.

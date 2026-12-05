@@ -133,6 +133,21 @@ console.log('notes:', files.length, '· all memory tests passed');
   Mem.trust('5m', 'l5', 'TH', t); assert(events.filter(e => e.type === 'kb.retrieve').length === 1, 'same lookup is not re-announced');
   const fa = KB.forAgent('l5'); assert(fa.used.length && fa.created.length >= fa.used.length, 'forAgent');
   const st = KB.stats(); console.log('kb:', st.total, 'notes ·', JSON.stringify(st.byKind), '· links', st.links, '· unverified', st.unverified, '· pending', st.pending, '· l5 used', fa.used.map(f => f.cond).join(', '));
+  // What Obsidian is learning: period summaries count only forecasts in the window and label small samples
+  require(path.join(__dirname, '..', 'brain.js'));
+  { const B = BQ.Brain, tEnd = rows[rows.length - 1].t0 + 1, sh = B._t.compute('hour', tEnd), sd = B._t.compute('day', tEnd), sw = B._t.compute('week', tEnd);
+    assert(sh.n === 12 && sd.n === 288 && sw.n === rows.length + 1, `window counts ${sh.n}/${sd.n}/${sw.n}`);
+    assert(sh.agents.length && sh.agents.every(a => a.n < 30 && a.verdict.startsWith('too few calls')), 'an hour is too few calls to judge');
+    const wk = id => sw.agents.find(a => a.id === id);
+    assert(wk('l5').verdict === 'clearly better than a coin flip' && wk('u5').verdict === 'clearly worse than a coin flip' && !wk('v5'), 'week verdicts: ' + sw.agents.map(a => a.id + ' ' + a.verdict));
+    assert(sw.conds.some(c => c.name === 'US session') && sw.conds.some(c => c.name === 'Trending · High vol'), 'conditions');
+    assert(Mem.findings.every(f => sw.changes.some(c => c.f.key === f.key) || sw.formed.some(x => x.key === f.key)), 'week lists every finding');
+    const s0 = B._t.compute('hour', t0 - DAY); assert(s0.n === 0 && s0.lines[0].startsWith('No forecasts resolved'), 'empty period');
+    assert(sw.lines.some(l => l.startsWith('Best agent: Liquidity agent')) && sw.lines.some(l => l.startsWith('Weakest agent: Microstructure agent')), 'lines: ' + sw.lines.join(' | '));
+    const G = B.graph; G.build(); assert(G.nodes.length === KB.all().length && G.edges.length > 50 && G.byP['Bitcoin Quantum'].g === 'hub', 'graph built');
+    assert(G.nodes.filter(x => x.g !== 'hub').every(x => Math.abs(Math.hypot(x.x, x.y, x.z) - 1) < 1e-9), 'notes sit on the sphere');
+    G.select('Agents/Liquidity agent'); assert(G.sel && G.neighbors(G.sel).some(y => y.p === 'Regimes/Trending, High vol'), 'select and neighbours');
+    console.log('brain:', sh.lines[0], '|', sw.lines.find(l => l.startsWith('Best')), '· graph', G.nodes.length, 'notes', G.edges.length, 'links · brain tests passed'); }
   fs.rmSync(vdir, { recursive: true }); console.log('knowledge base tests passed');
 })().catch(e => { console.error(e); process.exit(1); });
 // weekly review and change log
