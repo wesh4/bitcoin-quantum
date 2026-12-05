@@ -3,7 +3,7 @@ tags: [performance, 5m]
 environment: 5m
 horizon: 5 minutes
 forecasts: 20
-updated: 2026-12-05T16:35:24.137Z
+updated: 2026-12-05T16:38:28.131Z
 ---
 # Performance: 5-Minute Market
 
