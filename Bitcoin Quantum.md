@@ -1,10 +1,12 @@
 # Bitcoin Quantum — agent memory
 
-Updated 2026-12-05T03:01:21.065Z · 3 resolved forecasts scored.
+Updated 2026-12-05T05:44:21.252Z · 8 resolved forecasts scored.
 
 - [[Environments/5-Minute Market|5-Minute Market]]
 - [[Environments/15-Minute Market|15-Minute Market]]
 - [[Environments/Day-Trading Terminal|Day-Trading Terminal]]
+
+Brain: [[Home]] · Days: [[Days/2026-12-05|2026-12-05]] · [[Days/2026-12-04|2026-12-04]]
 
 ## Strongest lessons
 _None yet._

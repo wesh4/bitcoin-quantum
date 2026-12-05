@@ -18,3 +18,7 @@ Overall: right 33% of 3 scored forecasts.
 
 ## Lessons
 _None yet: no condition is clearly better or worse than a coin flip._
+
+## Recent days
+- [[Days/2026-12-05|2026-12-05]]
+- [[Days/2026-12-04|2026-12-04]]
