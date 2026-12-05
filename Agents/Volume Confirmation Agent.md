@@ -1,6 +1,6 @@
 ---
 tags: [agent, 15m]
-scored: 9
+scored: 24
 ---
 # Volume Confirmation Agent
 
@@ -8,16 +8,18 @@ Checks whether volume supports the move: relative volume, up/down volume, OBV
 
 Environment: [[Environments/15-Minute Market|15-Minute Market]]
 
-Overall: right 33% of 9 scored forecasts.
+Overall: right 42% of 24 scored forecasts.
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
-| [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 3 | 33% | ×1.00 |
-| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 2 | 50% | ×1.00 |
-| [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 4 | 25% | ×1.00 |
+| [[Regimes/Trending, Low vol\|Trending, Low vol]] | 3 | 0% | ×1.00 |
+| [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 5 | 40% | ×1.00 |
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 9 | 56% | ×1.00 |
+| [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 7 | 43% | ×1.00 |
 | [[Sessions/Asia session\|Asia session]] | 4 | 50% | ×1.00 |
 | [[Sessions/Europe session\|Europe session]] | 3 | 0% | ×1.00 |
-| [[Sessions/US session\|US session]] | 2 | 50% | ×1.00 |
+| [[Sessions/US session\|US session]] | 13 | 46% | ×1.00 |
+| [[Sessions/Late US session\|Late US session]] | 4 | 50% | ×1.00 |
 
 ## Lessons
 _None yet: no condition is clearly better or worse than a coin flip._

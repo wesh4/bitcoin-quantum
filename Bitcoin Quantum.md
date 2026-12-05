@@ -3,7 +3,7 @@ tags: [index]
 ---
 # Bitcoin Quantum — master index
 
-Updated 2026-12-05T16:38:28.128Z · 63 resolved forecasts scored.
+Updated 2026-12-05T22:08:14.987Z · 153 resolved forecasts scored.
 
 - [[Environments/5-Minute Market|5-Minute Market]]
 - [[Environments/15-Minute Market|15-Minute Market]]
@@ -31,7 +31,7 @@ _None yet._
 _None yet._
 
 ## Strongest lessons
-_None yet._
+- Agent D · VWAP was right 27% of 33 times overall (Day-Trading Terminal) — trusted less wherever no condition record says otherwise.
 
 ## How this works
-An agent is scored when it took a side (reading ≥ 0.10) on a forecast that resolved UP or DOWN. Records start from 20 imaginary forecasts at 50%, and only change trust after 30 real ones, and only when the hit rate is at least 3 standard errors away from 50% (so luck alone rarely moves it). Trust ranges from ×0.5 to ×1.5 and weights how much an agent counts in the agreement and confidence of each forecast; it never changes the forecast model's direction.
+An agent is scored when it took a side (reading ≥ 0.10) on a forecast that resolved UP or DOWN. Records start from 20 imaginary forecasts at 50%, and only change trust after 30 real ones. An agent's overall record in its environment changes its trust when the hit rate is at least 2.5 standard errors away from 50%; a record in one regime or session overrides that at 3 (so luck alone rarely moves either). Trust ranges from ×0.5 to ×1.5 and weights how much an agent counts in the agreement and confidence of each forecast; it never changes the forecast model's direction.

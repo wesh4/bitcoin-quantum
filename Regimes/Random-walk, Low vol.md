@@ -5,13 +5,14 @@ tags: [regime]
 
 | Agent | Forecasts | Right | Trust |
 |---|---|---|---|
-| [[Agents/Liquidity Analysis Agent\|Liquidity Analysis Agent]] | 5 | 100% | ×1.00 |
-| [[Agents/Microstructure agent\|Microstructure agent]] | 12 | 67% | ×1.00 |
-| [[Agents/Trend Persistence Agent\|Trend Persistence Agent]] | 7 | 71% | ×1.00 |
-| [[Agents/Liquidity agent\|Liquidity agent]] | 6 | 50% | ×1.00 |
-| [[Agents/Momentum Analysis Agent\|Momentum Analysis Agent]] | 8 | 50% | ×1.00 |
-| [[Agents/Volume Confirmation Agent\|Volume Confirmation Agent]] | 2 | 50% | ×1.00 |
-| [[Agents/15-minute forecast model\|15-minute forecast model]] | 7 | 43% | ×1.00 |
-| [[Agents/Hurst agent\|Hurst agent]] | 3 | 33% | ×1.00 |
-| [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 6 | 33% | ×1.00 |
-| [[Agents/Price Distribution Agent\|Price Distribution Agent]] | 5 | 20% | ×1.00 |
+| [[Agents/Microstructure agent\|Microstructure agent]] | 26 | 62% | ×1.00 |
+| [[Agents/Trend Persistence Agent\|Trend Persistence Agent]] | 14 | 64% | ×1.00 |
+| [[Agents/Liquidity Analysis Agent\|Liquidity Analysis Agent]] | 9 | 67% | ×1.00 |
+| [[Agents/Momentum Analysis Agent\|Momentum Analysis Agent]] | 17 | 59% | ×1.00 |
+| [[Agents/Hurst agent\|Hurst agent]] | 7 | 57% | ×1.00 |
+| [[Agents/Volume Confirmation Agent\|Volume Confirmation Agent]] | 9 | 56% | ×1.00 |
+| [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 15 | 53% | ×1.00 |
+| [[Agents/Liquidity agent\|Liquidity agent]] | 10 | 50% | ×1.00 |
+| [[Agents/Statistical Regime Agent\|Statistical Regime Agent]] | 2 | 50% | ×1.00 |
+| [[Agents/15-minute forecast model\|15-minute forecast model]] | 14 | 43% | ×1.00 |
+| [[Agents/Price Distribution Agent\|Price Distribution Agent]] | 14 | 36% | ×1.00 |

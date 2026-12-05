@@ -1,21 +1,21 @@
 ---
 tags: [performance, learning]
-updated: 2026-12-05T16:38:28.131Z
+updated: 2026-12-05T22:08:14.988Z
 findings: 0
 ---
 # Learning pipeline
 
 [[Bitcoin Quantum]] · [[Learning Loop]]
 
-**Where it stands:** No record has reached 30 calls yet. The largest is Agent A · Intraday Trend in Trending · Normal vol (Day-Trading Terminal) with 17 of 30. 243 agent calls are spread over 87 records (agent × condition), so each fills slowly.
+**Where it stands:** 2 records have 30+ calls, but none is 2 standard errors from a coin flip yet: no evidence of skill or weakness to record.
 
 ## Funnel
 | Stage | Count |
 |---|---|
-| Forecasts scored | 63 |
-| Agent calls scored | 243 |
-| Records (agent × condition) | 87 |
-| Records with 30+ calls | 0 |
+| Forecasts scored | 153 |
+| Agent calls scored | 560 |
+| Records (agent × condition) | 142 |
+| Records with 30+ calls | 2 |
 | … of those 2+ SE from a coin flip | 0 |
 | Findings (hypotheses formed) | 0 |
 | Tested on later data | 0 |
@@ -24,25 +24,25 @@ findings: 0
 | Duplicate findings | 0 (one finding per agent, condition and environment) |
 
 ## Closest to a finding (knowledge gaps)
-- Agent A · Intraday Trend in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 17 of 30 calls, right 65%
-- Agent I · Multi-Timeframe Confirmation in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 17 of 30 calls, right 65%
-- Agent D · VWAP in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 16 of 30 calls, right 31%
-- Agent E · Support & Resistance in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 13 of 30 calls, right 46%
-- Microstructure agent in [[Regimes/Random-walk, Low vol|Random-walk, Low vol]] (5-Minute Market): 12 of 30 calls, right 67%
-- Agent B · Momentum in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 11 of 30 calls, right 45%
+- Microstructure agent in [[Regimes/Random-walk, Low vol|Random-walk, Low vol]] (5-Minute Market): 26 of 30 calls, right 62%
+- Agent A · Intraday Trend in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 24 of 30 calls, right 54%
+- Agent I · Multi-Timeframe Confirmation in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 24 of 30 calls, right 54%
+- Agent D · VWAP in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 22 of 30 calls, right 27%
+- Momentum Analysis Agent in [[Sessions/US session|US session]] (15-Minute Market): 21 of 30 calls, right 52%
+- Price Distribution Agent in [[Sessions/US session|US session]] (15-Minute Market): 20 of 30 calls, right 40%
 
-11 records have between 10 and 29 calls.
+45 records have between 10 and 29 calls.
 
 ## Retrieval
 | Measure | Count |
 |---|---|
-| Knowledge searches (agent briefings) | 25 |
-| Items retrieved | 49 |
-| Notes given as context | 49 |
-| Findings used in weighting | 0 |
+| Knowledge searches (agent briefings) | 629 |
+| Items retrieved | 1248 |
+| Notes given as context | 1241 |
+| Findings used in weighting | 7 |
 | Past mistakes recalled | 0 |
-| Semantic (Smart Connections) neighbours | 0 |
-| Findings reused on scored forecasts | 0 (agent right —) |
+| Semantic (Smart Connections) neighbours | 54 |
+| Findings reused on scored forecasts | 7 (agent right 43%) |
 
 Counted since 2026-12-05. Prose notes are context; only findings change an agent's weight.
 
