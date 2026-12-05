@@ -57,8 +57,13 @@ At the start of every forecast window each agent is briefed from the brain (`BQ.
 ## Smart Connections
 The Smart Connections plugin runs only inside Obsidian on the iMac; the app can't call it. Its index (`.smart-env/`) is
 read by `tools/vault_index.py` when it is in the synced folder: each note's closest notes by Smart Connections' own
-embeddings are sent to the app (`kb/vault` → `sc`) and used before keyword similarity. Today the index sits at the top of
-the iMac vault, outside the synced `brain` folder, so the app uses keyword (TF-IDF) similarity until that changes.
+embeddings are sent to the app (`kb/vault` → `sc`) and used before keyword similarity.
+- The index sits at the top of the iMac vault, outside the synced `brain` folder, so the cloud sync can't read it. A saved
+  copy of the neighbours, `smart-connections.json` on `main`, is used instead. Refresh it from a session that can reach the
+  iMac: `python3 -I tools/vault_index.py --save-sc <brain folder>` (it finds `../.smart-env`), then commit it to `main`.
+- Newer Smart Connections versions keep vectors in a binary file (`smart_sources/mf_*`, float32 rows) rather than in the
+  `.ajson`; `vault_index.py` reads both. Model: TaylorAI/bge-micro-v2, 384 dimensions.
+- Neighbours only change which notes an agent's briefing and Knowledge search show. They never change forecasts or trust.
 Similar-but-unlinked notes are drawn as dashed lines in the app's brain graph; they are never written into notes.
 
 ## Measuring it

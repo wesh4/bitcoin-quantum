@@ -1,0 +1,1259 @@
+{
+"sc": {
+"Bitcoin Quantum": [
+[
+"Days/2026-12-05",
+0.901
+],
+[
+"Days/2026-12-04",
+0.893
+],
+[
+"Reviews/Week of 2026-11-30",
+0.862
+],
+[
+"Performance/Learning Pipeline",
+0.86
+],
+[
+"Performance/5-Minute Market",
+0.851
+]
+],
+"CLAUDE": [
+[
+"README",
+0.902
+],
+[
+"wiki/Home",
+0.896
+],
+[
+"raw/2026-12-05 Obsidian brain videos",
+0.839
+],
+[
+"wiki/How to Use This Brain",
+0.831
+],
+[
+"wiki/Learning Loop",
+0.826
+]
+],
+"README": [
+[
+"wiki/Home",
+0.907
+],
+[
+"CLAUDE",
+0.902
+],
+[
+"wiki/Learning Loop",
+0.851
+],
+[
+"wiki/Architecture",
+0.842
+],
+[
+"Bitcoin Quantum",
+0.831
+]
+],
+"Agents/15-minute forecast model": [
+[
+"Agents/Directional forecasting agent",
+0.905
+],
+[
+"Agents/Statistical Regime Agent",
+0.873
+],
+[
+"Agents/Trend Persistence Agent",
+0.87
+],
+[
+"Agents/Hurst agent",
+0.864
+],
+[
+"Performance/15-Minute Market",
+0.861
+]
+],
+"Agents/Agent A · Intraday Trend": [
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.915
+],
+[
+"Agents/Agent D · VWAP",
+0.907
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.904
+],
+[
+"Agents/Agent C · Volume Profile",
+0.899
+],
+[
+"Agents/Agent G · Session Analysis",
+0.893
+]
+],
+"Agents/Agent B · Momentum": [
+[
+"Agents/Momentum Analysis Agent",
+0.914
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.891
+],
+[
+"Agents/Agent C · Volume Profile",
+0.89
+],
+[
+"Agents/Agent G · Session Analysis",
+0.89
+],
+[
+"Agents/Agent D · VWAP",
+0.889
+]
+],
+"Agents/Agent C · Volume Profile": [
+[
+"Agents/Agent G · Session Analysis",
+0.9
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.899
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.896
+],
+[
+"Agents/Agent B · Momentum",
+0.89
+],
+[
+"Agents/Agent H · Macro Intelligence",
+0.89
+]
+],
+"Agents/Agent D · VWAP": [
+[
+"Agents/Agent A · Intraday Trend",
+0.907
+],
+[
+"Agents/Agent G · Session Analysis",
+0.893
+],
+[
+"Agents/Agent H · Macro Intelligence",
+0.89
+],
+[
+"Agents/Agent B · Momentum",
+0.889
+],
+[
+"Agents/Agent C · Volume Profile",
+0.889
+]
+],
+"Agents/Agent E · Support & Resistance": [
+[
+"Agents/Agent A · Intraday Trend",
+0.904
+],
+[
+"Agents/Agent C · Volume Profile",
+0.896
+],
+[
+"Agents/Agent G · Session Analysis",
+0.893
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.884
+],
+[
+"Agents/Agent B · Momentum",
+0.883
+]
+],
+"Agents/Agent G · Session Analysis": [
+[
+"Agents/Agent J · Day-Trading Forecast",
+0.912
+],
+[
+"Agents/Agent C · Volume Profile",
+0.9
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.893
+],
+[
+"Agents/Agent D · VWAP",
+0.893
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.893
+]
+],
+"Agents/Agent H · Macro Intelligence": [
+[
+"Agents/Agent C · Volume Profile",
+0.89
+],
+[
+"Agents/Agent D · VWAP",
+0.89
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.884
+],
+[
+"Agents/Agent J · Day-Trading Forecast",
+0.88
+],
+[
+"Agents/Agent G · Session Analysis",
+0.878
+]
+],
+"Agents/Agent I · Multi-Timeframe Confirmation": [
+[
+"Agents/Agent A · Intraday Trend",
+0.915
+],
+[
+"Agents/Agent G · Session Analysis",
+0.89
+],
+[
+"Agents/Agent B · Momentum",
+0.889
+],
+[
+"Agents/Agent D · VWAP",
+0.886
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.884
+]
+],
+"Agents/Agent J · Day-Trading Forecast": [
+[
+"Agents/Agent G · Session Analysis",
+0.912
+],
+[
+"Agents/Agent H · Macro Intelligence",
+0.88
+],
+[
+"Agents/Agent C · Volume Profile",
+0.872
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.871
+],
+[
+"Performance/Day-Trading Terminal",
+0.87
+]
+],
+"Agents/Anomaly detection agent": [
+[
+"Environments/5-Minute Market",
+0.845
+],
+[
+"Agents/Agent G · Session Analysis",
+0.829
+],
+[
+"Agents/Statistical Regime Agent",
+0.823
+],
+[
+"Agents/Momentum Analysis Agent",
+0.814
+],
+[
+"Agents/Liquidity agent",
+0.812
+]
+],
+"Agents/Directional forecasting agent": [
+[
+"Agents/15-minute forecast model",
+0.905
+],
+[
+"Agents/Price Distribution Agent",
+0.868
+],
+[
+"wiki/Environments and Agents",
+0.847
+],
+[
+"Agents/Liquidity agent",
+0.844
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.837
+]
+],
+"Agents/Hurst agent": [
+[
+"Agents/Trend Persistence Agent",
+0.939
+],
+[
+"Agents/Liquidity agent",
+0.871
+],
+[
+"Agents/Statistical Regime Agent",
+0.865
+],
+[
+"Agents/15-minute forecast model",
+0.864
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.857
+]
+],
+"Agents/Liquidity Analysis Agent": [
+[
+"Agents/Liquidity agent",
+0.924
+],
+[
+"Agents/Momentum Analysis Agent",
+0.881
+],
+[
+"Agents/Agent G · Session Analysis",
+0.868
+],
+[
+"Agents/Trend Persistence Agent",
+0.868
+],
+[
+"Agents/Agent D · VWAP",
+0.866
+]
+],
+"Agents/Liquidity agent": [
+[
+"Agents/Liquidity Analysis Agent",
+0.924
+],
+[
+"Agents/Agent G · Session Analysis",
+0.881
+],
+[
+"Agents/Agent C · Volume Profile",
+0.873
+],
+[
+"Agents/Hurst agent",
+0.871
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.866
+]
+],
+"Agents/Microstructure agent": [
+[
+"Agents/Liquidity agent",
+0.839
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.828
+],
+[
+"Agents/Liquidity Analysis Agent",
+0.819
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.818
+],
+[
+"Agents/Agent C · Volume Profile",
+0.816
+]
+],
+"Agents/Momentum Analysis Agent": [
+[
+"Agents/Agent B · Momentum",
+0.914
+],
+[
+"Agents/Liquidity Analysis Agent",
+0.881
+],
+[
+"Agents/Trend Persistence Agent",
+0.866
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.865
+],
+[
+"Agents/15-minute forecast model",
+0.859
+]
+],
+"Agents/Price Distribution Agent": [
+[
+"Agents/Directional forecasting agent",
+0.868
+],
+[
+"Agents/Liquidity agent",
+0.866
+],
+[
+"Agents/15-minute forecast model",
+0.859
+],
+[
+"Agents/Hurst agent",
+0.855
+],
+[
+"Agents/Trend Persistence Agent",
+0.851
+]
+],
+"Agents/Statistical Regime Agent": [
+[
+"Agents/15-minute forecast model",
+0.873
+],
+[
+"Agents/Hurst agent",
+0.865
+],
+[
+"Agents/Trend Persistence Agent",
+0.859
+],
+[
+"Environments/15-Minute Market",
+0.85
+],
+[
+"Agents/Liquidity agent",
+0.845
+]
+],
+"Agents/Trend Persistence Agent": [
+[
+"Agents/Hurst agent",
+0.939
+],
+[
+"Agents/15-minute forecast model",
+0.87
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.869
+],
+[
+"Agents/Liquidity Analysis Agent",
+0.868
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.866
+]
+],
+"Agents/Volume Confirmation Agent": [
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.875
+],
+[
+"Agents/Liquidity agent",
+0.855
+],
+[
+"Agents/Agent C · Volume Profile",
+0.846
+],
+[
+"Agents/Momentum Analysis Agent",
+0.846
+],
+[
+"Agents/Price Distribution Agent",
+0.844
+]
+],
+"Days/2026-12-04": [
+[
+"Days/2026-12-05",
+0.981
+],
+[
+"Bitcoin Quantum",
+0.893
+],
+[
+"Reviews/Week of 2026-11-30",
+0.883
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.878
+],
+[
+"Performance/Day-Trading Terminal",
+0.868
+]
+],
+"Days/2026-12-05": [
+[
+"Days/2026-12-04",
+0.981
+],
+[
+"Bitcoin Quantum",
+0.901
+],
+[
+"Reviews/Week of 2026-11-30",
+0.879
+],
+[
+"Agents/Liquidity agent",
+0.856
+],
+[
+"Agents/Agent H · Macro Intelligence",
+0.851
+]
+],
+"Environments/15-Minute Market": [
+[
+"Environments/5-Minute Market",
+0.936
+],
+[
+"wiki/Environments and Agents",
+0.861
+],
+[
+"Agents/15-minute forecast model",
+0.86
+],
+[
+"Agents/Momentum Analysis Agent",
+0.854
+],
+[
+"Agents/Liquidity Analysis Agent",
+0.851
+]
+],
+"Environments/5-Minute Market": [
+[
+"Environments/15-Minute Market",
+0.936
+],
+[
+"wiki/Environments and Agents",
+0.859
+],
+[
+"Agents/Anomaly detection agent",
+0.845
+],
+[
+"Agents/Liquidity agent",
+0.843
+],
+[
+"Environments/Day-Trading Terminal",
+0.837
+]
+],
+"Environments/Day-Trading Terminal": [
+[
+"Agents/Agent J · Day-Trading Forecast",
+0.858
+],
+[
+"Agents/Agent A · Intraday Trend",
+0.848
+],
+[
+"Agents/Agent G · Session Analysis",
+0.844
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.844
+],
+[
+"Days/2026-12-04",
+0.844
+]
+],
+"Regimes/Mean-reverting, Low vol": [
+[
+"Regimes/Trending, Low vol",
+0.917
+],
+[
+"Regimes/Random-walk, Low vol",
+0.903
+],
+[
+"Regimes/Random-walk, Normal vol",
+0.891
+],
+[
+"Regimes/Trending, Normal vol",
+0.891
+],
+[
+"Regimes/Trending, High vol",
+0.871
+]
+],
+"Regimes/Random-walk, Low vol": [
+[
+"Regimes/Random-walk, Normal vol",
+0.97
+],
+[
+"Regimes/Trending, Low vol",
+0.915
+],
+[
+"Regimes/Mean-reverting, Low vol",
+0.903
+],
+[
+"Regimes/Trending, Normal vol",
+0.871
+],
+[
+"Agents/Liquidity Analysis Agent",
+0.846
+]
+],
+"Regimes/Random-walk, Normal vol": [
+[
+"Regimes/Random-walk, Low vol",
+0.97
+],
+[
+"Regimes/Trending, Normal vol",
+0.898
+],
+[
+"Regimes/Mean-reverting, Low vol",
+0.891
+],
+[
+"Regimes/Trending, Low vol",
+0.886
+],
+[
+"Regimes/Trending, High vol",
+0.868
+]
+],
+"Regimes/Trending, High vol": [
+[
+"Regimes/Trending, Normal vol",
+0.967
+],
+[
+"Regimes/Trending, Low vol",
+0.907
+],
+[
+"Regimes/Mean-reverting, Low vol",
+0.871
+],
+[
+"Regimes/Random-walk, Normal vol",
+0.868
+],
+[
+"Regimes/Random-walk, Low vol",
+0.843
+]
+],
+"Regimes/Trending, Low vol": [
+[
+"Regimes/Trending, Normal vol",
+0.932
+],
+[
+"Regimes/Mean-reverting, Low vol",
+0.917
+],
+[
+"Regimes/Random-walk, Low vol",
+0.915
+],
+[
+"Regimes/Trending, High vol",
+0.907
+],
+[
+"Regimes/Random-walk, Normal vol",
+0.886
+]
+],
+"Regimes/Trending, Normal vol": [
+[
+"Regimes/Trending, High vol",
+0.967
+],
+[
+"Regimes/Trending, Low vol",
+0.932
+],
+[
+"Regimes/Random-walk, Normal vol",
+0.898
+],
+[
+"Regimes/Mean-reverting, Low vol",
+0.891
+],
+[
+"Regimes/Random-walk, Low vol",
+0.871
+]
+],
+"Sessions/Asia session": [
+[
+"Sessions/US session",
+0.92
+],
+[
+"Sessions/Europe session",
+0.887
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.843
+],
+[
+"Agents/Agent G · Session Analysis",
+0.829
+],
+[
+"Agents/Liquidity Analysis Agent",
+0.829
+]
+],
+"Sessions/Europe session": [
+[
+"Sessions/US session",
+0.914
+],
+[
+"Sessions/Asia session",
+0.887
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.851
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.82
+],
+[
+"Agents/15-minute forecast model",
+0.809
+]
+],
+"Sessions/US session": [
+[
+"Sessions/Asia session",
+0.92
+],
+[
+"Sessions/Europe session",
+0.914
+],
+[
+"Agents/Agent I · Multi-Timeframe Confirmation",
+0.87
+],
+[
+"Regimes/Trending, Normal vol",
+0.847
+],
+[
+"Agents/Agent E · Support & Resistance",
+0.838
+]
+],
+"raw/2026-12-05 Obsidian brain videos": [
+[
+"CLAUDE",
+0.839
+],
+[
+"wiki/Log",
+0.803
+],
+[
+"wiki/Home",
+0.79
+],
+[
+"README",
+0.789
+],
+[
+"wiki/How to Use This Brain",
+0.784
+]
+],
+"raw/README": [
+[
+"raw/2026-12-05 Obsidian brain videos",
+0.761
+],
+[
+"wiki/How to Use This Brain",
+0.761
+],
+[
+"CLAUDE",
+0.757
+],
+[
+"wiki/Publishing and Testing",
+0.686
+],
+[
+"wiki/Log",
+0.681
+]
+],
+"wiki/Agent Memory": [
+[
+"wiki/Learning Loop",
+0.809
+],
+[
+"Agents/Agent G · Session Analysis",
+0.794
+],
+[
+"wiki/Home",
+0.793
+],
+[
+"Agents/Agent C · Volume Profile",
+0.788
+],
+[
+"Agents/Agent B · Momentum",
+0.787
+]
+],
+"wiki/Architecture": [
+[
+"README",
+0.842
+],
+[
+"wiki/Home",
+0.832
+],
+[
+"CLAUDE",
+0.808
+],
+[
+"wiki/Data Sources",
+0.796
+],
+[
+"Bitcoin Quantum",
+0.768
+]
+],
+"wiki/Environments and Agents": [
+[
+"Environments/15-Minute Market",
+0.861
+],
+[
+"Environments/5-Minute Market",
+0.859
+],
+[
+"Agents/Directional forecasting agent",
+0.847
+],
+[
+"Agents/15-minute forecast model",
+0.841
+],
+[
+"Environments/Day-Trading Terminal",
+0.836
+]
+],
+"wiki/Data Sources": [
+[
+"README",
+0.829
+],
+[
+"wiki/Architecture",
+0.796
+],
+[
+"wiki/Home",
+0.788
+],
+[
+"CLAUDE",
+0.774
+],
+[
+"wiki/How to Use This Brain",
+0.75
+]
+],
+"wiki/Home": [
+[
+"README",
+0.907
+],
+[
+"CLAUDE",
+0.896
+],
+[
+"wiki/Learning Loop",
+0.88
+],
+[
+"wiki/Log",
+0.862
+],
+[
+"wiki/How to Use This Brain",
+0.836
+]
+],
+"wiki/How to Use This Brain": [
+[
+"wiki/Home",
+0.836
+],
+[
+"wiki/Log",
+0.833
+],
+[
+"CLAUDE",
+0.831
+],
+[
+"wiki/Learning Loop",
+0.79
+],
+[
+"raw/2026-12-05 Obsidian brain videos",
+0.784
+]
+],
+"wiki/Learning Loop": [
+[
+"wiki/Home",
+0.88
+],
+[
+"wiki/Log",
+0.879
+],
+[
+"README",
+0.851
+],
+[
+"Bitcoin Quantum",
+0.832
+],
+[
+"CLAUDE",
+0.826
+]
+],
+"wiki/Log": [
+[
+"wiki/Learning Loop",
+0.879
+],
+[
+"wiki/Home",
+0.862
+],
+[
+"wiki/How to Use This Brain",
+0.833
+],
+[
+"CLAUDE",
+0.821
+],
+[
+"README",
+0.803
+]
+],
+"wiki/Owner Rules": [
+[
+"wiki/Home",
+0.784
+],
+[
+"CLAUDE",
+0.752
+],
+[
+"wiki/Architecture",
+0.74
+],
+[
+"README",
+0.737
+],
+[
+"wiki/Log",
+0.734
+]
+],
+"wiki/Pro Chart": [
+[
+"wiki/Architecture",
+0.756
+],
+[
+"wiki/Data Sources",
+0.699
+],
+[
+"wiki/Owner Rules",
+0.671
+],
+[
+"Days/2026-12-05",
+0.667
+],
+[
+"Days/2026-12-04",
+0.664
+]
+],
+"wiki/Publishing and Testing": [
+[
+"CLAUDE",
+0.812
+],
+[
+"README",
+0.807
+],
+[
+"wiki/Home",
+0.8
+],
+[
+"wiki/Log",
+0.763
+],
+[
+"wiki/Learning Loop",
+0.762
+]
+],
+"wiki/Quantum City": [
+[
+"wiki/Home",
+0.769
+],
+[
+"wiki/Learning Loop",
+0.747
+],
+[
+"README",
+0.742
+],
+[
+"wiki/Log",
+0.732
+],
+[
+"wiki/Architecture",
+0.711
+]
+],
+"Performance/15-Minute Market": [
+[
+"Performance/5-Minute Market",
+0.961
+],
+[
+"Performance/Day-Trading Terminal",
+0.892
+],
+[
+"Agents/15-minute forecast model",
+0.861
+],
+[
+"Bitcoin Quantum",
+0.843
+],
+[
+"Environments/15-Minute Market",
+0.831
+]
+],
+"Performance/Day-Trading Terminal": [
+[
+"Performance/5-Minute Market",
+0.895
+],
+[
+"Performance/15-Minute Market",
+0.892
+],
+[
+"Agents/Agent J · Day-Trading Forecast",
+0.87
+],
+[
+"Days/2026-12-04",
+0.868
+],
+[
+"Agents/Agent G · Session Analysis",
+0.86
+]
+],
+"Reviews/Week of 2026-11-30": [
+[
+"Days/2026-12-04",
+0.883
+],
+[
+"Days/2026-12-05",
+0.879
+],
+[
+"Bitcoin Quantum",
+0.862
+],
+[
+"Performance/Day-Trading Terminal",
+0.826
+],
+[
+"Performance/15-Minute Market",
+0.809
+]
+],
+"Performance/5-Minute Market": [
+[
+"Performance/15-Minute Market",
+0.961
+],
+[
+"Performance/Day-Trading Terminal",
+0.895
+],
+[
+"Bitcoin Quantum",
+0.851
+],
+[
+"Agents/15-minute forecast model",
+0.841
+],
+[
+"Days/2026-12-05",
+0.834
+]
+],
+"Performance/Learning Pipeline": [
+[
+"Bitcoin Quantum",
+0.86
+],
+[
+"Performance/Day-Trading Terminal",
+0.838
+],
+[
+"Days/2026-12-04",
+0.829
+],
+[
+"Days/2026-12-05",
+0.826
+],
+[
+"Agents/Agent C · Volume Profile",
+0.815
+]
+]
+},
+"model": "TaylorAI/bge-micro-v2"
+}
