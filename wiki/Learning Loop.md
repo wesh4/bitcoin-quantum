@@ -66,6 +66,11 @@ embeddings are sent to the app (`kb/vault` → `sc`) and used before keyword sim
 - Neighbours only change which notes an agent's briefing and Knowledge search show. They never change forecasts or trust.
 Similar-but-unlinked notes are drawn as dashed lines in the app's brain graph; they are never written into notes.
 
+## Engine Tournament
+`tools/tournament.py` replays candle-based engines on months of history with a train / validation / holdout split, so an
+engine's record no longer has to wait for live calls. Data: Binance's public 1-minute archives (data.binance.vision).
+Results go to `output/` as proposals; nothing is promoted into the live bot without the owner's approval.
+
 ## Measuring it
 `Performance/Learning Pipeline` (and the app's What Obsidian Is Learning page) shows the funnel from scored forecasts to
 verified findings, where it is waiting, the records closest to a finding (knowledge gaps), retrieval counts, reuse, and
