@@ -35,6 +35,15 @@ One forecast can never create or settle a finding.
 | Model performance | `Performance/` | Brier, log loss, calibration, by regime, by day |
 | Summaries | `Reviews/`, `Days/` | weekly review, daily research |
 
+## In the app: What Obsidian Is Learning
+The app's **What Obsidian Is Learning** page (`brain.js`, sidebar under Intelligence) shows:
+- **What it learned** in the last hour, 24 hours or 7 days: resolved forecasts, model skill against the no-edge baseline,
+  the best and weakest agents (with "too few calls" under 30), conditions seen, findings formed or judged, finding
+  lookups and changed notes. Every line is counted from the ledger, `Mem.kbLog` and the notes; nothing is generated.
+- **The brain** as a 3D station: every note is a light on the hull, every link a beam over it, the hub note the red core.
+  Drag to turn, scroll to zoom, tap a light to read the note and jump along its links. Pulses run along links when an
+  agent looks up a finding or a forecast resolves.
+
 ## Not built yet
 - **Agent-vs-agent disagreement notes:** the ledger keeps each forecast's readings, but pairwise disagreement isn't analysed yet.
 - **Experiments notes:** proposals with isolated test results.

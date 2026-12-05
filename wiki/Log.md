@@ -11,3 +11,4 @@ Newest first. One line per change.
 - 2026-12-05: [[Quantum City]] redesigned as a scale model, with Data Center, Agent Operations Center and dashboards.
 - 2026-12-05: Backfill now matches Twelve Data prices to Crypto.com before filling ([[Data Sources]]).
 - 2026-12-05: [[Agent Memory]] added, with daily sync of notes to this vault.
+- 2026-12-05: The hub note links every market condition. New app page "What Obsidian Is Learning" (hour/day/week summary and a 3D brain graph); see [[Learning Loop]].

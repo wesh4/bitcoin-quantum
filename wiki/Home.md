@@ -7,7 +7,7 @@ Start here. Claude reads this page and the pages it links before working on the 
 - [[Data Sources]]: where every number comes from.
 - [[Environments and Agents]]: the three forecasting environments and their 25 agents.
 - [[Agent Memory]]: how agents are scored and trusted, and how that reaches this vault.
-- [[Learning Loop]]: findings, testing on later data, and how the vault feeds back into the bot.
+- [[Learning Loop]]: findings, testing on later data, and how the vault feeds back into the bot; the app's What Obsidian Is Learning page.
 - [[Quantum City]]: the city view of the agents.
 - [[Pro Chart]]: the BLINKO chart and the classic chart.
 - [[Publishing and Testing]]: how changes are tested, pushed and published.
