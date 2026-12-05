@@ -219,6 +219,44 @@ function ctx15(now) {
   return { bars, row, x, s5, now };
 }
 
+/* ---------- fade agents (Engine Tournament, output/Engine Tournament 2026-12-05.md) ----------
+   They bet against the recent move, and only when the signal is in its strongest half/fifth. Cut-offs were fixed on
+   Jun–Aug 2026 data (tools/tournament.py) and never tuned on the live feed. A reading of 0 means "no call". */
+const FADE = { fr5: { k: 'rsi', n: 70, th: 0.0493 }, fg5: { k: 'range', n: 240, th: 0.3827 }, fr15: { k: 'rsi', n: 70, th: 0.0492 }, fg15: { k: 'range', n: 60, th: 0.2629 } };
+function fadeX(k, n, now, bars) {   // bars: contiguous 1-minute bars ending at the decision minute (live: the feed)
+  const b = (bars || S.lastSeg(S.m1().filter(x => x.t < U.floorT(now, MIN)), MIN)).slice(-700);
+  if (b.length < (k === 'rsi' ? 300 : n)) return { need: `Collecting 1-minute history (${b.length}/${k === 'rsi' ? 300 : n} bars)` };
+  if (k === 'range') { const w = b.slice(-n), hi = Math.max(...w.map(x => x.h)), lo = Math.min(...w.map(x => x.l)), c = w[w.length - 1].c; return { x: (c - (hi + lo) / 2) / (hi - lo + 1e-9), hi, lo }; }
+  const a = 2 / (n + 1); let gu = 0, gd = 0;
+  for (let i = 1; i < b.length; i++) { const r = ln(b[i].c / b[i - 1].c); gu += a * (Math.max(r, 0) - gu); gd += a * (Math.max(-r, 0) - gd); }
+  return { x: gu / (gu + gd + 1e-12) - 0.5 };
+}
+/* Re-check a fade agent on the app's own recorded 1-minute history: the same signal and cut-off, every window it can see. */
+E.FADE = FADE;
+E.fadeCheck = id => {
+  const f = FADE[id], hz = AG[id].env === '5m' ? 5 : 15, all = S.m1(), byT = new Map(all.map((b, i) => [b.t, i]));
+  let n = 0, hit = 0, calls = 0, from = null, to = null;
+  for (let i = 0; i < all.length; i++) {
+    const t0 = all[i].t + MIN; if (t0 % (hz * MIN)) continue;              // decision at the window start, from bars up to i
+    const j = byT.get(t0 + (hz - 1) * MIN); if (j === undefined || all[j].t - all[i].t !== hz * MIN) continue;
+    let k = i; while (k > 0 && all[k].t - all[k - 1].t === MIN && i - k < 700) k--;
+    const r = fadeX(f.k, f.n, t0, all.slice(k, i + 1)); if (r.need) continue; n++;
+    if (ab(r.x) <= f.th) continue; const up = all[j].c > all[i].c, dn = all[j].c < all[i].c; if (!up && !dn) continue;
+    calls++; if ((r.x < 0) === up) hit++; from = from || t0; to = t0;
+  }
+  return { id, windows: n, calls, hit, rate: calls ? hit / calls : NaN, from, to };
+};
+function fadeAgent(id, env, name, role) {
+  const f = FADE[id];
+  return agent(id, env, name, role, true, c => {
+    const r = fadeX(f.k, f.n, c.now || U.now()); if (r.need) return { s: 0, c: 0, txt: r.need };
+    const on = ab(r.x) > f.th, s = on ? -Math.sign(r.x) * cl(0.5 + 0.5 * (ab(r.x) / f.th - 1), 0.5, 1) : 0;
+    const lvl = f.k === 'rsi' ? `RSI(${f.n}m) ${(50 + 100 * r.x).toFixed(1)}` : `price at ${Math.round(50 + 50 * r.x * 2)}% of its ${f.n}-minute range`;
+    return { s, c: on ? 0.5 : 0, txt: on ? `${lvl} · stretched ${r.x > 0 ? 'up' : 'down'} → fades it (${s > 0 ? 'UP' : 'DOWN'})` : `${lvl} · not stretched enough to call`,
+      m: [[f.k === 'rsi' ? 'Signal (RSI − 50%)' : 'Range position', r.x.toFixed(3)], ['Call threshold', '±' + f.th], ['Call', on ? (s > 0 ? 'UP' : 'DOWN') : 'none'], ['Tested', 'Engine Tournament, Jun–Dec 2026']] };
+  });
+}
+
 /* ---------- 5-minute agents ---------- */
 const A5 = [
   agent('v5', '5m', 'Volatility agent', 'Forecasts 5-minute volatility from tick, 1-minute, EWMA and GARCH estimates', false, c => {
@@ -285,6 +323,8 @@ const A5 = [
       txt: `Expected drift ${fmtS(d)}σ · ${md.prior ? 'prior weights (little history yet)' : 'trained on ' + md.n + ' samples, validation skill ' + (md.bss * 100).toFixed(2) + '%'}`,
       m: [['Expected drift', fmtS(d) + 'σ'], ['Training samples', String(md.n)], ['Validation samples', String(md.nVal)], ['Validation Brier skill', U.fin(md.bss) ? (md.bss * 100).toFixed(2) + '%' : 'n/a'], ['Information coeff.', U.fin(md.ic) ? md.ic.toFixed(3) : 'n/a'], ['Strength multiplier', md.kappa.toFixed(2)]] };
   }),
+  fadeAgent('fr5', '5m', 'Fade · RSI 70m', 'Bets against a stretched 70-minute RSI; calls only its strongest half. Engine Tournament winner'),
+  fadeAgent('fg5', '5m', 'Fade · Range 240m', 'Bets against price stretched to the edge of its 4-hour range; strongest fifth only. Engine Tournament winner'),
 ];
 
 /* ---------- 15-minute agents ---------- */
@@ -365,6 +405,8 @@ A15.push(agent('dm15', '15m', '15-minute forecast model', 'Ridge model on 5-minu
     txt: `Expected drift ${fmtS(d)}σ · ${md.prior ? 'prior weights' : md.n + ' training samples, validation skill ' + (md.bss * 100).toFixed(2) + '%'}`,
     m: [['Expected drift', fmtS(d) + 'σ'], ['Training samples', String(md.n)], ['Validation skill', U.fin(md.bss) ? (md.bss * 100).toFixed(2) + '%' : 'n/a'], ['Information coeff.', U.fin(md.ic) ? md.ic.toFixed(3) : 'n/a']] };
 }));
+A15.push(fadeAgent('fr15', '15m', 'Fade · RSI 70m (15m)', 'Bets against a stretched 70-minute RSI; calls only its strongest half. Engine Tournament winner'),
+  fadeAgent('fg15', '15m', 'Fade · Range 60m (15m)', 'Bets against price stretched to the edge of its 60-minute range; strongest half only. Engine Tournament winner'));
 function analog15(c) {
   const bars = S.bars('5m').filter(b => b.t < U.floorT(U.now(), 5 * MIN)); if (bars.length < 120) return null;
   const segs = S.segments(bars, 5 * MIN).filter(s => s.length >= 60); let pool = [];

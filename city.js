@@ -30,7 +30,7 @@ const DEPTS = [
 ];
 const PARK = { i: 3, j: 2 };
 const D = Object.fromEntries(DEPTS.map(d => [d.k, d]));
-const HOME = { d5: 'pred', dm15: 'pred', mo15: 'pred', pd15: 'pred', vc15: 'pred', dA: 'day', dB: 'day', dC: 'day', dD: 'day', dE: 'day', dG: 'day', dI: 'day', dJ: 'day', v5: 'vol', vf15: 'vol', dF: 'vol', l5: 'liq', u5: 'liq', la15: 'liq', h5: 'res', tp15: 'res', sr15: 'res', dH: 'mac', x5: 'val', fv15: 'val' };
+const HOME = { d5: 'pred', dm15: 'pred', fr5: 'pred', fg5: 'pred', fr15: 'pred', fg15: 'pred', mo15: 'pred', pd15: 'pred', vc15: 'pred', dA: 'day', dB: 'day', dC: 'day', dD: 'day', dE: 'day', dG: 'day', dI: 'day', dJ: 'day', v5: 'vol', vf15: 'vol', dF: 'vol', l5: 'liq', u5: 'liq', la15: 'liq', h5: 'res', tp15: 'res', sr15: 'res', dH: 'mac', x5: 'val', fv15: 'val' };
 const MODELS = new Set(['d5', 'dm15', 'dJ']);
 const PROCS = [
   { id: 'orch', dept: 'cmd', name: 'Orchestrator · master clock', at: [5.9, 6.0], desc: 'Runs all three engines and every agent once a second (E.tick).' },

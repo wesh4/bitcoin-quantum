@@ -59,6 +59,27 @@ assert.strictEqual(Mem.record('5m', 'h5', 'rg:TL').mult, 1);
   assert.strictEqual(Mem.trust('5m', 'q5', 'TL', usT), 1, 'overall record under 2.5 SE leaves trust alone');
   [Mem.cells, Mem.trustTab] = keep;
 }
+// historical seed (Engine Tournament): counts toward records and trust, forms a hypothesis, and only later live days judge it
+{
+  const keepDays = Mem.days, keepSeed = Mem.seed, keepL = BQ.Ledger, T = Mem._t;
+  Mem.seed = null; Mem.days = {}; Mem.rebuild(); const nNoSeed = Mem.nScored;
+  Mem.seed = { c: { '5m|fr5|all': [6000, 3200], '5m|fr5|ss:us': [2000, 1090] } };
+  Mem.days = {}; Mem.rebuild();
+  const nBefore = Mem.nScored - nNoSeed;
+  assert(Mem.record('5m', 'fr5', 'all').n === 6000 && Mem.trust('5m', 'fr5', 'TL', usT) > 1.05, 'seed reaches records and trust');
+  assert.strictEqual(nBefore, 0, 'seed calls are not counted as forecasts scored');
+  let f = Mem.findings.find(x => x.key === '5m|fr5|ss:us');
+  assert(f && f.status === 'hypothesis' && f.day === '00000000' && f.oos[0] === 0, 'seed forms a hypothesis, not a confirmed finding');
+  Mem.days = {}; BQ.Ledger = { done: () => [] }; Mem.days = { 20261206: { n: 60, c: { '5m|fr5|ss:us': [60, 40] } } }; Mem.rebuild();
+  f = Mem.findings.find(x => x.key === '5m|fr5|ss:us');
+  assert(f.status === 'confirmed' && f.oos[0] === 60, 'later live days confirm it');
+  Mem.days = { 20261206: { n: 60, c: { '5m|fr5|ss:us': [60, 25] } } }; Mem.rebuild();
+  assert.strictEqual(Mem.findings.find(x => x.key === '5m|fr5|ss:us').status, 'failed', '…or reject it');
+  const note = Mem.vault()['Findings/' + Object.keys(Mem.vault()).find(k => k.startsWith('Findings/') && k.includes('fr5')).slice(9)];
+  assert(/Engine Tournament \(historical/.test(note || ''), 'finding note says where the evidence came from');
+  BQ.Ledger = keepL; Mem.days = keepDays; Mem.seed = keepSeed; Mem.rebuild();
+  console.log('seed tests passed');
+}
 // lessons: the two real effects are found; the coin-flip agent produces none
 const ids = new Set(Mem.lessons.map(l => l.id + '|' + l.dim));
 console.log('lessons:', Mem.lessons.map(l => l.txt));

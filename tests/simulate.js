@@ -8,6 +8,8 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   await p.addInitScript({ content: fs.readFileSync(path.join(__dirname, 'mock-claude.js'), 'utf8') });
   // an open 5-minute forecast saved by an earlier session: it must resolve after loading (the database returns read-only documents)
   await p.addInitScript(() => { const t0 = Date.parse('2026-12-05T13:50:00Z'), id = '5m-' + t0; window.__db['ledger/5m-20261205'] = { env: '5m', day: '20261205', f: { [id]: { id, env: '5m', t0, t1: t0 + 300000, iss: t0 + 3000, late: false, s: 1, b: 0.0004, p: [0.4, 0.2, 0.4], p0: [0.4, 0.2, 0.4], pb: 0.5, mu: 0, sg: 0.002, nu: 5, d: 0, cf: 40, cf0: 40, rg: 'NM', a: { l5: 40 }, x: [], rv: [], st: 'open' } } }; });
+  const TOURFIX = JSON.parse(require('fs').readFileSync(path.join(__dirname, 'tournament-fixture.json'), 'utf8'));
+  await p.addInitScript(fx => { window.__db['kb/tournament'] = fx.kb; window.__db['memory/seed'] = fx.seed; }, TOURFIX);
   await p.goto('file://' + path.join(dir, 'index.html'));
   for (let i = 0; i < 280; i++) { await p.clock.runFor(5000); }   // ~22 minutes of simulated market
   console.log(await p.evaluate(() => JSON.stringify({ feed: BQ.Feed.state, note: BQ.Feed.note, ready: BQ.M.ready, m1: BQ.M.m1.length, price: BQ.M.price, ticks: BQ.E.ticks, calls: BQ.Feed.calls, errs: BQ.Feed.errs })));
@@ -17,7 +19,7 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
     feed: BQ.Feed.state, e5: E.E5.cur && (E.E5.cur.waiting || { conf: E.E5.cur.conf, conf0: E.E5.cur.conf0, rg: E.E5.cur.regime && E.E5.cur.regime.code }),
     e15: E.E15.cur && (E.E15.cur.waiting || { conf: E.E15.cur.conf, conf0: E.E15.cur.conf0 }), day: E.ED.cur && (E.ED.cur.waiting || { conf: E.ED.cur.conf, hz0: E.ED.hz && [E.ED.hz[0].conf, E.ED.hz[0].conf0] }),
     ledger: ['5m', '15m', 'day'].map(e => e + ' ' + L.list(e).length + ' issued / ' + L.done(e).length + ' done'), withCf0: L.list('5m').filter(f => f.cf0 !== undefined).length + '/' + L.list('5m').length,
-    mem: BQ.Mem.note, memDocs: Object.keys(window.__db).filter(k => k.startsWith('memory/')), trustSample: E.E5.agents.filter(a => a.dir).map(a => a.id + ' ×' + E.trust('5m', a.id, E.E5.cur.regime ? E.E5.cur.regime.code : 'NM').toFixed(2)).join(' ') }; });
+    fade: ['fr5', 'fg5', 'fr15', 'fg15'].map(id => id + ': ' + (E.AG[id] ? E.AG[id].out.txt : 'MISSING')), fadeInLedger: [...BQ.Ledger.rows['5m'].values()].filter(f => f.a && 'fr5' in f.a).length, mem: BQ.Mem.note, memDocs: Object.keys(window.__db).filter(k => k.startsWith('memory/')), trustSample: E.E5.agents.filter(a => a.dir).map(a => a.id + ' ×' + E.trust('5m', a.id, E.E5.cur.regime ? E.E5.cur.regime.code : 'NM').toFixed(2)).join(' ') }; });
   console.log(JSON.stringify(r, null, 1));
   const bf = await p.evaluate(() => { const B = BQ.Backfill, m = BQ.M.m1, j = m.findIndex(b => !b.bf); const seam = j > 0 ? Math.abs(Math.log(m[j].o / m[j - 1].c)) : NaN; return { state: B.state, note: B.note, filled: B.n, scale: B.scale, seamJump: seam }; });
   console.log('backfill:', JSON.stringify(bf));
@@ -29,5 +31,10 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   console.log('after injected record:', JSON.stringify(r2));
   await p.evaluate(() => { location.hash = 'agents'; }); await p.clock.runFor(2000);
   await p.screenshot({ path: path.join(S, 'agents-live.png'), fullPage: false });
+  await p.evaluate(() => { location.hash = 'tour'; }); await p.clock.runFor(3000);
+  await p.evaluate(() => document.querySelector('[data-act="trChk"]').click()); await p.clock.runFor(3000);
+  const tour = await p.evaluate(() => ({ prom: document.querySelector('#tr-prom').innerText.split('\n').slice(0, 6), chk: document.querySelector('#tr-chk').innerText.split('\n').slice(0, 6), board: document.querySelector('#tr-board').innerText.split('\n').slice(0, 4), seedRec: BQ.Mem.record('5m', 'fr5', 'all') }));
+  console.log('tournament page:', JSON.stringify(tour, null, 1));
+  await p.screenshot({ path: path.join(S, 'tournament.png'), fullPage: true });
   console.log(errs.length ? 'ERRORS:\n' + [...new Set(errs)].slice(0, 15).join('\n') : 'no errors'); await b.close();
 })();

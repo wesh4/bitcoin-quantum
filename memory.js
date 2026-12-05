@@ -11,6 +11,7 @@ const ENVS = ['5m', '15m', 'day'];
 const ENVN = { '5m': '5-Minute Market', '15m': '15-Minute Market', day: 'Day-Trading Terminal' };
 const TRN = { T: 'Trending', R: 'Mean-reverting', N: 'Random-walk' }, VON = { H: 'High vol', L: 'Low vol', M: 'Normal vol' };
 const SSN = { asia: 'Asia session', eu: 'Europe session', us: 'US session', late: 'Late US session' };
+const SEED_DAY = '00000000'; // where the historical seed sits among the day keys (before every real day)
 const MINREAD = 10;   // |reading| ≥ 0.10 counts as the agent taking a side (readings are stored ×100)
 const PRIOR = 20;     // pseudo-forecasts at 50% that every record starts from (shrinks small samples toward "no skill")
 const NMIN = 30;      // scored forecasts before a record may change trust or become a lesson
@@ -64,6 +65,8 @@ const Mem = BQ.Mem = {
       if (!old || old.n !== s.n || JSON.stringify(old.c) !== JSON.stringify(s.c)) { this.days[d] = s; if (s.n) BQ.Store && BQ.Store.patch('memory/day-' + d, { day: d }, { n: s.n, c: s.c }); }
     }
     const cells = {}; let n = 0;
+    // historical evidence from the Engine Tournament (memory/seed): counted in records and trust, never in forecasts scored
+    if (this.seed) for (const k in this.seed.c) { const v = cells[k] || (cells[k] = [0, 0]); v[0] += this.seed.c[k][0]; v[1] += this.seed.c[k][1]; }
     for (const d in this.days) { const s = this.days[d]; n += s.n; for (const k in s.c) { const v = cells[k] || (cells[k] = [0, 0]); v[0] += s.c[k][0]; v[1] += s.c[k][1]; } }
     this.cells = cells; this.nScored = n; this.at = Date.now();
     const tt = {}; for (const k in cells) tt[k] = multOf(cells[k], k.endsWith('|all') ? ZALL : ZSIG); this.trustTab = tt;
@@ -153,10 +156,12 @@ const Mem = BQ.Mem = {
      they lean the other way (or not at all) after NMIN of them, otherwise it stays a hypothesis that needs more evidence.
      One forecast can never create or settle a finding. Findings are recomputed from the daily records, so nothing is lost. */
   findFindings() {
-    const dks = Object.keys(this.days).sort(), cum = {}, born = {}, out = [], prev = this.fnd || {};
-    for (const dk of dks) { const c = this.days[dk].c; for (const k in c) { if (k.endsWith('|all')) continue; const v = cum[k] || (cum[k] = [0, 0]); v[0] += c[k][0]; v[1] += c[k][1]; if (!born[k] && v[0] >= NMIN && Math.abs(zOf(v)) >= ZHYP) born[k] = { day: dk, ins: v.slice(), sign: Math.sign(zOf(v)) }; } }
+    // the tournament seed sorts before every live day: it can form a hypothesis, but only later live days can judge it
+    const dk0 = this.seed ? { [SEED_DAY]: { c: this.seed.c } } : {}, D = { ...dk0, ...this.days };
+    const dks = Object.keys(D).sort(), cum = {}, born = {}, out = [], prev = this.fnd || {};
+    for (const dk of dks) { const c = D[dk].c; for (const k in c) { if (k.endsWith('|all')) continue; const v = cum[k] || (cum[k] = [0, 0]); v[0] += c[k][0]; v[1] += c[k][1]; if (!born[k] && v[0] >= NMIN && Math.abs(zOf(v)) >= ZHYP) born[k] = { day: dk, ins: v.slice(), sign: Math.sign(zOf(v)) }; } }
     for (const k in born) {
-      const b = born[k], oos = [0, 0]; for (const dk of dks) if (dk > b.day) { const v = this.days[dk].c[k]; if (v) { oos[0] += v[0]; oos[1] += v[1]; } }
+      const b = born[k], oos = [0, 0]; for (const dk of dks) if (dk > b.day) { const v = D[dk].c[k]; if (v) { oos[0] += v[0]; oos[1] += v[1]; } }
       const zo = zOf(oos) * b.sign, status = oos[0] < NMIN ? 'hypothesis' : zo >= ZCONF ? 'confirmed' : zo <= 0 ? 'failed' : 'hypothesis';
       const [env, id, dim] = k.split('|'), a = BQ.E && BQ.E.AG[id];
       out.push({ key: k, env, id, dim, name: a ? a.name : id, cond: this.dimName(dim), day: b.day, strong: b.sign > 0, status, ins: b.ins, oos, zIns: zOf(b.ins), zOos: zOf(oos) });
@@ -183,7 +188,7 @@ const Mem = BQ.Mem = {
       const all = this.record(a.env, a.id, 'all'), rows = ['| Condition | Forecasts | Right | Trust |', '|---|---|---|---|'];
       for (const dim of [...d.rg.map(x => 'rg:' + x), ...d.ss.map(x => 'ss:' + x)]) { const r = this.record(a.env, a.id, dim); if (r.n) rows.push(`| ${tl(condFile(dim))} | ${r.n} | ${pct(r.rate)} | ×${r.mult.toFixed(2)} |`); }
       const ls = this.lessons.filter(l => l.id === a.id);
-      notes[agentFile(a) + '.md'] = `---\ntags: [agent, ${a.env}]\nscored: ${all.n}\n---\n# ${a.name}\n\n${a.role}\n\nEnvironment: ${link('Environments/' + ENVN[a.env])}\n\nOverall: right ${pct(all.rate)} of ${all.n} scored forecasts.\n\n${rows.length > 2 ? rows.join('\n') : '_No scored forecasts yet._'}\n\n## Lessons\n${ls.length ? ls.map(l => '- ' + l.txt).join('\n') : '_None yet: no condition is clearly better or worse than a coin flip._'}\n`;
+      notes[agentFile(a) + '.md'] = `---\ntags: [agent, ${a.env}]\nscored: ${all.n}\n---\n# ${a.name}\n\n${a.role}\n\nEnvironment: ${link('Environments/' + ENVN[a.env])}\n\nOverall: right ${pct(all.rate)} of ${all.n} scored forecasts.${this.seed && this.seed.c[a.env + '|' + a.id + '|all'] ? ` Includes ${this.seed.c[a.env + '|' + a.id + '|all'][0]} historical calls from the [[Engine Tournament 2026-12-05|Engine Tournament]].` : ''}\n\n${rows.length > 2 ? rows.join('\n') : '_No scored forecasts yet._'}\n\n## Lessons\n${ls.length ? ls.map(l => '- ' + l.txt).join('\n') : '_None yet: no condition is clearly better or worse than a coin flip._'}\n`;
     }
     for (const dim of [...d.rg.map(x => 'rg:' + x), ...d.ss.map(x => 'ss:' + x)]) {
       const rs = agents.map(a => [a, this.record(a.env, a.id, dim)]).filter(([, r]) => r.n).sort((x, y) => y[1].shrunk - x[1].shrunk);
@@ -200,7 +205,7 @@ const Mem = BQ.Mem = {
     });
     for (const a of agents) if (recent[a.id] && notes[agentFile(a) + '.md']) notes[agentFile(a) + '.md'] += `\n## Recent days\n${recent[a.id].slice(-7).reverse().map(dk => '- ' + link(dn(dk))).join('\n')}\n`;
     // findings: one note each, with the research record the owner asked for; linked from the agent, condition, environment and hub
-    const fdate = dk => dk.slice(0, 4) + '-' + dk.slice(4, 6) + '-' + dk.slice(6), fl = f => link(fFile(f)), byStatus = st => (this.findings || []).filter(f => f.status === st);
+    const fdate = dk => (dk === SEED_DAY ? 'Engine Tournament (historical, Sep–Dec 2026)' : dk.slice(0, 4) + '-' + dk.slice(4, 6) + '-' + dk.slice(6)), fl = f => link(fFile(f)), byStatus = st => (this.findings || []).filter(f => f.status === st);
     const fFile = f => 'Findings/' + (f.name + ' in ' + f.cond.replace(/ · /g, ', ') + ' (' + f.env + ')').replace(/[\\/:*?"<>|#^[\]]/g, '-');
     // related research: the owner's notes (wiki, raw, output) closest in content to this finding, only above a similarity floor
     const pool = BQ.KB ? BQ.KB.ext : [];
@@ -209,7 +214,7 @@ const Mem = BQ.Mem = {
     for (const f of this.findings || []) {
       const a = AG[f.id], rate = v => (v[0] ? pct(v[1] / v[0]) : '—');
       const verdict = f.status === 'confirmed' ? 'Confirmed on later forecasts that were not used to form it.' : f.status === 'failed' ? 'Failed: later forecasts did not repeat it. Kept as a record of what did not hold.' : f.oos[0] >= NMIN ? 'Needs more evidence: later forecasts lean the same way, but not clearly enough yet.' : `Waiting for evidence: ${f.oos[0]} of ${NMIN} later forecasts so far.`;
-      notes[fFile(f) + '.md'] = `---\ntags: [finding, ${f.status}, ${f.env}${f.dim.startsWith('rg:') ? ', regime' : ', session'}]\nstatus: ${f.status}\nagent: "${f.name}"\nenvironment: ${f.env}\nhorizon: ${HZN[f.env]}\ncondition: "${f.cond}"\nformed: ${fdate(f.day)}\ntested_out_of_sample: ${f.oos[0] > 0}\nknowledge: ${f.status === 'confirmed' ? 'verified' : f.status === 'failed' ? 'rejected' : 'unverified'}\nconfidence_z: ${f.zIns.toFixed(2)}\nupdated: ${new Date(this.at || Date.now()).toISOString()}\n---\n# ${f.name}: ${f.strong ? 'better' : 'worse'} than a coin flip in ${f.cond}\n\n**Status:** ${f.status}. ${verdict}\n\n| Field | Value |\n|---|---|\n| Agent | ${a ? tl(agentFile(a)) : f.name} |\n| Environment | ${tl('Environments/' + ENVN[f.env])} (horizon: ${HZN[f.env]}) |\n| Condition | ${tl(condFile(f.dim))} |\n| Research question | Does this agent point the right way more (or less) often than 50% in this condition? |\n| Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |\n| Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached ${NMIN}+ forecasts and ${ZHYP}+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |\n| Evidence when formed (${fdate(f.day)}) | right ${rate(f.ins)} of ${f.ins[0]} (z = ${f.zIns.toFixed(2)}) |\n| Evidence since (out of sample) | right ${rate(f.oos)} of ${f.oos[0]}${f.oos[0] ? ' (z = ' + f.zOos.toFixed(2) + ')' : ''} |\n| Confirmation rule | ${NMIN}+ later forecasts, ${ZCONF}+ standard errors the same way |\n\nSee also: [[Bitcoin Quantum]] · ${fdate(f.day) && link(dn(f.day))}\n${relSect(f)}${reuseSect(f)}`;
+      notes[fFile(f) + '.md'] = `---\ntags: [finding, ${f.status}, ${f.env}${f.dim.startsWith('rg:') ? ', regime' : ', session'}]\nstatus: ${f.status}\nagent: "${f.name}"\nenvironment: ${f.env}\nhorizon: ${HZN[f.env]}\ncondition: "${f.cond}"\nformed: ${fdate(f.day)}\ntested_out_of_sample: ${f.oos[0] > 0}\nknowledge: ${f.status === 'confirmed' ? 'verified' : f.status === 'failed' ? 'rejected' : 'unverified'}\nconfidence_z: ${f.zIns.toFixed(2)}\nupdated: ${new Date(this.at || Date.now()).toISOString()}\n---\n# ${f.name}: ${f.strong ? 'better' : 'worse'} than a coin flip in ${f.cond}\n\n**Status:** ${f.status}. ${verdict}\n\n| Field | Value |\n|---|---|\n| Agent | ${a ? tl(agentFile(a)) : f.name} |\n| Environment | ${tl('Environments/' + ENVN[f.env])} (horizon: ${HZN[f.env]}) |\n| Condition | ${tl(condFile(f.dim))} |\n| Research question | Does this agent point the right way more (or less) often than 50% in this condition? |\n| Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |\n| Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached ${NMIN}+ forecasts and ${ZHYP}+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |\n| Evidence when formed (${fdate(f.day)}) | right ${rate(f.ins)} of ${f.ins[0]} (z = ${f.zIns.toFixed(2)}) |\n| Evidence since (out of sample) | right ${rate(f.oos)} of ${f.oos[0]}${f.oos[0] ? ' (z = ' + f.zOos.toFixed(2) + ')' : ''} |\n| Confirmation rule | ${NMIN}+ later forecasts, ${ZCONF}+ standard errors the same way |\n\nSee also: [[Bitcoin Quantum]] · ${f.day === SEED_DAY ? '[[Engine Tournament 2026-12-05]]' : link(dn(f.day))}\n${relSect(f)}${reuseSect(f)}`;
     }
     const fSect = list => (list.length ? list.map(f => `- ${fl(f)} · ${f.status}`).join('\n') : '_None yet._');
     for (const a of agents) if (notes[agentFile(a) + '.md']) notes[agentFile(a) + '.md'] += `\n## Findings\n${fSect((this.findings || []).filter(f => f.id === a.id))}\n`;
@@ -250,6 +255,7 @@ const Mem = BQ.Mem = {
   async load() {
     const S = BQ.Store; if (S && S.ok) { const lg = await S.get('memory/kblog'); if (lg && Array.isArray(lg.log)) this.kbLog = lg.log.slice(-500); }
     if (S && S.ok) { const ks = await S.get('memory/kbstats'); if (ks) { if (ks.reuse && typeof ks.reuse === 'object') this.reuse = ks.reuse; if (BQ.KB && ks.stats && typeof ks.stats === 'object') for (const k in BQ.KB.counts) if (k !== 'since' && Number.isFinite(ks.stats[k])) BQ.KB.counts[k] += ks.stats[k]; if (BQ.KB && ks.stats && ks.stats.since) BQ.KB.counts.since = ks.stats.since; } }
+    if (S && S.ok) { const sd = await S.get('memory/seed'); if (sd && sd.c && typeof sd.c === 'object') this.seed = { c: sd.c, src: sd.src }; }
     if (S && S.ok) for (const d of S.days(KEEP)) { const doc = await S.get('memory/day-' + d); if (doc && doc.c) { S.known.add('memory/day-' + d); this.days[d] = { n: doc.n || 0, c: doc.c }; } }
     this.rebuild(); this.seen = new Set(this.lessons.map(l => l.key + l.strong)); // lessons known at start are not announced again
   },
