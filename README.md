@@ -31,10 +31,13 @@ weakly in the other.
 - `NODE_PATH=$(npm root -g) node tests/simulate.js` — the whole app in headless Chromium on a simulated
   market (`tests/mock-claude.js` stands in for the connectors and database).
 
-## Obsidian sync
+## Obsidian brain
+
+This repository is also an Obsidian vault. `CLAUDE.md` tells Claude to read `wiki/` before working and to keep it
+updated. `raw/` is an inbox, `wiki/` holds linked articles about the project, and `output/` holds finished reports.
+Start at `wiki/Home.md`.
 
 `tools/sync_vault.py` turns the app's saved notes (database document `memory/vault`) into note files.
-A daily scheduled task exports that document, runs the script and pushes the notes to the
-`obsidian-vault` branch, which holds notes only. To read them in Obsidian, clone this repository on
-your computer with the `obsidian-vault` branch, open the folder as a vault, and let the Obsidian Git
-plugin pull it.
+A daily scheduled task exports that document, runs the script and pushes the notes to `main`
+(`Agents/`, `Regimes/`, `Sessions/`, `Environments/`, `Bitcoin Quantum.md`). To read them in Obsidian, clone this
+repository on your computer, open the folder as a vault, and let the Obsidian Git plugin pull it.

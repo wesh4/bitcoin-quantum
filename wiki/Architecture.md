@@ -1,0 +1,26 @@
+# Architecture
+
+Plain HTML and JavaScript, no build step. It runs only as an artifact on claude.ai, because live data comes
+through claude.ai connectors and history is saved in the artifact's database. See [[Data Sources]].
+
+`index.html` loads the modules in this order. They share one global, `window.BQ`.
+
+| File | Namespace | What it does |
+|---|---|---|
+| `quant.js` | `BQ.Q` | Pure maths: statistics, GARCH, HMM, ridge regression, Hurst. No DOM. |
+| `core.js` | `BQ.U`, `BQ.M`, `BQ.S`, `BQ.Feed`, `BQ.Bus`, `BQ.Store` | Live Crypto.com feed, market state, candle store, event bus, database storage. |
+| `news.js` | | Bitcoin headlines from CoinGecko, shown as published, never rated bullish or bearish. |
+| `engines.js` | `BQ.E` | The three forecasting environments and their agents. See [[Environments and Agents]]. |
+| `memory.js` | `BQ.Mem` | Agent scoring, trust and the Obsidian notes. See [[Agent Memory]]. |
+| `analytics.js` | `BQ.X` | Comparison engine, performance stats, backtests, options and quant analytics. |
+| `charts.js` | `BQ.Ch` | Canvas chart kit used across pages. |
+| `city.js` | | [[Quantum City]]. |
+| `tv.js` | | The classic Pro Chart (Canvas 2D). See [[Pro Chart]]. |
+| `bchart.js` | `BQ.BChart` | The BLINKO chart, generated from BLINKO's code. See [[Pro Chart]]. |
+| `ui.js` | | Pages, routing and the master UI clock. 17 pages. |
+
+Key shapes:
+- `BQ.S.bars(tf)` returns candles `{t, o, h, l, c, v}`.
+- `BQ.E.E5`, `BQ.E.E15` and `BQ.E.ED` are the environments. `.cur` is the live forecast window:
+  `{t0, t1, start, sConf, P, call, range, waiting}`.
+- `BQ.Bus` carries real events (forecast, resolve, memory.lesson, store, …). [[Quantum City]] animates only on these.
