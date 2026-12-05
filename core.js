@@ -60,7 +60,7 @@ U.largestRem = (ps, d = 1) => { // integer-percent display that sums to exactly 
 
 /* ---------- settings ---------- */
 const DEF = {
-  band0: 2, speed: 'fast', news: { on: true }, backfill: { on: true },
+  band0: 2, speed: 'fast', news: { on: true }, backfill: { on: true }, memory: { on: true },
   paper: { notional: 1000, fee: 5, '5m': { auto: true, edge: 0.06, conf: 40 }, '15m': { auto: true, edge: 0.06, conf: 40 }, day: { auto: true, edge: 0.08, conf: 40 } },
 };
 BQ.cfg = JSON.parse(JSON.stringify(DEF));
@@ -424,5 +424,6 @@ BQ.boot = async () => {
     if (BQ.Ledger) await BQ.Ledger.load();
     if (BQ.News) await BQ.News.load();
   }
+  if (BQ.Mem) BQ.Mem.start();
 };
 })();

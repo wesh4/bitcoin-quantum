@@ -1,0 +1,25 @@
+// Run: NODE_PATH=$(npm root -g) node tests/simulate.js [screenshot dir] — runs the whole app on a simulated market for ~23 minutes
+// (fast-forwarded clock), then plants a strong track record to check that agent memory reaches the live engines.
+const { chromium } = require('playwright'); const path = require('path'), fs = require('fs');
+(async () => {
+  const dir = path.join(__dirname, '..'), S = process.argv[2] || require('os').tmpdir(), b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1300, height: 1000 } });
+  const errs = []; p.on('pageerror', e => errs.push('pageerror: ' + e.message)); p.on('console', m => { if ((m.type() === 'error' || /\[BQ/.test(m.text())) && !/fonts\.g|Failed to load resource/.test(m.text())) errs.push(m.type() + ': ' + m.text().slice(0, 200)); });
+  await p.clock.install({ time: new Date('2026-12-05T14:00:00Z') });
+  await p.addInitScript({ content: fs.readFileSync(path.join(__dirname, 'mock-claude.js'), 'utf8') });
+  await p.goto('file://' + path.join(dir, 'index.html'));
+  for (let i = 0; i < 280; i++) { await p.clock.runFor(5000); }   // ~22 minutes of simulated market
+  console.log(await p.evaluate(() => JSON.stringify({ feed: BQ.Feed.state, note: BQ.Feed.note, ready: BQ.M.ready, m1: BQ.M.m1.length, price: BQ.M.price, ticks: BQ.E.ticks, calls: BQ.Feed.calls, errs: BQ.Feed.errs })));
+  console.log((errs.length ? errs.slice(0,8).join("\n") : "noerr"));
+  const r = await p.evaluate(() => { const E = BQ.E, L = BQ.Ledger; return {
+    feed: BQ.Feed.state, e5: E.E5.cur && (E.E5.cur.waiting || { conf: E.E5.cur.conf, conf0: E.E5.cur.conf0, rg: E.E5.cur.regime && E.E5.cur.regime.code }),
+    e15: E.E15.cur && (E.E15.cur.waiting || { conf: E.E15.cur.conf, conf0: E.E15.cur.conf0 }), day: E.ED.cur && (E.ED.cur.waiting || { conf: E.ED.cur.conf, hz0: E.ED.hz && [E.ED.hz[0].conf, E.ED.hz[0].conf0] }),
+    ledger: ['5m', '15m', 'day'].map(e => e + ' ' + L.list(e).length + ' issued / ' + L.done(e).length + ' done'), withCf0: L.list('5m').filter(f => f.cf0 !== undefined).length + '/' + L.list('5m').length,
+    mem: BQ.Mem.note, memDocs: Object.keys(window.__db).filter(k => k.startsWith('memory/')), trustSample: E.E5.agents.filter(a => a.dir).map(a => a.id + ' ×' + E.trust('5m', a.id, E.E5.cur.regime ? E.E5.cur.regime.code : 'NM').toFixed(2)).join(' ') }; });
+  console.log(JSON.stringify(r, null, 1));
+  // inject a strong track record to prove trust reaches the live engines
+  const r2 = await p.evaluate(() => { const rg = BQ.E.E5.cur.regime.code; BQ.Mem.days['20991231'] = { n: 400, c: { ['5m|l5|rg:' + rg]: [400, 300] } }; BQ.Mem.rebuild(); BQ.E.tick(); const c = BQ.E.E5.cur; return { trustL5: BQ.E.trust('5m', 'l5', rg).toFixed(2), conf: c.conf, conf0: c.conf0, lessons: BQ.Mem.lessons.length }; });
+  console.log('after injected record:', JSON.stringify(r2));
+  await p.evaluate(() => { location.hash = 'agents'; }); await p.clock.runFor(2000);
+  await p.screenshot({ path: path.join(S, 'agents-live.png'), fullPage: false });
+  console.log(errs.length ? 'ERRORS:\n' + [...new Set(errs)].slice(0, 15).join('\n') : 'no errors'); await b.close();
+})();

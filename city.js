@@ -119,6 +119,7 @@ Bus.on(e => {
     case 'agent.signal': bubble(e.id, `reading ${fmtS(e.s)}`, 'report', 5000); break;
     case 'agent.error': bubble(e.id, 'Calculation error', 'err', 15000); break;
     case 'agent.ok': bubble(e.id, 'Recovered', 'ok', 4000); break;
+    case 'memory.lesson': bubble(e.id, e.strong ? 'Lesson: trusted more here' : 'Lesson: trusted less here', e.strong ? 'ok' : 'err', 9000); flash('res', e.strong ? '#20d49a' : '#ff4d6a', 3000); break;
     case 'feed': {
       const k = e.key || ''; if (k.startsWith('news-')) { const p = C.procs.news; p.lastAt = now; p.n++; break; }
       const p = C.procs.feed; p.lastAt = now; p.n++; p.ms = e.ms; p.txt = k;
