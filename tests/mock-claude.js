@@ -19,7 +19,8 @@
   };
   const mcp = { callTool: async (srv, tool, input) => { await new Promise(r => setTimeout(r, 20)); const f = tools[tool]; if (!f) throw Object.assign(new Error('no tool ' + tool), { code: 'tool_error' }); return { payload: JSON.parse(JSON.stringify(f(input || {}))) }; } };
   const store = window.__db = {};
+  const deepFreeze = o => { if (o && typeof o === 'object') { Object.freeze(o); for (const k in o) deepFreeze(o[k]); } return o; }; // like the real artifact database: documents come back read-only
   const merge = (a, b) => { for (const k in b) { if (b[k] && typeof b[k] === 'object' && !Array.isArray(b[k]) && a[k] && typeof a[k] === 'object') merge(a[k], b[k]); else a[k] = b[k]; } return a; };
-  const db = { doc: p => ({ get: async () => ({ exists: p in store, data: () => JSON.parse(JSON.stringify(store[p])) }), set: async d => { store[p] = JSON.parse(JSON.stringify(d)); }, update: async d => { store[p] = merge(store[p] || {}, JSON.parse(JSON.stringify(d))); }, delete: async () => { delete store[p]; } }) };
+  const db = { doc: p => ({ get: async () => ({ exists: p in store, data: () => deepFreeze(JSON.parse(JSON.stringify(store[p]))) }), set: async d => { store[p] = JSON.parse(JSON.stringify(d)); }, update: async d => { store[p] = merge(store[p] || {}, JSON.parse(JSON.stringify(d))); }, delete: async () => { delete store[p]; } }) };
   window.claude = { use: async k => (k === 'mcp' ? mcp : k === 'db' ? db : null) };
 })();

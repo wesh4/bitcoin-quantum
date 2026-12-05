@@ -388,7 +388,7 @@ const Store = BQ.Store = {
       })();
     }
   },
-  async get(path) { if (!this.ok) return null; try { const s = await this.db.doc(path).get(); return s.exists ? s.data() : null; } catch (e) { this.err(e); return null; } },
+  async get(path) { if (!this.ok) return null; try { const s = await this.db.doc(path).get(); return s.exists ? JSON.parse(JSON.stringify(s.data())) : null; /* the database returns read-only documents; callers update what they load (ledger, paper trades) */ } catch (e) { this.err(e); return null; } },
   async del(path) { if (!this.ok || this.ro) return; try { await this.db.doc(path).delete(); this.known.delete(path); } catch (e) { this.err(e); } },
   days(n, from) { const out = []; const t = U.floorT(from || U.now(), DAY); for (let i = 0; i < n; i++) out.push(U.dayKey(t - i * DAY)); return out; },
   archiveBars() {

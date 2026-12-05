@@ -6,11 +6,14 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   const errs = []; p.on('pageerror', e => errs.push('pageerror: ' + e.message)); p.on('console', m => { if ((m.type() === 'error' || /\[BQ/.test(m.text())) && !/fonts\.g|Failed to load resource/.test(m.text())) errs.push(m.type() + ': ' + m.text().slice(0, 200)); });
   await p.clock.install({ time: new Date('2026-12-05T14:00:00Z') });
   await p.addInitScript({ content: fs.readFileSync(path.join(__dirname, 'mock-claude.js'), 'utf8') });
+  // an open 5-minute forecast saved by an earlier session: it must resolve after loading (the database returns read-only documents)
+  await p.addInitScript(() => { const t0 = Date.parse('2026-12-05T13:50:00Z'), id = '5m-' + t0; window.__db['ledger/5m-20261205'] = { env: '5m', day: '20261205', f: { [id]: { id, env: '5m', t0, t1: t0 + 300000, iss: t0 + 3000, late: false, s: 1, b: 0.0004, p: [0.4, 0.2, 0.4], p0: [0.4, 0.2, 0.4], pb: 0.5, mu: 0, sg: 0.002, nu: 5, d: 0, cf: 40, cf0: 40, rg: 'NM', a: { l5: 40 }, x: [], rv: [], st: 'open' } } }; });
   await p.goto('file://' + path.join(dir, 'index.html'));
   for (let i = 0; i < 280; i++) { await p.clock.runFor(5000); }   // ~22 minutes of simulated market
   console.log(await p.evaluate(() => JSON.stringify({ feed: BQ.Feed.state, note: BQ.Feed.note, ready: BQ.M.ready, m1: BQ.M.m1.length, price: BQ.M.price, ticks: BQ.E.ticks, calls: BQ.Feed.calls, errs: BQ.Feed.errs })));
   console.log((errs.length ? errs.slice(0,8).join("\n") : "noerr"));
   const r = await p.evaluate(() => { const E = BQ.E, L = BQ.Ledger; return {
+    old5: (BQ.Ledger.rows['5m'].get('5m-' + Date.parse('2026-12-05T13:50:00Z')) || {}).st, err5: BQ.E.E5.err || null,
     feed: BQ.Feed.state, e5: E.E5.cur && (E.E5.cur.waiting || { conf: E.E5.cur.conf, conf0: E.E5.cur.conf0, rg: E.E5.cur.regime && E.E5.cur.regime.code }),
     e15: E.E15.cur && (E.E15.cur.waiting || { conf: E.E15.cur.conf, conf0: E.E15.cur.conf0 }), day: E.ED.cur && (E.ED.cur.waiting || { conf: E.ED.cur.conf, hz0: E.ED.hz && [E.ED.hz[0].conf, E.ED.hz[0].conf0] }),
     ledger: ['5m', '15m', 'day'].map(e => e + ' ' + L.list(e).length + ' issued / ' + L.done(e).length + ' done'), withCf0: L.list('5m').filter(f => f.cf0 !== undefined).length + '/' + L.list('5m').length,
