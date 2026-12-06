@@ -31,6 +31,9 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   console.log('after injected record:', JSON.stringify(r2));
   await p.evaluate(() => { location.hash = 'agents'; }); await p.clock.runFor(2000);
   await p.screenshot({ path: path.join(S, 'agents-live.png'), fullPage: false });
+  await p.evaluate(() => { location.hash = 'smc'; }); await p.clock.runFor(6000);
+  const smc = await p.evaluate(() => ({ read: document.querySelector('#smc-read').innerText.split('\n').slice(0, 14), log: document.querySelector('#smc-log').innerText.split('\n').slice(0, 5) }));
+  console.log('smart money:', JSON.stringify(smc, null, 1)); await p.screenshot({ path: path.join(S, 'smc.png'), fullPage: true });
   await p.evaluate(() => { location.hash = 'flow'; }); await p.clock.runFor(6000);
   const flow = await p.evaluate(() => ({ snaps: BQ.Flow.snaps.length, walls: BQ.Flow.biggest().length, events: BQ.Flow.events.slice(0, 3), wallsTxt: document.querySelector('#fl-walls').innerText.split('\n').slice(0, 4), log: document.querySelector('#fl-log').innerText.split('\n').slice(0, 3), oi: document.querySelector('#fl-oin').innerText }));
   console.log('order flow:', JSON.stringify(flow, null, 1)); await p.screenshot({ path: path.join(S, 'flow.png'), fullPage: true });

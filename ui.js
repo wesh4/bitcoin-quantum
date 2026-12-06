@@ -456,6 +456,7 @@ function qEv(e) {
     case 'backfill': return [`History backfill: ${e.n} one-minute bars filled from Twelve Data`, 'data'];
     case 'backfill.err': return [`History backfill failed (${e.code})`, 'data'];
     case 'memory': return [`Agent memory rescored ${e.n} resolved forecast${e.n === 1 ? '' : 's'}`, 'ops'];
+    case 'smc.signal': return [e.txt, 'ops'];
     case 'flow.wall': return [e.txt, e.kind === 'pulled' ? 'risk' : 'ops'];
     case 'memory.lesson': return [`${N(e.id)}: ${e.txt || (e.strong ? 'trusted more' : 'trusted less')}`, 'ops'];
     case 'kb.retrieve': return [`${N(e.id)} looked up ${(e.keys || []).length} of its findings for the current conditions`, 'kb'];
@@ -766,6 +767,41 @@ page({ id: 'perf', title: 'Performance & Backtesting',
   events: { bt: async b => { if (stash.btBusy) return; const env = b.dataset.env; stash.btBusy = { env, p: 0 }; update(true); try { stash.bt = await X.backtest(env, p => { stash.btBusy.p = p; }); } catch (e) { stash.bt = { note: 'Backtest failed: ' + e.message }; } stash.btBusy = null; update(true); } },
 });
 
+/* Smart Money: smc.js (port of joshyattridge/smart-money-concepts, MIT) on closed candles */
+const SMCV = { tf: '15m', len: 10, seen: new Set(), lastRun: 0 };
+const smcBars = tf => { const ms = { '5m': 5, '15m': 15, '1h': 60, '4h': 240 }[tf] * MIN, now = U.now(); return S.bars(tf).filter(b => U.fin(b.o) && U.fin(b.c) && b.t + ms <= now).slice(-400).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 })); };
+const smcRead = (tf, len) => { const B = smcBars(tf); return B.length >= len * 3 ? { B, R: BQ.SMC.read(B, len) } : { B, R: null }; };
+function smcWatch() {   // every minute: new signals on 15m bars (swing length 10) go to the activity feed
+  if (!BQ.SMC || Date.now() - SMCV.lastRun < 60000) return; SMCV.lastRun = Date.now();
+  const { B, R } = smcRead('15m', 10); if (!R) return; const lastK = B.length - 1;
+  for (const e of R.log) { if (e.k < lastK - 1) break; const key = e.kind + B[e.k].t + e.level.toFixed(0); if (SMCV.seen.has(key)) continue; SMCV.seen.add(key);
+    if (SMCV.primed) BQ.Bus.emit('smc.signal', { txt: `15m ${e.kind} ${e.dir > 0 ? 'bullish' : 'bearish'} at $${Math.round(e.level).toLocaleString()}` }); }
+  SMCV.primed = true;
+}
+page({ id: 'smc', title: 'Smart Money', cls: 'smcpage',
+  html: () => `<section class="hero"><div class="hd"><h1>Smart Money</h1><p class="lede">Market structure the way ICT traders read it: swing highs and lows, break of structure (BOS), change of character (CHoCH), order blocks, fair value gaps and liquidity sweeps. Ported line by line from the open-source smart-money-concepts library and checked against it. Signals are stamped when they became knowable, never with hindsight.</p></div></section>
+  ${K.card('Chart', K.slot('smc-ctl') + K.fig('smc-fig', 460) + `<p class="note">Zones: green = bullish order block, red = bearish order block, blue = open fair value gap. Dashed = liquidity not yet swept. Triangles = BOS / CHoCH (where it was confirmed) and sweeps.</p>`)}
+  <div class="cols">${K.card('Read now', K.slot('smc-read'))}${K.card('Signal log', K.slot('smc-log'), { sub: 'Newest first. Time = the candle on which the signal could first be known. New 15-minute signals also appear in the activity feed.' })}</div>`,
+  slots: {
+    'smc-ctl': () => `<div class="vsctl">${K.seg('smcTf', [['5m', '5m'], ['15m', '15m'], ['1h', '1h'], ['4h', '4h']], SMCV.tf)}${K.seg('smcLen', [[5, 'swing 5'], [10, 'swing 10'], [20, 'swing 20']], SMCV.len)}</div>`,
+    'smc-read': () => { const { B, R } = smcRead(SMCV.tf, SMCV.len); if (!R) return K.wait(`Needs at least ${SMCV.len * 3} closed ${SMCV.tf} candles (have ${B.length}).`); const p = B[B.length - 1].c, st = R.bc[R.bc.length - 1];
+      const obA = R.ob.filter(o => !o.breaker), bull = obA.filter(o => o.dir === 1 && o.top < p).sort((a, b) => b.top - a.top)[0], bear = obA.filter(o => o.dir === -1 && o.bottom > p).sort((a, b) => a.bottom - b.bottom)[0];
+      const liq = R.liq.filter(q => !q.swept), up = liq.filter(q => q.level > p).sort((a, b) => a.level - b.level)[0], dn = liq.filter(q => q.level < p).sort((a, b) => b.level - a.level)[0], gaps = R.fvg.filter(g => !g.mit);
+      return K.kv([['Structure', st ? `${st.choch ? 'CHoCH' : 'BOS'} ${(st.choch || st.bos) > 0 ? 'bullish' : 'bearish'} (${U.hm(B[st.known].t)})` : 'no break yet', st ? sgnCls(st.choch || st.bos) : ''], ['Nearest bullish order block below', bull ? U.usd(bull.bottom, 0) + '–' + U.usd(bull.top, 0) : 'none'], ['Nearest bearish order block above', bear ? U.usd(bear.bottom, 0) + '–' + U.usd(bear.top, 0) : 'none'], ['Open fair value gaps', String(gaps.length)], ['Unswept liquidity above', up ? U.usd(up.level, 0) : 'none'], ['Unswept liquidity below', dn ? U.usd(dn.level, 0) : 'none'], ['Swings found', String(R.swings.length)]]); },
+    'smc-log': () => { const { B, R } = smcRead(SMCV.tf, SMCV.len); if (!R || !R.log.length) return `<p class="note">No signals yet.</p>`;
+      return K.table(['Time', 'Signal', 'Side', 'Level'], R.log.slice(0, 14).map(e => [U.hm(B[e.k].t), e.kind, { v: e.dir > 0 ? 'Bullish' : 'Bearish', c: e.dir > 0 ? 'u' : 'd' }, U.usd(e.level, 0)])); },
+  },
+  charts: { 'smc-fig': { every: 5000, draw: (g, W, H) => { const { B, R } = smcRead(SMCV.tf, SMCV.len); if (!R) return Ch.empty(g, W, H, 'Waiting for enough closed candles…');
+    const ms = { '5m': 5, '15m': 15, '1h': 60, '4h': 240 }[SMCV.tf] * MIN, zones = [], levels = [], marks = [];
+    for (const o of R.ob) if (!o.breaker) zones.push({ t0: B[o.i].t, hi: o.top, lo: o.bottom, color: o.dir > 0 ? 'rgba(32,212,154,.16)' : 'rgba(255,77,106,.16)', edge: o.dir > 0 ? 'rgba(32,212,154,.5)' : 'rgba(255,77,106,.5)' });
+    for (const f of R.fvg) if (!f.mit) zones.push({ t0: B[f.i].t, hi: f.top, lo: f.bottom, color: 'rgba(39,211,245,.12)' });
+    for (const q of R.liq) if (!q.swept) levels.push({ p: q.level, color: q.dir > 0 ? 'rgba(255,77,106,.7)' : 'rgba(32,212,154,.7)', dash: [4, 4], tag: 'liq' });
+    for (const e of R.bc) marks.push({ t: B[e.known].t, p: e.level, up: (e.choch || e.bos) > 0, color: (e.choch || e.bos) > 0 ? '#20d49a' : '#ff4d6a', text: e.choch ? 'CHoCH' : 'BOS' });
+    for (const q of R.liq) if (q.swept) marks.push({ t: B[q.swept].t, p: q.level, up: q.dir < 0, color: '#f5c542', text: 'sweep' });
+    Ch.candles(g, W, H, { bars: B, n: 140, dt: ms, zones, levels, marks }); } } },
+  events: { smcTf: b => { SMCV.tf = b.dataset.v; update(true); }, smcLen: b => { SMCV.len = +b.dataset.v; update(true); } },
+});
+
 /* Order Flow: resting-liquidity heatmap, delta, open interest and walls (flow.js; design after flowsurface, re-implemented) */
 const FLC = [[8, 12, 30], [20, 60, 140], [39, 211, 245], [245, 197, 66], [255, 255, 255]];
 const flCol = v => { v = Math.max(0, Math.min(1, v)) * (FLC.length - 1); const i = Math.min(FLC.length - 2, Math.floor(v)), f = v - i, a = FLC[i], b = FLC[i + 1]; return `rgb(${a.map((x, k) => Math.round(x + (b[k] - x) * f)).join(',')})`; };
@@ -1047,14 +1083,14 @@ function starfield() {
 }
 
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
-const NAVL = { flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
+const NAVL = { smc: 'Smart Money', flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
 const NAVK = { m5: '#27d3f5', m15: '#a78bfa', day: '#ff9f43', city: '#3ee0c8', chart: '#27d3f5', brain: '#ff5a4e' };
-const ICO = { more: 'M4 6h16M4 12h16M4 18h16', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
+const ICO = { more: 'M4 6h16M4 12h16M4 18h16', smc: 'M3 17l5-6 4 4 4-8 5 6M3 21h18', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
   city: 'M3 21h18M5 21V9l5-3v15M10 21V4l9 5v12M13 11h3M13 15h3', brain: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M5 7.5h14M5 16.5h14M12 12m-1.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0', compare: 'M8 3v18M16 3v18M3 8h5M16 16h5', tracker: 'M3 12h4l3-8 4 16 3-8h4', agents: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-2-5.6-5-6.5', options: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
   vol: 'M2 12c3-8 5-8 8 0s5 8 8 0c1-2.5 2-4 4-4', liq: 'M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z', structure: 'M4 20l5-8 4 5 7-13M16 4h4v4', models: 'M7 7h10v10H7zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3', perf: 'M4 20h16M7 16v-5M12 16V6M17 16v-8', config: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z' };
 const ico = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[id] || ICO.overview}"/></svg>`;
 const navA = (id, short) => `<a href="#${id}" data-nav="${id}"${NAVK[id] ? ` style="--k:${NAVK[id]}"` : ''}>${ico(id)}<span>${esc(short || NAVL[id])}</span>${NAVK[id] && !short ? '<i></i>' : ''}</a>`;
-const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'flow', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
+const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'smc', 'flow', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
 function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div><b>Bitcoin Quantum</b><small>BTC intelligence terminal</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;
@@ -1092,6 +1128,7 @@ function boot() {
     try { history.replaceState(null, '', '#' + id); } catch (x) { /* sandboxed viewer */ } route(id);
   });
   buildNav(); try { starfield(); } catch (e) { /* decorative only */ }
+  setInterval(() => { try { smcWatch(); } catch (e) { console.warn('[BQ smc]', e); } }, 15000);
   route();
   BQ.boot().then(() => BQ.Paper.load()).catch(e => console.warn('[BQ boot]', e));
   setInterval(() => { try { E.tick(); } catch (e) { console.warn(e); } update(false); }, 1000);
