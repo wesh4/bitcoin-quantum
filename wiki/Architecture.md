@@ -18,7 +18,7 @@ through claude.ai connectors and history is saved in the artifact's database. Se
 | `city.js` | | [[Quantum City]]. |
 | `tv.js` | | The classic Pro Chart (Canvas 2D). See [[Pro Chart]]. |
 | `bchart.js` | `BQ.BChart` | The BLINKO chart, generated from BLINKO's code. See [[Pro Chart]]. |
-| `ui.js` | | Pages, routing and the master UI clock. 17 pages. |
+| `ui.js` | | Pages, routing and the master UI clock. 21 pages, incl. Prediction Markets, Session Replay, Bitcoin vs Markets and Engine Tournament. Starfield background (`starfield()`). |
 
 Key shapes:
 - `BQ.S.bars(tf)` returns candles `{t, o, h, l, c, v}`.

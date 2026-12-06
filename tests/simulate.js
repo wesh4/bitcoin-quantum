@@ -31,6 +31,18 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   console.log('after injected record:', JSON.stringify(r2));
   await p.evaluate(() => { location.hash = 'agents'; }); await p.clock.runFor(2000);
   await p.screenshot({ path: path.join(S, 'agents-live.png'), fullPage: false });
+  await p.evaluate(() => { location.hash = 'vs'; }); await p.clock.runFor(6000);
+  await p.evaluate(() => document.querySelector('[data-act="vsPlay"]').click()); await p.clock.runFor(3000);
+  const vs = await p.evaluate(() => ({ note: document.querySelector('#vs-note').innerText, leg: document.querySelector('#vs-legend').innerText, ret: document.querySelector('#vs-ret').innerText.split('\n').slice(0, 3), cor: document.querySelector('#vs-cor').innerText.split('\n').slice(0, 3), date: document.querySelector('#vs-date').innerText }));
+  console.log('bitcoin vs markets:', JSON.stringify(vs, null, 1)); await p.screenshot({ path: path.join(S, 'vs.png'), fullPage: true });
+  await p.evaluate(() => { location.hash = 'sim'; }); await p.clock.runFor(1000);
+  await p.evaluate(() => document.querySelector('[data-act="simNew"]').click()); await p.clock.runFor(3000);
+  await p.evaluate(() => document.querySelector('[data-act="simPlay"]').click()); await p.clock.runFor(1000);
+  await p.evaluate(() => { document.querySelector('[data-act="simSl"][data-v="1"]').click(); document.querySelector('[data-act="simBuy"]').click(); }); await p.clock.runFor(12000);
+  await p.evaluate(() => document.querySelector('[data-act="simSell"]').click()); await p.clock.runFor(10000);
+  await p.evaluate(() => document.querySelector('[data-act="simSpd"][data-v="1000"]').click()); await p.clock.runFor(90000);
+  const sim = await p.evaluate(() => ({ ctl: document.querySelector('#sim-ctl').innerText, acct: document.querySelector('#sim-acct').innerText.split('\n'), fills: document.querySelector('#sim-fills').innerText.split('\n').slice(0, 6), read: (document.querySelector('#sim-read') || {}).innerText }));
+  console.log('session replay:', JSON.stringify(sim, null, 1)); await p.screenshot({ path: path.join(S, 'sim.png'), fullPage: true });
   await p.evaluate(() => { location.hash = 'pm'; }); await p.clock.runFor(4000);
   const pm = await p.evaluate(() => ({ state: BQ.PM.state, note: BQ.PM.note, s5: BQ.PM.stats('5m'), s15: BQ.PM.stats('15m'), cells: document.querySelectorAll('.pmc').length, l5: document.querySelector('#pm-l5').innerText.split('\n').slice(0, 14), score: document.querySelector('#pm-score').innerText.split('\n').slice(0, 4), docs: Object.keys(window.__db).filter(k => k.startsWith('pm/')) }));
   console.log('prediction markets:', JSON.stringify(pm, null, 1));

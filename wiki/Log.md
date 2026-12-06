@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-05: Owner-requested features inspired by a site he liked (own design, nothing copied): starfield theme with glass panels; Session Replay (hidden past BTC session, 78 five-minute bars, paper ticket with stops/targets and 2× margin, scored against holding); Bitcoin vs Markets (BTC vs SPY/QQQ/GLD/UUP/TLT indexed to 100, replay scrubber, returns, 90-day correlation).
 - 2026-12-05: Prediction Markets page: Polymarket US Bitcoin 5m/15m lines from the `Blinko line` connector (owner approved; Blinko-line-2 stays unused). Crowd odds at the open vs the bot's opening call, scored on the official result; heat map of recent windows. See [[Data Sources]].
 - 2026-12-05: Owner approved the tournament winners: four fade agents added (fr5, fg5 in 5m; fr15, fg15 in 15m), their tournament record seeded into memory (`memory/seed`, historical, judged by later live days), and an Engine Tournament page added. See [[Engine Tournament 2026-12-05]].
 - 2026-12-05: Engine Tournament (`tools/tournament.py`): 78 candle engines per horizon on 6 months of Binance 1-minute BTC, train/validation/holdout. Fading recent moves at 5m and 15m held up on the holdout (52–54%); nothing reliable at 1h/4h. Report: `output/Engine Tournament 2026-12-05.md`.

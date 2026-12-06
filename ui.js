@@ -765,6 +765,124 @@ page({ id: 'perf', title: 'Performance & Backtesting',
   events: { bt: async b => { if (stash.btBusy) return; const env = b.dataset.env; stash.btBusy = { env, p: 0 }; update(true); try { stash.bt = await X.backtest(env, p => { stash.btBusy.p = p; }); } catch (e) { stash.bt = { note: 'Backtest failed: ' + e.message }; } stash.btBusy = null; update(true); } },
 });
 
+/* Session Replay: a hidden past Bitcoin session, 78 five-minute bars, paper trading only.
+   Fills: market orders at the next bar's open ± 1 bp (2 bp spread), 0.02% commission ($1 min); stops at the stop price
+   less 0.03% slippage; if a bar touches both stop and target, the stop is assumed first. Up to 2× margin. Flat at the bell. */
+const SIM = { ph: 'idle', bars: [], i0: 0, k: 0, spd: 2000, timer: null, eq0: 100000, cash: 100000, pos: null, fills: [], curve: [], day: null, err: '', sz: 1, slP: 0.5, tpP: 1, best: null };
+const SIMN = 78, SIMOPEN = (14 * 60 + 30) * MIN, utc = t => new Date(t).toISOString().slice(11, 16);
+const simPx = () => { const b = SIM.bars[SIM.i0 + SIM.k - 1]; return b ? b.c : NaN; };
+const simEq = () => SIM.cash + (SIM.pos ? SIM.pos.q * simPx() : 0);
+const simCost = n => Math.max(1, Math.abs(n) * 0.0002);
+async function simLoad() {
+  const mcp = BQ.Feed && BQ.Feed.mcp; if (!mcp) { SIM.err = 'Waiting for the connectors…'; update(true); return; }
+  simStop(); Object.assign(SIM, { ph: 'loading', err: '', k: 0, cash: SIM.eq0, pos: null, fills: [], curve: [] }); update(true);
+  try {
+    for (let tries = 0; tries < 3; tries++) {
+      const back = 3 + Math.floor(Math.random() * 360), day = U.floorT(Date.now(), DAY) - back * DAY, ds = d => new Date(d).toISOString().slice(0, 10);
+      const r = await mcp.callTool('candles', 'get_time_series', { symbol: 'BTC/USD', interval: '5min', start_date: ds(day - DAY), end_date: ds(day + DAY), outputsize: 5000 }, { cache: false });
+      const tx = r && Array.isArray(r.content) && r.content.find(c => c && c.type === 'text'); let p = r && typeof r.payload === 'string' ? r.payload : tx ? tx.text : r && r.payload; if (p && typeof p === 'object' && typeof p.text === 'string') p = p.text; if (p && typeof p === 'object' && typeof p.result === 'string') p = p.result;
+      const bars = []; for (const line of String(p || '').split(/\r?\n/)) { const a = line.split(';'); if (a.length < 5 || !/^\d{4}-\d\d-\d\d /.test(a[0])) continue; const t = Date.parse(a[0].replace(' ', 'T') + 'Z'), o = +a[1], h = +a[2], l = +a[3], c = +a[4]; if (isFinite(t) && c > 0) bars.push({ t, o, h, l, c, v: 0 }); }
+      bars.sort((x, y) => x.t - y.t); const i0 = bars.findIndex(b => b.t === day + SIMOPEN);
+      if (i0 >= 40 && i0 + SIMN <= bars.length && bars[i0 + SIMN - 1].t === day + SIMOPEN + (SIMN - 1) * 5 * MIN) { Object.assign(SIM, { bars: bars.slice(i0 - 60, i0 + SIMN), i0: 60, day, ph: 'ready' }); update(true); return; }
+    }
+    throw new Error('No complete session came back from Twelve Data. Try again.');
+  } catch (e) { SIM.ph = 'idle'; SIM.err = String((e && e.message) || e).slice(0, 160); update(true); }
+}
+function simStop() { if (SIM.timer) { clearInterval(SIM.timer); SIM.timer = null; } }
+function simFill(side, qty, px, why) { const n = qty * px, fee = simCost(n); SIM.cash -= n + fee; SIM.fills.unshift({ t: SIM.bars[SIM.i0 + SIM.k - 1].t, side, qty, px, fee, why });
+  if (!SIM.pos) SIM.pos = { q: qty, e: px }; else { const q = SIM.pos.q + qty; if (Math.abs(q) < 1e-9) SIM.pos = null; else if (Math.sign(q) === Math.sign(SIM.pos.q) && Math.abs(q) > Math.abs(SIM.pos.q)) SIM.pos = { ...SIM.pos, q, e: (SIM.pos.e * SIM.pos.q + px * qty) / q }; else SIM.pos = { ...SIM.pos, q, e: Math.sign(q) === Math.sign(SIM.pos.q) ? SIM.pos.e : px }; } }   // reduced: same entry; flipped: new entry
+function simStep() {
+  if (SIM.ph !== 'run' && SIM.ph !== 'paused') return; if (SIM.k >= SIMN) return simEnd();
+  SIM.k++; const b = SIM.bars[SIM.i0 + SIM.k - 1];
+  if (SIM.pend) { const { side } = SIM.pend, px = b.o * (1 + side * 0.0001), eq = simEq(), cur = SIM.pos ? SIM.pos.q : 0, q = (SIM.pend.close ? 0 : side * SIM.sz * eq / px) - cur;   // order sets the position to the chosen size and side
+    if (Math.abs(q) > 1e-9) simFill(Math.sign(q), q, px, SIM.pend.close ? 'close' : side > 0 ? 'buy' : 'sell');
+    if (SIM.pos && !SIM.pend.close) { const d = Math.sign(SIM.pos.q); SIM.pos.sl = SIM.slP > 0 ? SIM.pos.e * (1 - d * SIM.slP / 100) : null; SIM.pos.tp = SIM.tpP > 0 ? SIM.pos.e * (1 + d * SIM.tpP / 100) : null; }
+    SIM.pend = null; }
+  if (SIM.pos) { const d = Math.sign(SIM.pos.q), p = SIM.pos;
+    if (p.sl && (d > 0 ? b.l <= p.sl : b.h >= p.sl)) simFill(-d, -p.q, p.sl * (1 - d * 0.0003), 'stop');
+    else if (p.tp && (d > 0 ? b.h >= p.tp : b.l <= p.tp)) simFill(-d, -p.q, p.tp, 'target'); }
+  SIM.curve.push({ t: b.t, v: simEq() }); if (SIM.k >= SIMN) simEnd(); update(true);
+}
+function simEnd() { simStop(); if (SIM.pos) simFill(-Math.sign(SIM.pos.q), -SIM.pos.q, simPx(), 'bell'); SIM.ph = 'done';
+  const o = SIM.bars[SIM.i0].o, c = SIM.bars[SIM.i0 + SIMN - 1].c, res = { day: U.dayKey(SIM.day), eq: Math.round(simEq()), pnl: simEq() / SIM.eq0 - 1, hold: c / o - 1, fills: SIM.fills.length, at: Date.now() };
+  SIM.last = res; if (BQ.Store && BQ.Store.ok) BQ.Store.patch('sim/results', {}, { r: { [res.at]: res } }); update(true); }
+function simPlay() { simStop(); SIM.ph = 'run'; SIM.timer = setInterval(simStep, SIM.spd); }
+function simRsi() { const n = SIM.i0 + SIM.k, cc = SIM.bars.slice(Math.max(0, n - 60), n).map(b => b.c); if (cc.length < 20) return NaN; let gu = 0, gd = 0; const a = 2 / 15; for (let i = 1; i < cc.length; i++) { const r = Math.log(cc[i] / cc[i - 1]); gu += a * (Math.max(r, 0) - gu); gd += a * (Math.max(-r, 0) - gd); } return gu / (gu + gd + 1e-12); }
+page({ id: 'sim', title: 'Session Replay', cls: 'simpage',
+  html: () => `<section class="hero"><div class="hd"><h1>Session Replay</h1><p class="lede">$100,000 of paper money and one hidden Bitcoin session: 78 five-minute bars from 14:30 UTC, a random day in the last year. Go long or short with up to 2× margin; everything closes at the bell. Can you finish ahead of simply holding Bitcoin?</p></div>${K.slot('sim-note')}</section>
+  <div class="simgrid">${K.card('Session', K.slot('sim-ctl') + K.fig('sim-fig', 400) + K.slot('sim-read'))}${K.card('Order ticket', K.slot('sim-tkt'))}</div>
+  <div class="cols">${K.card('Account', K.slot('sim-acct') + K.fig('sim-eq', 150))}${K.card('Fills', K.slot('sim-fills'))}</div>`,
+  slots: {
+    'sim-note': () => SIM.err ? `<p class="note">${esc(SIM.err)}</p>` : `<p class="note">Paper money: a simulator, not a broker and not a recommendation. Costs: 2 bp spread, 0.02% commission ($1 minimum), 0.03% slippage on stops.</p>`,
+    'sim-ctl': () => { const p = SIM.ph; return `<div class="btns">${p === 'idle' || p === 'done' ? `<button class="btn" type="button" data-act="simNew">${p === 'done' ? 'New session' : 'Load a hidden session'}</button>` : ''}${p === 'loading' ? K.wait('Fetching a hidden session from Twelve Data…') : ''}${p === 'ready' || p === 'paused' ? `<button class="btn" type="button" data-act="simPlay">${p === 'ready' ? 'Open the market' : 'Resume'}</button><button class="btn" type="button" data-act="simStep">Step one bar</button>` : ''}${p === 'run' ? `<button class="btn" type="button" data-act="simPause">Pause</button>` : ''}${p === 'run' || p === 'paused' || p === 'ready' ? K.seg('simSpd', [[1000, '1 s'], [2000, '2 s'], [3000, '3 s']], SIM.spd) : ''}</div>`
+      + (SIM.ph !== 'idle' && SIM.ph !== 'loading' ? `<p class="note">Bar ${SIM.k} of ${SIMN} · ${SIM.k ? esc(utc(SIM.bars[SIM.i0 + SIM.k - 1].t)) + ' UTC' : 'pre-market'} · ${SIM.ph === 'done' ? 'session was ' + esc(new Date(SIM.day).toISOString().slice(0, 10)) : 'date hidden'}</p>` : ''); },
+    'sim-read': () => { if (!SIM.k) return ''; const r = simRsi(); if (!fin(r)) return ''; const x = r - 0.5, on = ab(x) > 0.15;
+      return `<p class="note">RSI(14) on 5-minute bars: <b>${(100 * r).toFixed(0)}</b> · ${on ? `stretched ${x > 0 ? 'up' : 'down'}: the fade engines from the Engine Tournament would lean <b class="${x > 0 ? 'd' : 'u'}">${x > 0 ? 'DOWN' : 'UP'}</b>` : 'not stretched: the fade engines would not call'}. They were right about 53% of the time over 15 minutes on past data, not a sure thing.</p>`; },
+    'sim-tkt': () => { const can = SIM.ph === 'run' || SIM.ph === 'paused'; return `<div class="simtkt"><div class="btns"><button class="btn up" type="button" data-act="simBuy" ${can ? '' : 'disabled'}>Buy · long</button><button class="btn dn" type="button" data-act="simSell" ${can ? '' : 'disabled'}>Sell · short</button><button class="btn" type="button" data-act="simFlat" ${can && SIM.pos ? '' : 'disabled'}>Close</button></div>
+      <h4>Size (of equity)</h4>${K.seg('simSz', [[0.25, '25%'], [0.5, '50%'], [1, '100%'], [2, '200%']], SIM.sz)}<h4>Stop loss</h4>${K.seg('simSl', [[0, 'none'], [0.25, '0.25%'], [0.5, '0.5%'], [1, '1%']], SIM.slP)}<h4>Take profit</h4>${K.seg('simTp', [[0, 'none'], [0.5, '0.5%'], [1, '1%'], [2, '2%']], SIM.tpP)}
+      <p class="note">${SIM.pend ? 'Order queued: fills at the next bar’s open.' : 'Orders fill at the next bar’s open.'}</p></div>`; },
+    'sim-acct': () => { if (SIM.ph === 'idle' || SIM.ph === 'loading') return ''; const eq = simEq(), o = SIM.bars[SIM.i0].o, hold = SIM.k ? simPx() / o - 1 : 0, p = SIM.pos;
+      return K.kv([['Equity', U.usd(eq, 0), sgnCls(eq - SIM.eq0)], ['Session P&L', (eq >= SIM.eq0 ? '+' : '') + U.pct(eq / SIM.eq0 - 1, 2), sgnCls(eq - SIM.eq0)], ['Holding Bitcoin instead', (hold >= 0 ? '+' : '') + U.pct(hold, 2), sgnCls(hold)], ['Position', p ? (p.q > 0 ? 'Long ' : 'Short ') + Math.abs(p.q).toFixed(4) + ' BTC @ ' + U.usd(p.e, 2) : 'Flat'], p && ['Stop / target', (p.sl ? U.usd(p.sl, 0) : '—') + ' / ' + (p.tp ? U.usd(p.tp, 0) : '—')], SIM.last && SIM.ph === 'done' && ['Result', SIM.last.pnl > SIM.last.hold ? 'You beat holding Bitcoin by ' + U.pct(SIM.last.pnl - SIM.last.hold, 2) : 'Holding Bitcoin did better by ' + U.pct(SIM.last.hold - SIM.last.pnl, 2), SIM.last.pnl > SIM.last.hold ? 'u' : 'd']]); },
+    'sim-fills': () => SIM.fills.length ? K.table(['Time (UTC)', 'Side', 'BTC', 'Price', 'Fee', 'Why'], SIM.fills.slice(0, 14).map(f => [utc(f.t), { v: f.side > 0 ? 'BUY' : 'SELL', c: f.side > 0 ? 'u' : 'd' }, Math.abs(f.qty).toFixed(4), U.usd(f.px, 2), U.usd(f.fee, 2), f.why])) : `<p class="note">No fills yet.</p>`,
+  },
+  charts: {
+    'sim-fig': { every: 500, draw: (g, W, H) => { if (!SIM.bars.length || SIM.ph === 'loading') return Ch.empty(g, W, H, SIM.ph === 'loading' ? 'Loading…' : 'Load a hidden session to start');
+      const n = SIM.i0 + SIM.k, b = SIM.bars.slice(0, Math.max(n, SIM.i0)), p = SIM.pos, lv = [];
+      if (p) { lv.push({ p: p.e, color: '#e8eef5', tag: 'entry' }); if (p.sl) lv.push({ p: p.sl, color: '#ff4d6a', tag: 'stop' }); if (p.tp) lv.push({ p: p.tp, color: '#20d49a', tag: 'target' }); }
+      Ch.candles(g, W, H, { bars: b, n: 96, dt: 5 * MIN, levels: lv, future: (SIMN - SIM.k) * 5 * MIN, vlines: [{ t: SIM.bars[SIM.i0].t, color: 'rgba(245,197,66,.55)', dash: [4, 4] }] }); } },
+    'sim-eq': { every: 1000, draw: (g, W, H) => { const c = SIM.curve; if (c.length < 2) return Ch.empty(g, W, H, 'Equity curve appears here'); Ch.lines(g, W, H, { xType: 'time', xFmt: v => U.hm(v), series: [{ x: c.map(p => p.t), y: c.map(p => p.v), color: '#f5c542', label: 'equity' }], refs: [{ y: SIM.eq0, color: 'rgba(148,180,220,.3)', label: 'start' }], yFmt: v => '$' + Math.round(v / 1000) + 'k' }); } },
+  },
+  events: {
+    simNew: () => simLoad(), simPlay: () => { simPlay(); update(true); }, simPause: () => { simStop(); SIM.ph = 'paused'; update(true); }, simStep: () => { if (SIM.ph === 'ready') SIM.ph = 'paused'; simStep(); },
+    simSpd: b => { SIM.spd = +b.dataset.v; if (SIM.ph === 'run') simPlay(); update(true); },
+    simBuy: () => { SIM.pend = { side: 1 }; update(true); }, simSell: () => { SIM.pend = { side: -1 }; update(true); }, simFlat: () => { if (SIM.pos) SIM.pend = { side: -Math.sign(SIM.pos.q), close: true }; update(true); },
+    simSz: b => { SIM.sz = +b.dataset.v; update(true); }, simSl: b => { SIM.slP = +b.dataset.v; update(true); }, simTp: b => { SIM.tpP = +b.dataset.v; update(true); },
+  },
+});
+
+/* Bitcoin vs Markets: daily closes from Twelve Data (candles connector), each line set to 100 at the start of the range */
+const VS = { data: null, busy: false, err: '', at: 0, range: '1Y', end: null, play: null,
+  A: [['BTC/USD', 'Bitcoin', '#f5c542'], ['SPY', 'S&P 500 (SPY)', '#e8eef5'], ['QQQ', 'Nasdaq-100 (QQQ)', '#27d3f5'], ['GLD', 'Gold (GLD)', '#ffcf7a'], ['UUP', 'US dollar (UUP)', '#a78bfa'], ['TLT', 'Long Treasuries (TLT)', '#7d8ba1']] };
+const VSR = { '1M': 31, '3M': 92, '1Y': 366, '3Y': 1096, '5Y': 1827, Max: 1e5 };
+async function vsLoad(force) {
+  if (VS.busy || (!force && VS.data && Date.now() - VS.at < 6 * HOUR)) return; const mcp = BQ.Feed && BQ.Feed.mcp; if (!mcp) { VS.err = 'Waiting for the connectors…'; return; }
+  VS.busy = true; VS.err = ''; update(true);
+  try {
+    const parse = r => { const tx = r && Array.isArray(r.content) && r.content.find(c => c && c.type === 'text'); let p = r && typeof r.payload === 'string' ? r.payload : tx ? tx.text : r && r.payload; if (p && typeof p === 'object' && typeof p.text === 'string') p = p.text; if (p && typeof p === 'object' && typeof p.result === 'string') p = p.result; const out = new Map();
+      for (const line of String(p || '').split(/\r?\n/)) { const a = line.split(';'); if (a.length >= 5 && /^\d{4}-\d\d-\d\d$/.test(a[0])) { const c = +a[4]; if (c > 0) out.set(a[0], c); } } return out; };
+    const got = {}; for (const [sym] of VS.A) got[sym] = parse(await mcp.callTool('candles', 'get_time_series', { symbol: sym, interval: '1day', outputsize: 1900 }, { cache: false }));
+    const days = [...got.SPY.keys()].filter(d => VS.A.every(([sym]) => got[sym].has(d))).sort();   // US trading days that every asset has
+    if (days.length < 30) throw new Error('Too little history came back (' + days.length + ' shared days).');
+    VS.data = { days, t: days.map(d => Date.parse(d + 'T00:00:00Z')), px: Object.fromEntries(VS.A.map(([sym]) => [sym, days.map(d => got[sym].get(d))])) }; VS.at = Date.now(); VS.end = days.length - 1;
+  } catch (e) { VS.err = 'Could not load market history: ' + String((e && e.message) || e).slice(0, 140); }
+  VS.busy = false; update(true);
+}
+const vsWin = () => { const D = VS.data, e = VS.end, t0 = D.t[e] - VSR[VS.range] * DAY; let s = e; while (s > 0 && D.t[s - 1] >= t0) s--; return [s, e]; };
+const vsCorr = (sym, e, n) => { const D = VS.data, b = D.px['BTC/USD'], x = D.px[sym], s = Math.max(1, e - n + 1), r1 = [], r2 = []; for (let i = s; i <= e; i++) { r1.push(Math.log(b[i] / b[i - 1])); r2.push(Math.log(x[i] / x[i - 1])); } return Q.corr ? Q.corr(r1, r2) : NaN; };
+const vsRet = (sym, e, days) => { const D = VS.data; let s = e; while (s > 0 && D.t[s - 1] >= D.t[e] - days * DAY) s--; return D.px[sym][e] / D.px[sym][s] - 1; };
+page({ id: 'vs', title: 'Bitcoin vs Markets', cls: 'vspage',
+  html: () => `<section class="hero"><div class="hd"><h1>Bitcoin vs Markets</h1><p class="lede">Bitcoin beside the S&amp;P 500, the Nasdaq-100, gold, the dollar and long Treasuries. Every line starts at 100 at the start of the range. Press Replay to watch the period unfold.</p></div>${K.slot('vs-note')}</section>
+  ${K.card('Indexed to 100', K.slot('vs-ctl') + K.slot('vs-date') + K.fig('vs-fig', 380) + K.slot('vs-legend'))}
+  <div class="cols">${K.card('What each gained or lost', K.slot('vs-ret'), { sub: 'To the replay date. ETFs stand in for the indices (prices, not total return).' })}${K.card('Moving together', K.slot('vs-cor'), { sub: 'Correlation of daily moves with Bitcoin over the last 90 shared trading days: 1 = in step, 0 = unrelated, below 0 = opposite.' })}</div>`,
+  slots: {
+    'vs-note': () => { vsLoad(); return VS.busy ? K.wait('Loading five years of daily closes from Twelve Data…') : VS.err ? `<p class="note">${esc(VS.err)}</p>` : VS.data ? `<p class="lede">Twelve Data daily closes · ${VS.data.days.length.toLocaleString()} shared US trading days · ${esc(VS.data.days[0])} → ${esc(VS.data.days[VS.data.days.length - 1])}</p>` : ''; },
+    'vs-ctl': () => { const D = VS.data; if (!D) return ''; return `<div class="vsctl">${K.seg('vsR', Object.keys(VSR).map(k => [k, k]), VS.range)}<button class="btn" type="button" data-act="vsPlay">${VS.play ? 'Pause' : 'Replay'}</button><input class="vsscrub" type="range" min="0" max="${D.days.length - 1}" data-act="vsScrub" aria-label="Replay date"></div>`; },
+    'vs-date': () => { const D = VS.data; return D ? `<b class="vsdate">${esc(U.date(D.t[VS.end]))} ${esc(D.days[VS.end].slice(0, 4))}</b>` : ''; },
+    'vs-legend': () => { const D = VS.data; if (!D) return ''; const [s, e] = vsWin(); return `<div class="vsleg">${VS.A.map(([sym, n, c]) => `<span style="--c:${c}"><i></i>${esc(n)} <b>${(100 * D.px[sym][e] / D.px[sym][s]).toFixed(0)}</b></span>`).join('')}</div>`; },
+    'vs-ret': () => { const D = VS.data; if (!D) return ''; const e = VS.end, cell = v => (fin(v) ? { v: (v >= 0 ? '+' : '') + (100 * v).toFixed(1) + '%', c: sgnCls(v) } : '—');
+      return K.table(['Asset', 'Month', 'Year', '3 years', '5 years'], VS.A.map(([sym, n]) => [n, cell(vsRet(sym, e, 31)), cell(vsRet(sym, e, 366)), cell(vsRet(sym, e, 1096)), D.t[e] - D.t[0] >= 1800 * DAY ? cell(vsRet(sym, e, 1827)) : '—'])); },
+    'vs-cor': () => { const D = VS.data; if (!D) return ''; return K.table(['With Bitcoin', 'Correlation (90 days)', 'Reads as'], VS.A.slice(1).map(([sym, n]) => { const r = vsCorr(sym, VS.end, 90); return [n, fin(r) ? { v: (r >= 0 ? '+' : '') + r.toFixed(2), c: r > 0.3 ? 'u' : r < -0.1 ? 'd' : '' } : '—', !fin(r) ? '—' : r > 0.5 ? 'in step' : r > 0.2 ? 'loosely together' : r > -0.2 ? 'mostly unrelated' : 'opposite']; })); },
+  },
+  charts: { 'vs-fig': { every: 1000, draw: (g, W, H) => { const D = VS.data; if (!D) return Ch.empty(g, W, H, VS.busy ? 'Loading…' : 'Waiting for data'); const [s, e] = vsWin();
+    const sc = document.querySelector('.vsscrub'); if (sc && document.activeElement !== sc && +sc.value !== VS.end) sc.value = VS.end;
+    Ch.lines(g, W, H, { xType: 'time', xFmt: v => U.date(v), series: VS.A.map(([sym, n, c]) => ({ x: D.t.slice(s, e + 1), y: D.px[sym].slice(s, e + 1).map(v => 100 * v / D.px[sym][s]), color: c, label: n, w: sym === 'BTC/USD' ? 2.2 : 1.1 })), refs: [{ y: 100, color: 'rgba(148,180,220,.25)', label: 'start' }], yFmt: v => v.toFixed(0) }); } } },
+  events: { vsR: b => { VS.range = b.dataset.v; update(true); },
+    vsPlay: () => { const D = VS.data; if (!D) return; if (VS.play) { clearInterval(VS.play); VS.play = null; update(true); return; }
+      const span = VSR[VS.range] > 1e4 ? D.days.length : Math.round(VSR[VS.range] * 252 / 365), from = Math.max(1, (VS.end >= D.days.length - 1 ? D.days.length - 1 - span : VS.end)); VS.end = Math.max(1, from); const step = Math.max(1, Math.round(span / 160));
+      VS.play = setInterval(() => { VS.end = Math.min(D.days.length - 1, VS.end + step); if (VS.end >= D.days.length - 1) { clearInterval(VS.play); VS.play = null; } update(true); }, 60); update(true); },
+    vsScrub: b => { VS.end = +b.value; update(true); } },
+});
+
 /* Prediction Markets: Polymarket US Bitcoin Up/Down lines (Blinko line connector) next to the bot's own calls */
 const PMk = () => BQ.PM;
 const pmCell = (r, m) => { const u = r.up0, has = fin(u), g = has ? Math.round(120 * u) : 0, bg = has ? `hsla(${g},70%,${28 + 18 * ab(u - 0.5) * 2}%,${0.35 + 0.65 * ab(u - 0.5) * 2})` : 'rgba(255,255,255,0.04)';
@@ -857,15 +975,38 @@ function update(force) {
   const now = Date.now(); for (const c of cur.charts) if (force || now - c.last >= c.every) { c.last = now; c.inst.redraw(); }
 }
 
+/* ---------- starfield: static stars drawn once per resize, a few twinkle at ~12 fps, paused when hidden ---------- */
+function starfield() {
+  if (document.getElementById('bq-stars')) return; const cv = document.createElement('canvas'); cv.id = 'bq-stars'; cv.setAttribute('aria-hidden', 'true'); document.body.prepend(cv);
+  const g = cv.getContext('2d'), still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; let W = 0, H = 0, dpr = 1, stars = [], tw = [], base = null, last = 0;
+  let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
+  const COL = ['255,255,255', '200,235,255', '220,210,255', '255,236,200'];
+  function build() {
+    dpr = Math.min(2, window.devicePixelRatio || 1); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; sd = 7;
+    const n = Math.round(W * H / 2600); stars = Array.from({ length: n }, () => ({ x: rnd() * W, y: rnd() * H, r: rnd() < 0.92 ? 0.35 + rnd() * 0.6 : 0.9 + rnd() * 0.9, a: 0.25 + rnd() * 0.7, c: COL[(rnd() * 4.8) | 0] || COL[0] }));
+    tw = stars.filter(s => s.r > 0.8).slice(0, 60).map(s => ({ ...s, ph: rnd() * 6.28, sp: 0.6 + rnd() * 1.6 }));
+    base = document.createElement('canvas'); base.width = cv.width; base.height = cv.height; const b = base.getContext('2d'); b.scale(dpr, dpr);
+    for (const s of stars) { b.fillStyle = `rgba(${s.c},${s.a})`; b.beginPath(); b.arc(s.x, s.y, s.r, 0, 6.283); b.fill(); }
+    draw(0);
+  }
+  function draw(t) {
+    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height); g.drawImage(base, 0, 0); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    for (const s of tw) { const k = 0.5 + 0.5 * Math.sin(s.ph + t / 1000 * s.sp); const gr = g.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 5); gr.addColorStop(0, `rgba(${s.c},${0.55 * k})`); gr.addColorStop(1, `rgba(${s.c},0)`); g.fillStyle = gr; g.beginPath(); g.arc(s.x, s.y, s.r * 5, 0, 6.283); g.fill(); }
+  }
+  function loop(t) { if (!document.hidden && t - last > 80) { last = t; draw(t); } requestAnimationFrame(loop); }
+  let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(build, 150); });
+  build(); if (!still) requestAnimationFrame(loop);
+}
+
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
-const NAVL = { pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
+const NAVL = { sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
 const NAVK = { m5: '#27d3f5', m15: '#a78bfa', day: '#ff9f43', city: '#3ee0c8', chart: '#27d3f5', brain: '#ff5a4e' };
-const ICO = { more: 'M4 6h16M4 12h16M4 18h16', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
+const ICO = { more: 'M4 6h16M4 12h16M4 18h16', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
   city: 'M3 21h18M5 21V9l5-3v15M10 21V4l9 5v12M13 11h3M13 15h3', brain: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M5 7.5h14M5 16.5h14M12 12m-1.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0', compare: 'M8 3v18M16 3v18M3 8h5M16 16h5', tracker: 'M3 12h4l3-8 4 16 3-8h4', agents: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-2-5.6-5-6.5', options: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
   vol: 'M2 12c3-8 5-8 8 0s5 8 8 0c1-2.5 2-4 4-4', liq: 'M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z', structure: 'M4 20l5-8 4 5 7-13M16 4h4v4', models: 'M7 7h10v10H7zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3', perf: 'M4 20h16M7 16v-5M12 16V6M17 16v-8', config: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z' };
 const ico = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[id] || ICO.overview}"/></svg>`;
 const navA = (id, short) => `<a href="#${id}" data-nav="${id}"${NAVK[id] ? ` style="--k:${NAVK[id]}"` : ''}>${ico(id)}<span>${esc(short || NAVL[id])}</span>${NAVK[id] && !short ? '<i></i>' : ''}</a>`;
-const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'm5', 'm15', 'day', 'pm']], ['Intelligence', ['city', 'brain', 'agents', 'compare']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
+const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
 function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div><b>Bitcoin Quantum</b><small>BTC intelligence terminal</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;
@@ -894,7 +1035,7 @@ function boot() {
   const tabs = $('#tabs'); tabs.innerHTML = PAGES.map(p => `<a href="#${p.id}" class="${{ m5: 'p e5', m15: 'p e15', day: 'p ed', city: 'p eq' }[p.id] || ''}">${p.id === 'm5' || p.id === 'm15' || p.id === 'day' || p.id === 'city' ? '<i></i>' : ''}${esc({ desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' }[p.id])}</a>`).join('');
   document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b) return; const act = b.dataset.act; if (act === 'retry') { BQ.Feed.retry(); return; } if (act === 'retrynews') { NW.retry(); update(true); return; } const fn = cur && cur.def.events && cur.def.events[act]; if (fn) { e.preventDefault(); fn(b, e); } });
   document.addEventListener('change', e => { const t = e.target; if (t.dataset && t.dataset.cfg) { setCfg(t.dataset.cfg, t.type === 'checkbox' ? t.checked : t.value); E.dropCache('st-'); } });
-  document.addEventListener('input', e => { if (cur && cur.def.onInput && e.target.closest('#op-form')) cur.def.onInput(); });
+  document.addEventListener('input', e => { if (cur && cur.def.onInput && e.target.closest('#op-form')) cur.def.onInput(); const b = e.target.closest && e.target.closest('input[data-act]'), fn = b && cur && cur.def.events && cur.def.events[b.dataset.act]; if (fn) fn(b, e); });
   document.addEventListener('submit', e => e.preventDefault());
   window.addEventListener('hashchange', () => route());
   document.addEventListener('click', e => { // in-page links navigate directly, so they work even where the viewer does not deliver hash changes
@@ -902,7 +1043,7 @@ function boot() {
     const id = a.getAttribute('href').slice(1); if (!PAGES.some(p => p.id === id)) return; e.preventDefault();
     try { history.replaceState(null, '', '#' + id); } catch (x) { /* sandboxed viewer */ } route(id);
   });
-  buildNav();
+  buildNav(); try { starfield(); } catch (e) { /* decorative only */ }
   route();
   BQ.boot().then(() => BQ.Paper.load()).catch(e => console.warn('[BQ boot]', e));
   setInterval(() => { try { E.tick(); } catch (e) { console.warn(e); } update(false); }, 1000);
