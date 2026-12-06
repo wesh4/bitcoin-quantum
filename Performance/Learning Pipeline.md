@@ -1,52 +1,52 @@
 ---
 tags: [performance, learning]
-updated: 2026-12-05T22:08:14.988Z
-findings: 0
+updated: 2026-12-06T22:01:31.225Z
+findings: 16
 ---
 # Learning pipeline
 
 [[Bitcoin Quantum]] · [[Learning Loop]]
 
-**Where it stands:** 2 records have 30+ calls, but none is 2 standard errors from a coin flip yet: no evidence of skill or weakness to record.
+**Where it stands:** 16 findings: 0 confirmed, 16 still being tested, 0 rejected.
 
 ## Funnel
 | Stage | Count |
 |---|---|
-| Forecasts scored | 153 |
-| Agent calls scored | 560 |
-| Records (agent × condition) | 142 |
-| Records with 30+ calls | 2 |
-| … of those 2+ SE from a coin flip | 0 |
-| Findings (hypotheses formed) | 0 |
-| Tested on later data | 0 |
+| Forecasts scored | 369 |
+| Agent calls scored | 28453 |
+| Records (agent × condition) | 189 |
+| Records with 30+ calls | 44 |
+| … of those 2+ SE from a coin flip | 16 |
+| Findings (hypotheses formed) | 16 |
+| Tested on later data | 10 |
 | Verified (confirmed) | 0 |
 | Rejected (failed) | 0 |
 | Duplicate findings | 0 (one finding per agent, condition and environment) |
 
 ## Closest to a finding (knowledge gaps)
-- Microstructure agent in [[Regimes/Random-walk, Low vol|Random-walk, Low vol]] (5-Minute Market): 26 of 30 calls, right 62%
-- Agent A · Intraday Trend in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 24 of 30 calls, right 54%
-- Agent I · Multi-Timeframe Confirmation in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 24 of 30 calls, right 54%
-- Agent D · VWAP in [[Regimes/Trending, Normal vol|Trending, Normal vol]] (Day-Trading Terminal): 22 of 30 calls, right 27%
-- Momentum Analysis Agent in [[Sessions/US session|US session]] (15-Minute Market): 21 of 30 calls, right 52%
-- Price Distribution Agent in [[Sessions/US session|US session]] (15-Minute Market): 20 of 30 calls, right 40%
+- Agent B · Momentum in [[Sessions/Asia session|Asia session]] (Day-Trading Terminal): 29 of 30 calls, right 24%
+- Agent C · Volume Profile in [[Sessions/US session|US session]] (Day-Trading Terminal): 28 of 30 calls, right 57%
+- Momentum Analysis Agent in [[Sessions/Asia session|Asia session]] (15-Minute Market): 27 of 30 calls, right 59%
+- Liquidity agent in [[Sessions/Asia session|Asia session]] (5-Minute Market): 27 of 30 calls, right 59%
+- Momentum Analysis Agent in [[Sessions/US session|US session]] (15-Minute Market): 26 of 30 calls, right 54%
+- Agent B · Momentum in [[Sessions/US session|US session]] (Day-Trading Terminal): 26 of 30 calls, right 42%
 
-45 records have between 10 and 29 calls.
+79 records have between 10 and 29 calls.
 
 ## Retrieval
 | Measure | Count |
 |---|---|
-| Knowledge searches (agent briefings) | 629 |
-| Items retrieved | 1248 |
-| Notes given as context | 1241 |
-| Findings used in weighting | 7 |
+| Knowledge searches (agent briefings) | 3077 |
+| Items retrieved | 5502 |
+| Notes given as context | 5283 |
+| Findings used in weighting | 219 |
 | Past mistakes recalled | 0 |
-| Semantic (Smart Connections) neighbours | 54 |
-| Findings reused on scored forecasts | 7 (agent right 43%) |
+| Semantic (Smart Connections) neighbours | 384 |
+| Findings reused on scored forecasts | 39 (agent right 54%) |
 
 Counted since 2026-12-05. Prose notes are context; only findings change an agent's weight.
 
 ## Proposed improvements (need the owner's approval)
-_None: no weakness has enough evidence yet. Proposals appear only from confirmed findings or performance measured on enough forecasts._
+- **Review the Day-Trading Terminal model.** Evidence: its probabilities are worse than the no-edge baseline over 115 forecasts (z -2.4). Test before adopting: walk-forward backtest of a recalibrated model on the same forecasts.
 
 Nothing here is applied automatically.

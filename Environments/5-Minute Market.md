@@ -10,8 +10,15 @@ Agents:
 - [[Agents/Hurst agent|Hurst agent]]
 - [[Agents/Anomaly detection agent|Anomaly detection agent]]
 - [[Agents/Directional forecasting agent|Directional forecasting agent]]
+- [[Agents/Fade · RSI 70m|Fade · RSI 70m]]
+- [[Agents/Fade · Range 240m|Fade · Range 240m]]
 
 ## Findings in this environment
-_None yet._
+- [[Findings/Fade · RSI 70m in US session (5m)|Fade · RSI 70m in US session (5m)]] · hypothesis
+- [[Findings/Fade · Range 240m in Europe session (5m)|Fade · Range 240m in Europe session (5m)]] · hypothesis
+- [[Findings/Fade · Range 240m in US session (5m)|Fade · Range 240m in US session (5m)]] · hypothesis
+- [[Findings/Fade · RSI 70m in Europe session (5m)|Fade · RSI 70m in Europe session (5m)]] · hypothesis
+- [[Findings/Fade · Range 240m in Late US session (5m)|Fade · Range 240m in Late US session (5m)]] · hypothesis
+- [[Findings/Fade · RSI 70m in Late US session (5m)|Fade · RSI 70m in Late US session (5m)]] · hypothesis
 
 Findings from one environment are never applied to another without being tested there.

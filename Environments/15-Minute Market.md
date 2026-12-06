@@ -12,8 +12,14 @@ Agents:
 - [[Agents/Statistical Regime Agent|Statistical Regime Agent]]
 - [[Agents/Price Distribution Agent|Price Distribution Agent]]
 - [[Agents/15-minute forecast model|15-minute forecast model]]
+- [[Agents/Fade · RSI 70m (15m)|Fade · RSI 70m (15m)]]
+- [[Agents/Fade · Range 60m (15m)|Fade · Range 60m (15m)]]
 
 ## Findings in this environment
-_None yet._
+- [[Findings/Fade · RSI 70m (15m) in US session (15m)|Fade · RSI 70m (15m) in US session (15m)]] · hypothesis
+- [[Findings/Fade · Range 60m (15m) in Late US session (15m)|Fade · Range 60m (15m) in Late US session (15m)]] · hypothesis
+- [[Findings/Fade · Range 60m (15m) in US session (15m)|Fade · Range 60m (15m) in US session (15m)]] · hypothesis
+- [[Findings/Fade · RSI 70m (15m) in Late US session (15m)|Fade · RSI 70m (15m) in Late US session (15m)]] · hypothesis
+- [[Findings/Fade · Range 60m (15m) in Europe session (15m)|Fade · Range 60m (15m) in Europe session (15m)]] · hypothesis
 
 Findings from one environment are never applied to another without being tested there.

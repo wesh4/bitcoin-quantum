@@ -1,0 +1,33 @@
+---
+tags: [finding, hypothesis, 5m, session]
+status: hypothesis
+agent: "Fade · RSI 70m"
+environment: 5m
+horizon: 5 minutes
+condition: "US session"
+formed: Engine Tournament (historical, Sep–Dec 2026)
+tested_out_of_sample: true
+knowledge: unverified
+confidence_z: 5.78
+updated: 2026-12-06T22:01:31.219Z
+---
+# Fade · RSI 70m: better than a coin flip in US session
+
+**Status:** hypothesis. Waiting for evidence: 7 of 30 later forecasts so far.
+
+| Field | Value |
+|---|---|
+| Agent | [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] |
+| Environment | [[Environments/5-Minute Market\|5-Minute Market]] (horizon: 5 minutes) |
+| Condition | [[Sessions/US session\|US session]] |
+| Research question | Does this agent point the right way more (or less) often than 50% in this condition? |
+| Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
+| Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
+| Evidence when formed (Engine Tournament (historical, Sep–Dec 2026)) | right 54% of 4211 (z = 5.78) |
+| Evidence since (out of sample) | right 57% of 7 (z = 0.38) |
+| Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
+
+See also: [[Bitcoin Quantum]] · [[Engine Tournament 2026-12-05]]
+
+## Reuse
+Used in 7 weighted forecasts; the agent was right in 57% of them (too few to judge).

@@ -16,6 +16,10 @@ Agents:
 - [[Agents/Agent J · Day-Trading Forecast|Agent J · Day-Trading Forecast]]
 
 ## Findings in this environment
-_None yet._
+- [[Findings/Agent I · Multi-Timeframe Confirmation in Asia session (day)|Agent I · Multi-Timeframe Confirmation in Asia session (day)]] · hypothesis
+- [[Findings/Agent A · Intraday Trend in Asia session (day)|Agent A · Intraday Trend in Asia session (day)]] · hypothesis
+- [[Findings/Agent H · Macro Intelligence in Trending, Normal vol (day)|Agent H · Macro Intelligence in Trending, Normal vol (day)]] · hypothesis
+- [[Findings/Agent D · VWAP in Trending, Normal vol (day)|Agent D · VWAP in Trending, Normal vol (day)]] · hypothesis
+- [[Findings/Agent I · Multi-Timeframe Confirmation in Trending, Low vol (day)|Agent I · Multi-Timeframe Confirmation in Trending, Low vol (day)]] · hypothesis
 
 Findings from one environment are never applied to another without being tested there.
