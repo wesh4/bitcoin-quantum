@@ -70,7 +70,8 @@ Similar-but-unlinked notes are drawn as dashed lines in the app's brain graph; t
 `tools/tournament.py` replays candle-based engines on months of history with a train / validation / holdout split, so an
 engine's record no longer has to wait for live calls. Data: Binance's public 1-minute archives (data.binance.vision).
 Results go to `output/` as proposals; nothing is promoted into the live bot without the owner's approval.
-The owner approved four fade agents (2026-12-05). The app's **Engine Tournament** page (Analytics) shows the leaderboard
+**Strategy Lab** (`tools/strategy_lab.py`) judges whole strategies by money after fees rather than hit rate; see
+[[Strategy Lab 2026-12-06]]. The owner approved four fade agents (2026-12-05). The app's **Engine Tournament** page (Analytics) shows the leaderboard
 (`kb/tournament`), the promoted agents' historical vs live records, and re-checks them on the app's own recorded history.
 
 ## Measuring it
