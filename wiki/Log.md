@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-06: AI Chart Trader page (`trader.js`): 4h checklist score, paper desk, 5-year backtest. 887 trades at 70+, +0.010R each, t 0.29: no proven edge. Higher scores did not do better. See [[output/AI Chart Trader 2026-12-06]].
 - 2026-12-06: Smart Money page (`smc.js`): port of joshyattridge/smart-money-concepts (MIT), matching the Python library output on a fixed sample; chart with order blocks, fair value gaps, liquidity, BOS/CHoCH and sweeps; signal log; new 15m signals in the activity feed. Not yet tested as a predictor.
 - 2026-12-06: Strategy Lab run 2 (owner's point about the market backdrop): added 7d/30d trend and distance below the 30-day high, re-ran on five years of data incl. the 2022 bear market. 9,600 ideas, 44 kept, 0 survived a fresh 15-month holdout, but losses shrank to about −4/−28 bp a trade. See [[Strategy Lab 2026-12-06]].
 - 2026-12-06: Order Flow page (`flow.js`): liquidity heatmap from the live Crypto.com book with trade bubbles, per-minute delta and cumulative delta, open interest, walls and a wall log (pulled vs traded through, also in the activity feed). Design after flowsurface, re-implemented (GPL). Test: `tests/flow.test.js`.

@@ -10,6 +10,7 @@ through claude.ai connectors and history is saved in the artifact's database. Se
 | `quant.js` | `BQ.Q` | Pure maths: statistics, GARCH, HMM, ridge regression, Hurst. No DOM. |
 | `core.js` | `BQ.U`, `BQ.M`, `BQ.S`, `BQ.Feed`, `BQ.Bus`, `BQ.Store` | Live Crypto.com feed, market state, candle store, event bus, database storage. |
 | `news.js` | | Bitcoin headlines from CoinGecko, shown as published, never rated bullish or bearish. |
+| `trader.js` | `BQ.Trader` | AI Chart Trader: fixed 0–100 checklist on closed 4h candles, paper plans (entry, 1.5 ATR stop, 1R/2R targets) stored in `trader/desk`; 5-year backtest in `kb/chartrader` (`tools/chart_trader_bt.js`). |
 | `smc.js` | `BQ.SMC` | Smart Money Concepts (swings, BOS/CHoCH, order blocks, fair value gaps, liquidity), ported from joshyattridge/smart-money-concepts (MIT) and checked against it (`tests/smc.test.js`). No forced last-candle swing; every signal is stamped when it became knowable. |
 | `flow.js` | `BQ.Flow` | Order flow: 30 min of book snapshots for the heatmap, wall tracking (pulled vs traded through), per-minute delta. Design after flowsurface (re-implemented; GPL). |
 | `pm.js` | `BQ.PM` | Polymarket US Bitcoin Up/Down lines; crowd odds at each window's open vs the bot's call, scored on the official result (`pm/day-*`). |
