@@ -9,7 +9,7 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   // an open 5-minute forecast saved by an earlier session: it must resolve after loading (the database returns read-only documents)
   await p.addInitScript(() => { const t0 = Date.parse('2026-12-05T13:50:00Z'), id = '5m-' + t0; window.__db['ledger/5m-20261205'] = { env: '5m', day: '20261205', f: { [id]: { id, env: '5m', t0, t1: t0 + 300000, iss: t0 + 3000, late: false, s: 1, b: 0.0004, p: [0.4, 0.2, 0.4], p0: [0.4, 0.2, 0.4], pb: 0.5, mu: 0, sg: 0.002, nu: 5, d: 0, cf: 40, cf0: 40, rg: 'NM', a: { l5: 40 }, x: [], rv: [], st: 'open' } } }; });
   const TOURFIX = JSON.parse(require('fs').readFileSync(path.join(__dirname, 'tournament-fixture.json'), 'utf8'));
-  await p.addInitScript(fx => { window.__db['kb/tournament'] = fx.kb; window.__db['memory/seed'] = fx.seed; window.__db['kb/strategylab'] = fx.lab; window.__db['kb/chartrader'] = fx.chartrader; }, TOURFIX);
+  await p.addInitScript(fx => { window.__db['kb/tournament'] = fx.kb; window.__db['memory/seed'] = fx.seed; window.__db['kb/strategylab'] = fx.lab; window.__db['kb/chartrader'] = fx.chartrader; window.__db['kb/paths'] = fx.paths; }, TOURFIX);
   await p.goto('file://' + path.join(dir, 'index.html'));
   for (let i = 0; i < 280; i++) { await p.clock.runFor(5000); }   // ~22 minutes of simulated market
   console.log(await p.evaluate(() => JSON.stringify({ feed: BQ.Feed.state, note: BQ.Feed.note, ready: BQ.M.ready, m1: BQ.M.m1.length, price: BQ.M.price, ticks: BQ.E.ticks, calls: BQ.Feed.calls, errs: BQ.Feed.errs })));
@@ -37,6 +37,9 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   await p.evaluate(() => { location.hash = 'trader'; }); await p.clock.runFor(9000);
   const ct = await p.evaluate(() => ({ now: document.querySelector('#ct-now').innerText.split('\n').slice(0, 8), bt: document.querySelector('#ct-bt').innerText.split('\n').slice(0, 6), desk: document.querySelector('#ct-desk').innerText.split('\n').slice(0, 4) }));
   console.log('chart trader:', JSON.stringify(ct, null, 1)); await p.screenshot({ path: path.join(S, 'trader.png'), fullPage: true });
+  await p.evaluate(() => { location.hash = 'paths'; }); await p.clock.runFor(6000);
+  const pa = await p.evaluate(() => ({ top: document.querySelector('#pa-top').innerText.split('\n').slice(0, 8), plan: document.querySelector('#pa-plan').innerText.split('\n').slice(0, 8), bt: document.querySelector('#pa-bt').innerText.split('\n').slice(0, 8) }));
+  console.log('price paths:', JSON.stringify(pa, null, 1)); await p.screenshot({ path: path.join(S, 'paths.png'), fullPage: true });
   await p.evaluate(() => { location.hash = 'flow'; }); await p.clock.runFor(6000);
   const flow = await p.evaluate(() => ({ snaps: BQ.Flow.snaps.length, walls: BQ.Flow.biggest().length, events: BQ.Flow.events.slice(0, 3), wallsTxt: document.querySelector('#fl-walls').innerText.split('\n').slice(0, 4), log: document.querySelector('#fl-log').innerText.split('\n').slice(0, 3), oi: document.querySelector('#fl-oin').innerText }));
   console.log('order flow:', JSON.stringify(flow, null, 1)); await p.screenshot({ path: path.join(S, 'flow.png'), fullPage: true });
