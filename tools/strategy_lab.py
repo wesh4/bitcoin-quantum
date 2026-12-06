@@ -40,8 +40,9 @@ def ema(x, n):
 
 
 def roll(x, n, f):
-    from numpy.lib.stride_tricks import sliding_window_view as sw
-    out = np.full(len(x), np.nan); out[n - 1:] = f(sw(x, n), axis=1); return out
+    import pandas as pd   # O(n) rolling windows; a sliding view of years of bars would not fit in memory
+    r = pd.Series(x).rolling(n, min_periods=n)
+    return {np.max: r.max, np.min: r.min, np.sum: r.sum, np.mean: r.mean}[f]().to_numpy()
 
 
 def features(B):
@@ -57,6 +58,9 @@ def features(B):
     F["volatility ratio 4h/1d"] = np.sqrt(roll(r ** 2, 48, np.mean) / (roll(r ** 2, 288, np.mean) + 1e-18))
     F["volume ratio 1h/1d"] = cs(v, 12) / 12 / (cs(v, 288) / 288 + 1e-12)
     F["hour (UTC)"] = ((B["t"] // 3600) % 24).astype(float)
+    # market backdrop (owner's request, 2026-12-06): is Bitcoin in a longer slide? 7- and 30-day trend, distance from the 30-day high
+    for n, lab in [(2016, "7d"), (8640, "30d")]: F[f"return {lab}"] = lc - np.concatenate([np.full(n, np.nan), lc[:-n]])
+    F["below 30d high"] = c / roll(h, 8640, np.max) - 1
     return F
 
 

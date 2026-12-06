@@ -34,3 +34,16 @@ Built from [[Engine Tournament 2026-12-05]] and [[Learning Loop]]. Code: `tools/
 - No strategy is promoted. The lab keeps hunting as new data arrives; a strategy is promoted only after it beats the holdout
   and the owner approves.
 - Statistical research, not financial advice.
+
+## Run 2: five years, with the market backdrop (owner's request)
+The owner pointed out that the "buy the dip" ideas failed because Bitcoin was sliding to yearly lows. Checked: the first run's
+training months had a +2% 30-day trend and the holdout −13%, so the lab had never seen a slide.
+- Added three backdrop features: 7-day and 30-day trend, distance below the 30-day high.
+- Re-ran on **five years** of Binance 1-minute data (Jan 2022 – Dec 4 2026, including the 2022 bear market).
+  Train 2022-01 → 2024-06 (21% of the time in a 10%+ 30-day slide), validation → 2025-09, **holdout 2025-09 → 2026-12**
+  (a fresh 15 months, never used before).
+- **9,600 ideas, 44 kept, 0 survived the holdout.** But the losses shrank from about −40/−70 bp to about −4/−28 bp a trade, and
+  one "sell the rally in a downtrend" short (volume spike at the top of the 1-hour range while the 1-day trend is down) came
+  out flat (+1.2 bp over 57 trades).
+- A warning sign the lab now shows: "take 0.5% profit, no stop" ideas win 85–100% of the time and still lose money, because the
+  rare losses are large.
