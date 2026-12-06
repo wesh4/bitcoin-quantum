@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-06: Order Flow page (`flow.js`): liquidity heatmap from the live Crypto.com book with trade bubbles, per-minute delta and cumulative delta, open interest, walls and a wall log (pulled vs traded through, also in the activity feed). Design after flowsurface, re-implemented (GPL). Test: `tests/flow.test.js`.
 - 2026-12-06: Strategy Lab (`tools/strategy_lab.py`, RD-Agent-style loop, freqtrade-style accounting): 9,000 strategies after 6 bp fees; 36 kept on validation, 0 survived the holdout. The fade engines' 53% hit rate makes ~0 bp a trade before costs. Shown on the Engine Tournament page. See [[Strategy Lab 2026-12-06]].
 - 2026-12-05: Owner-requested features inspired by a site he liked (own design, nothing copied): starfield theme with glass panels; Session Replay (hidden past BTC session, 78 five-minute bars, paper ticket with stops/targets and 2× margin, scored against holding); Bitcoin vs Markets (BTC vs SPY/QQQ/GLD/UUP/TLT indexed to 100, replay scrubber, returns, 90-day correlation).
 - 2026-12-05: Prediction Markets page: Polymarket US Bitcoin 5m/15m lines from the `Blinko line` connector (owner approved; Blinko-line-2 stays unused). Crowd odds at the open vs the bot's opening call, scored on the official result; heat map of recent windows. See [[Data Sources]].

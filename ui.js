@@ -456,6 +456,7 @@ function qEv(e) {
     case 'backfill': return [`History backfill: ${e.n} one-minute bars filled from Twelve Data`, 'data'];
     case 'backfill.err': return [`History backfill failed (${e.code})`, 'data'];
     case 'memory': return [`Agent memory rescored ${e.n} resolved forecast${e.n === 1 ? '' : 's'}`, 'ops'];
+    case 'flow.wall': return [e.txt, e.kind === 'pulled' ? 'risk' : 'ops'];
     case 'memory.lesson': return [`${N(e.id)}: ${e.txt || (e.strong ? 'trusted more' : 'trusted less')}`, 'ops'];
     case 'kb.retrieve': return [`${N(e.id)} looked up ${(e.keys || []).length} of its findings for the current conditions`, 'kb'];
     case 'kb.finding': return [`New ${e.status === 'hypothesis' ? 'hypothesis' : 'finding (' + e.status + ')'}: ${kbF(e.key)}`, 'kb'];
@@ -765,6 +766,48 @@ page({ id: 'perf', title: 'Performance & Backtesting',
   events: { bt: async b => { if (stash.btBusy) return; const env = b.dataset.env; stash.btBusy = { env, p: 0 }; update(true); try { stash.bt = await X.backtest(env, p => { stash.btBusy.p = p; }); } catch (e) { stash.bt = { note: 'Backtest failed: ' + e.message }; } stash.btBusy = null; update(true); } },
 });
 
+/* Order Flow: resting-liquidity heatmap, delta, open interest and walls (flow.js; design after flowsurface, re-implemented) */
+const FLC = [[8, 12, 30], [20, 60, 140], [39, 211, 245], [245, 197, 66], [255, 255, 255]];
+const flCol = v => { v = Math.max(0, Math.min(1, v)) * (FLC.length - 1); const i = Math.min(FLC.length - 2, Math.floor(v)), f = v - i, a = FLC[i], b = FLC[i + 1]; return `rgb(${a.map((x, k) => Math.round(x + (b[k] - x) * f)).join(',')})`; };
+function flHeat(g, W, H) {
+  const F = BQ.Flow, sn = F && F.snaps; if (!sn || sn.length < 3) return Ch.empty(g, W, H, 'Building the heatmap from the live book…');
+  const padR = 64, padB = 18, w = W - padR, h = H - padB, t1 = sn[sn.length - 1].t, t0 = Math.max(sn[0].t, t1 - 30 * MIN), mid = sn[sn.length - 1].mid, span = mid * 0.0035, lo = mid - span, hi = mid + span;
+  const x = t => (t - t0) / (t1 - t0 || 1) * w, y = p => h - (p - lo) / (hi - lo) * h, cell = Math.max(2, h / ((hi - lo) / 5));
+  g.fillStyle = '#05070d'; g.fillRect(0, 0, w, h);
+  let all = []; for (const s of sn) for (const q of s.lv.values()) all.push(q); all.sort((a, b) => a - b); const p95 = all[Math.floor(all.length * 0.97)] || 1;
+  for (let i = 0; i < sn.length; i++) { const s = sn[i]; if (s.t < t0) continue; const x0 = x(s.t), x1 = i + 1 < sn.length ? x(sn[i + 1].t) : w; for (const [p, q] of s.lv) { if (p < lo || p > hi) continue; g.fillStyle = flCol(Math.log1p(q) / Math.log1p(p95)); g.fillRect(x0, y(p) - cell / 2, Math.max(1, x1 - x0 + 0.5), cell); } }
+  g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = 1.2; g.beginPath(); sn.forEach((s, i) => { if (s.t < t0) return; const px = x(s.t), py = y(s.mid); i ? g.lineTo(px, py) : g.moveTo(px, py); }); g.stroke();
+  for (const tr of M.trades) { if (tr.t < t0 || tr.p < lo || tr.p > hi) continue; const r = Math.min(9, 1.2 + Math.sqrt(tr.q) * 4); g.fillStyle = tr.s > 0 ? 'rgba(32,212,154,.55)' : 'rgba(255,77,106,.55)'; g.beginPath(); g.arc(x(tr.t), y(tr.p), r, 0, 6.283); g.fill(); }
+  for (const wl of BQ.Flow.biggest().slice(0, 4)) { if (wl.p < lo || wl.p > hi) continue; g.strokeStyle = wl.side === 'bid' ? '#20d49a' : '#ff4d6a'; g.setLineDash([3, 3]); g.beginPath(); g.moveTo(x(wl.firstT), y(wl.p)); g.lineTo(w, y(wl.p)); g.stroke(); g.setLineDash([]); }
+  g.fillStyle = '#8695a7'; g.font = '11px "IBM Plex Mono", monospace'; g.textAlign = 'left';
+  for (let k = 0; k <= 4; k++) { const p = lo + (hi - lo) * k / 4; g.fillText('$' + Math.round(p).toLocaleString(), w + 6, y(p) + 4); }
+  g.textAlign = 'center'; for (let k = 0; k <= 3; k++) { const t = t0 + (t1 - t0) * k / 3; g.fillText(U.hm(t), Math.min(w - 20, Math.max(20, x(t))), H - 4); }
+}
+function flDelta(g, W, H) {
+  const d = BQ.Flow ? BQ.Flow.delta(60).filter(b => b.bv + b.sv > 0) : []; if (d.length < 3) return Ch.empty(g, W, H, 'Needs a few minutes of live trades');
+  const padR = 64, w = W - padR, h = H - 18, mx = Math.max(...d.map(b => Math.abs(b.d))) || 1, cmx = Math.max(...d.map(b => Math.abs(b.cum))) || 1, bw = w / d.length;
+  g.strokeStyle = 'rgba(148,180,220,.15)'; g.beginPath(); g.moveTo(0, h / 2); g.lineTo(w, h / 2); g.stroke();
+  d.forEach((b, i) => { const bh = b.d / mx * h * 0.45; g.fillStyle = b.d >= 0 ? 'rgba(32,212,154,.7)' : 'rgba(255,77,106,.7)'; g.fillRect(i * bw + 1, h / 2 - Math.max(bh, 0), Math.max(1, bw - 2), Math.abs(bh)); });
+  g.strokeStyle = '#f5c542'; g.lineWidth = 1.6; g.beginPath(); d.forEach((b, i) => { const px = i * bw + bw / 2, py = h / 2 - b.cum / cmx * h * 0.45; i ? g.lineTo(px, py) : g.moveTo(px, py); }); g.stroke();
+  g.fillStyle = '#8695a7'; g.font = '11px "IBM Plex Mono", monospace'; g.textAlign = 'left'; g.fillText('bars: buy − sell per minute', 4, 12); g.fillStyle = '#f5c542'; g.fillText('line: cumulative ' + (d[d.length - 1].cum >= 0 ? '+' : '') + d[d.length - 1].cum.toFixed(1) + ' BTC', 4, 26);
+  g.fillStyle = '#8695a7'; g.textAlign = 'center'; g.fillText(U.hm(d[0].t), 24, H - 4); g.fillText(U.hm(d[d.length - 1].t), w - 24, H - 4);
+}
+page({ id: 'flow', title: 'Order Flow', cls: 'flowpage',
+  html: () => `<section class="hero"><div class="hd"><h1>Order Flow</h1><p class="lede">Where the resting orders sit, who is hitting them, and when a big wall disappears. Live Crypto.com book (50 levels every 2 s) and trade tape. Design after flowsurface.</p></div></section>
+  ${K.card('Liquidity heatmap · last 30 minutes', K.fig('fl-heat', 420) + `<p class="note">Brighter = more BTC resting at that price ($5 buckets). Dots = trades (green bought, red sold; size = amount). Dashed lines = current walls.</p>`)}
+  <div class="cols">${K.card('Delta · last 60 minutes', K.fig('fl-delta', 220))}${K.card('Open interest · perpetual', K.fig('fl-oi', 220) + K.slot('fl-oin'))}</div>
+  <div class="cols">${K.card('Walls now', K.slot('fl-walls'), { sub: 'A wall = a $5 price bucket holding at least 4× the typical bucket and at least 3 BTC, within the 50 visible levels.' })}${K.card('Wall log', K.slot('fl-log'), { sub: 'Pulled = the wall vanished before price reached it (often spoofing or a change of mind). Traded through = price reached it and ate it. Walls that last under 10 s are ignored.' })}</div>`,
+  slots: {
+    'fl-walls': () => { const W = BQ.Flow ? BQ.Flow.biggest().slice(0, 8) : []; if (!W.length) return `<p class="note">No walls right now.</p>`; const p = M.price;
+      return K.table(['Side', 'Price', 'Size', 'Distance', 'Standing for'], W.map(w => [{ v: w.side === 'bid' ? 'BID' : 'ASK', c: w.side === 'bid' ? 'u' : 'd' }, U.usd(w.p, 0), w.q.toFixed(2) + ' BTC', fin(p) ? ((w.p / p - 1) * 100).toFixed(2) + '%' : '—', Math.round((U.now() - w.firstT) / 1000) + ' s'])); },
+    'fl-log': () => { const E2 = BQ.Flow ? BQ.Flow.events : []; if (!E2.length) return `<p class="note">No walls pulled or traded through yet. They appear here and in the activity feed.</p>`;
+      return K.table(['Time', 'Wall', 'Biggest', 'What happened', 'Lasted'], E2.slice(0, 12).map(e => [U.hm(e.t), (e.side === 'bid' ? 'Bid ' : 'Ask ') + U.usd(e.p, 0), e.max.toFixed(2) + ' BTC', { v: e.kind === 'pulled' ? 'Pulled' : 'Traded through', c: e.kind === 'pulled' ? 'd' : '' }, Math.round(e.age / 1000) + ' s'])); },
+    'fl-oin': () => { const h = M.oiHist; if (!h || h.length < 2) return ''; const a = h[0], b = h[h.length - 1], d = b.oi - a.oi; return `<p class="note">${U.fmt ? '' : ''}Open interest ${b.oi.toLocaleString(undefined, { maximumFractionDigits: 1 })} · ${d >= 0 ? '+' : ''}${d.toLocaleString(undefined, { maximumFractionDigits: 1 })} since ${esc(U.hm(a.t))}. Rising with price = new longs; rising as price falls = new shorts.</p>`; },
+  },
+  charts: { 'fl-heat': { every: 2000, draw: flHeat }, 'fl-delta': { every: 3000, draw: flDelta },
+    'fl-oi': { every: 6000, draw: (g, W, H) => { const h = M.oiHist || []; if (h.length < 2) return Ch.empty(g, W, H, 'Collecting open interest…'); Ch.lines(g, W, H, { xType: 'time', xFmt: v => U.hm(v), series: [{ x: h.map(p => p.t), y: h.map(p => p.oi), color: '#a78bfa', label: 'open interest' }], yFmt: v => v.toLocaleString(undefined, { maximumFractionDigits: 0 }) }); } } },
+});
+
 /* Session Replay: a hidden past Bitcoin session, 78 five-minute bars, paper trading only.
    Fills: market orders at the next bar's open ± 1 bp (2 bp spread), 0.02% commission ($1 min); stops at the stop price
    less 0.03% slippage; if a bar touches both stop and target, the stop is assumed first. Up to 2× margin. Flat at the bell. */
@@ -1004,14 +1047,14 @@ function starfield() {
 }
 
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
-const NAVL = { sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
+const NAVL = { flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
 const NAVK = { m5: '#27d3f5', m15: '#a78bfa', day: '#ff9f43', city: '#3ee0c8', chart: '#27d3f5', brain: '#ff5a4e' };
-const ICO = { more: 'M4 6h16M4 12h16M4 18h16', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
+const ICO = { more: 'M4 6h16M4 12h16M4 18h16', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
   city: 'M3 21h18M5 21V9l5-3v15M10 21V4l9 5v12M13 11h3M13 15h3', brain: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M5 7.5h14M5 16.5h14M12 12m-1.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0', compare: 'M8 3v18M16 3v18M3 8h5M16 16h5', tracker: 'M3 12h4l3-8 4 16 3-8h4', agents: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-2-5.6-5-6.5', options: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
   vol: 'M2 12c3-8 5-8 8 0s5 8 8 0c1-2.5 2-4 4-4', liq: 'M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z', structure: 'M4 20l5-8 4 5 7-13M16 4h4v4', models: 'M7 7h10v10H7zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3', perf: 'M4 20h16M7 16v-5M12 16V6M17 16v-8', config: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z' };
 const ico = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[id] || ICO.overview}"/></svg>`;
 const navA = (id, short) => `<a href="#${id}" data-nav="${id}"${NAVK[id] ? ` style="--k:${NAVK[id]}"` : ''}>${ico(id)}<span>${esc(short || NAVL[id])}</span>${NAVK[id] && !short ? '<i></i>' : ''}</a>`;
-const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
+const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'flow', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
 function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div><b>Bitcoin Quantum</b><small>BTC intelligence terminal</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;

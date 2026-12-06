@@ -7,6 +7,7 @@
 
 ## Tests (run after every major change)
 - `node tests/memory.test.js`
+- `node tests/flow.test.js`: order-flow wall tracking.
 - `NODE_PATH=$(npm root -g) node tests/simulate.js`: the whole app in headless Chromium on a simulated market.
   `tests/mock-claude.js` stands in for the connectors and database.
 - A smoke test visits all 17 pages, on desktop and phone.

@@ -31,6 +31,9 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   console.log('after injected record:', JSON.stringify(r2));
   await p.evaluate(() => { location.hash = 'agents'; }); await p.clock.runFor(2000);
   await p.screenshot({ path: path.join(S, 'agents-live.png'), fullPage: false });
+  await p.evaluate(() => { location.hash = 'flow'; }); await p.clock.runFor(6000);
+  const flow = await p.evaluate(() => ({ snaps: BQ.Flow.snaps.length, walls: BQ.Flow.biggest().length, events: BQ.Flow.events.slice(0, 3), wallsTxt: document.querySelector('#fl-walls').innerText.split('\n').slice(0, 4), log: document.querySelector('#fl-log').innerText.split('\n').slice(0, 3), oi: document.querySelector('#fl-oin').innerText }));
+  console.log('order flow:', JSON.stringify(flow, null, 1)); await p.screenshot({ path: path.join(S, 'flow.png'), fullPage: true });
   await p.evaluate(() => { location.hash = 'vs'; }); await p.clock.runFor(6000);
   await p.evaluate(() => document.querySelector('[data-act="vsPlay"]').click()); await p.clock.runFor(3000);
   const vs = await p.evaluate(() => ({ note: document.querySelector('#vs-note').innerText, leg: document.querySelector('#vs-legend').innerText, ret: document.querySelector('#vs-ret').innerText.split('\n').slice(0, 3), cor: document.querySelector('#vs-cor').innerText.split('\n').slice(0, 3), date: document.querySelector('#vs-date').innerText }));
