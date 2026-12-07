@@ -1,0 +1,3300 @@
+{
+ "results": [
+  {
+   "horizon": "5m",
+   "bars": 518671,
+   "systems": 20678,
+   "passed": 0,
+   "picks": [],
+   "dir_passed": 3544,
+   "dir_picks": [
+    {
+     "rule": "RSI 6 top 20% and return 2 bars high half",
+     "call": "DOWN",
+     "train": {
+      "n": 56248,
+      "hit": 0.5501,
+      "z": 23.77
+     },
+     "val": {
+      "n": 13546,
+      "hit": 0.5321,
+      "z": 7.48
+     },
+     "hold": {
+      "n": 24462,
+      "hit": 0.5369,
+      "z": 11.53
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and position in 20-bar range high half",
+     "call": "DOWN",
+     "train": {
+      "n": 62342,
+      "hit": 0.5468,
+      "z": 23.39
+     },
+     "val": {
+      "n": 15078,
+      "hit": 0.5307,
+      "z": 7.54
+     },
+     "hold": {
+      "n": 27549,
+      "hit": 0.535,
+      "z": 11.63
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and RSI 6 high half",
+     "call": "DOWN",
+     "train": {
+      "n": 63126,
+      "hit": 0.5467,
+      "z": 23.44
+     },
+     "val": {
+      "n": 15178,
+      "hit": 0.5303,
+      "z": 7.47
+     },
+     "hold": {
+      "n": 27892,
+      "hit": 0.5349,
+      "z": 11.66
+     }
+    },
+    {
+     "rule": "RSI 6 top 20%",
+     "call": "DOWN",
+     "train": {
+      "n": 63126,
+      "hit": 0.5467,
+      "z": 23.44
+     },
+     "val": {
+      "n": 15178,
+      "hit": 0.5303,
+      "z": 7.47
+     },
+     "hold": {
+      "n": 27892,
+      "hit": 0.5349,
+      "z": 11.66
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and distance from 20-bar average high half",
+     "call": "DOWN",
+     "train": {
+      "n": 63082,
+      "hit": 0.5467,
+      "z": 23.44
+     },
+     "val": {
+      "n": 15175,
+      "hit": 0.5303,
+      "z": 7.46
+     },
+     "hold": {
+      "n": 27873,
+      "hit": 0.5349,
+      "z": 11.66
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and return 6 bars high half",
+     "call": "DOWN",
+     "train": {
+      "n": 62067,
+      "hit": 0.5469,
+      "z": 23.39
+     },
+     "val": {
+      "n": 14932,
+      "hit": 0.5303,
+      "z": 7.41
+     },
+     "hold": {
+      "n": 27409,
+      "hit": 0.5353,
+      "z": 11.7
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and return 3 bars high half",
+     "call": "DOWN",
+     "train": {
+      "n": 59333,
+      "hit": 0.5477,
+      "z": 23.22
+     },
+     "val": {
+      "n": 14293,
+      "hit": 0.5312,
+      "z": 7.45
+     },
+     "hold": {
+      "n": 25915,
+      "hit": 0.535,
+      "z": 11.27
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and RSI 14 high half",
+     "call": "DOWN",
+     "train": {
+      "n": 62650,
+      "hit": 0.5464,
+      "z": 23.25
+     },
+     "val": {
+      "n": 15084,
+      "hit": 0.53,
+      "z": 7.38
+     },
+     "hold": {
+      "n": 27617,
+      "hit": 0.5354,
+      "z": 11.75
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and buyer share 6 bars high half",
+     "call": "DOWN",
+     "train": {
+      "n": 52370,
+      "hit": 0.5495,
+      "z": 22.65
+     },
+     "val": {
+      "n": 11549,
+      "hit": 0.5364,
+      "z": 7.83
+     },
+     "hold": {
+      "n": 22046,
+      "hit": 0.54,
+      "z": 11.87
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and return 12 bars high half",
+     "call": "DOWN",
+     "train": {
+      "n": 61032,
+      "hit": 0.5464,
+      "z": 22.93
+     },
+     "val": {
+      "n": 14642,
+      "hit": 0.5308,
+      "z": 7.45
+     },
+     "hold": {
+      "n": 26907,
+      "hit": 0.5347,
+      "z": 11.39
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 2 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 56461,
+      "hit": 0.5513,
+      "z": 24.36
+     },
+     "val": {
+      "n": 13577,
+      "hit": 0.5258,
+      "z": 6.02
+     },
+     "hold": {
+      "n": 25995,
+      "hit": 0.5261,
+      "z": 8.42
+     }
+    },
+    {
+     "rule": "distance from 20-bar average bottom 20% and return 2 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 47750,
+      "hit": 0.555,
+      "z": 24.03
+     },
+     "val": {
+      "n": 12006,
+      "hit": 0.5288,
+      "z": 6.32
+     },
+     "hold": {
+      "n": 22153,
+      "hit": 0.5305,
+      "z": 9.08
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and distance from 20-bar average low half",
+     "call": "UP",
+     "train": {
+      "n": 63107,
+      "hit": 0.5479,
+      "z": 24.09
+     },
+     "val": {
+      "n": 15134,
+      "hit": 0.5252,
+      "z": 6.21
+     },
+     "hold": {
+      "n": 29280,
+      "hit": 0.5251,
+      "z": 8.59
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and RSI 6 low half",
+     "call": "UP",
+     "train": {
+      "n": 63126,
+      "hit": 0.548,
+      "z": 24.1
+     },
+     "val": {
+      "n": 15139,
+      "hit": 0.5251,
+      "z": 6.18
+     },
+     "hold": {
+      "n": 29289,
+      "hit": 0.5251,
+      "z": 8.6
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20%",
+     "call": "UP",
+     "train": {
+      "n": 63126,
+      "hit": 0.548,
+      "z": 24.1
+     },
+     "val": {
+      "n": 15139,
+      "hit": 0.5251,
+      "z": 6.18
+     },
+     "hold": {
+      "n": 29289,
+      "hit": 0.5251,
+      "z": 8.6
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and position in 20-bar range low half",
+     "call": "UP",
+     "train": {
+      "n": 62318,
+      "hit": 0.5481,
+      "z": 24.03
+     },
+     "val": {
+      "n": 14977,
+      "hit": 0.5253,
+      "z": 6.2
+     },
+     "hold": {
+      "n": 29008,
+      "hit": 0.5251,
+      "z": 8.54
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and RSI 14 low half",
+     "call": "UP",
+     "train": {
+      "n": 62598,
+      "hit": 0.5479,
+      "z": 23.96
+     },
+     "val": {
+      "n": 15003,
+      "hit": 0.525,
+      "z": 6.13
+     },
+     "hold": {
+      "n": 28990,
+      "hit": 0.5255,
+      "z": 8.68
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and RSI 28 high half",
+     "call": "DOWN",
+     "train": {
+      "n": 57147,
+      "hit": 0.5475,
+      "z": 22.72
+     },
+     "val": {
+      "n": 13821,
+      "hit": 0.531,
+      "z": 7.29
+     },
+     "hold": {
+      "n": 25069,
+      "hit": 0.537,
+      "z": 11.7
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 6 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 62075,
+      "hit": 0.5479,
+      "z": 23.85
+     },
+     "val": {
+      "n": 14937,
+      "hit": 0.5251,
+      "z": 6.13
+     },
+     "hold": {
+      "n": 28766,
+      "hit": 0.5245,
+      "z": 8.3
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 10% and return 2 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 29852,
+      "hit": 0.5678,
+      "z": 23.43
+     },
+     "val": {
+      "n": 7471,
+      "hit": 0.5377,
+      "z": 6.51
+     },
+     "hold": {
+      "n": 14633,
+      "hit": 0.5362,
+      "z": 8.75
+     }
+    }
+   ],
+   "ml": {
+    "logistic regression": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 61180,
+       "hit": 0.5034,
+       "z": 1.67
+      },
+      {
+       "conf": "50-80%",
+       "n": 40773,
+       "hit": 0.5159,
+       "z": 6.4
+      },
+      {
+       "conf": "80-90%",
+       "n": 15153,
+       "hit": 0.5324,
+       "z": 7.99
+      },
+      {
+       "conf": "90-100%",
+       "n": 15949,
+       "hit": 0.5461,
+       "z": 11.65
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.497,
+      "2025-10-01": 0.517,
+      "2026-01-01": 0.522,
+      "2026-04-01": 0.517,
+      "2026-07-01": 0.512,
+      "2026-10-01": 0.516
+     },
+     "val_direction_hit": 0.5093,
+     "hold_n": 133055,
+     "trade_share": 0.1,
+     "train": {
+      "n": 31564,
+      "bp": -5.53,
+      "hit": 0.367,
+      "t": -39.04
+     },
+     "val": {
+      "n": 8711,
+      "bp": -5.59,
+      "hit": 0.2971,
+      "t": -29.71
+     },
+     "hold": {
+      "n": 15949,
+      "bp": -5.71,
+      "hit": 0.3042,
+      "t": -37.85
+     },
+     "hold_direction_hit": 0.5156
+    },
+    "gradient boosting": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 58680,
+       "hit": 0.5041,
+       "z": 1.99
+      },
+      {
+       "conf": "50-80%",
+       "n": 40876,
+       "hit": 0.5187,
+       "z": 7.56
+      },
+      {
+       "conf": "80-90%",
+       "n": 15494,
+       "hit": 0.5313,
+       "z": 7.79
+      },
+      {
+       "conf": "90-100%",
+       "n": 18005,
+       "hit": 0.5441,
+       "z": 11.83
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.511,
+      "2025-10-01": 0.522,
+      "2026-01-01": 0.522,
+      "2026-04-01": 0.517,
+      "2026-07-01": 0.512,
+      "2026-10-01": 0.515
+     },
+     "val_direction_hit": 0.5125,
+     "hold_n": 133055,
+     "trade_share": 0.1,
+     "train": {
+      "n": 31564,
+      "bp": -3.62,
+      "hit": 0.3893,
+      "t": -29.31
+     },
+     "val": {
+      "n": 6267,
+      "bp": -5.54,
+      "hit": 0.303,
+      "t": -24.96
+     },
+     "hold": {
+      "n": 18005,
+      "bp": -5.66,
+      "hit": 0.2939,
+      "t": -42.4
+     },
+     "hold_direction_hit": 0.5172
+    }
+   },
+   "base": {
+    "always_up": {
+     "train": {
+      "n": 315632,
+      "bp": -5.98,
+      "hit": 0.2662,
+      "t": -196.65
+     },
+     "val": {
+      "n": 69984,
+      "bp": -5.98,
+      "hit": 0.2482,
+      "t": -112.16
+     },
+     "hold": {
+      "n": 133055,
+      "bp": -6.06,
+      "hit": 0.235,
+      "t": -149.92
+     }
+    },
+    "avg_abs_move_bp": 8.9
+   },
+   "hold_from": "2025-09-01",
+   "features": 34
+  },
+  {
+   "horizon": "15m",
+   "bars": 172890,
+   "systems": 20678,
+   "passed": 0,
+   "picks": [],
+   "dir_passed": 3136,
+   "dir_picks": [
+    {
+     "rule": "RSI 6 bottom 20% and streak low half",
+     "call": "UP",
+     "train": {
+      "n": 20290,
+      "hit": 0.5708,
+      "z": 20.16
+     },
+     "val": {
+      "n": 4894,
+      "hit": 0.5443,
+      "z": 6.2
+     },
+     "hold": {
+      "n": 9527,
+      "hit": 0.5403,
+      "z": 7.86
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and position in 20-bar range low half",
+     "call": "UP",
+     "train": {
+      "n": 20758,
+      "hit": 0.5689,
+      "z": 19.86
+     },
+     "val": {
+      "n": 4991,
+      "hit": 0.5438,
+      "z": 6.19
+     },
+     "hold": {
+      "n": 9756,
+      "hit": 0.5406,
+      "z": 8.02
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and RSI 6 low half",
+     "call": "UP",
+     "train": {
+      "n": 21041,
+      "hit": 0.5685,
+      "z": 19.88
+     },
+     "val": {
+      "n": 5053,
+      "hit": 0.5428,
+      "z": 6.09
+     },
+     "hold": {
+      "n": 9893,
+      "hit": 0.5394,
+      "z": 7.83
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20%",
+     "call": "UP",
+     "train": {
+      "n": 21041,
+      "hit": 0.5685,
+      "z": 19.88
+     },
+     "val": {
+      "n": 5053,
+      "hit": 0.5428,
+      "z": 6.09
+     },
+     "hold": {
+      "n": 9893,
+      "hit": 0.5394,
+      "z": 7.83
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and distance from 20-bar average low half",
+     "call": "UP",
+     "train": {
+      "n": 21029,
+      "hit": 0.5684,
+      "z": 19.83
+     },
+     "val": {
+      "n": 5050,
+      "hit": 0.543,
+      "z": 6.11
+     },
+     "hold": {
+      "n": 9889,
+      "hit": 0.5393,
+      "z": 7.81
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 12 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 20324,
+      "hit": 0.5692,
+      "z": 19.72
+     },
+     "val": {
+      "n": 4883,
+      "hit": 0.5441,
+      "z": 6.17
+     },
+     "hold": {
+      "n": 9565,
+      "hit": 0.541,
+      "z": 8.03
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 6 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 20550,
+      "hit": 0.5691,
+      "z": 19.81
+     },
+     "val": {
+      "n": 4982,
+      "hit": 0.543,
+      "z": 6.06
+     },
+     "hold": {
+      "n": 9681,
+      "hit": 0.5402,
+      "z": 7.92
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and RSI 14 low half",
+     "call": "UP",
+     "train": {
+      "n": 20807,
+      "hit": 0.5683,
+      "z": 19.71
+     },
+     "val": {
+      "n": 4974,
+      "hit": 0.5428,
+      "z": 6.04
+     },
+     "hold": {
+      "n": 9778,
+      "hit": 0.5399,
+      "z": 7.89
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 2 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 18537,
+      "hit": 0.5731,
+      "z": 19.9
+     },
+     "val": {
+      "n": 4502,
+      "hit": 0.5435,
+      "z": 5.84
+     },
+     "hold": {
+      "n": 8687,
+      "hit": 0.5412,
+      "z": 7.67
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 3 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 19558,
+      "hit": 0.5697,
+      "z": 19.51
+     },
+     "val": {
+      "n": 4723,
+      "hit": 0.5422,
+      "z": 5.81
+     },
+     "hold": {
+      "n": 9170,
+      "hit": 0.541,
+      "z": 7.85
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 16584,
+      "hit": 0.5747,
+      "z": 19.24
+     },
+     "val": {
+      "n": 4053,
+      "hit": 0.5438,
+      "z": 5.58
+     },
+     "hold": {
+      "n": 7755,
+      "hit": 0.5443,
+      "z": 7.8
+     }
+    },
+    {
+     "rule": "streak top 20% and upper wick low half",
+     "call": "DOWN",
+     "train": {
+      "n": 11488,
+      "hit": 0.5803,
+      "z": 17.2
+     },
+     "val": {
+      "n": 2817,
+      "hit": 0.5708,
+      "z": 7.52
+     },
+     "hold": {
+      "n": 4717,
+      "hit": 0.5516,
+      "z": 7.09
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 16599,
+      "hit": 0.5741,
+      "z": 19.1
+     },
+     "val": {
+      "n": 4051,
+      "hit": 0.5433,
+      "z": 5.51
+     },
+     "hold": {
+      "n": 7757,
+      "hit": 0.5444,
+      "z": 7.82
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and RSI 28 low half",
+     "call": "UP",
+     "train": {
+      "n": 18892,
+      "hit": 0.5685,
+      "z": 18.83
+     },
+     "val": {
+      "n": 4474,
+      "hit": 0.5425,
+      "z": 5.68
+     },
+     "hold": {
+      "n": 8902,
+      "hit": 0.54,
+      "z": 7.55
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and lower wick low half",
+     "call": "UP",
+     "train": {
+      "n": 9409,
+      "hit": 0.5932,
+      "z": 18.07
+     },
+     "val": {
+      "n": 2688,
+      "hit": 0.5595,
+      "z": 6.17
+     },
+     "hold": {
+      "n": 5021,
+      "hit": 0.5537,
+      "z": 7.61
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and distance from 50-bar average low half",
+     "call": "UP",
+     "train": {
+      "n": 18866,
+      "hit": 0.569,
+      "z": 18.94
+     },
+     "val": {
+      "n": 4467,
+      "hit": 0.5395,
+      "z": 5.28
+     },
+     "hold": {
+      "n": 8866,
+      "hit": 0.5382,
+      "z": 7.2
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and buyer share 6 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 17148,
+      "hit": 0.5696,
+      "z": 18.22
+     },
+     "val": {
+      "n": 4293,
+      "hit": 0.5451,
+      "z": 5.91
+     },
+     "hold": {
+      "n": 7725,
+      "hit": 0.5463,
+      "z": 8.13
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 15088,
+      "hit": 0.5737,
+      "z": 18.11
+     },
+     "val": {
+      "n": 3870,
+      "hit": 0.546,
+      "z": 5.72
+     },
+     "hold": {
+      "n": 7021,
+      "hit": 0.5496,
+      "z": 8.32
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 24 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 18082,
+      "hit": 0.5695,
+      "z": 18.68
+     },
+     "val": {
+      "n": 4389,
+      "hit": 0.537,
+      "z": 4.91
+     },
+     "hold": {
+      "n": 8508,
+      "hit": 0.54,
+      "z": 7.37
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and upper wick low half",
+     "call": "DOWN",
+     "train": {
+      "n": 9549,
+      "hit": 0.5869,
+      "z": 16.98
+     },
+     "val": {
+      "n": 2618,
+      "hit": 0.5634,
+      "z": 6.49
+     },
+     "hold": {
+      "n": 4438,
+      "hit": 0.5689,
+      "z": 9.19
+     }
+    }
+   ],
+   "ml": {
+    "logistic regression": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 19871,
+       "hit": 0.5076,
+       "z": 2.14
+      },
+      {
+       "conf": "50-80%",
+       "n": 13075,
+       "hit": 0.5294,
+       "z": 6.73
+      },
+      {
+       "conf": "80-90%",
+       "n": 5011,
+       "hit": 0.5512,
+       "z": 7.25
+      },
+      {
+       "conf": "90-100%",
+       "n": 6394,
+       "hit": 0.5693,
+       "z": 11.08
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.533,
+      "2025-10-01": 0.529,
+      "2026-01-01": 0.535,
+      "2026-04-01": 0.534,
+      "2026-07-01": 0.516,
+      "2026-10-01": 0.521
+     },
+     "val_direction_hit": 0.5252,
+     "hold_n": 44351,
+     "trade_share": 0.1,
+     "train": {
+      "n": 10521,
+      "bp": -4.21,
+      "hit": 0.4565,
+      "t": -14.9
+     },
+     "val": {
+      "n": 3635,
+      "bp": -5.14,
+      "hit": 0.3937,
+      "t": -14.08
+     },
+     "hold": {
+      "n": 6394,
+      "bp": -5.33,
+      "hit": 0.3775,
+      "t": -18.04
+     },
+     "hold_direction_hit": 0.5278
+    },
+    "gradient boosting": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 19782,
+       "hit": 0.5071,
+       "z": 2.0
+      },
+      {
+       "conf": "50-80%",
+       "n": 13458,
+       "hit": 0.5258,
+       "z": 5.98
+      },
+      {
+       "conf": "80-90%",
+       "n": 4984,
+       "hit": 0.548,
+       "z": 6.77
+      },
+      {
+       "conf": "90-100%",
+       "n": 6127,
+       "hit": 0.5755,
+       "z": 11.82
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.527,
+      "2025-10-01": 0.528,
+      "2026-01-01": 0.536,
+      "2026-04-01": 0.53,
+      "2026-07-01": 0.52,
+      "2026-10-01": 0.518
+     },
+     "val_direction_hit": 0.5231,
+     "hold_n": 44351,
+     "trade_share": 0.1,
+     "train": {
+      "n": 10521,
+      "bp": -1.01,
+      "hit": 0.5094,
+      "t": -3.82
+     },
+     "val": {
+      "n": 3315,
+      "bp": -4.37,
+      "hit": 0.4172,
+      "t": -11.69
+     },
+     "hold": {
+      "n": 6127,
+      "bp": -4.97,
+      "hit": 0.3873,
+      "t": -16.55
+     },
+     "hold_direction_hit": 0.5268
+    }
+   },
+   "base": {
+    "always_up": {
+     "train": {
+      "n": 105211,
+      "bp": -5.93,
+      "hit": 0.356,
+      "t": -66.6
+     },
+     "val": {
+      "n": 23328,
+      "bp": -5.94,
+      "hit": 0.3509,
+      "t": -37.58
+     },
+     "hold": {
+      "n": 44351,
+      "bp": -6.19,
+      "hit": 0.3325,
+      "t": -52.18
+     }
+    },
+    "avg_abs_move_bp": 15.5
+   },
+   "hold_from": "2025-09-01",
+   "features": 34
+  },
+  {
+   "horizon": "1h",
+   "bars": 43222,
+   "systems": 20678,
+   "passed": 0,
+   "picks": [],
+   "dir_passed": 1464,
+   "dir_picks": [
+    {
+     "rule": "return 2 bars bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 4297,
+      "hit": 0.5879,
+      "z": 11.52
+     },
+     "val": {
+      "n": 941,
+      "hit": 0.5707,
+      "z": 4.34
+     },
+     "hold": {
+      "n": 1829,
+      "hit": 0.5282,
+      "z": 2.41
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 4287,
+      "hit": 0.5878,
+      "z": 11.5
+     },
+     "val": {
+      "n": 940,
+      "hit": 0.5702,
+      "z": 4.31
+     },
+     "hold": {
+      "n": 1824,
+      "hit": 0.5291,
+      "z": 2.48
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20% and return 3 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 4822,
+      "hit": 0.583,
+      "z": 11.52
+     },
+     "val": {
+      "n": 1028,
+      "hit": 0.5623,
+      "z": 3.99
+     },
+     "hold": {
+      "n": 2012,
+      "hit": 0.5204,
+      "z": 1.83
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 3818,
+      "hit": 0.588,
+      "z": 10.88
+     },
+     "val": {
+      "n": 893,
+      "hit": 0.5756,
+      "z": 4.52
+     },
+     "hold": {
+      "n": 1598,
+      "hit": 0.5407,
+      "z": 3.25
+     }
+    },
+    {
+     "rule": "streak bottom 20% and return 3 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 5075,
+      "hit": 0.5834,
+      "z": 11.89
+     },
+     "val": {
+      "n": 1226,
+      "hit": 0.5473,
+      "z": 3.31
+     },
+     "hold": {
+      "n": 2385,
+      "hit": 0.5346,
+      "z": 3.38
+     }
+    },
+    {
+     "rule": "streak bottom 10% and return 3 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 5075,
+      "hit": 0.5834,
+      "z": 11.89
+     },
+     "val": {
+      "n": 1226,
+      "hit": 0.5473,
+      "z": 3.31
+     },
+     "hold": {
+      "n": 2385,
+      "hit": 0.5346,
+      "z": 3.38
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20% and streak low half",
+     "call": "UP",
+     "train": {
+      "n": 5261,
+      "hit": 0.5759,
+      "z": 11.02
+     },
+     "val": {
+      "n": 1107,
+      "hit": 0.5628,
+      "z": 4.18
+     },
+     "hold": {
+      "n": 2139,
+      "hit": 0.5259,
+      "z": 2.4
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20% and return 2 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 5261,
+      "hit": 0.5759,
+      "z": 11.02
+     },
+     "val": {
+      "n": 1107,
+      "hit": 0.5628,
+      "z": 4.18
+     },
+     "hold": {
+      "n": 2139,
+      "hit": 0.5259,
+      "z": 2.4
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20%",
+     "call": "UP",
+     "train": {
+      "n": 5261,
+      "hit": 0.5759,
+      "z": 11.02
+     },
+     "val": {
+      "n": 1107,
+      "hit": 0.5628,
+      "z": 4.18
+     },
+     "hold": {
+      "n": 2139,
+      "hit": 0.5259,
+      "z": 2.4
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20% and lower wick low half",
+     "call": "UP",
+     "train": {
+      "n": 2581,
+      "hit": 0.6064,
+      "z": 10.81
+     },
+     "val": {
+      "n": 684,
+      "hit": 0.5819,
+      "z": 4.28
+     },
+     "hold": {
+      "n": 1093,
+      "hit": 0.5572,
+      "z": 3.78
+     }
+    },
+    {
+     "rule": "streak bottom 20% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 4461,
+      "hit": 0.581,
+      "z": 10.82
+     },
+     "val": {
+      "n": 1134,
+      "hit": 0.5573,
+      "z": 3.86
+     },
+     "hold": {
+      "n": 2004,
+      "hit": 0.5439,
+      "z": 3.93
+     }
+    },
+    {
+     "rule": "streak bottom 10% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 4461,
+      "hit": 0.581,
+      "z": 10.82
+     },
+     "val": {
+      "n": 1134,
+      "hit": 0.5573,
+      "z": 3.86
+     },
+     "hold": {
+      "n": 2004,
+      "hit": 0.5439,
+      "z": 3.93
+     }
+    },
+    {
+     "rule": "return 3 bars bottom 20% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 3527,
+      "hit": 0.5866,
+      "z": 10.29
+     },
+     "val": {
+      "n": 796,
+      "hit": 0.5779,
+      "z": 4.4
+     },
+     "hold": {
+      "n": 1490,
+      "hit": 0.5336,
+      "z": 2.59
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 2 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 4495,
+      "hit": 0.5806,
+      "z": 10.81
+     },
+     "val": {
+      "n": 1055,
+      "hit": 0.5573,
+      "z": 3.73
+     },
+     "hold": {
+      "n": 2225,
+      "hit": 0.5299,
+      "z": 2.82
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and return 3 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 4783,
+      "hit": 0.5766,
+      "z": 10.6
+     },
+     "val": {
+      "n": 1120,
+      "hit": 0.558,
+      "z": 3.88
+     },
+     "hold": {
+      "n": 2327,
+      "hit": 0.5277,
+      "z": 2.67
+     }
+    },
+    {
+     "rule": "streak bottom 20% and lower wick low half",
+     "call": "UP",
+     "train": {
+      "n": 2468,
+      "hit": 0.6049,
+      "z": 10.43
+     },
+     "val": {
+      "n": 748,
+      "hit": 0.5735,
+      "z": 4.02
+     },
+     "hold": {
+      "n": 1229,
+      "hit": 0.5785,
+      "z": 5.51
+     }
+    },
+    {
+     "rule": "streak bottom 10% and lower wick low half",
+     "call": "UP",
+     "train": {
+      "n": 2468,
+      "hit": 0.6049,
+      "z": 10.43
+     },
+     "val": {
+      "n": 748,
+      "hit": 0.5735,
+      "z": 4.02
+     },
+     "hold": {
+      "n": 1229,
+      "hit": 0.5785,
+      "z": 5.51
+     }
+    },
+    {
+     "rule": "return 3 bars bottom 20% and streak low half",
+     "call": "UP",
+     "train": {
+      "n": 5064,
+      "hit": 0.577,
+      "z": 10.96
+     },
+     "val": {
+      "n": 1037,
+      "hit": 0.5526,
+      "z": 3.38
+     },
+     "hold": {
+      "n": 2074,
+      "hit": 0.5284,
+      "z": 2.59
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and streak low half",
+     "call": "UP",
+     "train": {
+      "n": 4991,
+      "hit": 0.577,
+      "z": 10.89
+     },
+     "val": {
+      "n": 1147,
+      "hit": 0.551,
+      "z": 3.45
+     },
+     "hold": {
+      "n": 2462,
+      "hit": 0.5333,
+      "z": 3.31
+     }
+    },
+    {
+     "rule": "return 2 bars bottom 20% and RSI 6 low half",
+     "call": "UP",
+     "train": {
+      "n": 4471,
+      "hit": 0.58,
+      "z": 10.69
+     },
+     "val": {
+      "n": 961,
+      "hit": 0.5588,
+      "z": 3.65
+     },
+     "hold": {
+      "n": 1917,
+      "hit": 0.5284,
+      "z": 2.49
+     }
+    }
+   ],
+   "ml": {
+    "logistic regression": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 4755,
+       "hit": 0.5085,
+       "z": 1.17
+      },
+      {
+       "conf": "50-80%",
+       "n": 3260,
+       "hit": 0.5224,
+       "z": 2.56
+      },
+      {
+       "conf": "80-90%",
+       "n": 1325,
+       "hit": 0.5525,
+       "z": 3.82
+      },
+      {
+       "conf": "90-100%",
+       "n": 1746,
+       "hit": 0.5584,
+       "z": 4.88
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.519,
+      "2025-10-01": 0.528,
+      "2026-01-01": 0.531,
+      "2026-04-01": 0.524,
+      "2026-07-01": 0.522,
+      "2026-10-01": 0.526
+     },
+     "val_direction_hit": 0.5317,
+     "hold_n": 11087,
+     "trade_share": 0.1,
+     "train": {
+      "n": 2631,
+      "bp": -1.23,
+      "hit": 0.5519,
+      "t": -1.02
+     },
+     "val": {
+      "n": 1011,
+      "bp": -2.57,
+      "hit": 0.4857,
+      "t": -1.72
+     },
+     "hold": {
+      "n": 1746,
+      "bp": -6.9,
+      "hit": 0.4576,
+      "t": -5.85
+     },
+     "hold_direction_hit": 0.5257
+    },
+    "gradient boosting": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 5080,
+       "hit": 0.5033,
+       "z": 0.48
+      },
+      {
+       "conf": "50-80%",
+       "n": 3162,
+       "hit": 0.5427,
+       "z": 4.8
+      },
+      {
+       "conf": "80-90%",
+       "n": 1291,
+       "hit": 0.536,
+       "z": 2.59
+      },
+      {
+       "conf": "90-100%",
+       "n": 1553,
+       "hit": 0.5641,
+       "z": 5.05
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.526,
+      "2025-10-01": 0.519,
+      "2026-01-01": 0.528,
+      "2026-04-01": 0.53,
+      "2026-07-01": 0.533,
+      "2026-10-01": 0.523
+     },
+     "val_direction_hit": 0.531,
+     "hold_n": 11087,
+     "trade_share": 0.1,
+     "train": {
+      "n": 2631,
+      "bp": 5.2,
+      "hit": 0.6366,
+      "t": 4.62
+     },
+     "val": {
+      "n": 956,
+      "bp": -3.71,
+      "hit": 0.4833,
+      "t": -2.46
+     },
+     "hold": {
+      "n": 1553,
+      "bp": -5.34,
+      "hit": 0.4816,
+      "t": -4.05
+     },
+     "hold_direction_hit": 0.5268
+    }
+   },
+   "base": {
+    "always_up": {
+     "train": {
+      "n": 26303,
+      "bp": -5.73,
+      "hit": 0.4273,
+      "t": -16.21
+     },
+     "val": {
+      "n": 5832,
+      "bp": -5.77,
+      "hit": 0.4222,
+      "t": -9.06
+     },
+     "hold": {
+      "n": 11087,
+      "bp": -6.76,
+      "hit": 0.4083,
+      "t": -14.7
+     }
+    },
+    "avg_abs_move_bp": 30.7
+   },
+   "hold_from": "2025-09-01",
+   "features": 34
+  },
+  {
+   "horizon": "4h",
+   "bars": 10805,
+   "systems": 18338,
+   "passed": 2,
+   "picks": [
+    {
+     "rule": "return 3 bars top 20% and return 1 day low half",
+     "call": "UP",
+     "train": {
+      "n": 149,
+      "bp": 28.96,
+      "hit": 0.5503,
+      "t": 2.15
+     },
+     "val": {
+      "n": 37,
+      "bp": 31.15,
+      "hit": 0.7027,
+      "t": 1.26
+     },
+     "hold": {
+      "n": 56,
+      "bp": -29.29,
+      "hit": 0.3929,
+      "t": -1.89
+     }
+    },
+    {
+     "rule": "return 3 bars top 20% and return 6 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 149,
+      "bp": 28.96,
+      "hit": 0.5503,
+      "t": 2.15
+     },
+     "val": {
+      "n": 37,
+      "bp": 31.15,
+      "hit": 0.7027,
+      "t": 1.26
+     },
+     "hold": {
+      "n": 56,
+      "bp": -29.29,
+      "hit": 0.3929,
+      "t": -1.89
+     }
+    }
+   ],
+   "dir_passed": 55,
+   "dir_picks": [
+    {
+     "rule": "buyer share last bar bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 1041,
+      "hit": 0.5946,
+      "z": 6.11
+     },
+     "val": {
+      "n": 425,
+      "hit": 0.5506,
+      "z": 2.09
+     },
+     "hold": {
+      "n": 691,
+      "hit": 0.5181,
+      "z": 0.95
+     }
+    },
+    {
+     "rule": "buyer share last bar bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 1041,
+      "hit": 0.5937,
+      "z": 6.04
+     },
+     "val": {
+      "n": 425,
+      "hit": 0.5506,
+      "z": 2.09
+     },
+     "hold": {
+      "n": 691,
+      "hit": 0.5166,
+      "z": 0.87
+     }
+    },
+    {
+     "rule": "streak bottom 20% and position in 20-bar range low half",
+     "call": "UP",
+     "train": {
+      "n": 952,
+      "hit": 0.5872,
+      "z": 5.38
+     },
+     "val": {
+      "n": 213,
+      "hit": 0.5728,
+      "z": 2.12
+     },
+     "hold": {
+      "n": 469,
+      "hit": 0.5629,
+      "z": 2.72
+     }
+    },
+    {
+     "rule": "streak bottom 10% and position in 20-bar range low half",
+     "call": "UP",
+     "train": {
+      "n": 952,
+      "hit": 0.5872,
+      "z": 5.38
+     },
+     "val": {
+      "n": 213,
+      "hit": 0.5728,
+      "z": 2.12
+     },
+     "hold": {
+      "n": 469,
+      "hit": 0.5629,
+      "z": 2.72
+     }
+    },
+    {
+     "rule": "return 1 day bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 888,
+      "hit": 0.5811,
+      "z": 4.83
+     },
+     "val": {
+      "n": 167,
+      "hit": 0.5928,
+      "z": 2.4
+     },
+     "hold": {
+      "n": 416,
+      "hit": 0.5385,
+      "z": 1.57
+     }
+    },
+    {
+     "rule": "return 6 bars bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 888,
+      "hit": 0.5811,
+      "z": 4.83
+     },
+     "val": {
+      "n": 167,
+      "hit": 0.5928,
+      "z": 2.4
+     },
+     "hold": {
+      "n": 416,
+      "hit": 0.5385,
+      "z": 1.57
+     }
+    },
+    {
+     "rule": "return 1 day bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 883,
+      "hit": 0.5821,
+      "z": 4.88
+     },
+     "val": {
+      "n": 166,
+      "hit": 0.5904,
+      "z": 2.33
+     },
+     "hold": {
+      "n": 413,
+      "hit": 0.54,
+      "z": 1.62
+     }
+    },
+    {
+     "rule": "return 6 bars bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 883,
+      "hit": 0.5821,
+      "z": 4.88
+     },
+     "val": {
+      "n": 166,
+      "hit": 0.5904,
+      "z": 2.33
+     },
+     "hold": {
+      "n": 413,
+      "hit": 0.54,
+      "z": 1.62
+     }
+    },
+    {
+     "rule": "return 3 bars bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 962,
+      "hit": 0.5759,
+      "z": 4.71
+     },
+     "val": {
+      "n": 204,
+      "hit": 0.5784,
+      "z": 2.24
+     },
+     "hold": {
+      "n": 435,
+      "hit": 0.5287,
+      "z": 1.2
+     }
+    },
+    {
+     "rule": "return 3 bars bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 963,
+      "hit": 0.5763,
+      "z": 4.74
+     },
+     "val": {
+      "n": 205,
+      "hit": 0.5756,
+      "z": 2.17
+     },
+     "hold": {
+      "n": 437,
+      "hit": 0.5286,
+      "z": 1.2
+     }
+    },
+    {
+     "rule": "streak bottom 20% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 1060,
+      "hit": 0.5717,
+      "z": 4.67
+     },
+     "val": {
+      "n": 279,
+      "hit": 0.5663,
+      "z": 2.22
+     },
+     "hold": {
+      "n": 471,
+      "hit": 0.5414,
+      "z": 1.8
+     }
+    },
+    {
+     "rule": "streak bottom 10% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 1060,
+      "hit": 0.5717,
+      "z": 4.67
+     },
+     "val": {
+      "n": 279,
+      "hit": 0.5663,
+      "z": 2.22
+     },
+     "hold": {
+      "n": 471,
+      "hit": 0.5414,
+      "z": 1.8
+     }
+    },
+    {
+     "rule": "hour of day (UTC) = 16 and return 1 day low half",
+     "call": "UP",
+     "train": {
+      "n": 548,
+      "hit": 0.5949,
+      "z": 4.44
+     },
+     "val": {
+      "n": 120,
+      "hit": 0.6083,
+      "z": 2.37
+     },
+     "hold": {
+      "n": 231,
+      "hit": 0.5671,
+      "z": 2.04
+     }
+    },
+    {
+     "rule": "hour of day (UTC) = 16 and return 6 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 548,
+      "hit": 0.5949,
+      "z": 4.44
+     },
+     "val": {
+      "n": 120,
+      "hit": 0.6083,
+      "z": 2.37
+     },
+     "hold": {
+      "n": 231,
+      "hit": 0.5671,
+      "z": 2.04
+     }
+    },
+    {
+     "rule": "return 3 bars bottom 20% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 880,
+      "hit": 0.5727,
+      "z": 4.31
+     },
+     "val": {
+      "n": 217,
+      "hit": 0.5714,
+      "z": 2.1
+     },
+     "hold": {
+      "n": 395,
+      "hit": 0.5114,
+      "z": 0.45
+     }
+    },
+    {
+     "rule": "streak bottom 20% and volatility 12 vs 96 bars high half",
+     "call": "UP",
+     "train": {
+      "n": 679,
+      "hit": 0.5729,
+      "z": 3.8
+     },
+     "val": {
+      "n": 171,
+      "hit": 0.5965,
+      "z": 2.52
+     },
+     "hold": {
+      "n": 398,
+      "hit": 0.5553,
+      "z": 2.21
+     }
+    },
+    {
+     "rule": "streak bottom 10% and volatility 12 vs 96 bars high half",
+     "call": "UP",
+     "train": {
+      "n": 679,
+      "hit": 0.5729,
+      "z": 3.8
+     },
+     "val": {
+      "n": 171,
+      "hit": 0.5965,
+      "z": 2.52
+     },
+     "hold": {
+      "n": 398,
+      "hit": 0.5553,
+      "z": 2.21
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and buyer share last bar low half",
+     "call": "UP",
+     "train": {
+      "n": 924,
+      "hit": 0.566,
+      "z": 4.01
+     },
+     "val": {
+      "n": 213,
+      "hit": 0.5775,
+      "z": 2.26
+     },
+     "hold": {
+      "n": 415,
+      "hit": 0.5157,
+      "z": 0.64
+     }
+    },
+    {
+     "rule": "RSI 6 bottom 20% and upper wick high half",
+     "call": "UP",
+     "train": {
+      "n": 526,
+      "hit": 0.5684,
+      "z": 3.14
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.646,
+      "z": 3.1
+     },
+     "hold": {
+      "n": 235,
+      "hit": 0.4851,
+      "z": -0.46
+     }
+    },
+    {
+     "rule": "buyer share 6 bars bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 760,
+      "hit": 0.575,
+      "z": 4.14
+     },
+     "val": {
+      "n": 372,
+      "hit": 0.5538,
+      "z": 2.07
+     },
+     "hold": {
+      "n": 549,
+      "hit": 0.5209,
+      "z": 0.98
+     }
+    }
+   ],
+   "ml": {
+    "logistic regression": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 1168,
+       "hit": 0.5026,
+       "z": 0.18
+      },
+      {
+       "conf": "50-80%",
+       "n": 865,
+       "hit": 0.5549,
+       "z": 3.23
+      },
+      {
+       "conf": "80-90%",
+       "n": 319,
+       "hit": 0.5141,
+       "z": 0.5
+      },
+      {
+       "conf": "90-100%",
+       "n": 418,
+       "hit": 0.5263,
+       "z": 1.08
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.522,
+      "2025-10-01": 0.509,
+      "2026-01-01": 0.496,
+      "2026-04-01": 0.549,
+      "2026-07-01": 0.547,
+      "2026-10-01": 0.516
+     },
+     "val_direction_hit": 0.5398,
+     "hold_n": 2771,
+     "trade_share": 0.1,
+     "train": {
+      "n": 658,
+      "bp": 6.31,
+      "hit": 0.5684,
+      "t": 1.46
+     },
+     "val": {
+      "n": 246,
+      "bp": 0.24,
+      "hit": 0.5407,
+      "t": 0.04
+     },
+     "hold": {
+      "n": 418,
+      "bp": -7.82,
+      "hit": 0.4809,
+      "t": -1.6
+     },
+     "hold_direction_hit": 0.524
+    },
+    "gradient boosting": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 1342,
+       "hit": 0.5119,
+       "z": 0.87
+      },
+      {
+       "conf": "50-80%",
+       "n": 729,
+       "hit": 0.5309,
+       "z": 1.67
+      },
+      {
+       "conf": "80-90%",
+       "n": 304,
+       "hit": 0.5099,
+       "z": 0.34
+      },
+      {
+       "conf": "90-100%",
+       "n": 396,
+       "hit": 0.5303,
+       "z": 1.21
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.483,
+      "2025-10-01": 0.498,
+      "2026-01-01": 0.548,
+      "2026-04-01": 0.522,
+      "2026-07-01": 0.524,
+      "2026-10-01": 0.516
+     },
+     "val_direction_hit": 0.5412,
+     "hold_n": 2771,
+     "trade_share": 0.4,
+     "train": {
+      "n": 2630,
+      "bp": 12.01,
+      "hit": 0.6171,
+      "t": 5.6
+     },
+     "val": {
+      "n": 577,
+      "bp": 1.03,
+      "hit": 0.5217,
+      "t": 0.26
+     },
+     "hold": {
+      "n": 1193,
+      "bp": -6.78,
+      "hit": 0.4845,
+      "t": -2.44
+     },
+     "hold_direction_hit": 0.5193
+    }
+   },
+   "base": {
+    "always_up": {
+     "train": {
+      "n": 6576,
+      "bp": -4.94,
+      "hit": 0.4678,
+      "t": -3.58
+     },
+     "val": {
+      "n": 1458,
+      "bp": -5.06,
+      "hit": 0.465,
+      "t": -2.0
+     },
+     "hold": {
+      "n": 2771,
+      "bp": -9.04,
+      "hit": 0.4529,
+      "t": -5.01
+     }
+    },
+    "avg_abs_move_bp": 62.4
+   },
+   "hold_from": "2025-09-01",
+   "features": 34
+  },
+  {
+   "horizon": "1d",
+   "bars": 1800,
+   "systems": 17558,
+   "passed": 0,
+   "picks": [],
+   "dir_passed": 0,
+   "dir_picks": [],
+   "ml": {
+    "logistic regression": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 197,
+       "hit": 0.4975,
+       "z": -0.07
+      },
+      {
+       "conf": "50-80%",
+       "n": 150,
+       "hit": 0.4867,
+       "z": -0.33
+      },
+      {
+       "conf": "80-90%",
+       "n": 50,
+       "hit": 0.42,
+       "z": -1.13
+      },
+      {
+       "conf": "90-100%",
+       "n": 63,
+       "hit": 0.4921,
+       "z": -0.13
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.467,
+      "2025-10-01": 0.467,
+      "2026-01-01": 0.489,
+      "2026-04-01": 0.418,
+      "2026-07-01": 0.533,
+      "2026-10-01": 0.53
+     },
+     "val_direction_hit": 0.5267,
+     "hold_n": 461,
+     "trade_share": 1.0,
+     "train": {
+      "n": 1096,
+      "bp": 9.85,
+      "hit": 0.552,
+      "t": 1.15
+     },
+     "val": {
+      "n": 243,
+      "bp": 25.53,
+      "hit": 0.5226,
+      "t": 1.78
+     },
+     "hold": {
+      "n": 461,
+      "bp": -19.21,
+      "hit": 0.4685,
+      "t": -1.69
+     },
+     "hold_direction_hit": 0.4837
+    },
+    "gradient boosting": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 193,
+       "hit": 0.487,
+       "z": -0.36
+      },
+      {
+       "conf": "50-80%",
+       "n": 156,
+       "hit": 0.4872,
+       "z": -0.32
+      },
+      {
+       "conf": "80-90%",
+       "n": 59,
+       "hit": 0.4576,
+       "z": -0.65
+      },
+      {
+       "conf": "90-100%",
+       "n": 53,
+       "hit": 0.4717,
+       "z": -0.41
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.5,
+      "2025-10-01": 0.489,
+      "2026-01-01": 0.433,
+      "2026-04-01": 0.396,
+      "2026-07-01": 0.543,
+      "2026-10-01": 0.561
+     },
+     "val_direction_hit": 0.4938,
+     "hold_n": 461,
+     "trade_share": 0.1,
+     "train": {
+      "n": 110,
+      "bp": 40.7,
+      "hit": 0.7455,
+      "t": 1.58
+     },
+     "val": {
+      "n": 28,
+      "bp": 100.48,
+      "hit": 0.6429,
+      "t": 1.66
+     },
+     "hold": {
+      "n": 53,
+      "bp": -41.08,
+      "hit": 0.4717,
+      "t": -0.9
+     },
+     "hold_direction_hit": 0.4816
+    }
+   },
+   "base": {
+    "always_up": {
+     "train": {
+      "n": 1096,
+      "bp": 0.24,
+      "hit": 0.4808,
+      "t": 0.03
+     },
+     "val": {
+      "n": 243,
+      "bp": -0.08,
+      "hit": 0.4856,
+      "t": -0.01
+     },
+     "hold": {
+      "n": 461,
+      "bp": -24.56,
+      "hit": 0.4664,
+      "t": -2.16
+     }
+    },
+    "avg_abs_move_bp": 164.5
+   },
+   "hold_from": "2025-09-01",
+   "features": 33
+  },
+  {
+   "horizon": "1d (2017+)",
+   "bars": 3398,
+   "systems": 15502,
+   "passed": 341,
+   "picks": [
+    {
+     "rule": "streak top 10% and volatility 12 vs 96 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 121,
+      "bp": 120.48,
+      "hit": 0.5785,
+      "t": 3.46
+     },
+     "val": {
+      "n": 59,
+      "bp": 90.77,
+      "hit": 0.5593,
+      "t": 2.75
+     },
+     "hold": {
+      "n": 21,
+      "bp": -90.87,
+      "hit": 0.1905,
+      "t": -2.78
+     }
+    },
+    {
+     "rule": "streak top 10% and distance from 50-bar average high half",
+     "call": "UP",
+     "train": {
+      "n": 168,
+      "bp": 92.2,
+      "hit": 0.5476,
+      "t": 3.01
+     },
+     "val": {
+      "n": 93,
+      "bp": 80.39,
+      "hit": 0.5484,
+      "t": 2.66
+     },
+     "hold": {
+      "n": 29,
+      "bp": -9.57,
+      "hit": 0.3793,
+      "t": -0.23
+     }
+    },
+    {
+     "rule": "streak top 10% and return 24 bars high half",
+     "call": "UP",
+     "train": {
+      "n": 155,
+      "bp": 85.67,
+      "hit": 0.5484,
+      "t": 2.68
+     },
+     "val": {
+      "n": 84,
+      "bp": 88.67,
+      "hit": 0.5357,
+      "t": 2.77
+     },
+     "hold": {
+      "n": 31,
+      "bp": 3.27,
+      "hit": 0.4839,
+      "t": 0.09
+     }
+    },
+    {
+     "rule": "streak top 10% and EMA 12 vs 48 high half",
+     "call": "UP",
+     "train": {
+      "n": 144,
+      "bp": 96.6,
+      "hit": 0.5486,
+      "t": 2.91
+     },
+     "val": {
+      "n": 92,
+      "bp": 74.06,
+      "hit": 0.5435,
+      "t": 2.48
+     },
+     "hold": {
+      "n": 20,
+      "bp": -16.98,
+      "hit": 0.4,
+      "t": -0.31
+     }
+    },
+    {
+     "rule": "streak top 10% and below 30-day high high half",
+     "call": "UP",
+     "train": {
+      "n": 165,
+      "bp": 80.17,
+      "hit": 0.5273,
+      "t": 2.62
+     },
+     "val": {
+      "n": 107,
+      "bp": 75.99,
+      "hit": 0.5327,
+      "t": 2.76
+     },
+     "hold": {
+      "n": 43,
+      "bp": -8.45,
+      "hit": 0.4419,
+      "t": -0.26
+     }
+    },
+    {
+     "rule": "streak top 10% and RSI 14 high half",
+     "call": "UP",
+     "train": {
+      "n": 185,
+      "bp": 81.2,
+      "hit": 0.5405,
+      "t": 2.8
+     },
+     "val": {
+      "n": 103,
+      "bp": 72.63,
+      "hit": 0.5243,
+      "t": 2.58
+     },
+     "hold": {
+      "n": 36,
+      "bp": 5.33,
+      "hit": 0.4722,
+      "t": 0.16
+     }
+    },
+    {
+     "rule": "distance from 20-bar average top 10% and return 48 bars high half",
+     "call": "UP",
+     "train": {
+      "n": 186,
+      "bp": 88.98,
+      "hit": 0.5484,
+      "t": 2.65
+     },
+     "val": {
+      "n": 111,
+      "bp": 72.03,
+      "hit": 0.5766,
+      "t": 2.67
+     },
+     "hold": {
+      "n": 21,
+      "bp": 14.83,
+      "hit": 0.5238,
+      "t": 0.29
+     }
+    },
+    {
+     "rule": "streak top 20% and volatility 12 vs 96 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 253,
+      "bp": 66.29,
+      "hit": 0.5059,
+      "t": 2.82
+     },
+     "val": {
+      "n": 119,
+      "bp": 52.1,
+      "hit": 0.5126,
+      "t": 2.49
+     },
+     "hold": {
+      "n": 49,
+      "bp": -11.15,
+      "hit": 0.4286,
+      "t": -0.36
+     }
+    },
+    {
+     "rule": "RSI 6 top 20% and distance from 50-bar average high half",
+     "call": "UP",
+     "train": {
+      "n": 363,
+      "bp": 71.96,
+      "hit": 0.5455,
+      "t": 3.35
+     },
+     "val": {
+      "n": 240,
+      "bp": 31.76,
+      "hit": 0.5208,
+      "t": 1.91
+     },
+     "hold": {
+      "n": 54,
+      "bp": 7.5,
+      "hit": 0.4815,
+      "t": 0.26
+     }
+    },
+    {
+     "rule": "distance from 20-bar average top 10% and return 7 days high half",
+     "call": "UP",
+     "train": {
+      "n": 189,
+      "bp": 82.86,
+      "hit": 0.5503,
+      "t": 2.51
+     },
+     "val": {
+      "n": 113,
+      "bp": 72.36,
+      "hit": 0.5752,
+      "t": 2.73
+     },
+     "hold": {
+      "n": 18,
+      "bp": 17.31,
+      "hit": 0.5,
+      "t": 0.29
+     }
+    },
+    {
+     "rule": "streak top 10% and distance from 20-bar average high half",
+     "call": "UP",
+     "train": {
+      "n": 188,
+      "bp": 80.22,
+      "hit": 0.5479,
+      "t": 2.82
+     },
+     "val": {
+      "n": 100,
+      "bp": 68.51,
+      "hit": 0.52,
+      "t": 2.37
+     },
+     "hold": {
+      "n": 37,
+      "bp": 3.86,
+      "hit": 0.4865,
+      "t": 0.11
+     }
+    },
+    {
+     "rule": "streak top 10% and return 48 bars high half",
+     "call": "UP",
+     "train": {
+      "n": 143,
+      "bp": 93.74,
+      "hit": 0.5385,
+      "t": 2.69
+     },
+     "val": {
+      "n": 91,
+      "bp": 75.31,
+      "hit": 0.5495,
+      "t": 2.49
+     },
+     "hold": {
+      "n": 22,
+      "bp": -31.25,
+      "hit": 0.3636,
+      "t": -0.61
+     }
+    },
+    {
+     "rule": "RSI 14 top 10% and streak high half",
+     "call": "UP",
+     "train": {
+      "n": 103,
+      "bp": 102.6,
+      "hit": 0.5534,
+      "t": 2.29
+     },
+     "val": {
+      "n": 57,
+      "bp": 116.86,
+      "hit": 0.5789,
+      "t": 2.89
+     },
+     "hold": {
+      "n": 7,
+      "bp": 68.43,
+      "hit": 0.4286,
+      "t": 0.5
+     }
+    },
+    {
+     "rule": "distance from 20-bar average top 10% and position in 100-bar range high half",
+     "call": "UP",
+     "train": {
+      "n": 177,
+      "bp": 90.02,
+      "hit": 0.548,
+      "t": 2.56
+     },
+     "val": {
+      "n": 115,
+      "bp": 68.37,
+      "hit": 0.5739,
+      "t": 2.6
+     },
+     "hold": {
+      "n": 21,
+      "bp": 14.83,
+      "hit": 0.5238,
+      "t": 0.29
+     }
+    },
+    {
+     "rule": "return 12 bars top 20% and return 48 bars high half",
+     "call": "UP",
+     "train": {
+      "n": 304,
+      "bp": 91.85,
+      "hit": 0.5757,
+      "t": 3.63
+     },
+     "val": {
+      "n": 109,
+      "bp": 34.04,
+      "hit": 0.5596,
+      "t": 1.53
+     },
+     "hold": {
+      "n": 14,
+      "bp": 11.17,
+      "hit": 0.5,
+      "t": 0.18
+     }
+    },
+    {
+     "rule": "streak top 10% and 7-day volatility low half",
+     "call": "UP",
+     "train": {
+      "n": 117,
+      "bp": 80.97,
+      "hit": 0.5385,
+      "t": 2.71
+     },
+     "val": {
+      "n": 91,
+      "bp": 71.21,
+      "hit": 0.5165,
+      "t": 2.43
+     },
+     "hold": {
+      "n": 46,
+      "bp": -20.84,
+      "hit": 0.413,
+      "t": -0.67
+     }
+    },
+    {
+     "rule": "streak top 10% and return 30 days high half",
+     "call": "UP",
+     "train": {
+      "n": 158,
+      "bp": 79.34,
+      "hit": 0.538,
+      "t": 2.52
+     },
+     "val": {
+      "n": 85,
+      "bp": 84.13,
+      "hit": 0.5529,
+      "t": 2.6
+     },
+     "hold": {
+      "n": 35,
+      "bp": -7.79,
+      "hit": 0.4286,
+      "t": -0.2
+     }
+    },
+    {
+     "rule": "distance from 20-bar average top 10% and RSI 6 high half",
+     "call": "UP",
+     "train": {
+      "n": 191,
+      "bp": 82.51,
+      "hit": 0.5497,
+      "t": 2.5
+     },
+     "val": {
+      "n": 115,
+      "bp": 68.37,
+      "hit": 0.5739,
+      "t": 2.6
+     },
+     "hold": {
+      "n": 21,
+      "bp": 14.83,
+      "hit": 0.5238,
+      "t": 0.29
+     }
+    },
+    {
+     "rule": "distance from 20-bar average top 10% and below 90-day high high half",
+     "call": "UP",
+     "train": {
+      "n": 181,
+      "bp": 85.86,
+      "hit": 0.5525,
+      "t": 2.5
+     },
+     "val": {
+      "n": 115,
+      "bp": 68.37,
+      "hit": 0.5739,
+      "t": 2.6
+     },
+     "hold": {
+      "n": 21,
+      "bp": 14.83,
+      "hit": 0.5238,
+      "t": 0.29
+     }
+    },
+    {
+     "rule": "distance from 20-bar average top 10% and distance from 100-bar average high half",
+     "call": "UP",
+     "train": {
+      "n": 179,
+      "bp": 86.72,
+      "hit": 0.5419,
+      "t": 2.48
+     },
+     "val": {
+      "n": 115,
+      "bp": 68.37,
+      "hit": 0.5739,
+      "t": 2.6
+     },
+     "hold": {
+      "n": 21,
+      "bp": 14.83,
+      "hit": 0.5238,
+      "t": 0.29
+     }
+    }
+   ],
+   "dir_passed": 11,
+   "dir_picks": [
+    {
+     "rule": "RSI 6 bottom 20% and return 24 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 331,
+      "hit": 0.6012,
+      "z": 3.68
+     },
+     "val": {
+      "n": 114,
+      "hit": 0.6316,
+      "z": 2.81
+     },
+     "hold": {
+      "n": 113,
+      "hit": 0.469,
+      "z": -0.66
+     }
+    },
+    {
+     "rule": "return 1 day bottom 20% and return 1 day low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 day bottom 20% and streak low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 day bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 day bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 day bottom 20%",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 bars bottom 20% and return 1 day low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 bars bottom 20% and streak low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 bars bottom 20% and candle body low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 bars bottom 20% and return 1 bars low half",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    },
+    {
+     "rule": "return 1 bars bottom 20%",
+     "call": "UP",
+     "train": {
+      "n": 393,
+      "hit": 0.6005,
+      "z": 3.99
+     },
+     "val": {
+      "n": 113,
+      "hit": 0.6106,
+      "z": 2.35
+     },
+     "hold": {
+      "n": 65,
+      "hit": 0.4,
+      "z": -1.61
+     }
+    }
+   ],
+   "ml": {
+    "logistic regression": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 221,
+       "hit": 0.4887,
+       "z": -0.34
+      },
+      {
+       "conf": "50-80%",
+       "n": 133,
+       "hit": 0.4887,
+       "z": -0.26
+      },
+      {
+       "conf": "80-90%",
+       "n": 51,
+       "hit": 0.4314,
+       "z": -0.98
+      },
+      {
+       "conf": "90-100%",
+       "n": 56,
+       "hit": 0.4821,
+       "z": -0.27
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.533,
+      "2025-10-01": 0.478,
+      "2026-01-01": 0.433,
+      "2026-04-01": 0.473,
+      "2026-07-01": 0.489,
+      "2026-10-01": 0.53
+     },
+     "val_direction_hit": 0.5411,
+     "hold_n": 461,
+     "trade_share": 1.0,
+     "train": {
+      "n": 1963,
+      "bp": 8.12,
+      "hit": 0.539,
+      "t": 0.87
+     },
+     "val": {
+      "n": 974,
+      "bp": 9.92,
+      "hit": 0.5195,
+      "t": 1.25
+     },
+     "hold": {
+      "n": 461,
+      "bp": -25.53,
+      "hit": 0.4642,
+      "t": -2.24
+     },
+     "hold_direction_hit": 0.4816
+    },
+    "gradient boosting": {
+     "hold_by_confidence": [
+      {
+       "conf": "0-50%",
+       "n": 209,
+       "hit": 0.5215,
+       "z": 0.62
+      },
+      {
+       "conf": "50-80%",
+       "n": 138,
+       "hit": 0.5145,
+       "z": 0.34
+      },
+      {
+       "conf": "80-90%",
+       "n": 65,
+       "hit": 0.4462,
+       "z": -0.87
+      },
+      {
+       "conf": "90-100%",
+       "n": 49,
+       "hit": 0.449,
+       "z": -0.71
+      }
+     ],
+     "hold_by_quarter": {
+      "2025-07-01": 0.567,
+      "2025-10-01": 0.478,
+      "2026-01-01": 0.511,
+      "2026-04-01": 0.484,
+      "2026-07-01": 0.478,
+      "2026-10-01": 0.545
+     },
+     "val_direction_hit": 0.5195,
+     "hold_n": 461,
+     "trade_share": 0.1,
+     "train": {
+      "n": 186,
+      "bp": 107.53,
+      "hit": 0.7366,
+      "t": 3.49
+     },
+     "val": {
+      "n": 70,
+      "bp": 57.94,
+      "hit": 0.6,
+      "t": 1.72
+     },
+     "hold": {
+      "n": 48,
+      "bp": -23.82,
+      "hit": 0.4167,
+      "t": -0.46
+     },
+     "hold_direction_hit": 0.5011
+    }
+   },
+   "base": {
+    "always_up": {
+     "train": {
+      "n": 1963,
+      "bp": 0.9,
+      "hit": 0.5069,
+      "t": 0.1
+     },
+     "val": {
+      "n": 974,
+      "bp": 13.33,
+      "hit": 0.4949,
+      "t": 1.69
+     },
+     "hold": {
+      "n": 461,
+      "bp": -24.56,
+      "hit": 0.4664,
+      "t": -2.16
+     }
+    },
+    "avg_abs_move_bp": 164.5
+   },
+   "hold_from": "2025-09-01",
+   "features": 31
+  }
+ ],
+ "regime": {
+  "2018 crash (Dec 2017 \u2192 Dec 2018)": {
+   "buy and hold": {
+    "ret": -0.829,
+    "maxdd": -0.83,
+    "in_market": 1.0
+   },
+   "above 200-day average": {
+    "ret": -0.349,
+    "maxdd": -0.347,
+    "in_market": 0.02
+   },
+   "50-day above 200-day average": {
+    "ret": -0.399,
+    "maxdd": -0.406,
+    "in_market": 0.07
+   },
+   "30-day return positive": {
+    "ret": -0.687,
+    "maxdd": -0.677,
+    "in_market": 0.34
+   },
+   "less than 20% below 90-day high": {
+    "ret": -0.445,
+    "maxdd": -0.441,
+    "in_market": 0.12
+   },
+   "20-day above 50-day average": {
+    "ret": -0.7,
+    "maxdd": -0.707,
+    "in_market": 0.3
+   }
+  },
+  "COVID crash (Feb \u2192 Mar 2020)": {
+   "buy and hold": {
+    "ret": -0.494,
+    "maxdd": -0.536,
+    "in_market": 1.0
+   },
+   "above 200-day average": {
+    "ret": -0.235,
+    "maxdd": -0.243,
+    "in_market": 0.7
+   },
+   "50-day above 200-day average": {
+    "ret": -0.491,
+    "maxdd": -0.528,
+    "in_market": 0.83
+   },
+   "30-day return positive": {
+    "ret": -0.141,
+    "maxdd": -0.151,
+    "in_market": 0.43
+   },
+   "less than 20% below 90-day high": {
+    "ret": -0.215,
+    "maxdd": -0.223,
+    "in_market": 0.8
+   },
+   "20-day above 50-day average": {
+    "ret": -0.115,
+    "maxdd": -0.176,
+    "in_market": 0.7
+   }
+  },
+  "2022 crash (Nov 2021 \u2192 Nov 2022)": {
+   "buy and hold": {
+    "ret": -0.75,
+    "maxdd": -0.759,
+    "in_market": 1.0
+   },
+   "above 200-day average": {
+    "ret": -0.334,
+    "maxdd": -0.339,
+    "in_market": 0.11
+   },
+   "50-day above 200-day average": {
+    "ret": -0.337,
+    "maxdd": -0.366,
+    "in_market": 0.17
+   },
+   "30-day return positive": {
+    "ret": -0.385,
+    "maxdd": -0.382,
+    "in_market": 0.3
+   },
+   "less than 20% below 90-day high": {
+    "ret": -0.547,
+    "maxdd": -0.545,
+    "in_market": 0.21
+   },
+   "20-day above 50-day average": {
+    "ret": -0.546,
+    "maxdd": -0.566,
+    "in_market": 0.28
+   }
+  },
+  "This crash (Oct 2025 \u2192 Dec 2026)": {
+   "buy and hold": {
+    "ret": -0.628,
+    "maxdd": -0.651,
+    "in_market": 1.0
+   },
+   "above 200-day average": {
+    "ret": -0.169,
+    "maxdd": -0.182,
+    "in_market": 0.26
+   },
+   "50-day above 200-day average": {
+    "ret": -0.562,
+    "maxdd": -0.557,
+    "in_market": 0.3
+   },
+   "30-day return positive": {
+    "ret": -0.094,
+    "maxdd": -0.294,
+    "in_market": 0.45
+   },
+   "less than 20% below 90-day high": {
+    "ret": -0.374,
+    "maxdd": -0.413,
+    "in_market": 0.43
+   },
+   "20-day above 50-day average": {
+    "ret": -0.063,
+    "maxdd": -0.278,
+    "in_market": 0.49
+   }
+  },
+  "Whole history (2018 \u2192 2026)": {
+   "buy and hold": {
+    "ret": 3.252,
+    "maxdd": -0.766,
+    "in_market": 1.0
+   },
+   "above 200-day average": {
+    "ret": 6.1,
+    "maxdd": -0.633,
+    "in_market": 0.52
+   },
+   "50-day above 200-day average": {
+    "ret": 1.559,
+    "maxdd": -0.667,
+    "in_market": 0.53
+   },
+   "30-day return positive": {
+    "ret": 16.371,
+    "maxdd": -0.634,
+    "in_market": 0.54
+   },
+   "less than 20% below 90-day high": {
+    "ret": 8.833,
+    "maxdd": -0.575,
+    "in_market": 0.59
+   },
+   "20-day above 50-day average": {
+    "ret": 6.714,
+    "maxdd": -0.579,
+    "in_market": 0.53
+   }
+  }
+ },
+ "fee_bp": 5.999999999999999,
+ "made": "2026-12-07"
+}
