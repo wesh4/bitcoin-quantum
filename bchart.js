@@ -25,7 +25,9 @@ const LS = (k, v) => { k = 'bq.bk.' + String(k).replace(/^oracle\./, ''); try { 
 function showErr(where, msg) { console.warn('[BQ chart]', where, msg); }
 function safe(where, f) { return function (...a) { try { return f.apply(this, a); } catch (e) { showErr(where, e && e.message); } }; }
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const AS = { sym: 'BTC', dp: 2, cdc: 'BTC_USD', td: 'BTC/USD', avg: false };
+// the asset shown follows Bitcoin Quantum's selection (asset.js); Bitcoin keeps its forecast windows, others do not
+const ISB = () => !BQ.Asset || BQ.Asset.isBTC(), CUR = BQ.Asset ? BQ.Asset.cur : { sym: 'BTC' };
+const AS = { sym: CUR.sym, dp: ISB() ? 2 : BQ.Asset.dp(), cdc: CUR.cdc || '', td: CUR.td || CUR.sym, avg: false, stock: CUR.kind === 'stock' };
 const NFC = {}, nfmt = (mn, mx) => NFC[mn + ':' + mx] || (NFC[mn + ':' + mx] = new Intl.NumberFormat('en-US', { minimumFractionDigits: mn, maximumFractionDigits: mx }));
 const fz = x => nfmt(0, AS.dp > 2 ? AS.dp : 0).format(x);
 const fp = (n, d) => n == null || isNaN(n) ? '—' : '$' + n.toLocaleString('en-US', { minimumFractionDigits: d == null ? AS.dp : d, maximumFractionDigits: d == null ? AS.dp : d });
@@ -36,9 +38,9 @@ const OFF = () => 0;
 const S = { px: null, view: [], viewNew: true, shotLevels: [], aiZones: [], aiMeta: null, demo: false, t: {}, viewVer: -1 };
 // the white line: where Bitcoin Quantum's current 5- or 15-minute forecast window opened
 let W = LS('oracle.mkt') === 5 ? 300000 : 900000;
-const engW = () => (W === 300000 ? BQ.E.E5 : BQ.E.E15);
+const engW = () => (!ISB() ? { cur: null } : W === 300000 ? BQ.E.E5 : BQ.E.E15);
 const winStart = t => { const c = engW().cur; return c && c.t0 ? c.t0 : Math.floor(t / W) * W; }, MKT = () => W / 60000;
-function beatPrice() { const c = engW().cur; return c && Number.isFinite(c.start) ? { v: c.start, src: c.sConf ? 'official' : 'estimate' } : { v: null, src: '' }; }
+function beatPrice() { const c = engW().cur; if (!c) return { v: null, src: '' }; return c && Number.isFinite(c.start) ? { v: c.start, src: c.sConf ? 'official' : 'estimate' } : { v: null, src: '' }; }
 // deeper history for the bigger candle sizes, from the Twelve Data connector Bitcoin Quantum already uses
 const TDI = { '5m': '5min', '15m': '15min', '1h': '1h', '4h': '4h', '1D': '1day' }, tdAt = {};
 function parseTD(r) {
@@ -51,7 +53,7 @@ function parseTD(r) {
   return rows.sort((a, b) => a.t - b.t);
 }
 async function watchView() {
-  const k = cur.k, iv = TDI[k], mcp = BQ.Feed && BQ.Feed.mcp; if (!iv || !mcp || (tdAt[k] && Date.now() - tdAt[k] < 600000)) return; tdAt[k] = Date.now();
+  const k = cur.k, iv = TDI[k], mcp = BQ.Feed && BQ.Feed.mcp; if (!ISB() || !iv || !mcp || (tdAt[k] && Date.now() - tdAt[k] < 600000)) return; tdAt[k] = Date.now();
   try { const rows = parseTD(await mcp.callTool('candles', 'get_time_series', { symbol: 'BTC/USD', interval: iv, outputsize: 2000 }, { cache: false })); if (rows.length && alive) { S.tdB[k] = rows; if (k === cur.k) { buildView(); safeRender(); } } }
   catch (e) { tdAt[k] = Date.now() - 480000; showErr('history ' + k, e && (e.code || e.message)); }
 }
@@ -96,15 +98,15 @@ let cur=TF.find(t=>t.k===LS('oracle.tf'))||TF[0];S.range=null;
 S.hist={'1m':(LS('oracle.h1m')||[]).filter(x=>x&&Date.now()-x.t<864e5)};S.cdcB={};S.tdB={};S.tdDelta={};
 function mergeHist(k,arr,max){const mp=new Map((S.hist[k]||[]).map(x=>[x.t,x]));arr.forEach(x=>mp.set(x.t,x));const out=[...mp.values()].sort((a,b)=>a.t-b.t).slice(-(max||400));S.hist[k]=out;return out}
 let lastH1=0;
-const tfLabel=()=>{$('ohlcsym').textContent=AS.sym+'USD';$('tfsrc').textContent='Crypto.com live'+(S.tdB[cur.k]&&S.tdB[cur.k].length?' + Twelve Data history':'');$('ohlctf').textContent=cur.lbl};
+const tfLabel=()=>{$('ohlcsym').textContent=AS.stock?AS.sym:AS.sym+'USD';$('tfsrc').textContent=AS.stock?'Twelve Data'+(BQ.Asset.marketOpen()?' · market open':' · market closed'):ISB()?'Crypto.com live'+(S.tdB[cur.k]&&S.tdB[cur.k].length?' + Twelve Data history':''):'Crypto.com live + Twelve Data history';$('ohlctf').textContent=cur.lbl};
 function buildView(){
   const k=cur.k,td=S.tdB[k]||[];
-  const live=(BQ.S.bars(k)||[]).map(x=>({t:x.t,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v||0}));
+  const live=((ISB()?BQ.S.bars(k):BQ.Asset.bars(k))||[]).map(x=>({t:x.t,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v||0}));
   let d=0;const tm=new Map(td.map(x=>[x.t,x])),diffs=live.map(x=>tm.has(x.t)?x.c-tm.get(x.t).c:null).filter(x=>x!=null).sort((a,b)=>a-b);
   if(diffs.length)d=diffs[Math.floor(diffs.length/2)];else if(td.length&&S.px)d=S.px-td[td.length-1].c;
   S.tdDelta[k]=d;
   const mp=new Map(td.map(x=>[x.t,{t:x.t,o:x.o+d,h:x.h+d,l:x.l+d,c:x.c+d,v:x.v||0}]));live.forEach(x=>mp.set(x.t,{...x}));
-  S.view=[...mp.values()].sort((a,b)=>a.t-b.t).slice(-2000);S.viewVer=BQ.M.ver;tfLabel();
+  S.view=[...mp.values()].sort((a,b)=>a.t-b.t).slice(-2000);S.viewVer=ISB()?BQ.M.ver:BQ.Asset.ver();tfLabel();
 }
 
 const utcMs=str=>{const [d,t]=String(str).split(' ');const [y,m,dd]=d.split('-').map(Number);const [H,M]=(t||'00:00').split(':').map(Number);return Date.UTC(y,m-1,dd,H||0,M||0)};
@@ -853,8 +855,8 @@ const drawChart=b=>LW?lwDraw(b):drawFallback(b);
 /* ---------- boot and refresh (Bitcoin Quantum) ---------- */
 function render() {
   if (!alive) return;
-  S.px = Number.isFinite(BQ.M.price) ? BQ.M.price : null;
-  if (S.viewVer !== BQ.M.ver || !S.view.length) buildView();
+  const px = ISB() ? BQ.M.price : BQ.Asset.price(); S.px = Number.isFinite(px) ? px : null;
+  if (S.viewVer !== (ISB() ? BQ.M.ver : BQ.Asset.ver()) || !S.view.length) buildView();
   drawChart(beatPrice().v); winUI(); if (S.fcOn) drawForecast();
 }
 function safeRender() { try { render(); } catch (e) { showErr('drawing the chart', e && e.message); } }
@@ -866,6 +868,7 @@ function winUI() {
 }
 function drawForecast() {
   const c = engW().cur, el = $('fcmsg');
+  if (!ISB()) { ['fc', 'fch', 'fcl'].forEach(k => setLine(k, null)); el.hidden = false; el.textContent = 'Forecasts are Bitcoin-only for now.'; return; }
   if (!c || c.waiting || !c.range) { ['fc', 'fch', 'fcl'].forEach(k => setLine(k, null)); el.hidden = false; el.textContent = (c && c.waiting) || 'No forecast yet — the engine is still collecting data.'; return; }
   const q05 = c.range[0], q50 = c.range[2], q95 = c.range[4];
   setLine('fc', +q50.toFixed(2), { color: '#facc15', lineStyle: 2, axisLabelVisible: false, title: 'Forecast ' + fz(q50) });

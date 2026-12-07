@@ -22,6 +22,22 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);ov
 .u{color:var(--up)}.d{color:var(--dn)}.n{color:var(--neu)}.q{color:var(--mute)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .pmgrid{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0 14px}.pmc{width:22px;height:22px;border-radius:4px;display:grid;place-items:center;font-style:normal;font-size:11px;color:#fff;border-bottom:3px solid transparent}.pmc.u{border-bottom-color:#3ee08a}.pmc.d{border-bottom-color:#ff5a4e}.pmc b{font-weight:600;text-shadow:0 0 3px #000}
+
+/* MULTI-ASSET: main menu, asset pill, asset bar */
+.apill{align-self:center;margin-left:10px;padding:5px 11px;border:1px solid var(--ln2);border-radius:999px;font:600 12px/1 var(--sans);color:var(--ink);text-decoration:none;background:rgba(39,211,245,.08)}
+.apill:hover{border-color:#27d3f5}
+.abar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;padding:8px 12px;border:1px solid var(--ln);border-radius:10px;background:rgba(14,16,19,.7);font-size:13px;color:var(--mute)}
+.abar b{color:var(--ink)}.abar em{font-style:normal}.abar i{font-style:normal;padding:2px 7px;border-radius:6px;background:var(--p2)}.abar i.u{color:#20d49a}
+.abar a{margin-left:auto;color:#27d3f5;text-decoration:none}.abar a+a{margin-left:0}
+.mtabs{margin:0 0 12px}
+.atiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.atile{display:flex;flex-direction:column;gap:5px;text-align:left;padding:16px;border:1px solid var(--ln);border-radius:14px;background:rgba(14,16,19,.75);color:var(--ink);cursor:pointer;font:inherit}
+.atile:hover{border-color:#27d3f5}.atile .an{color:var(--mute);font-size:13px}.atile b{font-size:24px}.atile small{font-size:13px}.atile .al{font-size:12px;color:var(--mute)}.atile .ago{margin-top:6px;font-size:12px;color:#27d3f5}
+.atile .u,.atile small.u{color:#20d49a}.atile .d,.atile small.d{color:#ff4d6a}
+.srch{display:flex;gap:8px;margin:8px 0 12px}.srch input{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--ln2);border-radius:10px;background:var(--p1);color:var(--ink);font:inherit}
+.srch button,.alinks a{padding:9px 14px;border:1px solid var(--ln2);border-radius:10px;background:var(--p2);color:var(--ink);font:inherit;cursor:pointer;text-decoration:none}
+.alinks{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.alinks a:hover,.srch button:hover{border-color:#27d3f5}
+.alink{padding:0;border:0;background:none;color:#27d3f5;font:inherit;font-weight:600;cursor:pointer}
 </style>
 </head>
 <body>
@@ -55,8 +71,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);ov
   <header class="top">
     <a class="brand" href="#overview" aria-label="Bitcoin Quantum overview">
       <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.8" fill="#e8eef5"/><path d="M16 9.4a6.6 6.6 0 0 1 6.6 6.6" fill="none" stroke="#27d3f5" stroke-width="2.6" stroke-linecap="round"/><path d="M5.6 16A10.4 10.4 0 0 1 16 5.6M26.4 16A10.4 10.4 0 0 1 16 26.4" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round"/><path d="M16 2.2A13.8 13.8 0 0 1 29.8 16M2.2 16A13.8 13.8 0 0 0 9 27.9" fill="none" stroke="#ff9f43" stroke-width="2.6" stroke-linecap="round"/></svg>
-      <div><b>Bitcoin Quantum</b><span>Three-in-one BTC intelligence</span></div>
+      <div><b>Bitcoin Quantum</b><span>Crypto and stock intelligence</span></div>
     </a>
+    <a class="apill" id="apill" href="#menu" title="Change asset (Main Menu)">BTC</a>
     <div class="strip" id="strip" aria-label="24-hour stats"></div><div class="px"><span id="tp">—</span><small id="tc">BTC/USD</small></div>
     <div class="st"><span><span class="dot" id="sd"></span><span id="ss">Starting</span></span><small id="sc">--:--:--</small></div>
   </header>
@@ -376,6 +393,7 @@ table.stack td,table.stack th{border-color:rgba(148,180,220,.07)!important}
 <script src="smc.js"></script>
 <script src="trader.js"></script>
 <script src="paths.js"></script>
+<script src="asset.js"></script>
 <script src="engines.js"></script>
 <script src="memory.js"></script>
 <script src="kb.js"></script>

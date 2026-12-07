@@ -179,7 +179,7 @@ const TV = BQ.TV;
 function tvRow(path, o, extra) { const n = TV.NAMES[path.split('.').pop()]; return `<label class="tvr"><input type="checkbox" data-tv="${path}.on" ${o.on ? 'checked' : ''}>${o.col ? `<i class="qdot" style="background:${esc(o.col)}"></i>` : ''}<span>${esc(n)}</span>${extra || ''}</label>`; }
 const tvNum = (path, v, lbl) => `<span class="tvn">${esc(lbl)}<input type="number" inputmode="decimal" min="1" step="any" data-tv="${path}" value="${esc(String(v))}"></span>`;
 /* Pro Chart: the BLINKO chart (default) or the classic canvas chart, picked per device */
-const chMode = () => { let v = null; try { v = localStorage.getItem('bq.chartMode'); } catch (e) {} return v === 'classic' || !BQ.BChart ? 'classic' : 'blinko'; };
+const chMode = () => { let v = null; try { v = localStorage.getItem('bq.chartMode'); } catch (e) {} if (BQ.Asset && !BQ.Asset.isBTC() && BQ.BChart) return 'blinko'; return v === 'classic' || !BQ.BChart ? 'classic' : 'blinko'; };
 function chMount(wrap) {
   if (!wrap) return; const m = chMode();
   wrap.classList.toggle('ch-classic', m === 'classic'); wrap.classList.toggle('ch-blinko', m === 'blinko');
@@ -188,7 +188,7 @@ function chMount(wrap) {
   else { if (BQ.BChart) BQ.BChart.unmount(); TV.mount(wrap.querySelector('#tv-stage')); }
 }
 page({ id: 'chart', title: 'Pro Chart', cls: 'chart',
-  html: () => `<section class="hero"><div class="hd"><h1>Pro Chart</h1><p class="lede">Live BTC/USD candles with the indicators you choose. Drag to scroll, pinch or scroll to zoom, tap or hover for the crosshair. The BLINKO chart is the same chart as in your BLINKO app, running on Bitcoin Quantum’s data.</p></div></section>
+  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>Pro Chart</h1><p class="lede">Live ${BQ.Asset ? esc(BQ.Asset.label()) : 'BTC/USD'} candles with the indicators you choose. Drag to scroll, pinch or scroll to zoom, tap or hover for the crosshair. The BLINKO chart is the same chart as in your BLINKO app, running on Bitcoin Quantum’s data.</p></div></section>
   <div class="chwrap ${chMode() === 'classic' ? 'ch-classic' : 'ch-blinko'}"><div class="chmode"><div class="seg" role="tablist" aria-label="Chart"><button type="button" data-act="chMode" data-v="blinko" class="${chMode() === 'blinko' ? 'on' : ''}">BLINKO chart</button><button type="button" data-act="chMode" data-v="classic" class="${chMode() === 'classic' ? 'on' : ''}">Classic chart</button></div></div>
   <div class="bkhost" id="bk-host"></div>
   <div class="tvclassic">${K.slot('tv-bar')}${K.slot('tv-ind')}<div class="tv-stage" id="tv-stage"><canvas aria-label="BTC/USD candlestick chart with indicators"></canvas></div>${K.slot('tv-note')}</div></div>`,
@@ -457,6 +457,7 @@ function qEv(e) {
     case 'backfill.err': return [`History backfill failed (${e.code})`, 'data'];
     case 'memory': return [`Agent memory rescored ${e.n} resolved forecast${e.n === 1 ? '' : 's'}`, 'ops'];
     case 'smc.signal': return [e.txt, 'ops'];
+    case 'asset': return [e.txt, 'ops'];
     case 'trader.plan': return [e.txt, 'ops'];
     case 'flow.wall': return [e.txt, e.kind === 'pulled' ? 'risk' : 'ops'];
     case 'memory.lesson': return [`${N(e.id)}: ${e.txt || (e.strong ? 'trusted more' : 'trusted less')}`, 'ops'];
@@ -768,6 +769,62 @@ page({ id: 'perf', title: 'Performance & Backtesting',
   events: { bt: async b => { if (stash.btBusy) return; const env = b.dataset.env; stash.btBusy = { env, p: 0 }; update(true); try { stash.bt = await X.backtest(env, p => { stash.btBusy.p = p; }); } catch (e) { stash.bt = { note: 'Backtest failed: ' + e.message }; } stash.btBusy = null; update(true); } },
 });
 
+/* ---------- Main Menu and Asset Overview (asset.js): Crypto (BTC, ETH, SOL) and Stocks (search + trending) ---------- */
+const AM = { tab: (() => { try { return localStorage.getItem('bq.menuTab') || 'crypto'; } catch (e) { return 'crypto'; } })() };
+const fmtPx = (v, dp) => U.fin(v) ? '$' + v.toLocaleString('en-US', { minimumFractionDigits: dp == null ? (v < 10 ? 4 : 2) : dp, maximumFractionDigits: dp == null ? (v < 10 ? 4 : 2) : dp }) : '—';
+const assetBar = () => { const A = BQ.Asset; if (!A) return ''; const t = A.tick(), px = A.price(), ch = A.isBTC() ? (BQ.M.t24 ? BQ.M.t24.chg : null) : t ? t.chg : null;
+  return `<div class="abar"><span>Showing</span><b>${esc(A.label())}</b><em>${esc(A.cur.name || '')}</em>${A.isStock() ? `<i class="${A.marketOpen() ? 'u' : ''}">${A.marketOpen() ? 'market open' : 'market closed'}</i>` : ''}<a href="#menu">Change</a><a href="#asset">Overview</a></div>`; };
+const lineCell = (L, k) => { const x = L && L[k]; if (!x || x.up_price == null) return '<span class="note">no line</span>'; return `<span class="u">Up ${(x.up_price * 100).toFixed(0)}¢</span> · <span class="d">Down ${(x.down_price * 100).toFixed(0)}¢</span>`; };
+const trendRows = L => L.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name || x.sym)}">${esc(x.sym)}</button>` }, x.name || '', fmtPx(x.price, 2), { v: (x.pct >= 0 ? '+' : '') + x.pct.toFixed(2) + '%', c: sgnCls(x.pct) }, x.rv ? x.rv.toFixed(1) + '×' : '—']);
+page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
+  html: () => `<section class="hero"><div class="hd"><h1>Main Menu</h1><p class="lede">Pick a market. Bitcoin runs the full forecasting desk with its learning agents. Ethereum, Solana and stocks get the Pro Chart, Smart Money, Price Paths and the Chart Trader. Paper only; not financial advice.</p></div></section>
+  <div class="mtabs">${K.seg('menuTab', [['crypto', 'Crypto'], ['stocks', 'Stocks']], AM.tab)}</div>
+  ${AM.tab === 'crypto' ? K.slot('mn-crypto') : `<section class="card"><h3>Search stocks</h3><div class="srch"><input id="stk-q" type="search" placeholder="Ticker or company, e.g. NVDA or Tesla" autocomplete="off" value="${esc(BQ.Asset.menu.search.q)}"><button type="button" data-act="stkSearch">Search</button></div>${K.slot('mn-search')}</section>${K.slot('mn-trend')}`}`,
+  slots: {
+    'mn-crypto': () => { const A = BQ.Asset, M5 = A.menu.lines['5m'], M15 = A.menu.lines['15m'];
+      return `<div class="atiles">${A.CRYPTO.map(c => { const t = c.sym === 'BTC' ? { last: BQ.M.price, chg: BQ.M.t24 && BQ.M.t24.chg } : A.menu.tick[c.sym] || {};
+        return `<button type="button" class="atile" data-act="pickCrypto" data-v="${c.sym}"><span class="an">${esc(c.name)}</span><b>${fmtPx(t.last)}</b><small class="${sgnCls(t.chg)}">${U.fin(t.chg) ? (t.chg >= 0 ? '+' : '') + (t.chg * 100).toFixed(2) + '% 24h' : '…'}</small>
+          <span class="al">5m line: ${lineCell(M5, c.pm)}</span><span class="al">15m line: ${lineCell(M15, c.pm)}</span><span class="ago">${c.sym === 'BTC' ? 'Full desk + agents' : 'Chart, Smart Money, Paths, Trader'} →</span></button>`; }).join('')}</div>
+        <p class="note">Up/Down prices are the live Polymarket lines from your Blinko line connector, when a market is open.</p>`; },
+    'mn-search': () => { const s = BQ.Asset.menu.search; if (s.busy) return K.wait('Searching…'); if (s.err) return `<p class="errt">${esc(s.err)}</p>`; if (!s.res) return `<p class="note">US stocks and ETFs. Each search uses one Twelve Data call (free plan: 8 a minute).</p>`;
+      if (!s.res.length) return `<p class="note">Nothing found for “${esc(s.q)}”. Try the ticker.</p>`;
+      return K.table(['Ticker', 'Name', 'Exchange', 'Type'], s.res.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name)}">${esc(x.sym)}</button>` }, x.name || '', x.exch || '', x.type || ''])); },
+    'mn-trend': () => { const T = BQ.Asset.trending(), open = BQ.Asset.marketOpen();
+      const head = `<p class="sub">Movers among ${BQ.Asset.WATCH.length} popular US stocks and ETFs (free plan: the whole-market list needs a paid data plan). Refreshed hourly while the market is open. ${open ? 'Market open.' : 'Market closed: showing the last session.'}${T ? ' Updated ' + U.hm(T.at) + '.' : ''}</p>`;
+      if (!T) return K.card('Trending stocks', head + K.wait('Loading quotes (about 4 minutes the first time, then shared)…'));
+      const cols = ['Ticker', 'Name', 'Price', 'Today', 'Volume vs avg'];
+      return `<div class="cols">${K.card('Top gainers', head + K.table(cols, trendRows(T.gainers)))}${K.card('Top losers', K.table(cols, trendRows(T.losers)))}</div>${K.card('Most active (volume vs average)', K.table(cols, trendRows(T.active)))}`; },
+  },
+  events: {
+    menuTab: b => { AM.tab = b.dataset.v; try { localStorage.setItem('bq.menuTab', AM.tab); } catch (e) {} mount(PAGES.find(p => p.id === 'menu')); },
+    pickCrypto: b => { BQ.Asset.set({ kind: 'crypto', sym: b.dataset.v }); location.hash = b.dataset.v === 'BTC' ? 'overview' : 'asset'; },
+    pickStock: b => { BQ.Asset.set({ kind: 'stock', sym: b.dataset.v, name: b.dataset.n }); location.hash = 'asset'; },
+    stkSearch: () => { const q = document.getElementById('stk-q'); if (q) BQ.Asset.search(q.value); update(true); },
+  },
+});
+page({ id: 'asset', title: 'Asset Overview',
+  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>${esc(BQ.Asset.cur.name || BQ.Asset.cur.sym)}</h1><p class="lede">${BQ.Asset.isStock() ? 'US stock data from Twelve Data (free plan, so prices refresh about once a minute while the market is open).' : 'Live prices from Crypto.com.'} Quick read from the Smart Money, Chart Trader and Price Paths tools on this ${BQ.Asset.isStock() ? 'stock' : 'coin'}. Paper only; not financial advice.</p></div>${K.slot('as-top', 'tiles')}</section>
+    <div class="alinks"><a href="#chart">Pro Chart</a><a href="#smc">Smart Money</a><a href="#paths">Price Paths</a><a href="#trader">Chart Trader</a>${BQ.Asset.isBTC() ? '<a href="#overview">Bitcoin desk</a><a href="#m5">5-Minute</a><a href="#m15">15-Minute</a>' : ''}<a href="#menu">Main Menu</a></div>
+    ${K.card('Last 7 days (1-hour closes)', K.fig('as-fig', 260))}
+    <div class="cols">${K.card('Quick read', K.slot('as-read'))}${K.card(BQ.Asset.isStock() ? 'About' : 'Polymarket lines', K.slot('as-more'))}</div>`,
+  slots: {
+    'as-top': () => { const A = BQ.Asset, t = A.tick(), px = A.price(); if (!U.fin(px)) return K.tile('Price', 'loading…', A.isStock() ? 'waiting for Twelve Data' : 'waiting for Crypto.com');
+      const chg = A.isBTC() ? BQ.M.t24 && BQ.M.t24.chg : t && t.chg;
+      return [K.tile('Price', fmtPx(px), A.label()), K.tile(A.isStock() ? 'Today' : '24h change', U.fin(chg) ? (chg >= 0 ? '+' : '') + (chg * 100).toFixed(2) + '%' : '—', '', sgnCls(chg)),
+        t && U.fin(t.high) ? K.tile('Day range', fmtPx(t.low) + ' – ' + fmtPx(t.high)) : '', A.isStock() && t && t.w52 ? K.tile('52-week range', fmtPx(t.w52[0]) + ' – ' + fmtPx(t.w52[1])) : '',
+        A.isStock() ? K.tile('Market', A.marketOpen() ? 'Open' : 'Closed', '9:30–16:00 New York, Mon–Fri') : ''].join(''); },
+    'as-read': () => { const rows = [];
+      try { const { R } = smcRead('1h', 5); if (R) { const L = R.log.find(e => e.kind === 'BOS' || e.kind === 'CHoCH'); rows.push(['Structure (1h)', L ? `${L.kind} ${L.dir > 0 ? 'bullish' : 'bearish'}` : 'no break yet', L ? (L.dir > 0 ? 'u' : 'd') : '']); const ob = R.ob.filter(o => !o.breaker); const px = BQ.Asset.price(); const bu = ob.filter(o => o.dir > 0 && o.top <= px).sort((a, b) => b.top - a.top)[0], be = ob.filter(o => o.dir < 0 && o.bottom >= px).sort((a, b) => a.bottom - b.bottom)[0]; if (bu) rows.push(['Nearest bullish order block', fmtPx(bu.bottom) + ' – ' + fmtPx(bu.top)]); if (be) rows.push(['Nearest bearish order block', fmtPx(be.bottom) + ' – ' + fmtPx(be.top)]); } else rows.push(['Structure (1h)', 'waiting for candles']); } catch (e) { rows.push(['Structure (1h)', '—']); }
+      try { const { B, p } = ctNow(); rows.push(['Chart Trader (4h)', p ? `${p.score}/100 · ${p.score >= BQ.Trader.TH ? (p.side > 0 ? 'LONG' : 'SHORT') : 'WAIT'}` : `needs 201 closed 4h candles (have ${B.length})`, p && p.score >= BQ.Trader.TH ? (p.side > 0 ? 'u' : 'd') : '']); } catch (e) {}
+      try { const P = paSim(); if (P) { rows.push(['Likely range in 24h (90%)', fmtPx(P.q[23].p5) + ' – ' + fmtPx(P.q[23].p95)]); } else rows.push(['Price Paths', 'needs 101 closed 1h candles']); } catch (e) {}
+      return K.kv(rows) + (BQ.Asset.isBTC() ? '' : `<p class="note">These tools were built and tested on Bitcoin. On ${esc(BQ.Asset.cur.sym)} they are untested.</p>`); },
+    'as-more': () => { const A = BQ.Asset; if (A.isStock()) { const t = A.tick(); return t ? K.kv([['Name', t.name || A.cur.name], ['Exchange', t.exch || '—'], ['Volume today', U.fin(t.vol) ? t.vol.toLocaleString() : '—'], ['Average volume', U.fin(t.avgVol) ? t.avgVol.toLocaleString() : '—'], ['Previous close', fmtPx(t.prev)]]) : K.wait('Loading quote…'); }
+      const L5 = A.menu.lines['5m'], L15 = A.menu.lines['15m'], k = A.cur.pm; return `<p>5-minute: ${lineCell(L5, k)}</p><p>15-minute: ${lineCell(L15, k)}</p><p class="note">From Polymarket via your Blinko line connector. Forecasting agents run on Bitcoin only for now.</p>`; },
+  },
+  charts: { 'as-fig': { every: 5000, draw: (g, W, H) => { const B = BQ.Asset.bars('1h').slice(-168); if (B.length < 3) return Ch.empty(g, W, H, 'Waiting for 1-hour candles…');
+    Ch.lines(g, W, H, { xType: 'time', xFmt: v => U.date(v) + ' ' + U.hm(v), yFmt: v => fmtPx(v), series: [{ x: B.map(b => b.t), y: B.map(b => b.c), color: '#e8edf5', w: 1.6, label: BQ.Asset.label() }] }); } } },
+});
+
 /* Deeper closed-candle history for Price Paths and the Chart Trader: Twelve Data (candles connector) 1h and 4h, 400 each,
    refreshed every 30 min; Crypto.com's live candles win where both have the same candle. */
 const HIST = { '1h': [], '4h': [], at: {} };
@@ -779,17 +836,17 @@ const parseTS = r => { const tx = r && Array.isArray(r.content) && r.content.fin
   return rows.filter(b => isFinite(b.t) && U.fin(b.c)).sort((a, b) => a.t - b.t); };
 async function histLoad(tf) { const mcp = BQ.Feed && BQ.Feed.mcp; if (!mcp || (HIST.at[tf] && Date.now() - HIST.at[tf] < 30 * MIN)) return; HIST.at[tf] = Date.now();
   try { const rows = parseTS(await mcp.callTool('candles', 'get_time_series', { symbol: 'BTC/USD', interval: tf, outputsize: 400 }, { cache: false })); if (rows.length) { HIST[tf] = rows; PA.key = 0; update(true); } } catch (e) { HIST.at[tf] = Date.now() - 25 * MIN; console.warn('[BQ history ' + tf + ']', e); } }
-const closedBars = tf => { const ms = { '1h': 60, '4h': 240 }[tf] * MIN, now = U.now(), m = new Map(); histLoad(tf);
+const closedBars = tf => { if (BQ.Asset && !BQ.Asset.isBTC()) return BQ.Asset.closed(tf); const ms = { '1h': 60, '4h': 240 }[tf] * MIN, now = U.now(), m = new Map(); histLoad(tf);
   for (const b of HIST[tf]) if (b.t + ms <= now) m.set(b.t, b);
   for (const b of S.bars(tf)) if (U.fin(b.o) && U.fin(b.c) && b.t + ms <= now) m.set(b.t, { t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 });
   return [...m.values()].sort((a, b) => a.t - b.t).slice(-400); };
 
 /* Price Paths: paths.js fan of 1,000 simulated 48h paths from closed 1h candles; 5-year calibration in kb/paths */
 const PA = { key: 0, S: null, bt: null, ld: 0 };
-const paSim = () => { if (!BQ.Paths) return null; const B = closedBars('1h'); if (B.length < 101) return null; const k = B[B.length - 1].t; if (PA.key !== k) { PA.key = k; PA.S = BQ.Paths.sim(B); PA.B = B; } return PA.S; };
+const paSim = () => { if (!BQ.Paths) return null; const B = closedBars('1h'); if (B.length < 101) return null; const k = (BQ.Asset ? BQ.Asset.cur.sym : '') + B[B.length - 1].t; if (PA.key !== k) { PA.key = k; PA.S = BQ.Paths.sim(B); PA.B = B; } return PA.S; };
 const paLoad = async () => { if (PA.ld || !BQ.Store || !BQ.Store.ok) return; PA.ld = 1; try { const d = await BQ.Store.get('kb/paths'); if (d && d.horizons) { PA.bt = d; update(true); } } catch (e) {} };
 page({ id: 'paths', title: 'Price Paths',
-  html: () => `<section class="hero"><div class="hd"><h1>Price Paths</h1><p class="lede">1,000 possible next-48-hour paths for Bitcoin, built from its own last 300 hours of moves (random 6-hour stretches stitched together, scaled to today's volatility, no up or down drift assumed). It shows how far price could plausibly go, not which way. Inspired by Kronos and TimesFM fan charts.</p></div>${K.slot('pa-top', 'tiles')}</section>
+  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>Price Paths</h1><p class="lede">1,000 possible next-48-hour paths for ${BQ.Asset ? esc(BQ.Asset.cur.name) : 'Bitcoin'}, built from its own last 300 hours of moves (random 6-hour stretches stitched together, scaled to today's volatility, no up or down drift assumed). It shows how far price could plausibly go, not which way. Inspired by Kronos and TimesFM fan charts.</p></div>${K.slot('pa-top', 'tiles')}</section>
   ${K.card('Fan: next 48 hours', K.fig('pa-fan', 400), { sub: 'Dark band: middle 50% of paths. Light band: middle 90%. Line: the median path.' })}
   <div class="cols">${K.card('Odds by level', K.slot('pa-odds'), { sub: 'Share of the 1,000 paths. "Touched" = reached the level at any hourly close in 48h.' })}${K.card('Chart Trader plan across the paths', K.slot('pa-plan'))}</div>
   ${K.card('Is the fan honest? 5-year check', K.slot('pa-bt'), { sub: 'Every day from Jan 2022 to Dec 2026: the fan built from the 300 hours before, then where the real price landed.' })}`,
@@ -812,28 +869,32 @@ page({ id: 'paths', title: 'Price Paths',
 });
 
 /* AI Chart Trader: trader.js scores each closed 4h candle; paper desk in trader/desk; 5-year backtest in kb/chartrader */
-const CT = { desk: {}, loaded: 0, bt: null, at: 0 };
+const CT = { desks: {}, loaded: {}, btLoaded: 0, bt: null, at: 0 };
+const ctKey = () => !BQ.Asset || BQ.Asset.isBTC() ? 'BTC' : (BQ.Asset.isStock() ? 'stock-' : '') + BQ.Asset.cur.sym, ctPath = k => k === 'BTC' ? 'trader/desk' : 'trader/desk-' + k;
+const ctDesk = () => CT.desks[ctKey()] || (CT.desks[ctKey()] = {});
 const ctBars = () => closedBars('4h');
 const ctNow = () => { const B = ctBars(); if (B.length < 201 || !BQ.Trader) return { B, p: null }; const i = B.length - 1, w0 = Math.max(0, i - 299), smc = BQ.SMC.read(B.slice(w0), 5); smc.off = -w0; return { B, p: BQ.Trader.score(B, i, BQ.Trader.prep(B), smc) }; };
 async function ctTick() {
   if (!BQ.Trader || !BQ.Store || !BQ.Store.ok) return;
-  if (!CT.loaded) { CT.loaded = 1; try { const d = await BQ.Store.get('trader/desk'); if (d && d.p) CT.desk = d.p; const b = await BQ.Store.get('kb/chartrader'); if (b && b.trades) CT.bt = b; } catch (e) {} }
-  const { B, p } = ctNow(); if (!p) return;
-  for (const k in CT.desk) { const q = CT.desk[k]; if (q.done) continue; const i = B.findIndex(b => b.t === q.t); if (i < 0) continue; const o = BQ.Trader.resolve(B, { ...q, i }); if (o && o.bars >= 1 && (i + o.bars < B.length - 1 || o.bars >= BQ.Trader.HOLD)) { q.done = 1; q.r = +o.r.toFixed(3); BQ.Store.patch('trader/desk', {}, { p: { [k]: q } }); BQ.Bus.emit('trader.plan', { txt: `4h paper plan closed: ${q.side > 0 ? 'long' : 'short'} ${q.r >= 0 ? '+' : ''}${q.r.toFixed(2)}R` }); } }
-  const open = Object.values(CT.desk).some(q => !q.done), k = String(p.t);
-  if (p.score >= BQ.Trader.TH && !open && !CT.desk[k]) { const q = { t: p.t, side: p.side, score: p.score, entry: p.entry, stop: p.stop, t1: p.t1, t2: p.t2 }; CT.desk[k] = q; BQ.Store.patch('trader/desk', {}, { p: { [k]: q } }); BQ.Bus.emit('trader.plan', { txt: `4h paper plan: ${p.side > 0 ? 'LONG' : 'SHORT'} at $${Math.round(p.entry).toLocaleString()}, score ${p.score}` }); }
+  const key = ctKey(), path = ctPath(key), sym = key.replace('stock-', '');
+  if (!CT.btLoaded) { CT.btLoaded = 1; try { const b = await BQ.Store.get('kb/chartrader'); if (b && b.trades) CT.bt = b; } catch (e) {} }
+  if (!CT.loaded[key]) { CT.loaded[key] = 1; try { const d = await BQ.Store.get(path); if (d && d.p) CT.desks[key] = Object.assign(d.p, CT.desks[key] || {}); } catch (e) {} }
+  const { B, p } = ctNow(); if (!p || ctKey() !== key) return; const desk = ctDesk();
+  for (const k in desk) { const q = desk[k]; if (q.done) continue; const i = B.findIndex(b => b.t === q.t); if (i < 0) continue; const o = BQ.Trader.resolve(B, { ...q, i }); if (o && o.bars >= 1 && (i + o.bars < B.length - 1 || o.bars >= BQ.Trader.HOLD)) { q.done = 1; q.r = +o.r.toFixed(3); BQ.Store.patch(path, {}, { p: { [k]: q } }); BQ.Bus.emit('trader.plan', { txt: `${sym} 4h paper plan closed: ${q.side > 0 ? 'long' : 'short'} ${q.r >= 0 ? '+' : ''}${q.r.toFixed(2)}R` }); } }
+  const open = Object.values(desk).some(q => !q.done), k = String(p.t);
+  if (p.score >= BQ.Trader.TH && !open && !desk[k]) { const q = { t: p.t, side: p.side, score: p.score, entry: p.entry, stop: p.stop, t1: p.t1, t2: p.t2 }; desk[k] = q; BQ.Store.patch(path, {}, { p: { [k]: q } }); BQ.Bus.emit('trader.plan', { txt: `${sym} 4h paper plan: ${p.side > 0 ? 'LONG' : 'SHORT'} at $${Math.round(p.entry).toLocaleString()}, score ${p.score}` }); }
 }
 page({ id: 'trader', title: 'AI Chart Trader',
-  html: () => `<section class="hero"><div class="hd"><h1>AI Chart Trader</h1><p class="lede">Each closed 4-hour candle gets a 0–100 score from a fixed checklist (trend, structure, momentum, location, 30-day backdrop). At ${BQ.Trader ? BQ.Trader.TH : 70}+ it writes a paper plan: side, entry, stop (1.5 ATR) and two targets (1R, 2R). Below that it says WAIT. Paper only; not financial advice.</p></div></section>
+  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>AI Chart Trader</h1><p class="lede">Each closed 4-hour candle gets a 0–100 score from a fixed checklist (trend, structure, momentum, location, 30-day backdrop). At ${BQ.Trader ? BQ.Trader.TH : 70}+ it writes a paper plan: side, entry, stop (1.5 ATR) and two targets (1R, 2R). Below that it says WAIT. Paper only; not financial advice.</p></div></section>
   <div class="cols">${K.card('Latest closed 4h candle', K.slot('ct-now'))}${K.card('Checklist', K.slot('ct-parts'))}</div>
   <div class="cols">${K.card('Paper desk', K.slot('ct-desk'), { sub: 'One plan at a time. Half off at T1 and stop to entry, rest at T2, or close after 48h. 6 bp fees. R = multiples of the risk to the stop.' })}${K.card('5-year backtest (2022 → Dec 2026)', K.slot('ct-bt'), { sub: 'Same code, every 4h candle, nothing fitted. Stop counted first when a candle hits both.' })}</div>`,
   slots: {
     'ct-now': () => { const { B, p } = ctNow(); if (!p) return K.wait(`Needs 201 closed 4h candles (have ${B.length}).`); const go = p.score >= BQ.Trader.TH;
       return K.kv([['Candle closed', U.date(p.t + 240 * MIN) + ' ' + U.hm(p.t + 240 * MIN)], ['Score', p.score + ' / 100', go ? (p.side > 0 ? 'u' : 'd') : ''], ['Call', go ? (p.side > 0 ? 'LONG' : 'SHORT') : 'WAIT', go ? (p.side > 0 ? 'u' : 'd') : ''], ['Entry', U.usd(p.entry, 0)], ['Stop', U.usd(p.stop, 0)], ['Target 1 / 2', U.usd(p.t1, 0) + ' / ' + U.usd(p.t2, 0)], ['30-day return', U.spct(p.r30, 1), sgnCls(p.r30)], ['RSI', p.rsi.toFixed(0)]]) + (go ? '' : `<p class="note">WAIT: score under ${BQ.Trader.TH}. Levels shown for reference only.</p>`); },
     'ct-parts': () => { const { p } = ctNow(); if (!p) return ''; return K.table(['Check (for a ' + (p.side > 0 ? 'long' : 'short') + ')', 'Points'], p.parts.map(x => [x.name, { v: x.pts + ' / ' + x.max, c: x.pts ? 'u' : '' }])); },
-    'ct-desk': () => { const L = Object.values(CT.desk).sort((a, b) => b.t - a.t); if (!L.length) return `<p class="note">No paper plans yet. The first one opens when a closed 4h candle scores ${BQ.Trader ? BQ.Trader.TH : 70}+ (keep the tab open).</p>`; const d = L.filter(q => q.done);
+    'ct-desk': () => { const L = Object.values(ctDesk()).sort((a, b) => b.t - a.t); if (!L.length) return `<p class="note">No paper plans yet. The first one opens when a closed 4h candle scores ${BQ.Trader ? BQ.Trader.TH : 70}+ (keep the tab open).</p>`; const d = L.filter(q => q.done);
       return K.kv([['Plans', String(L.length)], ['Closed', String(d.length)], ['Total', d.length ? (Q.sum(d.map(q => q.r)) >= 0 ? '+' : '') + Q.sum(d.map(q => q.r)).toFixed(2) + 'R' : '—', d.length ? sgnCls(Q.sum(d.map(q => q.r))) : '']]) + K.table(['Opened', 'Side', 'Score', 'Entry', 'Stop', 'Result'], L.slice(0, 12).map(q => [U.date(q.t + 240 * MIN) + ' ' + U.hm(q.t + 240 * MIN), { v: q.side > 0 ? 'LONG' : 'SHORT', c: q.side > 0 ? 'u' : 'd' }, String(q.score), U.usd(q.entry, 0), U.usd(q.stop, 0), q.done ? { v: (q.r >= 0 ? '+' : '') + q.r.toFixed(2) + 'R', c: sgnCls(q.r) } : 'open'])); },
-    'ct-bt': () => { const b = CT.bt; if (!b) return K.wait('Loading backtest…'); const f = s => (s.avgR >= 0 ? '+' : '') + s.avgR.toFixed(3) + 'R';
+    'ct-bt': () => { if (BQ.Asset && !BQ.Asset.isBTC()) return `<p class="note">The 5-year backtest was run on Bitcoin. ${esc(BQ.Asset.cur.sym)} has not been backtested yet, so treat its scores as untested.</p>`; const b = CT.bt; if (!b) return K.wait('Loading backtest…'); const f = s => (s.avgR >= 0 ? '+' : '') + s.avgR.toFixed(3) + 'R';
       return K.kv([['Trades at ' + b.th + '+', String(b.trades.n)], ['Average per trade', f(b.trades), sgnCls(b.trades.avgR)], ['Win rate', U.pct(b.trades.win, 1)], ['t-stat', b.trades.t.toFixed(2)], ['Verdict', Math.abs(b.trades.t) < 2 ? 'No proven edge yet' : b.trades.t > 0 ? 'Edge' : 'Loses', Math.abs(b.trades.t) < 2 ? '' : sgnCls(b.trades.t)]]) +
         '<h4>By year</h4>' + K.table(['Year', 'Trades', 'Avg', 'Win'], b.byYear.map(y => [String(y.year), String(y.n), { v: f(y), c: sgnCls(y.avgR) }, U.pct(y.win, 0)])) +
         '<h4>Does a higher score do better? (every candle, overlapping)</h4>' + K.table(['Score', 'Candles', 'Avg', 'Win'], b.buckets.map(y => [y.score, String(y.n), { v: f(y), c: sgnCls(y.avgR) }, U.pct(y.win, 0)])); },
@@ -842,17 +903,17 @@ page({ id: 'trader', title: 'AI Chart Trader',
 
 /* Smart Money: smc.js (port of joshyattridge/smart-money-concepts, MIT) on closed candles */
 const SMCV = { tf: '15m', len: 10, seen: new Set(), lastRun: 0 };
-const smcBars = tf => { const ms = { '5m': 5, '15m': 15, '1h': 60, '4h': 240 }[tf] * MIN, now = U.now(); return S.bars(tf).filter(b => U.fin(b.o) && U.fin(b.c) && b.t + ms <= now).slice(-400).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 })); };
-const smcRead = (tf, len) => { const B = smcBars(tf); return B.length >= len * 3 ? { B, R: BQ.SMC.read(B, len) } : { B, R: null }; };
+const smcBars = (tf, btc) => { const ms = { '5m': 5, '15m': 15, '1h': 60, '4h': 240 }[tf] * MIN, now = U.now(); return (btc || !BQ.Asset || BQ.Asset.isBTC() ? S.bars(tf) : BQ.Asset.bars(tf)).filter(b => U.fin(b.o) && U.fin(b.c) && b.t + ms <= now).slice(-400).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 })); };
+const smcRead = (tf, len, btc) => { const B = smcBars(tf, btc); return B.length >= len * 3 ? { B, R: BQ.SMC.read(B, len) } : { B, R: null }; };
 function smcWatch() {   // every minute: new signals on 15m bars (swing length 10) go to the activity feed
   if (!BQ.SMC || Date.now() - SMCV.lastRun < 60000) return; SMCV.lastRun = Date.now();
-  const { B, R } = smcRead('15m', 10); if (!R) return; const lastK = B.length - 1;
+  const { B, R } = smcRead('15m', 10, true); if (!R) return; const lastK = B.length - 1;
   for (const e of R.log) { if (e.k < lastK - 1) break; const key = e.kind + B[e.k].t + e.level.toFixed(0); if (SMCV.seen.has(key)) continue; SMCV.seen.add(key);
     if (SMCV.primed) BQ.Bus.emit('smc.signal', { txt: `15m ${e.kind} ${e.dir > 0 ? 'bullish' : 'bearish'} at $${Math.round(e.level).toLocaleString()}` }); }
   SMCV.primed = true;
 }
 page({ id: 'smc', title: 'Smart Money', cls: 'smcpage',
-  html: () => `<section class="hero"><div class="hd"><h1>Smart Money</h1><p class="lede">Market structure the way ICT traders read it: swing highs and lows, break of structure (BOS), change of character (CHoCH), order blocks, fair value gaps and liquidity sweeps. Ported line by line from the open-source smart-money-concepts library and checked against it. Signals are stamped when they became knowable, never with hindsight.</p></div></section>
+  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>Smart Money</h1><p class="lede">Market structure the way ICT traders read it: swing highs and lows, break of structure (BOS), change of character (CHoCH), order blocks, fair value gaps and liquidity sweeps. Ported line by line from the open-source smart-money-concepts library and checked against it. Signals are stamped when they became knowable, never with hindsight.</p></div></section>
   ${K.card('Chart', K.slot('smc-ctl') + K.fig('smc-fig', 460) + `<p class="note">Zones: green = bullish order block, red = bearish order block, blue = open fair value gap. Dashed = liquidity not yet swept. Triangles = BOS / CHoCH (where it was confirmed) and sweeps.</p>`)}
   <div class="cols">${K.card('Read now', K.slot('smc-read'))}${K.card('Signal log', K.slot('smc-log'), { sub: 'Newest first. Time = the candle on which the signal could first be known. New 15-minute signals also appear in the activity feed.' })}</div>`,
   slots: {
@@ -902,7 +963,7 @@ function flDelta(g, W, H) {
   g.fillStyle = '#8695a7'; g.textAlign = 'center'; g.fillText(U.hm(d[0].t), 24, H - 4); g.fillText(U.hm(d[d.length - 1].t), w - 24, H - 4);
 }
 page({ id: 'flow', title: 'Order Flow', cls: 'flowpage',
-  html: () => `<section class="hero"><div class="hd"><h1>Order Flow</h1><p class="lede">Where the resting orders sit, who is hitting them, and when a big wall disappears. Live Crypto.com book (50 levels every 2 s) and trade tape. Design after flowsurface.</p></div></section>
+  html: () => `${BQ.Asset && !BQ.Asset.isBTC() ? `<div class="abar">Order Flow reads Bitcoin's order book. Other assets: coming later. <a href="#menu">Main Menu</a></div>` : ''}<section class="hero"><div class="hd"><h1>Order Flow</h1><p class="lede">Where the resting orders sit, who is hitting them, and when a big wall disappears. Live Crypto.com book (50 levels every 2 s) and trade tape. Design after flowsurface.</p></div></section>
   ${K.card('Liquidity heatmap · last 30 minutes', K.fig('fl-heat', 420) + `<p class="note">Brighter = more BTC resting at that price ($5 buckets). Dots = trades (green bought, red sold; size = amount). Dashed lines = current walls.</p>`)}
   <div class="cols">${K.card('Delta · last 60 minutes', K.fig('fl-delta', 220))}${K.card('Open interest · perpetual', K.fig('fl-oi', 220) + K.slot('fl-oin'))}</div>
   <div class="cols">${K.card('Walls now', K.slot('fl-walls'), { sub: 'A wall = a $5 price bucket holding at least 4× the typical bucket and at least 3 BTC, within the 50 visible levels.' })}${K.card('Wall log', K.slot('fl-log'), { sub: 'Pulled = the wall vanished before price reached it (often spoofing or a change of mind). Traded through = price reached it and ate it. Walls that last under 10 s are ignored.' })}</div>`,
@@ -1156,18 +1217,18 @@ function starfield() {
 }
 
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
-const NAVL = { paths: 'Price Paths', trader: 'AI Chart Trader', smc: 'Smart Money', flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
+const NAVL = { menu: 'Main Menu', asset: 'Asset Overview', overview: 'Bitcoin Desk', paths: 'Price Paths', trader: 'AI Chart Trader', smc: 'Smart Money', flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
 const NAVK = { m5: '#27d3f5', m15: '#a78bfa', day: '#ff9f43', city: '#3ee0c8', chart: '#27d3f5', brain: '#ff5a4e' };
-const ICO = { more: 'M4 6h16M4 12h16M4 18h16', paths: 'M3 12h4M7 12l14-8M7 12l14 0M7 12l14 8', trader: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v4l3 2M3 12h2M19 12h2', smc: 'M3 17l5-6 4 4 4-8 5 6M3 21h18', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
+const ICO = { more: 'M4 6h16M4 12h16M4 18h16', menu: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', asset: 'M3 17l5-5 4 4 8-8M15 8h5v5', paths: 'M3 12h4M7 12l14-8M7 12l14 0M7 12l14 8', trader: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v4l3 2M3 12h2M19 12h2', smc: 'M3 17l5-6 4 4 4-8 5 6M3 21h18', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
   city: 'M3 21h18M5 21V9l5-3v15M10 21V4l9 5v12M13 11h3M13 15h3', brain: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M5 7.5h14M5 16.5h14M12 12m-1.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0', compare: 'M8 3v18M16 3v18M3 8h5M16 16h5', tracker: 'M3 12h4l3-8 4 16 3-8h4', agents: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-2-5.6-5-6.5', options: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
   vol: 'M2 12c3-8 5-8 8 0s5 8 8 0c1-2.5 2-4 4-4', liq: 'M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z', structure: 'M4 20l5-8 4 5 7-13M16 4h4v4', models: 'M7 7h10v10H7zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3', perf: 'M4 20h16M7 16v-5M12 16V6M17 16v-8', config: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z' };
 const ico = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[id] || ICO.overview}"/></svg>`;
 const navA = (id, short) => `<a href="#${id}" data-nav="${id}"${NAVK[id] ? ` style="--k:${NAVK[id]}"` : ''}>${ico(id)}<span>${esc(short || NAVL[id])}</span>${NAVK[id] && !short ? '<i></i>' : ''}</a>`;
-const GROUPS = [['Markets', ['overview', 'desk', 'chart', 'smc', 'trader', 'paths', 'flow', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
+const GROUPS = [['Start', ['menu', 'asset']], ['Markets', ['overview', 'desk', 'chart', 'smc', 'trader', 'paths', 'flow', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
 function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div><b>Bitcoin Quantum</b><small>BTC intelligence terminal</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;
-  $('#bnav').innerHTML = [['overview', 'Home'], ['chart', 'Chart'], ['m5', '5m'], ['m15', '15m'], ['day', 'Day']].map(([id, l]) => navA(id, l)).join('') + `<button type="button" id="more-b">${ico('more')}<span>More</span></button>`;
+  $('#bnav').innerHTML = [['menu', 'Menu'], ['asset', 'Asset'], ['chart', 'Chart'], ['m5', '5m'], ['m15', '15m']].map(([id, l]) => navA(id, l)).join('') + `<button type="button" id="more-b">${ico('more')}<span>More</span></button>`;
   $('#more-g').innerHTML = PAGES.map(p => navA(p.id)).join('');
   const more = $('#more'); $('#more-b').addEventListener('click', () => { more.hidden = false; }); $('#more-x').addEventListener('click', () => { more.hidden = true; });
   more.addEventListener('click', e => { if (e.target === more || e.target.closest('a')) more.hidden = true; });
@@ -1177,7 +1238,7 @@ function strip() {
   const html = t ? [['24h high', U.usd(t.h)], ['24h low', U.usd(t.l)], ['24h volume', fin(t.v) ? U.num(t.v, 0) + ' BTC' : '—'], ['24h turnover', fin(t.vq) ? (t.vq >= 1e9 ? '$' + (t.vq / 1e9).toFixed(2) + 'B' : '$' + (t.vq / 1e6).toFixed(1) + 'M') : '—'], ['Spread', fin(sp) ? '$' + sp.toFixed(2) : '—']].map(([k, v]) => `<div>${esc(k)}<b>${esc(v)}</b></div>`).join('') : '';
   if (el.dataset.h !== html) { el.innerHTML = html; el.dataset.h = html; }
 }
-function route(to) { const id = (typeof to === 'string' ? to : (location.hash || '').replace('#', '')) || 'overview', def = PAGES.find(p => p.id === id) || PAGES[0]; if (!cur || cur.def !== def) { mount(def); window.scrollTo({ top: 0 }); } }
+function route(to) { const id = (typeof to === 'string' ? to : (location.hash || '').replace('#', '')) || 'menu', def = PAGES.find(p => p.id === id) || PAGES[0]; if (!cur || cur.def !== def) { mount(def); window.scrollTo({ top: 0 }); } }
 function topbar() {
   const F = BQ.Feed, tp = $('#tp'), prev = +tp.dataset.p;
   if (fin(M.price)) { tp.textContent = U.usd(M.price); if (fin(prev) && prev !== M.price) { tp.classList.remove('fu', 'fd'); void tp.offsetWidth; tp.classList.add(M.price > prev ? 'fu' : 'fd'); } tp.dataset.p = M.price; }
@@ -1202,7 +1263,11 @@ function boot() {
   });
   buildNav(); try { starfield(); } catch (e) { /* decorative only */ }
   setInterval(() => { try { smcWatch(); } catch (e) { console.warn('[BQ smc]', e); } }, 15000);
-  setInterval(() => ctTick().catch(e => console.warn('[BQ trader]', e)), 60000); setTimeout(() => ctTick().catch(() => {}), 8000);
+  setInterval(() => ctTick().catch(e => console.warn('[BQ trader]', e)), 60000);
+  setInterval(() => { const id = cur && cur.def.id; if (id === 'menu' || id === 'asset') BQ.Asset.menuTick().catch(() => {}); BQ.Asset.trendRefresh().catch(e => console.warn('[BQ trending]', e));
+    const pill = document.getElementById('apill'); if (pill) pill.textContent = BQ.Asset.isBTC() ? 'BTC' : BQ.Asset.cur.sym; }, 2000);
+  BQ.Bus.on(e => { if (e.type === 'asset.search' || e.type === 'asset.trend') update(true); });
+  document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target && e.target.id === 'stk-q') { BQ.Asset.search(e.target.value); update(true); } }); setTimeout(() => ctTick().catch(() => {}), 8000);
   route();
   BQ.boot().then(() => BQ.Paper.load()).catch(e => console.warn('[BQ boot]', e));
   setInterval(() => { try { E.tick(); } catch (e) { console.warn(e); } update(false); }, 1000);

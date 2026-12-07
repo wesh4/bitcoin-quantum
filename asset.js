@@ -1,0 +1,121 @@
+/* Bitcoin Quantum — multi-asset feed (Crypto: BTC, ETH, SOL · Stocks: any US stock or ETF).
+   Bitcoin keeps its own feed (core.js), engines and learning memory, untouched. Every other asset gets this separate,
+   lighter feed, so ETH or stock prices can never reach Bitcoin's agents or ledger.
+   Crypto: Crypto.com live ticker and candles + Twelve Data history. Stocks: Twelve Data only, through a queue that stays
+   inside the free plan (8 calls a minute, 800 a day). Stock times come back in New York time and are converted to UTC. */
+(function () {
+const BQ = window.BQ, U = BQ.U, MIN = 60000;
+const A = BQ.Asset = {};
+A.CRYPTO = [{ kind: 'crypto', sym: 'BTC', name: 'Bitcoin', cdc: 'BTC_USD', td: 'BTC/USD', pm: 'btc' },
+            { kind: 'crypto', sym: 'ETH', name: 'Ethereum', cdc: 'ETH_USD', td: 'ETH/USD', pm: 'eth' },
+            { kind: 'crypto', sym: 'SOL', name: 'Solana', cdc: 'SOL_USD', td: 'SOL/USD', pm: 'sol' }];
+A.WATCH = ['NVDA', 'TSLA', 'AAPL', 'AMD', 'PLTR', 'MSFT', 'AMZN', 'META', 'GOOGL', 'NFLX', 'AVGO', 'COIN', 'MSTR', 'SMCI', 'INTC', 'MU',
+           'SOFI', 'HOOD', 'RIVN', 'UBER', 'BAC', 'JPM', 'SPY', 'QQQ', 'IWM'];
+const TFMS = { '1m': 1, '5m': 5, '15m': 15, '1h': 60, '4h': 240, '1D': 1440 };
+const TDI = { '1m': '1min', '5m': '5min', '15m': '15min', '1h': '1h', '4h': '4h', '1D': '1day' };
+const LS = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem('bq.' + k)); localStorage.setItem('bq.' + k, JSON.stringify(v)); } catch (e) { return null; } };
+const mcp = () => BQ.Feed && BQ.Feed.mcp;
+const raw = r => { let p = r && r.payload !== undefined ? r.payload : r; if ((p == null || p === '') && r && Array.isArray(r.content)) { const t = r.content.find(c => c && c.type === 'text'); if (t) p = t.text; }
+  if (typeof p === 'string') { const x = p.trim(); if (x[0] === '{' || x[0] === '[') { try { return JSON.parse(x); } catch (e) {} } } return p; };   // keeps Twelve Data's plain-text tables intact
+const call = async (srv, tool, input) => { const m = mcp(); if (!m) throw new Error('no connector yet'); const o = { cache: false }; try { if (AbortSignal.timeout) o.signal = AbortSignal.timeout(20000); } catch (e) {} const r = await m.callTool(srv, tool, input, o); return srv === 'candles' ? raw(r) : U.payload(r); };
+const text = p => typeof p === 'string' ? p : p && typeof p.text === 'string' ? p.text : p && typeof p.result === 'string' ? p.result : p;
+
+/* ---------- Twelve Data queue: one call every 8 s at most, newest-needed first ---------- */
+const Q = { list: [], busy: false, last: 0, used: 0 };
+A.td = (tool, input, pri = 1) => new Promise((res, rej) => { Q.list.push({ tool, input, pri, res, rej }); Q.list.sort((a, b) => b.pri - a.pri); pump(); });
+function pump() {
+  if (Q.busy || !Q.list.length) return; const wait = Q.last + 8000 - Date.now(); if (wait > 0) { setTimeout(pump, wait + 50); return; }
+  const j = Q.list.shift(); Q.busy = true; Q.last = Date.now(); Q.used++;
+  call('candles', j.tool, j.input).then(j.res, j.rej).finally(() => { Q.busy = false; setTimeout(pump, 50); });
+}
+A.queueLen = () => Q.list.length;
+
+/* New York wall-clock time → UTC ms (stock candles come back in exchange time) */
+const NYF = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' });
+const nyParts = t => { const o = {}; for (const p of NYF.formatToParts(new Date(t))) o[p.type] = +p.value; return o; };
+A.nyToUtc = s => { const m = String(s).trim().match(/^(\d{4})-(\d\d)-(\d\d)(?:[ T](\d\d):(\d\d)(?::(\d\d))?)?/); if (!m) return NaN;
+  const g = Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0)); if (!m[4]) return g;
+  const p = nyParts(g), wall = Date.UTC(p.year, p.month - 1, p.day, p.hour % 24, p.minute, p.second); return g - (wall - g); };
+const utc = s => { const x = String(s).trim(); return Date.parse(x.replace(' ', 'T') + (x.includes(':') ? 'Z' : 'T00:00:00Z')); };
+A.parseRows = (p, stock) => { p = text(p); const rows = [];
+  if (typeof p === 'string' && p.trim()[0] === '{') { try { p = JSON.parse(p); } catch (e) {} }
+  const ts = s => stock ? A.nyToUtc(s) : utc(s);
+  if (p && typeof p === 'object' && Array.isArray(p.values)) for (const v of p.values) rows.push({ t: ts(v.datetime), o: +v.open, h: +v.high, l: +v.low, c: +v.close, v: +v.volume || 0 });
+  else for (const line of String(p || '').split(/\r?\n/)) { const a = line.split(/[;,]/); if (a.length >= 5 && /^\d{4}-\d\d-\d\d/.test(a[0])) rows.push({ t: ts(a[0]), o: +a[1], h: +a[2], l: +a[3], c: +a[4], v: +a[5] || 0 }); }
+  return rows.filter(b => isFinite(b.t) && b.c > 0).sort((a, b) => a.t - b.t); };
+A.parseQuote = p => { p = text(p); if (p && typeof p === 'object' && p.symbol) return p;
+  const L = String(p || '').trim().split(/\r?\n/); if (L.length < 2) return null; const k = L[0].split(';'), v = L[1].split(';'), o = {}; k.forEach((x, i) => { o[x] = v[i]; }); return o.symbol ? o : null; };
+
+/* ---------- selection ---------- */
+A.cur = LS('asset') || A.CRYPTO[0];
+A.isBTC = () => A.cur.kind === 'crypto' && A.cur.sym === 'BTC';
+A.isStock = () => A.cur.kind === 'stock';
+A.label = () => A.isStock() ? A.cur.sym : A.cur.sym + '/USD';
+A.dp = () => { const p = A.price(); return p && p < 10 ? 4 : 2; };
+A.set = a => { const n = a.kind === 'crypto' ? A.CRYPTO.find(x => x.sym === a.sym) || a : { kind: 'stock', sym: String(a.sym).toUpperCase(), name: a.name || a.sym, exch: a.exch || '' };
+  if (n.sym === A.cur.sym && n.kind === A.cur.kind) return; A.cur = n; LS('asset', n); F.reset(); BQ.Bus.emit('asset', { txt: `Now showing ${n.name} (${n.sym})` }); };
+
+/* ---------- the selected asset's feed (idle while Bitcoin is selected: Bitcoin uses core.js) ---------- */
+const F = A.feed = { live: {}, hist: {}, histAt: {}, tick: null, ver: 0, at: {}, err: '' };
+F.reset = () => { F.live = {}; F.hist = {}; F.histAt = {}; F.tick = null; F.ver++; F.at = {}; F.err = ''; };
+const SEC = { tick: 3000, '1m': 15000, '5m': 30000, '15m': 60000, '1h': 300000, '4h': 900000, '1D': 1800000 };
+async function cryptoTick() {
+  const a = A.cur, now = Date.now(); if (a.kind !== 'crypto' || a.sym === 'BTC' || !mcp()) return;
+  for (const k of Object.keys(SEC)) { if (now - (F.at[k] || 0) < SEC[k] * (document.hidden ? 4 : 1)) continue; F.at[k] = now;
+    try {
+      if (k === 'tick') { const d = U.find(await call('Crypto.com', 'get_ticker', { instrument_name: a.cdc }), o => o.last !== undefined); if (d && A.cur === a) { F.tick = { last: +d.last, high: +d.high, low: +d.low, chg: +d.change, vol: +d.volume_value || +d.volume || 0, t: Date.parse(d.timestamp) || now }; F.ver++; } }
+      else { const p = await call('Crypto.com', 'get_candlestick', { instrument_name: a.cdc, timeframe: k }), d = U.find(p, o => Array.isArray(o.data)); if (d && A.cur === a) { F.live[k] = d.data.map(x => ({ t: Date.parse(x.timestamp), o: +x.open, h: +x.high, l: +x.low, c: +x.close, v: +x.volume || 0 })).filter(b => isFinite(b.t) && b.c > 0).sort((x, y) => x.t - y.t); F.ver++; } }
+      F.err = '';
+    } catch (e) { F.err = (e && e.message) || 'feed error'; F.at[k] = now - SEC[k] * 0.7; }
+  }
+}
+async function stockTick() {
+  const a = A.cur; if (a.kind !== 'stock' || !mcp()) return; const now = Date.now(), open = A.marketOpen();
+  if (now - (F.at.q || 0) > (open ? 60000 : 15 * MIN) && !F.qBusy) { F.at.q = now; F.qBusy = true;
+    A.td('get_quote', { symbol: a.sym }, 3).then(p => { const q = A.parseQuote(p); if (q && A.cur === a) { F.tick = { last: +q.close, high: +q.high, low: +q.low, chg: +q.percent_change / 100, prev: +q.previous_close, vol: +q.volume, avgVol: +q.average_volume, name: q.name, exch: q.exchange, open: q.is_market_open === 'true' || q.is_market_open === true, w52: [+q.fifty_two_week_low, +q.fifty_two_week_high], t: now }; if (q.name && a.name === a.sym) a.name = q.name; F.ver++; } }, e => { F.err = e.message; }).finally(() => { F.qBusy = false; }); }
+}
+setInterval(() => { cryptoTick().catch(() => {}); stockTick(); }, 1000);
+
+/* history: crypto 400 candles (Twelve Data) under Crypto.com's live ones; stocks 400 candles of everything */
+const STALE = tf => A.isStock() ? (A.marketOpen() ? { '1m': 2, '5m': 5, '15m': 10, '1h': 20, '4h': 60, '1D': 120 }[tf] : 240) * MIN : 30 * MIN;
+function needHist(tf) { const a = A.cur; if (A.isBTC() || !mcp() || (F.histAt[tf] && Date.now() - F.histAt[tf] < STALE(tf))) return; F.histAt[tf] = Date.now();
+  if (a.kind === 'crypto' && ['1m', '5m', '15m'].includes(tf)) return;               // Crypto.com covers these
+  A.td('get_time_series', { symbol: a.td || a.sym, interval: TDI[tf], outputsize: 400 }, 2).then(p => { if (A.cur !== a) return; const rows = A.parseRows(p, a.kind === 'stock'); if (rows.length) { F.hist[tf] = rows; F.ver++; } }, e => { F.err = e.message; F.histAt[tf] = Date.now() - STALE(tf) + 60000; });
+}
+A.bars = tf => { if (A.isBTC()) return BQ.S.bars(tf); needHist(tf); const m = new Map();
+  for (const b of F.hist[tf] || []) m.set(b.t, b); for (const b of F.live[tf] || []) m.set(b.t, b);
+  const v = [...m.values()].sort((x, y) => x.t - y.t);
+  if (F.tick && v.length) { const L = v[v.length - 1]; if (Date.now() < L.t + TFMS[tf] * MIN) { L.c = F.tick.last; L.h = Math.max(L.h, L.c); L.l = Math.min(L.l, L.c); } }
+  return v.slice(-600); };
+A.closed = tf => { const ms = TFMS[tf] * MIN, now = U.now(); return A.bars(tf).filter(b => b.t + ms <= now).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 })).slice(-400); };
+A.price = () => A.isBTC() ? BQ.M.price : F.tick ? F.tick.last : (() => { const b = (F.live['1m'] || F.hist['1h'] || []); return b.length ? b[b.length - 1].c : null; })();
+A.ver = () => A.isBTC() ? BQ.M.ver : F.ver;
+A.tick = () => A.isBTC() ? null : F.tick;
+
+/* US stock market hours (9:30–16:00 New York, Mon–Fri; holidays not included) */
+A.marketOpen = (t = Date.now()) => { const p = nyParts(t), d = new Date(Date.UTC(p.year, p.month - 1, p.day)).getUTCDay(), m = p.hour * 60 + p.minute; return d > 0 && d < 6 && m >= 570 && m < 960; };
+
+/* ---------- menu data: crypto tiles, Polymarket lines, stock search, trending watchlist ---------- */
+const MENU = A.menu = { tick: {}, lines: {}, at: 0, linesAt: 0, trend: null, trendAt: 0, trendBusy: false, search: { q: '', res: null, busy: false, err: '' } };
+A.menuTick = async () => { const now = Date.now(); if (!mcp()) return;
+  if (now - MENU.at > 10000) { MENU.at = now; for (const c of A.CRYPTO) { if (c.sym === 'BTC') continue; try { const d = U.find(await call('Crypto.com', 'get_ticker', { instrument_name: c.cdc }), o => o.last !== undefined); if (d) MENU.tick[c.sym] = { last: +d.last, chg: +d.change, high: +d.high, low: +d.low }; } catch (e) {} } }
+  if (now - MENU.linesAt > 15000) { MENU.linesAt = now; for (const m of ['5m', '15m']) { try { const p = await call('Blinko line', 'get_lines', { market: m }); const L = U.find(p, o => o.lines) ; if (L) MENU.lines[m] = L.lines; } catch (e) {} } }
+};
+A.search = q => { q = String(q || '').trim(); if (!q) return; MENU.search = { q, res: null, busy: true, err: '' };
+  A.td('search_symbol', { symbol: q, country: 'United States', outputsize: 15 }, 4).then(p => { let r = text(p); if (typeof r === 'string') { try { r = JSON.parse(r); } catch (e) { r = []; } } if (r && !Array.isArray(r)) r = r.data || [];
+    MENU.search.res = (r || []).filter(x => /stock|etf/i.test(x.instrument_type || '') && (!x.country || /united states/i.test(x.country))).map(x => ({ sym: x.symbol, name: x.instrument_name, exch: x.exchange, type: x.instrument_type })).slice(0, 12); },
+  e => { MENU.search.err = (e && e.message) || 'search failed'; }).finally(() => { MENU.search.busy = false; BQ.Bus.emit('asset.search', {}); }); };
+
+/* Trending (free plan): quotes for the watchlist, one per queue slot, refreshed hourly while the market is open
+   (every 6 hours when closed). Shared through the database, so other tabs and reloads reuse it. */
+A.trendRefresh = async () => {
+  if (MENU.trendBusy || !mcp()) return; const S = BQ.Store;
+  if (!MENU.trend && S && S.ok) { try { const d = await S.get('stocks/trending'); if (d && d.q) { MENU.trend = d; MENU.trendAt = d.at || 0; } } catch (e) {} }
+  const age = Date.now() - (MENU.trendAt || 0), due = A.marketOpen() ? 60 * MIN : 6 * 60 * MIN; if (age < due) return;
+  MENU.trendBusy = true; MENU.trendAt = Date.now(); const q = Object.assign({}, MENU.trend && MENU.trend.q);
+  for (const s of A.WATCH) { try { const r = A.parseQuote(await A.td('get_quote', { symbol: s }, 0)); if (r) { q[s] = { name: r.name, price: +r.close, pct: +r.percent_change, vol: +r.volume, avgVol: +r.average_volume, open: r.is_market_open === 'true' }; MENU.trend = { at: Date.now(), q }; BQ.Bus.emit('asset.trend', {}); } } catch (e) {} }
+  MENU.trend = { at: Date.now(), q }; MENU.trendBusy = false; if (S && S.ok) S.patch('stocks/trending', {}, { at: MENU.trend.at, q });
+};
+A.trending = () => { const q = MENU.trend && MENU.trend.q; if (!q) return null; const L = Object.entries(q).map(([sym, x]) => ({ sym, ...x, rv: x.avgVol ? x.vol / x.avgVol : 0 })).filter(x => isFinite(x.price));
+  return { at: MENU.trend.at, gainers: [...L].sort((a, b) => b.pct - a.pct).slice(0, 6), losers: [...L].sort((a, b) => a.pct - b.pct).slice(0, 6), active: [...L].sort((a, b) => b.rv - a.rv).slice(0, 6), n: L.length }; };
+})();
