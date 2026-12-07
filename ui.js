@@ -770,7 +770,9 @@ page({ id: 'perf', title: 'Performance & Backtesting',
 });
 
 /* ---------- Main Menu and Asset Overview (asset.js): Crypto (BTC, ETH, SOL) and Stocks (search + trending) ---------- */
-const AM = { tab: (() => { try { return localStorage.getItem('bq.menuTab') || 'crypto'; } catch (e) { return 'crypto'; } })() };
+const WHY = { ticker: 'ticker', name: 'name', 'also known as': 'also known as', 'close spelling': 'did you mean' };
+const suggChips = (L, lead) => L.length ? `<div class="sugg">${lead ? `<span>${esc(lead)}</span>` : ''}${L.map(x => `<button type="button" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name)}"><b>${esc(x.sym)}</b> ${esc(x.name)}<i>${esc(WHY[x.why] || '')}</i></button>`).join('')}</div>` : '';
+const AM = { typed: '', tab: (() => { try { return localStorage.getItem('bq.menuTab') || 'crypto'; } catch (e) { return 'crypto'; } })() };
 const fmtPx = (v, dp) => U.fin(v) ? '$' + v.toLocaleString('en-US', { minimumFractionDigits: dp == null ? (v < 10 ? 4 : 2) : dp, maximumFractionDigits: dp == null ? (v < 10 ? 4 : 2) : dp }) : '—';
 const tvUrl = () => { const A = BQ.Asset, c = A.cur; return 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(c.kind === 'crypto' ? 'COINBASE:' + c.sym + 'USD' : (/^(NASDAQ|NYSE|AMEX|NYSE ARCA)$/i.test(c.exch || '') ? c.exch.replace(' ', '').toUpperCase() + ':' : '') + c.sym); };
 const assetBar = () => { const A = BQ.Asset; if (!A) return ''; const t = A.tick(), px = A.price(), ch = A.isBTC() ? (BQ.M.t24 ? BQ.M.t24.chg : null) : t ? t.chg : null;
@@ -780,16 +782,19 @@ const trendRows = L => L.map(x => [{ h: `<button type="button" class="alink" dat
 page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
   html: () => `<section class="hero"><div class="hd"><h1>Main Menu</h1><p class="lede">Pick a market. Bitcoin runs the full forecasting desk with its learning agents. Ethereum, Solana and stocks get the Pro Chart, Smart Money, Price Paths and the Chart Trader. Paper only; not financial advice.</p></div></section>
   <div class="mtabs">${K.seg('menuTab', [['crypto', 'Crypto'], ['stocks', 'Stocks']], AM.tab)}</div>
-  ${AM.tab === 'crypto' ? K.slot('mn-crypto') : `<section class="card"><h3>Search stocks</h3><div class="srch"><input id="stk-q" type="search" placeholder="Ticker or company, e.g. NVDA or Tesla" autocomplete="off" value="${esc(BQ.Asset.menu.search.q)}"><button type="button" data-act="stkSearch">Search</button></div>${K.slot('mn-search')}</section>${K.slot('mn-trend')}`}`,
+  ${AM.tab === 'crypto' ? K.slot('mn-crypto') : `<section class="card"><h3>Search stocks</h3><div class="srch"><input id="stk-q" type="search" data-act="stkType" placeholder="Ticker or company, e.g. NVDA or Tesla (typos are fine)" autocomplete="off" spellcheck="false" value="${esc(AM.typed || BQ.Asset.menu.search.q)}"><button type="button" data-act="stkSearch">Search</button></div>${K.slot('mn-sugg')}${K.slot('mn-search')}</section>${K.slot('mn-trend')}`}`,
   slots: {
     'mn-crypto': () => { const A = BQ.Asset, M5 = A.menu.lines['5m'], M15 = A.menu.lines['15m'];
       return `<div class="atiles">${A.CRYPTO.map(c => { const t = c.sym === 'BTC' ? { last: BQ.M.price, chg: BQ.M.t24 && BQ.M.t24.chg } : A.menu.tick[c.sym] || {};
         return `<button type="button" class="atile" data-act="pickCrypto" data-v="${c.sym}"><span class="an">${esc(c.name)}</span><b>${fmtPx(t.last)}</b><small class="${sgnCls(t.chg)}">${U.fin(t.chg) ? (t.chg >= 0 ? '+' : '') + (t.chg * 100).toFixed(2) + '% 24h' : '…'}</small>
           <span class="al">5m line: ${lineCell(M5, c.pm)}</span><span class="al">15m line: ${lineCell(M15, c.pm)}</span><span class="ago">${c.sym === 'BTC' ? 'Full desk + agents' : 'Chart, Smart Money, Paths, Trader'} →</span></button>`; }).join('')}</div>
         <p class="note">Up/Down prices are the live Polymarket lines from your Blinko line connector, when a market is open.</p>`; },
+    'mn-sugg': () => { const q = AM.typed.trim(), s = BQ.Asset.menu.search; if (!q || (s.res && s.q === q)) return ''; const L = BQ.Asset.suggest(q, 6);
+      return L.length ? suggChips(L, 'Suggestions') : (q.length >= 2 ? `<p class="note">No popular stock matches “${esc(q)}”. Press Search to look through every US stock and ETF.</p>` : ''); },
     'mn-search': () => { const s = BQ.Asset.menu.search; if (s.busy) return K.wait('Searching…'); if (s.err) return `<p class="errt">${esc(s.err)}</p>`; if (!s.res) return `<p class="note">US stocks and ETFs. Each search uses one Twelve Data call (free plan: 8 a minute).</p>`;
-      if (!s.res.length) return `<p class="note">Nothing found for “${esc(s.q)}”. Try the ticker.</p>`;
-      return K.table(['Ticker', 'Name', 'Exchange', 'Type'], s.res.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name)}">${esc(x.sym)}</button>` }, x.name || '', x.exch || '', x.type || ''])); },
+      const sg = BQ.Asset.suggest(s.q, 4), found = new Set(s.res.map(x => x.sym)), alt = sg.filter(x => !found.has(x.sym));
+      if (!s.res.length) return `<p class="note">Nothing found for “${esc(s.q)}”.</p>` + (sg.length ? suggChips(sg, 'Did you mean') : '<p class="note">Try the ticker, e.g. NVDA.</p>');
+      return (alt.length && (sg[0].why === 'close spelling' || !found.has(sg[0].sym)) ? suggChips(alt.slice(0, 3), 'Did you mean') : '') + K.table(['Ticker', 'Name', 'Exchange', 'Type'], s.res.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name)}">${esc(x.sym)}</button>` }, x.name || '', x.exch || '', x.type || ''])); },
     'mn-trend': () => { const T = BQ.Asset.trending(), open = BQ.Asset.marketOpen();
       const head = `<p class="sub">Movers among ${BQ.Asset.WATCH.length} popular US stocks and ETFs (free plan: the whole-market list needs a paid data plan). Refreshed hourly while the market is open. ${open ? 'Market open.' : 'Market closed: showing the last session.'}${T ? ' Updated ' + U.hm(T.at) + '.' : ''}</p>`;
       if (!T) return K.card('Trending stocks', head + K.wait('Loading quotes (about 4 minutes the first time, then shared)…'));
@@ -800,7 +805,8 @@ page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
     menuTab: b => { AM.tab = b.dataset.v; try { localStorage.setItem('bq.menuTab', AM.tab); } catch (e) {} mount(PAGES.find(p => p.id === 'menu')); },
     pickCrypto: b => { BQ.Asset.set({ kind: 'crypto', sym: b.dataset.v }); location.hash = b.dataset.v === 'BTC' ? 'overview' : 'asset'; },
     pickStock: b => { BQ.Asset.set({ kind: 'stock', sym: b.dataset.v, name: b.dataset.n }); location.hash = 'asset'; },
-    stkSearch: () => { const q = document.getElementById('stk-q'); if (q) BQ.Asset.search(q.value); update(true); },
+    stkSearch: () => { const q = document.getElementById('stk-q'); if (q) { AM.typed = q.value; BQ.Asset.search(q.value); } update(true); },
+    stkType: b => { AM.typed = b.value || ''; if (BQ.Asset.menu.search.q !== AM.typed.trim()) BQ.Asset.menu.search.res = null; update(true); },
   },
 });
 page({ id: 'asset', title: 'Asset Overview',
@@ -1268,7 +1274,7 @@ function boot() {
   setInterval(() => { const id = cur && cur.def.id; if (id === 'menu' || id === 'asset') BQ.Asset.menuTick().catch(() => {}); BQ.Asset.trendRefresh().catch(e => console.warn('[BQ trending]', e));
     const pill = document.getElementById('apill'); if (pill) pill.textContent = BQ.Asset.isBTC() ? 'BTC' : BQ.Asset.cur.sym; }, 2000);
   BQ.Bus.on(e => { if (e.type === 'asset.search' || e.type === 'asset.trend') update(true); });
-  document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target && e.target.id === 'stk-q') { BQ.Asset.search(e.target.value); update(true); } }); setTimeout(() => ctTick().catch(() => {}), 8000);
+  document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target && e.target.id === 'stk-q') { AM.typed = e.target.value; BQ.Asset.search(e.target.value); update(true); } }); setTimeout(() => ctTick().catch(() => {}), 8000);
   route();
   BQ.boot().then(() => BQ.Paper.load()).catch(e => console.warn('[BQ boot]', e));
   setInterval(() => { try { E.tick(); } catch (e) { console.warn(e); } update(false); }, 1000);
