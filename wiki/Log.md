@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-06: Fix: the live Crypto.com feed gives only ~49 one-hour and four-hour candles, so the Chart Trader (needs 201) never scored. Price Paths and the Chart Trader now add 400 candles of Twelve Data history (refreshed every 30 min). The test mock now matches the 49-candle limit.
 - 2026-12-06: Price Paths page (`paths.js`): 48h fan from 1,000 bootstrapped paths. 5-year check: 50% band right (53%), 90% band a little narrow (85–87%). See [[output/Price Paths 2026-12-06]].
 - 2026-12-06: AI Chart Trader page (`trader.js`): 4h checklist score, paper desk, 5-year backtest. 887 trades at 70+, +0.010R each, t 0.29: no proven edge. Higher scores did not do better. See [[output/AI Chart Trader 2026-12-06]].
 - 2026-12-06: Smart Money page (`smc.js`): port of joshyattridge/smart-money-concepts (MIT), matching the Python library output on a fixed sample; chart with order blocks, fair value gaps, liquidity, BOS/CHoCH and sweeps; signal log; new 15m signals in the activity feed. Not yet tested as a predictor.

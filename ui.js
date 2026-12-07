@@ -768,9 +768,25 @@ page({ id: 'perf', title: 'Performance & Backtesting',
   events: { bt: async b => { if (stash.btBusy) return; const env = b.dataset.env; stash.btBusy = { env, p: 0 }; update(true); try { stash.bt = await X.backtest(env, p => { stash.btBusy.p = p; }); } catch (e) { stash.bt = { note: 'Backtest failed: ' + e.message }; } stash.btBusy = null; update(true); } },
 });
 
+/* Deeper closed-candle history for Price Paths and the Chart Trader: Twelve Data (candles connector) 1h and 4h, 400 each,
+   refreshed every 30 min; Crypto.com's live candles win where both have the same candle. */
+const HIST = { '1h': [], '4h': [], at: {} };
+const parseTS = r => { const tx = r && Array.isArray(r.content) && r.content.find(c => c && c.type === 'text'); let p = r && typeof r.payload === 'string' ? r.payload : tx ? tx.text : r && r.payload !== undefined ? r.payload : r;
+  if (p && typeof p === 'object' && typeof p.text === 'string') p = p.text; if (p && typeof p === 'object' && typeof p.result === 'string') p = p.result; if (typeof p === 'string' && p.trim()[0] === '{') { try { p = JSON.parse(p); } catch (e) {} }
+  const ts = s => Date.parse(String(s).trim().replace(' ', 'T') + (String(s).includes(':') ? 'Z' : 'T00:00:00Z')), rows = [];
+  if (p && typeof p === 'object' && Array.isArray(p.values)) for (const v of p.values) rows.push({ t: ts(v.datetime), o: +v.open, h: +v.high, l: +v.low, c: +v.close, v: +v.volume || 0 });
+  else for (const line of String(p || '').split(/\r?\n/)) { const a = line.split(/[;,]/); if (a.length >= 5 && /^\d{4}-\d\d-\d\d/.test(a[0])) rows.push({ t: ts(a[0]), o: +a[1], h: +a[2], l: +a[3], c: +a[4], v: +a[5] || 0 }); }
+  return rows.filter(b => isFinite(b.t) && U.fin(b.c)).sort((a, b) => a.t - b.t); };
+async function histLoad(tf) { const mcp = BQ.Feed && BQ.Feed.mcp; if (!mcp || (HIST.at[tf] && Date.now() - HIST.at[tf] < 30 * MIN)) return; HIST.at[tf] = Date.now();
+  try { const rows = parseTS(await mcp.callTool('candles', 'get_time_series', { symbol: 'BTC/USD', interval: tf, outputsize: 400 }, { cache: false })); if (rows.length) { HIST[tf] = rows; PA.key = 0; update(true); } } catch (e) { HIST.at[tf] = Date.now() - 25 * MIN; console.warn('[BQ history ' + tf + ']', e); } }
+const closedBars = tf => { const ms = { '1h': 60, '4h': 240 }[tf] * MIN, now = U.now(), m = new Map(); histLoad(tf);
+  for (const b of HIST[tf]) if (b.t + ms <= now) m.set(b.t, b);
+  for (const b of S.bars(tf)) if (U.fin(b.o) && U.fin(b.c) && b.t + ms <= now) m.set(b.t, { t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 });
+  return [...m.values()].sort((a, b) => a.t - b.t).slice(-400); };
+
 /* Price Paths: paths.js fan of 1,000 simulated 48h paths from closed 1h candles; 5-year calibration in kb/paths */
 const PA = { key: 0, S: null, bt: null, ld: 0 };
-const paSim = () => { if (!BQ.Paths) return null; const now = U.now(), B = S.bars('1h').filter(b => U.fin(b.c) && b.t + 60 * MIN <= now); if (B.length < 101) return null; const k = B[B.length - 1].t; if (PA.key !== k) { PA.key = k; PA.S = BQ.Paths.sim(B); PA.B = B; } return PA.S; };
+const paSim = () => { if (!BQ.Paths) return null; const B = closedBars('1h'); if (B.length < 101) return null; const k = B[B.length - 1].t; if (PA.key !== k) { PA.key = k; PA.S = BQ.Paths.sim(B); PA.B = B; } return PA.S; };
 const paLoad = async () => { if (PA.ld || !BQ.Store || !BQ.Store.ok) return; PA.ld = 1; try { const d = await BQ.Store.get('kb/paths'); if (d && d.horizons) { PA.bt = d; update(true); } } catch (e) {} };
 page({ id: 'paths', title: 'Price Paths',
   html: () => `<section class="hero"><div class="hd"><h1>Price Paths</h1><p class="lede">1,000 possible next-48-hour paths for Bitcoin, built from its own last 300 hours of moves (random 6-hour stretches stitched together, scaled to today's volatility, no up or down drift assumed). It shows how far price could plausibly go, not which way. Inspired by Kronos and TimesFM fan charts.</p></div>${K.slot('pa-top', 'tiles')}</section>
@@ -797,7 +813,7 @@ page({ id: 'paths', title: 'Price Paths',
 
 /* AI Chart Trader: trader.js scores each closed 4h candle; paper desk in trader/desk; 5-year backtest in kb/chartrader */
 const CT = { desk: {}, loaded: 0, bt: null, at: 0 };
-const ctBars = () => { const now = U.now(); return S.bars('4h').filter(b => U.fin(b.o) && U.fin(b.c) && b.t + 240 * MIN <= now).slice(-400).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 })); };
+const ctBars = () => closedBars('4h');
 const ctNow = () => { const B = ctBars(); if (B.length < 201 || !BQ.Trader) return { B, p: null }; const i = B.length - 1, w0 = Math.max(0, i - 299), smc = BQ.SMC.read(B.slice(w0), 5); smc.off = -w0; return { B, p: BQ.Trader.score(B, i, BQ.Trader.prep(B), smc) }; };
 async function ctTick() {
   if (!BQ.Trader || !BQ.Store || !BQ.Store.ok) return;
