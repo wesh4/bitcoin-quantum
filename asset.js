@@ -151,3 +151,66 @@ A.suggest = (q, n = 8) => { const x = norm(q), xs = x.replace(/ /g, ''); if (!x)
   out.sort((a, b) => b.sc - a.sc || a.sym.length - b.sym.length); const top = out.length ? out[0].sc : 0;
   return out.filter(o => o.why !== 'close spelling' || o.sc >= top - 4).slice(0, n); };   // drop far-off spellings when a closer one exists
 })();
+
+/* ---------- Market journal: Bitcoin Quantum learning about ETH, SOL and stocks ----------
+   Every 6 hours the bot records its own read of ETH and SOL (in the background), and of a stock while that stock is open
+   on screen: price, Smart Money structure (1h), Chart Trader score (4h), and the Price Paths 24h 90% range. 24 hours later
+   it grades that range against where the price really went, so each market builds its own record of how well the tools
+   work there. Kept in the database (assets/journal) and written to Obsidian as Performance/Market - … notes by the nightly sync. */
+(function () {
+const BQ = window.BQ, A = BQ.Asset, U = BQ.U, MIN = 60000, H = 60 * MIN, SLOT = 6 * H, KEEP = 120;
+const J = A.journal = { doc: null, loading: false, at: 0, cache: {} };
+const mcp = () => BQ.Feed && BQ.Feed.mcp;
+async function load() { if (J.doc || J.loading || !BQ.Store || !BQ.Store.ok) return; J.loading = true; try { J.doc = (await BQ.Store.get('assets/journal')) || {}; } catch (e) { J.doc = {}; } J.loading = false; if (!J.doc.m) J.doc.m = {}; }
+const closed = (rows, ms) => rows.filter(b => b.t + ms <= U.now());
+/* one read of a market from its closed 1h and 4h candles */
+function read(h1, h4) {
+  const r = { px: h1.length ? h1[h1.length - 1].c : null };
+  try { if (BQ.SMC && h1.length >= 60) { const R = BQ.SMC.read(h1.slice(-300), 5), L = R.log.find(e => e.kind === 'BOS' || e.kind === 'CHoCH'); r.st = L ? `${L.kind} ${L.dir > 0 ? 'bullish' : 'bearish'}` : 'no break'; } } catch (e) {}
+  try { if (BQ.Trader && h4.length >= 201) { const i = h4.length - 1, w0 = Math.max(0, i - 299), smc = BQ.SMC.read(h4.slice(w0), 5); smc.off = -w0; const p = BQ.Trader.score(h4, i, BQ.Trader.prep(h4), smc); if (p) { r.sc = p.score; r.side = p.side; } } } catch (e) {}
+  try { if (BQ.Paths && h1.length >= 101) { const S = BQ.Paths.sim(h1, { N: 500 }); r.lo = S.q[23].p5; r.hi = S.q[23].p95; } } catch (e) {}
+  return r;
+}
+/* record a read for market key (6-hour slots) and grade earlier reads whose 24 hours have passed */
+J.record = (key, name, kind, h1, h4) => {
+  if (!J.doc || h1.length < 30) return; const m = J.doc.m[key] || (J.doc.m[key] = { name, kind, e: [] }); m.name = name;
+  let dirty = false; const last = h1[h1.length - 1], slot = Math.floor(last.t / SLOT) * SLOT;
+  for (const e of m.e) if (e.got == null && e.t + 24 * H + H <= last.t + H) { const b = h1.find(x => x.t === e.t + 24 * H) || h1.find(x => x.t > e.t + 24 * H); if (b) { e.got = b.c; dirty = true; } }
+  if (!m.e.some(e => e.slot === slot)) { const r = read(h1, h4); if (r.px) { m.e.push({ slot, t: last.t, ...r }); dirty = true; } }
+  if (m.e.length > KEEP) m.e = m.e.slice(-KEEP);
+  if (dirty) { m.at = Date.now(); BQ.Store.patch('assets/journal', {}, { m: { [key]: m } }); }
+};
+/* background: ETH and SOL every hour (Crypto.com live candles + Twelve Data history refreshed every 6 hours) */
+const parse = (p, stock) => A.parseRows(p, stock);
+async function crypto(c) {
+  const C = J.cache[c.sym] || (J.cache[c.sym] = { h1: [], h4: [], td: 0 }), now = Date.now();
+  const cdc = async tf => { const p = U.payload(await mcp().callTool('Crypto.com', 'get_candlestick', { instrument_name: c.cdc, timeframe: tf }, { cache: false })), d = U.find(p, o => Array.isArray(o.data)); return d ? d.data.map(x => ({ t: Date.parse(x.timestamp), o: +x.open, h: +x.high, l: +x.low, c: +x.close, v: +x.volume || 0 })).filter(b => isFinite(b.t) && b.c > 0) : []; };
+  const merge = (a, b) => { const m = new Map(); for (const x of a) m.set(x.t, x); for (const x of b) m.set(x.t, x); return [...m.values()].sort((x, y) => x.t - y.t).slice(-500); };
+  if (now - C.td > 6 * H) { C.td = now; try { C.h1 = merge(C.h1, parse(await A.td('get_time_series', { symbol: c.td, interval: '1h', outputsize: 400 }, 0))); C.h4 = merge(C.h4, parse(await A.td('get_time_series', { symbol: c.td, interval: '4h', outputsize: 400 }, 0))); } catch (e) { C.td = now - 5 * H; } }
+  try { C.h1 = merge(C.h1, await cdc('1h')); C.h4 = merge(C.h4, await cdc('4h')); } catch (e) { return; }
+  J.record(c.sym, c.name, 'crypto', closed(C.h1, H), closed(C.h4, 4 * H));
+}
+J.tick = async () => { if (!mcp() || !BQ.Store || !BQ.Store.ok) return; await load(); if (!J.doc) return;
+  if (Date.now() - J.at >= H) { J.at = Date.now(); for (const c of A.CRYPTO) if (c.sym !== 'BTC') await crypto(c).catch(e => console.warn('[BQ journal]', e)); }
+  if (A.isStock()) { const h1 = A.closed('1h'), h4 = A.closed('4h'); if (h1.length >= 30) J.record('stock-' + A.cur.sym, A.cur.name || A.cur.sym, 'stock', h1, h4); }
+};
+setInterval(() => { J.tick().catch(e => console.warn('[BQ journal]', e)); }, 60000);
+
+/* Obsidian notes (exported with the app's memory notes; the nightly sync writes them into Performance/) */
+const f = (x, d = 2) => Number.isFinite(x) ? '$' + x.toLocaleString('en-US', { minimumFractionDigits: x < 10 ? 4 : d, maximumFractionDigits: x < 10 ? 4 : d }) : '—';
+const iso = t => new Date(t).toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
+const safe = s => String(s).replace(/[^A-Za-z0-9 .,'()&_\-]/g, '').trim() || 'Market';
+A.journalNotes = () => { const notes = {}, m = (J.doc && J.doc.m) || {}, rows = [];
+  for (const [key, x] of Object.entries(m)) {
+    const e = x.e || [], g = e.filter(z => z.got != null && Number.isFinite(z.lo)), inside = g.filter(z => z.got >= z.lo && z.got <= z.hi).length;
+    const sc = e.filter(z => z.got != null && Number.isFinite(z.sc) && z.sc >= 70), scRight = sc.filter(z => (z.got - z.px) * z.side > 0).length;
+    const file = `Performance/Market - ${safe(x.name)} (${key.replace('stock-', '')})`, sym = key.replace('stock-', '');
+    rows.push(`| [[${file}\\|${safe(x.name)}]] | ${x.kind} | ${e.length} | ${g.length ? `${inside} of ${g.length}` : '—'} | ${sc.length ? `${scRight} of ${sc.length}` : '—'} |`);
+    notes[file + '.md'] = `---\ntags: [market, ${x.kind}]\nsymbol: ${sym}\nreads: ${e.length}\ngraded: ${g.length}\n---\n# ${safe(x.name)} (${sym})\n\nWritten by Bitcoin Quantum's market journal (\`asset.js\`). Every 6 hours the bot records its own read of this market; 24 hours later it checks the Price Paths range and the Chart Trader direction against where the price went. These tools were built on Bitcoin, so this note is how we find out whether they work here.\n\n## Record so far\n- Reads: ${e.length} (since ${e.length ? iso(e[0].t) : '—'})\n- Price Paths 24h 90% range held: ${g.length ? `${inside} of ${g.length} (${Math.round(100 * inside / g.length)}%; a well-sized range holds about 90%)` : 'not graded yet'}\n- Chart Trader calls at 70+ that pointed the right way 24h later: ${sc.length ? `${scRight} of ${sc.length}` : 'none yet'}\n- Too few graded reads to draw conclusions until there are at least 30.\n\n## Latest reads\n| Time | Price | Structure (1h) | Chart Trader (4h) | 24h range (90%) | 24h later |\n|---|---|---|---|---|---|\n${e.slice(-20).reverse().map(z => `| ${iso(z.t)} | ${f(z.px)} | ${z.st || '—'} | ${Number.isFinite(z.sc) ? z.sc + (z.sc >= 70 ? (z.side > 0 ? ' LONG' : ' SHORT') : ' WAIT') : '—'} | ${Number.isFinite(z.lo) ? f(z.lo) + ' – ' + f(z.hi) : '—'} | ${z.got != null ? f(z.got) + (Number.isFinite(z.lo) ? (z.got >= z.lo && z.got <= z.hi ? ' (inside)' : ' (outside)') : '') : 'pending'} |`).join('\n')}\n\nSee [[Multi-Asset]] and [[Research Findings]].\n`;
+  }
+  const T = A.trending && A.trending();
+  if (T) notes['Performance/Market - Trending Stocks.md'] = `---\ntags: [market, stocks, trending]\n---\n# Trending stocks\n\nLast snapshot: ${iso(T.at)}. Movers among the ${A.WATCH.length} watchlist stocks and ETFs (free data plan). See [[Stocks Mode]] and [[Stock Watchlist]].\n\n## Top gainers\n${T.gainers.map(x => `- [[${x.sym}]] ${x.name || ''}: ${x.pct >= 0 ? '+' : ''}${x.pct.toFixed(2)}% at ${f(x.price)}`).join('\n')}\n\n## Top losers\n${T.losers.map(x => `- [[${x.sym}]] ${x.name || ''}: ${x.pct.toFixed(2)}% at ${f(x.price)}`).join('\n')}\n\n## Most active (volume vs average)\n${T.active.map(x => `- [[${x.sym}]] ${x.name || ''}: ${x.rv ? x.rv.toFixed(1) + '×' : '—'} normal volume`).join('\n')}\n`;
+  notes['Performance/Markets.md'] = `---\ntags: [index, market]\n---\n# Markets journal\n\nBitcoin Quantum's record of how its tools do outside Bitcoin. Bitcoin itself is in [[Bitcoin Quantum]] (agents, findings, days).\n\n| Market | Kind | Reads | 24h range held | Chart Trader right |\n|---|---|---|---|---|\n${rows.join('\n') || '| _none yet_ | | | | |'}\n\n${T ? '[[Performance/Market - Trending Stocks|Trending stocks]] · ' : ''}[[Multi-Asset]] · [[Stocks Mode]] · [[Research Findings]]\n`;
+  return notes;
+};
+})();

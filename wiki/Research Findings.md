@@ -1,0 +1,26 @@
+---
+title: Research Findings
+tags: [research, findings, summary]
+---
+# Research Findings
+
+Every test run on Bitcoin so far, newest first, with the numbers that matter. Each was graded on data it did not see while being built. Full reports are in `output/`. Paper research, not financial advice. See [[Learning Loop]] and [[Market Backdrop]].
+
+## What works
+- **Short-term snap-back, as direction calls.** After a sharp 5m or 15m move, the next candle leans the other way. Held through the whole Sep 2025 → Dec 2026 crash, every quarter. The fast-RSI fade alone: 53.5% right on 5m (27,892 calls), 53.9% on 15m (9,893). ([[output/Predictor Search 2026-12-07]])
+- **Combining information, betting only when confident.** Models that combine indicators, chart structure, backdrop, time of day, buyer flow and bigger timeframes. Their most confident 10% of 15m calls were about 57–58% right on the crash; all of the top 50 engines were profitable at $0.53 a share. 1h about 56%, 5m about 55%, 4h failed. ([[output/Engine Search 2026-12-07]])
+- **Live-style race over Sep 7 → Dec 6 2026:** 154 bots, $1,000 each, Up/Down at $0.53. All 62 model bots on 5m and 15m finished up; every control bot went broke. Best: 5m model on everything, top 20% → $2,890 (55.3% right, 4,428 bets, worst drop 14%). ([[output/Bot Race 2026-12-07]])
+- **Crash filters (daily).** Holding Bitcoin only while its 30-day return is positive, or while the 20-day average is above the 50-day, lost far less than holding through every crash since 2018. This crash: −9% and −6% vs −63%. ([[output/Predictor Search 2026-12-07]])
+- **Price Paths range.** The 48h fan's middle 50% band is honest (53%); the 90% band is a little narrow (85–87%). ([[output/Price Paths 2026-12-06]])
+
+## What does not work
+- **Anything short-term as a trade after fees.** 6 bp round trip eats the edge on 5m/15m/1h. ~227,000 systems; none survived after fees. ([[output/Predictor Search 2026-12-07]], [[output/Strategy Lab 2026-12-06]])
+- **Classic chart patterns on their own.** Supply/demand zones, order blocks, fair value gaps and liquidity sweeps were coin flips on the crash, drawn on wicks or bodies, as bounces or breaks. Day trading them lost every time. ([[output/Price-Action Search 2026-12-07]])
+- **Being barely right.** The 5m RSI fade alone was 52.9% right in the race, just under the 53% break-even at $0.53, and went broke over 10,883 bets.
+- **The AI Chart Trader's 4h checklist.** 887 trades over 5 years, +0.01R each: no edge; higher scores did no better. ([[output/AI Chart Trader 2026-12-06]])
+- **Daily direction calls.** No model beat 50% on the daily horizon.
+
+## Open questions
+- Do the 5m/15m edges survive real Polymarket prices (not a fixed $0.53)? The live Prediction Markets page logs real odds.
+- Do any of these tools work on ETH, SOL or stocks? The [[Performance/Markets|Markets journal]] is collecting that record.
+- Proposed (owner approval needed): add the 5m/15m confident-call models and the daily crash filter as live paper agents.
