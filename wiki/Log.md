@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-07: Predictor Search (`tools/predictor_search.py`): ~200k systems, holdout = the Sep 2025 → Dec 2026 crash. After fees nothing works. As direction calls, short-term mean reversion holds (15m about 54%, top-confidence model about 57%). Trend filters cut all four crashes. Agents proposed, not added. See [[output/Predictor Search 2026-12-07]].
 - 2026-12-06: Fix: the live Crypto.com feed gives only ~49 one-hour and four-hour candles, so the Chart Trader (needs 201) never scored. Price Paths and the Chart Trader now add 400 candles of Twelve Data history (refreshed every 30 min). The test mock now matches the 49-candle limit.
 - 2026-12-06: Price Paths page (`paths.js`): 48h fan from 1,000 bootstrapped paths. 5-year check: 50% band right (53%), 90% band a little narrow (85–87%). See [[output/Price Paths 2026-12-06]].
 - 2026-12-06: AI Chart Trader page (`trader.js`): 4h checklist score, paper desk, 5-year backtest. 887 trades at 70+, +0.010R each, t 0.29: no proven edge. Higher scores did not do better. See [[output/AI Chart Trader 2026-12-06]].
