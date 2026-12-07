@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-07: Brain for other markets: [[Research Findings]], [[Market Backdrop]], [[Ethereum]], [[Solana]], [[Stock Watchlist]] with a note per stock (wiki/Stocks/). New market journal in the app: grades its own ETH, SOL and stock reads after 24h and writes `Performance/Market - …` notes through the nightly sync.
 - 2026-12-07: Stock search suggests as you type and handles misspellings ("nvidea" → NVDA, "telsa" → TSLA, "bitcon etf" → IBIT, GBTC), from a built-in list of about 150 popular US stocks and ETFs. Instant and free; the real search still confirms the symbol.
 - 2026-12-07: "Open in TradingView" link on every coin and stock page. TradingView has no data feed or Claude connector, and artifacts block its embedded widgets, so a link is what works.
 - 2026-12-07: Multi-asset (owner request): Main Menu (Crypto / Stocks), ETH and SOL, stock search, trending stocks (free 25-stock watchlist), Asset Overview page; Pro Chart, Smart Money, Price Paths and Chart Trader follow the selected asset; one Chart Trader paper desk per asset. Bitcoin's feed, agents and memory unchanged. New: `asset.js`, [[Multi-Asset]], [[Stocks Mode]].

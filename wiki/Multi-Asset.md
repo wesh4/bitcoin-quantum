@@ -28,3 +28,6 @@ Twelve Data is on the free plan (800 calls a day, 8 a minute). `asset.js` sends 
 
 ## TradingView
 No TradingView data feed or connector exists, and artifact pages block TradingView's embedded widgets (other sites' frames and scripts). Every coin and stock page links out to the same symbol on TradingView instead. The bot's charts already use TradingView's open-source chart library (lightweight-charts) where a library chart is used.
+
+## Learning on other markets (2026-12-07)
+The **market journal** (`asset.js`, `BQ.Asset.journal`) records the bot's own read of ETH and SOL every 6 hours in the background, and of a stock while it is open on screen: price, Smart Money structure (1h), Chart Trader score (4h), Price Paths 24h 90% range. 24 hours later it grades the range and the direction. Kept in `assets/journal`; exported with the app's memory notes into the `Performance/` folder (`Performance/Markets.md` and one `Performance/Market - <name>.md` per market), which the nightly sync already writes. Trending snapshots go to `Performance/Market - Trending Stocks.md`.

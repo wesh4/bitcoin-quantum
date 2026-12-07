@@ -6,6 +6,11 @@ Start here. Claude reads this page and the pages it links before working on the 
 - [[Architecture]]: how the app is built, file by file.
 - [[Multi-Asset]]: the Main Menu, Crypto (BTC, ETH, SOL) and how other assets are kept apart from Bitcoin's agents.
 - [[Stocks Mode]]: stock search, stock pages, market hours and trending stocks.
+- [[Stock Watchlist]]: the 25 stocks and ETFs on the trending panel, one note each.
+- [[Ethereum]] and [[Solana]]: what the bot does for each coin.
+- [[Research Findings]]: every test so far, what works and what does not.
+- [[Market Backdrop]]: where Bitcoin stands now and how past crashes went.
+- [[Performance/Markets|Markets journal]]: written by the bot; how its tools do on ETH, SOL and stocks.
 - [[Data Sources]]: where every number comes from.
 - [[Environments and Agents]]: the three forecasting environments and their 29 agents.
 - [[Agent Memory]]: how agents are scored and trusted, and how that reaches this vault.
