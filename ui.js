@@ -772,8 +772,9 @@ page({ id: 'perf', title: 'Performance & Backtesting',
 /* ---------- Main Menu and Asset Overview (asset.js): Crypto (BTC, ETH, SOL) and Stocks (search + trending) ---------- */
 const AM = { tab: (() => { try { return localStorage.getItem('bq.menuTab') || 'crypto'; } catch (e) { return 'crypto'; } })() };
 const fmtPx = (v, dp) => U.fin(v) ? '$' + v.toLocaleString('en-US', { minimumFractionDigits: dp == null ? (v < 10 ? 4 : 2) : dp, maximumFractionDigits: dp == null ? (v < 10 ? 4 : 2) : dp }) : '—';
+const tvUrl = () => { const A = BQ.Asset, c = A.cur; return 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(c.kind === 'crypto' ? 'COINBASE:' + c.sym + 'USD' : (/^(NASDAQ|NYSE|AMEX|NYSE ARCA)$/i.test(c.exch || '') ? c.exch.replace(' ', '').toUpperCase() + ':' : '') + c.sym); };
 const assetBar = () => { const A = BQ.Asset; if (!A) return ''; const t = A.tick(), px = A.price(), ch = A.isBTC() ? (BQ.M.t24 ? BQ.M.t24.chg : null) : t ? t.chg : null;
-  return `<div class="abar"><span>Showing</span><b>${esc(A.label())}</b><em>${esc(A.cur.name || '')}</em>${A.isStock() ? `<i class="${A.marketOpen() ? 'u' : ''}">${A.marketOpen() ? 'market open' : 'market closed'}</i>` : ''}<a href="#menu">Change</a><a href="#asset">Overview</a></div>`; };
+  return `<div class="abar"><span>Showing</span><b>${esc(A.label())}</b><em>${esc(A.cur.name || '')}</em>${A.isStock() ? `<i class="${A.marketOpen() ? 'u' : ''}">${A.marketOpen() ? 'market open' : 'market closed'}</i>` : ''}<a href="#menu">Change</a><a href="#asset">Overview</a><a href="${tvUrl()}" target="_blank" rel="noopener">Open in TradingView ↗</a></div>`; };
 const lineCell = (L, k) => { const x = L && L[k]; if (!x || x.up_price == null) return '<span class="note">no line</span>'; return `<span class="u">Up ${(x.up_price * 100).toFixed(0)}¢</span> · <span class="d">Down ${(x.down_price * 100).toFixed(0)}¢</span>`; };
 const trendRows = L => L.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name || x.sym)}">${esc(x.sym)}</button>` }, x.name || '', fmtPx(x.price, 2), { v: (x.pct >= 0 ? '+' : '') + x.pct.toFixed(2) + '%', c: sgnCls(x.pct) }, x.rv ? x.rv.toFixed(1) + '×' : '—']);
 page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
@@ -804,7 +805,7 @@ page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
 });
 page({ id: 'asset', title: 'Asset Overview',
   html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>${esc(BQ.Asset.cur.name || BQ.Asset.cur.sym)}</h1><p class="lede">${BQ.Asset.isStock() ? 'US stock data from Twelve Data (free plan, so prices refresh about once a minute while the market is open).' : 'Live prices from Crypto.com.'} Quick read from the Smart Money, Chart Trader and Price Paths tools on this ${BQ.Asset.isStock() ? 'stock' : 'coin'}. Paper only; not financial advice.</p></div>${K.slot('as-top', 'tiles')}</section>
-    <div class="alinks"><a href="#chart">Pro Chart</a><a href="#smc">Smart Money</a><a href="#paths">Price Paths</a><a href="#trader">Chart Trader</a>${BQ.Asset.isBTC() ? '<a href="#overview">Bitcoin desk</a><a href="#m5">5-Minute</a><a href="#m15">15-Minute</a>' : ''}<a href="#menu">Main Menu</a></div>
+    <div class="alinks"><a href="#chart">Pro Chart</a><a href="#smc">Smart Money</a><a href="#paths">Price Paths</a><a href="#trader">Chart Trader</a>${BQ.Asset.isBTC() ? '<a href="#overview">Bitcoin desk</a><a href="#m5">5-Minute</a><a href="#m15">15-Minute</a>' : ''}<a href="#menu">Main Menu</a><a href="${tvUrl()}" target="_blank" rel="noopener">Open in TradingView ↗</a></div>
     ${K.card('Last 7 days (1-hour closes)', K.fig('as-fig', 260))}
     <div class="cols">${K.card('Quick read', K.slot('as-read'))}${K.card(BQ.Asset.isStock() ? 'About' : 'Polymarket lines', K.slot('as-more'))}</div>`,
   slots: {

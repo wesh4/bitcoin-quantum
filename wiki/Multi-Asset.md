@@ -25,3 +25,6 @@ All of these tools were built and tested on Bitcoin. On other assets they are un
 
 ## Data budget
 Twelve Data is on the free plan (800 calls a day, 8 a minute). `asset.js` sends every Twelve Data call through one queue, at most one every 8 seconds. History is cached (crypto 30 minutes; stocks 2–120 minutes while the market is open, 4 hours when closed). Trending quotes are shared through the database (`stocks/trending`).
+
+## TradingView
+No TradingView data feed or connector exists, and artifact pages block TradingView's embedded widgets (other sites' frames and scripts). Every coin and stock page links out to the same symbol on TradingView instead. The bot's charts already use TradingView's open-source chart library (lightweight-charts) where a library chart is used.

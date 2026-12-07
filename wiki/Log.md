@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-07: "Open in TradingView" link on every coin and stock page. TradingView has no data feed or Claude connector, and artifacts block its embedded widgets, so a link is what works.
 - 2026-12-07: Multi-asset (owner request): Main Menu (Crypto / Stocks), ETH and SOL, stock search, trending stocks (free 25-stock watchlist), Asset Overview page; Pro Chart, Smart Money, Price Paths and Chart Trader follow the selected asset; one Chart Trader paper desk per asset. Bitcoin's feed, agents and memory unchanged. New: `asset.js`, [[Multi-Asset]], [[Stocks Mode]].
 - 2026-12-07: Bot Race (`tools/bot_race.py`): 154 bots traded Sep 7 → Dec 6 2026 as if live (fitted before June, calibrated Jun–Aug). 100 finished up; all 62 model bots on 5m/15m finished up, every control bot lost. Best: 5m boosting top 20%, $1,000 → $2,890. See [[output/Bot Race 2026-12-07]].
 - 2026-12-07: Engine Search (`tools/engine_search.py`): 7,000 engines combining indicators, chart structure, backdrop, time, flow and bigger timeframes. On the crash, the top 15m engines' confident calls were about 57–58% right (all top 50 profitable at $0.53); 5m about 55%, 1h about 56%, 4h failed. Agents proposed, not added. See [[output/Engine Search 2026-12-07]].
