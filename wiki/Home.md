@@ -4,6 +4,8 @@ Start here. Claude reads this page and the pages it links before working on the 
 
 ## The project
 - [[Architecture]]: how the app is built, file by file.
+- [[Multi-Asset]]: the Main Menu, Crypto (BTC, ETH, SOL) and how other assets are kept apart from Bitcoin's agents.
+- [[Stocks Mode]]: stock search, stock pages, market hours and trending stocks.
 - [[Data Sources]]: where every number comes from.
 - [[Environments and Agents]]: the three forecasting environments and their 29 agents.
 - [[Agent Memory]]: how agents are scored and trusted, and how that reaches this vault.

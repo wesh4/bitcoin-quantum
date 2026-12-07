@@ -12,3 +12,9 @@ All live data comes through the owner's claude.ai connectors, called from the ar
 - The artifact database stores the forecast ledger, memory day summaries (`memory/day-*`) and the vault notes (`memory/vault`).
 - **Not used:** the Blinko-line-2 connector, on the owner's instruction (see [[Owner Rules]]).
 - Related: [[Architecture]], [[Agent Memory]].
+
+## Other assets (2026-12-07)
+- ETH and SOL: Crypto.com `get_ticker` and `get_candlestick` (ETH_USD, SOL_USD); history from Twelve Data `get_time_series` (ETH/USD, SOL/USD).
+- Stocks: Twelve Data `get_quote`, `get_time_series` and `search_symbol`, free plan, one call every 8 seconds at most. Stock candle times come in New York time and are converted to UTC.
+- Polymarket Up/Down lines for all assets: Blinko line `get_lines`.
+- See [[Multi-Asset]] and [[Stocks Mode]].

@@ -8,6 +8,7 @@
 ## Tests (run after every major change)
 - `node tests/memory.test.js`
 - `node tests/flow.test.js`: order-flow wall tracking.
+- `tests/simulate.js` also walks the Main Menu, ETH, a stock search, a stock page and the Pro Chart on each, and checks Bitcoin's engines keep running.
 - `node tests/paths.test.js`: price paths are deterministic, drift-free and widen with the horizon.
 - `node tests/trader.test.js`: chart trader has no look-ahead; R math for stop and targets.
 - `node tests/smc.test.js`: Smart Money port matches the Python library on a fixed BTC sample.
