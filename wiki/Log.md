@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-07: Engine Search (`tools/engine_search.py`): 7,000 engines combining indicators, chart structure, backdrop, time, flow and bigger timeframes. On the crash, the top 15m engines' confident calls were about 57–58% right (all top 50 profitable at $0.53); 5m about 55%, 1h about 56%, 4h failed. Agents proposed, not added. See [[output/Engine Search 2026-12-07]].
 - 2026-12-07: Price-Action Search (`tools/price_action_search.py`, from the owner's supply-demand brief): 500 systems, crash holdout. Classic zones, order blocks, gaps and sweeps: no edge on their own. Day trading: everything lost after fees. A structure-only model: 15m top-10% calls 55.3% right (+4.4% per $1 at $0.53). See [[output/Price-Action Search 2026-12-07]].
 - 2026-12-07: Predictor Search (`tools/predictor_search.py`): ~200k systems, holdout = the Sep 2025 → Dec 2026 crash. After fees nothing works. As direction calls, short-term mean reversion holds (15m about 54%, top-confidence model about 57%). Trend filters cut all four crashes. Agents proposed, not added. See [[output/Predictor Search 2026-12-07]].
 - 2026-12-06: Fix: the live Crypto.com feed gives only ~49 one-hour and four-hour candles, so the Chart Trader (needs 201) never scored. Price Paths and the Chart Trader now add 400 candles of Twelve Data history (refreshed every 30 min). The test mock now matches the 49-candle limit.
