@@ -791,15 +791,15 @@ page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
         <p class="note">Up/Down prices are the live Polymarket lines from your Blinko line connector, when a market is open.</p>`; },
     'mn-sugg': () => { const q = AM.typed.trim(), s = BQ.Asset.menu.search; if (!q || (s.res && s.q === q)) return ''; const L = BQ.Asset.suggest(q, 6);
       return L.length ? suggChips(L, 'Suggestions') : (q.length >= 2 ? `<p class="note">No popular stock matches “${esc(q)}”. Press Search to look through every US stock and ETF.</p>` : ''); },
-    'mn-search': () => { const s = BQ.Asset.menu.search; if (s.busy) return K.wait('Searching…'); if (s.err) return `<p class="errt">${esc(s.err)}</p>`; if (!s.res) return `<p class="note">US stocks and ETFs. Each search uses one Twelve Data call (free plan: 8 a minute).</p>`;
+    'mn-search': () => { const s = BQ.Asset.menu.search; if (s.busy) return K.wait('Searching…'); if (s.err) return `<p class="errt">${esc(s.err)}</p>`; if (!s.res) return `<p class="note">US stocks and ETFs (FMP, with Twelve Data as backup).</p>`;
       const sg = BQ.Asset.suggest(s.q, 4), found = new Set(s.res.map(x => x.sym)), alt = sg.filter(x => !found.has(x.sym));
       if (!s.res.length) return `<p class="note">Nothing found for “${esc(s.q)}”.</p>` + (sg.length ? suggChips(sg, 'Did you mean') : '<p class="note">Try the ticker, e.g. NVDA.</p>');
       return (alt.length && (sg[0].why === 'close spelling' || !found.has(sg[0].sym)) ? suggChips(alt.slice(0, 3), 'Did you mean') : '') + K.table(['Ticker', 'Name', 'Exchange', 'Type'], s.res.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name)}">${esc(x.sym)}</button>` }, x.name || '', x.exch || '', x.type || ''])); },
     'mn-trend': () => { const T = BQ.Asset.trending(), open = BQ.Asset.marketOpen();
-      const head = `<p class="sub">Movers among ${BQ.Asset.WATCH.length} popular US stocks and ETFs (free plan: the whole-market list needs a paid data plan). Refreshed hourly while the market is open. ${open ? 'Market open.' : 'Market closed: showing the last session.'}${T ? ' Updated ' + U.hm(T.at) + '.' : ''}</p>`;
+      const fmp = T && T.src === 'FMP', head = `<p class="sub">${fmp ? 'The whole US market (FMP): stocks and ETFs priced $5 and up on NASDAQ, NYSE and AMEX. Refreshed every 30 minutes while the market is open.' : `Movers among ${BQ.Asset.WATCH.length} popular US stocks and ETFs (backup list, used when FMP is unavailable). Refreshed hourly while the market is open.`} ${open ? 'Market open.' : 'Market closed: showing the last session.'}${T ? ' Updated ' + U.hm(T.at) + '.' : ''}</p>`;
       if (!T) return K.card('Trending stocks', head + K.wait('Loading quotes (about 4 minutes the first time, then shared)…'));
-      const cols = ['Ticker', 'Name', 'Price', 'Today', 'Volume vs avg'];
-      return `<div class="cols">${K.card('Top gainers', head + K.table(cols, trendRows(T.gainers)))}${K.card('Top losers', K.table(cols, trendRows(T.losers)))}</div>${K.card('Most active (volume vs average)', K.table(cols, trendRows(T.active)))}`; },
+      const cols = fmp ? ['Ticker', 'Name', 'Price', 'Today'] : ['Ticker', 'Name', 'Price', 'Today', 'Volume vs avg'], rows = L => trendRows(L).map(r => fmp ? r.slice(0, 4) : r);
+      return `<div class="cols">${K.card('Top gainers', head + K.table(cols, rows(T.gainers)))}${K.card('Top losers', K.table(cols, rows(T.losers)))}</div>${K.card(fmp ? 'Most active (most shares traded)' : 'Most active (volume vs average)', K.table(cols, rows(T.active)))}`; },
   },
   events: {
     menuTab: b => { AM.tab = b.dataset.v; try { localStorage.setItem('bq.menuTab', AM.tab); } catch (e) {} mount(PAGES.find(p => p.id === 'menu')); },
@@ -810,7 +810,7 @@ page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
   },
 });
 page({ id: 'asset', title: 'Asset Overview',
-  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>${esc(BQ.Asset.cur.name || BQ.Asset.cur.sym)}</h1><p class="lede">${BQ.Asset.isStock() ? 'US stock data from Twelve Data (free plan, so prices refresh about once a minute while the market is open).' : 'Live prices from Crypto.com.'} Quick read from the Smart Money, Chart Trader and Price Paths tools on this ${BQ.Asset.isStock() ? 'stock' : 'coin'}. Paper only; not financial advice.</p></div>${K.slot('as-top', 'tiles')}</section>
+  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>${esc(BQ.Asset.cur.name || BQ.Asset.cur.sym)}</h1><p class="lede">${BQ.Asset.isStock() ? 'US stock prices from FMP (every 2 minutes while the market is open), intraday candles from Twelve Data; each backs up the other.' : 'Live prices from Crypto.com.'} Quick read from the Smart Money, Chart Trader and Price Paths tools on this ${BQ.Asset.isStock() ? 'stock' : 'coin'}. Paper only; not financial advice.</p></div>${K.slot('as-top', 'tiles')}</section>
     <div class="alinks"><a href="#chart">Pro Chart</a><a href="#smc">Smart Money</a><a href="#paths">Price Paths</a><a href="#trader">Chart Trader</a>${BQ.Asset.isBTC() ? '<a href="#overview">Bitcoin desk</a><a href="#m5">5-Minute</a><a href="#m15">15-Minute</a>' : ''}<a href="#menu">Main Menu</a><a href="${tvUrl()}" target="_blank" rel="noopener">Open in TradingView ↗</a></div>
     ${K.card('Last 7 days (1-hour closes)', K.fig('as-fig', 260))}
     <div class="cols">${K.card('Quick read', K.slot('as-read'))}${K.card(BQ.Asset.isStock() ? 'About' : 'Polymarket lines', K.slot('as-more'))}</div>`,

@@ -30,6 +30,19 @@ function pump() {
 }
 A.queueLen = () => Q.list.length;
 
+/* ---------- FMP (Financial Modeling Prep, free plan): whole-market trending, search, quotes, daily candles ----------
+   About 250 calls a day on the free plan, so the bot counts its own calls and stops at 200, then uses Twelve Data. */
+const FMP = A.fmp = { off: 0, err: '' };
+const today = () => new Date().toISOString().slice(0, 10);
+FMP.used = () => { const b = LS('fmpBudget'); return b && b.d === today() ? b.n : 0; };
+FMP.ok = () => !!mcp() && FMP.used() < 200 && Date.now() > FMP.off;
+FMP.call = async (tool, input) => { if (!FMP.ok()) throw new Error('FMP unavailable'); LS('fmpBudget', { d: today(), n: FMP.used() + 1 });
+  try { const r = raw(await mcp().callTool('FMP', tool, input, { cache: false })); const t = typeof r === 'string' ? r : '';
+    if (/ACCESS DENIED|higher plan|limit reach|Error/i.test(t.slice(0, 200))) throw new Error(t.slice(0, 120));
+    let v = r; if (typeof v === 'string') { try { v = JSON.parse(v); } catch (e) {} } if (!Array.isArray(v)) v = v && (v.data || v.result) || []; FMP.err = ''; return v; }
+  catch (e) { FMP.err = (e && e.message) || 'FMP error'; FMP.off = Date.now() + 10 * 60000; throw e; } };   // after an error, rest FMP for 10 minutes
+const US = /^(NASDAQ|NYSE|AMEX|NYSE ?ARCA|CBOE|BATS)$/i;
+
 /* New York wall-clock time → UTC ms (stock candles come back in exchange time) */
 const NYF = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' });
 const nyParts = t => { const o = {}; for (const p of NYF.formatToParts(new Date(t))) o[p.type] = +p.value; return o; };
@@ -71,6 +84,9 @@ async function cryptoTick() {
 }
 async function stockTick() {
   const a = A.cur; if (a.kind !== 'stock' || !mcp()) return; const now = Date.now(), open = A.marketOpen();
+  if (FMP.ok() && now - (F.at.q || 0) > (open ? 2 * MIN : 15 * MIN) && !F.qBusy) { F.at.q = now; F.qBusy = true;
+    FMP.call('quote', { endpoint: 'quote', symbol: a.sym }).then(r => { const q = r[0]; if (q && A.cur === a && q.price > 0) { F.tick = { last: +q.price, high: +q.dayHigh, low: +q.dayLow, chg: +q.changePercentage / 100, prev: +q.previousClose, vol: +q.volume, avgVol: NaN, name: q.name, exch: q.exchange, open: A.marketOpen(), w52: [+q.yearLow, +q.yearHigh], t: now, src: 'FMP' }; if (q.name && a.name === a.sym) a.name = q.name; F.ver++; } else throw new Error('no quote'); })
+      .catch(() => { F.at.q = 0; }).finally(() => { F.qBusy = false; }); return; }
   if (now - (F.at.q || 0) > (open ? 60000 : 15 * MIN) && !F.qBusy) { F.at.q = now; F.qBusy = true;
     A.td('get_quote', { symbol: a.sym }, 3).then(p => { const q = A.parseQuote(p); if (q && A.cur === a) { F.tick = { last: +q.close, high: +q.high, low: +q.low, chg: +q.percent_change / 100, prev: +q.previous_close, vol: +q.volume, avgVol: +q.average_volume, name: q.name, exch: q.exchange, open: q.is_market_open === 'true' || q.is_market_open === true, w52: [+q.fifty_two_week_low, +q.fifty_two_week_high], t: now }; if (q.name && a.name === a.sym) a.name = q.name; F.ver++; } }, e => { F.err = e.message; }).finally(() => { F.qBusy = false; }); }
 }
@@ -80,6 +96,9 @@ setInterval(() => { cryptoTick().catch(() => {}); stockTick(); }, 1000);
 const STALE = tf => A.isStock() ? (A.marketOpen() ? { '1m': 2, '5m': 5, '15m': 10, '1h': 20, '4h': 60, '1D': 120 }[tf] : 240) * MIN : 30 * MIN;
 function needHist(tf) { const a = A.cur; if (A.isBTC() || !mcp() || (F.histAt[tf] && Date.now() - F.histAt[tf] < STALE(tf))) return; F.histAt[tf] = Date.now();
   if (a.kind === 'crypto' && ['1m', '5m', '15m'].includes(tf)) return;               // Crypto.com covers these
+  if (a.kind === 'stock' && tf === '1D' && FMP.ok()) { const from = new Date(Date.now() - 730 * 86400000).toISOString().slice(0, 10);
+    FMP.call('chart', { endpoint: 'historical-price-eod-full', symbol: a.sym, from_date: from }).then(r => { if (A.cur !== a) return; const rows = r.map(x => ({ t: Date.parse(x.date + 'T00:00:00Z'), o: +x.open, h: +x.high, l: +x.low, c: +x.close, v: +x.volume || 0 })).filter(b => isFinite(b.t) && b.c > 0).sort((x, y) => x.t - y.t); if (rows.length) { F.hist['1D'] = rows; F.ver++; } else throw new Error('no candles'); })
+      .catch(() => { F.histAt[tf] = 0; }); return; }
   A.td('get_time_series', { symbol: a.td || a.sym, interval: TDI[tf], outputsize: 400 }, 2).then(p => { if (A.cur !== a) return; const rows = A.parseRows(p, a.kind === 'stock'); if (rows.length) { F.hist[tf] = rows; F.ver++; } }, e => { F.err = e.message; F.histAt[tf] = Date.now() - STALE(tf) + 60000; });
 }
 A.bars = tf => { if (A.isBTC()) return BQ.S.bars(tf); needHist(tf); const m = new Map();
@@ -102,6 +121,12 @@ A.menuTick = async () => { const now = Date.now(); if (!mcp()) return;
   if (now - MENU.linesAt > 15000) { MENU.linesAt = now; for (const m of ['5m', '15m']) { try { const p = await call('Blinko line', 'get_lines', { market: m }); const L = U.find(p, o => o.lines) ; if (L) MENU.lines[m] = L.lines; } catch (e) {} } }
 };
 A.search = q => { q = String(q || '').trim(); if (!q) return; MENU.search = { q, res: null, busy: true, err: '' };
+  if (FMP.ok()) { const tick = /^[A-Za-z.]{1,5}$/.test(q);
+    FMP.call('search', { endpoint: tick ? 'search-symbol' : 'search-name', query: q, limit: 30 }).then(r => {
+      const res = r.filter(x => US.test(x.exchange || '') && (!x.currency || x.currency === 'USD')).map(x => ({ sym: x.symbol, name: x.name, exch: x.exchange, type: x.exchangeFullName || '' })).slice(0, 12);
+      MENU.search.res = res; MENU.search.busy = false; BQ.Bus.emit('asset.search', {}); }).catch(() => tdSearch(q)); return; }
+  tdSearch(q); };
+const tdSearch = q => {
   A.td('search_symbol', { symbol: q, country: 'United States', outputsize: 15 }, 4).then(p => { let r = text(p); if (typeof r === 'string') { try { r = JSON.parse(r); } catch (e) { r = []; } } if (r && !Array.isArray(r)) r = r.data || [];
     MENU.search.res = (r || []).filter(x => /stock|etf/i.test(x.instrument_type || '') && (!x.country || /united states/i.test(x.country))).map(x => ({ sym: x.symbol, name: x.instrument_name, exch: x.exchange, type: x.instrument_type })).slice(0, 12); },
   e => { MENU.search.err = (e && e.message) || 'search failed'; }).finally(() => { MENU.search.busy = false; BQ.Bus.emit('asset.search', {}); }); };
@@ -110,13 +135,22 @@ A.search = q => { q = String(q || '').trim(); if (!q) return; MENU.search = { q,
    (every 6 hours when closed). Shared through the database, so other tabs and reloads reuse it. */
 A.trendRefresh = async () => {
   if (MENU.trendBusy || !mcp()) return; const S = BQ.Store;
-  if (!MENU.trend && S && S.ok) { try { const d = await S.get('stocks/trending'); if (d && d.q) { MENU.trend = d; MENU.trendAt = d.at || 0; } } catch (e) {} }
-  const age = Date.now() - (MENU.trendAt || 0), due = A.marketOpen() ? 60 * MIN : 6 * 60 * MIN; if (age < due) return;
+  if (!MENU.trend && S && S.ok) { try { const d = await S.get('stocks/trending'); if (d && (d.q || d.gainers)) { MENU.trend = d; MENU.trendAt = d.at || 0; } } catch (e) {} }
+  const fresh = MENU.trend && MENU.trend.src === 'FMP' ? (A.marketOpen() ? 30 * MIN : 3 * 60 * MIN) : (A.marketOpen() ? 60 * MIN : 6 * 60 * MIN);
+  if (Date.now() - (MENU.trendAt || 0) < fresh) return;
+  if (FMP.ok()) { MENU.trendBusy = true; MENU.trendAt = Date.now();
+    try { const keep = r => r.filter(x => US.test(x.exchange || '') && +x.price >= 5 && !/[.^]/.test(x.symbol)).map(x => ({ sym: x.symbol, name: x.name, price: +x.price, pct: +x.changesPercentage })).slice(0, 8);
+      const g = await FMP.call('marketPerformance', { endpoint: 'biggest-gainers' }), l = await FMP.call('marketPerformance', { endpoint: 'biggest-losers' }), m = await FMP.call('marketPerformance', { endpoint: 'most-active' });
+      MENU.trend = { at: Date.now(), src: 'FMP', gainers: keep(g).sort((x, y) => y.pct - x.pct), losers: keep(l).sort((x, y) => x.pct - y.pct), active: keep(m) }; MENU.trendBusy = false; BQ.Bus.emit('asset.trend', {});
+      if (S && S.ok) S.patch('stocks/trending', {}, { at: MENU.trend.at, src: 'FMP', gainers: MENU.trend.gainers, losers: MENU.trend.losers, active: MENU.trend.active });
+      return; } catch (e) { MENU.trendBusy = false; console.warn('[BQ trending] FMP', e); } }
+  const due = A.marketOpen() ? 60 * MIN : 6 * 60 * MIN; if (MENU.trend && MENU.trend.src !== 'FMP' && Date.now() - (MENU.trend.at || 0) < due) return;
   MENU.trendBusy = true; MENU.trendAt = Date.now(); const q = Object.assign({}, MENU.trend && MENU.trend.q);
   for (const s of A.WATCH) { try { const r = A.parseQuote(await A.td('get_quote', { symbol: s }, 0)); if (r) { q[s] = { name: r.name, price: +r.close, pct: +r.percent_change, vol: +r.volume, avgVol: +r.average_volume, open: r.is_market_open === 'true' }; MENU.trend = { at: Date.now(), q }; BQ.Bus.emit('asset.trend', {}); } } catch (e) {} }
-  MENU.trend = { at: Date.now(), q }; MENU.trendBusy = false; if (S && S.ok) S.patch('stocks/trending', {}, { at: MENU.trend.at, q });
+  MENU.trend = { at: Date.now(), q }; MENU.trendBusy = false; if (S && S.ok) S.patch('stocks/trending', {}, { at: MENU.trend.at, src: 'watchlist', q });
 };
-A.trending = () => { const q = MENU.trend && MENU.trend.q; if (!q) return null; const L = Object.entries(q).map(([sym, x]) => ({ sym, ...x, rv: x.avgVol ? x.vol / x.avgVol : 0 })).filter(x => isFinite(x.price));
+A.trending = () => { const T = MENU.trend; if (T && T.src === 'FMP' && T.gainers) return { at: T.at, src: 'FMP', gainers: T.gainers, losers: T.losers, active: T.active, n: 0 };
+  const q = T && T.q; if (!q) return null; const L = Object.entries(q).map(([sym, x]) => ({ sym, ...x, rv: x.avgVol ? x.vol / x.avgVol : 0 })).filter(x => isFinite(x.price));
   return { at: MENU.trend.at, gainers: [...L].sort((a, b) => b.pct - a.pct).slice(0, 6), losers: [...L].sort((a, b) => a.pct - b.pct).slice(0, 6), active: [...L].sort((a, b) => b.rv - a.rv).slice(0, 6), n: L.length }; };
 })();
 

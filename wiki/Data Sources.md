@@ -18,3 +18,4 @@ All live data comes through the owner's claude.ai connectors, called from the ar
 - Stocks: Twelve Data `get_quote`, `get_time_series` and `search_symbol`, free plan, one call every 8 seconds at most. Stock candle times come in New York time and are converted to UTC.
 - Polymarket Up/Down lines for all assets: Blinko line `get_lines`.
 - See [[Multi-Asset]] and [[Stocks Mode]].
+- FMP (owner connected 2026-12-07, free plan): whole-market trending, stock search, quotes and daily candles (`quote`, `marketPerformance`, `search`, `chart`). See [[Stocks Mode]].
