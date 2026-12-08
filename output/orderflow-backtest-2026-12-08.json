@@ -1,0 +1,263 @@
+{
+ "absorption": {
+  "anywhere, no confirmation": {
+   "5 min train": {
+    "n": 39718,
+    "right": 0.4991,
+    "z": -0.34,
+    "bp": -0.0
+   },
+   "5 min holdout": {
+    "n": 17017,
+    "right": 0.495,
+    "z": -1.3,
+    "bp": -0.15
+   },
+   "15 min train": {
+    "n": 39718,
+    "right": 0.5037,
+    "z": 1.49,
+    "bp": -0.1
+   },
+   "15 min holdout": {
+    "n": 17017,
+    "right": 0.5023,
+    "z": 0.61,
+    "bp": -0.04
+   },
+   "60 min train": {
+    "n": 39718,
+    "right": 0.508,
+    "z": 3.17,
+    "bp": 0.21
+   },
+   "60 min holdout": {
+    "n": 17017,
+    "right": 0.4994,
+    "z": -0.15,
+    "bp": -0.02
+   },
+   "next 5m window train": {
+    "n": 39718,
+    "right": 0.5005,
+    "z": 0.21
+   },
+   "next 5m window holdout": {
+    "n": 17017,
+    "right": 0.502,
+    "z": 0.53
+   }
+  },
+  "anywhere, confirmed next minute": {
+   "5 min train": {
+    "n": 19555,
+    "right": 0.4982,
+    "z": -0.51,
+    "bp": 0.07
+   },
+   "5 min holdout": {
+    "n": 8301,
+    "right": 0.4911,
+    "z": -1.61,
+    "bp": -0.11
+   },
+   "15 min train": {
+    "n": 19555,
+    "right": 0.4999,
+    "z": -0.02,
+    "bp": -0.01
+   },
+   "15 min holdout": {
+    "n": 8301,
+    "right": 0.4974,
+    "z": -0.47,
+    "bp": 0.17
+   },
+   "60 min train": {
+    "n": 19555,
+    "right": 0.5059,
+    "z": 1.65,
+    "bp": 0.34
+   },
+   "60 min holdout": {
+    "n": 8301,
+    "right": 0.4993,
+    "z": -0.12,
+    "bp": 0.34
+   },
+   "next 5m window train": {
+    "n": 19555,
+    "right": 0.4941,
+    "z": -1.64
+   },
+   "next 5m window holdout": {
+    "n": 8301,
+    "right": 0.5017,
+    "z": 0.32
+   }
+  },
+  "at a key level, no confirmation": {
+   "5 min train": {
+    "n": 10053,
+    "right": 0.4956,
+    "z": -0.89,
+    "bp": -0.19
+   },
+   "5 min holdout": {
+    "n": 5067,
+    "right": 0.4958,
+    "z": -0.6,
+    "bp": 0.09
+   },
+   "15 min train": {
+    "n": 10053,
+    "right": 0.5,
+    "z": -0.01,
+    "bp": -0.29
+   },
+   "15 min holdout": {
+    "n": 5067,
+    "right": 0.5115,
+    "z": 1.64,
+    "bp": 0.14
+   },
+   "60 min train": {
+    "n": 10053,
+    "right": 0.5027,
+    "z": 0.55,
+    "bp": -0.24
+   },
+   "60 min holdout": {
+    "n": 5067,
+    "right": 0.5023,
+    "z": 0.32,
+    "bp": 0.23
+   },
+   "next 5m window train": {
+    "n": 10053,
+    "right": 0.4951,
+    "z": -0.99
+   },
+   "next 5m window holdout": {
+    "n": 5067,
+    "right": 0.5044,
+    "z": 0.63
+   }
+  },
+  "at a key level, confirmed next minute": {
+   "5 min train": {
+    "n": 4837,
+    "right": 0.4951,
+    "z": -0.68,
+    "bp": -0.37
+   },
+   "5 min holdout": {
+    "n": 2401,
+    "right": 0.489,
+    "z": -1.08,
+    "bp": -0.06
+   },
+   "15 min train": {
+    "n": 4837,
+    "right": 0.4991,
+    "z": -0.13,
+    "bp": -0.54
+   },
+   "15 min holdout": {
+    "n": 2401,
+    "right": 0.5048,
+    "z": 0.47,
+    "bp": 0.05
+   },
+   "60 min train": {
+    "n": 4837,
+    "right": 0.5038,
+    "z": 0.53,
+    "bp": -0.55
+   },
+   "60 min holdout": {
+    "n": 2401,
+    "right": 0.501,
+    "z": 0.1,
+    "bp": 0.58
+   },
+   "next 5m window train": {
+    "n": 4837,
+    "right": 0.485,
+    "z": -2.08
+   },
+   "next 5m window holdout": {
+    "n": 2401,
+    "right": 0.5015,
+    "z": 0.14
+   }
+  }
+ },
+ "spike": {
+  "spike minutes": 97577,
+  "guard on (share of minutes)": 0.0509,
+  "5m fade rule": {
+   "guarded train": {
+    "n": 32784,
+    "right": 0.5354,
+    "z": 12.84,
+    "windows": 53255,
+    "avg_move_bp": 11.2
+   },
+   "normal train": {
+    "n": 121462,
+    "right": 0.5458,
+    "z": 31.94,
+    "windows": 332361,
+    "avg_move_bp": 9.9
+   },
+   "guarded holdout": {
+    "n": 13147,
+    "right": 0.5221,
+    "z": 5.07,
+    "windows": 21839,
+    "avg_move_bp": 9.2
+   },
+   "normal holdout": {
+    "n": 43292,
+    "right": 0.5325,
+    "z": 13.51,
+    "windows": 111216,
+    "avg_move_bp": 8.8
+   }
+  },
+  "15m fade rule": {
+   "guarded train": {
+    "n": 17925,
+    "right": 0.5492,
+    "z": 13.17,
+    "windows": 35070,
+    "avg_move_bp": 16.3
+   },
+   "normal train": {
+    "n": 33492,
+    "right": 0.5508,
+    "z": 18.61,
+    "windows": 93469,
+    "avg_move_bp": 17.6
+   },
+   "guarded holdout": {
+    "n": 7145,
+    "right": 0.5366,
+    "z": 6.19,
+    "windows": 14301,
+    "avg_move_bp": 13.8
+   },
+   "normal holdout": {
+    "n": 11788,
+    "right": 0.535,
+    "z": 7.59,
+    "windows": 30050,
+    "avg_move_bp": 16.1
+   }
+  }
+ },
+ "made": "2026-12-08",
+ "from": "2022-01-01",
+ "to": "2026-12-06"
+}

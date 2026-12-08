@@ -9,6 +9,7 @@ Start here. Claude reads this page and the pages it links before working on the 
 - [[Stock Watchlist]]: the 25 stocks and ETFs on the trending panel, one note each.
 - [[Ethereum]] and [[Solana]]: what the bot does for each coin.
 - [[Research Findings]]: every test so far, what works and what does not.
+- [[output/Order Flow and Spike Guard 2026-12-08]]: order flow layers, Spike Guard, and what could not be built yet.
 - [[Market Backdrop]]: where Bitcoin stands now and how past crashes went.
 - [[Performance/Markets|Markets journal]]: written by the bot; how its tools do on ETH, SOL and stocks.
 - [[Data Sources]]: where every number comes from.

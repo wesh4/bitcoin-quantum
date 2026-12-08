@@ -173,6 +173,7 @@ function chartButtons(){
   $('livebtn').onclick=safe('Live',()=>{if(LW)LW.timeScale().scrollToRealTime()});
   $('fsbtn').onclick=()=>{const el=$('bigfig'),fail=()=>{$('fsbtn').textContent='Not allowed here'};try{const f=el.requestFullscreen||el.webkitRequestFullscreen;if(!f)return fail();const r=f.call(el);if(r&&r.catch)r.catch(fail)}catch(e){fail()}};
   $('fsexit').onclick=()=>{try{(document.exitFullscreen||document.webkitExitFullscreen).call(document)}catch(e){}};
+  try{if(BQ.OF)BQ.OF.mountUI(root,()=>{try{drawZones()}catch(e){}})}catch(e){console.warn('[BQ orderflow ui]',e)}
   $('indbtn').onclick=()=>{const P=$('indp'),open=P.classList.toggle('open');if(open)indUI()};
   $('layersbtn').onclick=()=>{const L=$('layers'),open=L.classList.toggle('open');$('layersbtn').classList.toggle('on',open)};
 }
@@ -571,7 +572,7 @@ function indDraw(v){
   EQ=IND.eq?findEqual(v):[];FVG=IND.fvg?findFVG(v):[];MSB=IND.ms?structure(vClosed.slice(-400),INDP.ms.len):null;
   if(IND.eq){const a=EQ.filter(x=>x.sw==null);lg.push(['#f5b942',a.length?'Equal H/L: '+a.map(x=>(x.hi?'EQH ':'EQL ')+fz(x.lvl)).join(' · '):'Equal H/L: none open'])}
   if(IND.fvg)lg.push(['#a78bfa','FVG '+FVG.length+' open']);
-  if(MSB){const b=MSB.breaks[MSB.breaks.length-1];lg.push([MSB.trend>0?'#26a69a':MSB.trend<0?'#ef5350':'#9ca3af','Structure '+(MSB.trend>0?'bullish':MSB.trend<0?'bearish':'—')+(b?' · last '+b.kind+' '+(b.bull?'up':'down'):''),'ms'])}
+  if(MSB&&MSB.breaks){const b=MSB.breaks[MSB.breaks.length-1];lg.push([MSB.trend>0?'#26a69a':MSB.trend<0?'#ef5350':'#9ca3af','Structure '+(MSB.trend>0?'bullish':MSB.trend<0?'bearish':'—')+(b?' · last '+b.kind+' '+(b.bull?'up':'down'):''),'ms'])}
   if(IND.vp)lg.push(['#2962ff','Volume profile '+INDP.vp.rows+' rows','vp']);
   const isPane=x=>['rsi','srsi','macd','sqz','wt','odds'].includes(x[2]),pl=lg.filter(isPane);lg=lg.filter(x=>!isPane(x));
   $('osclegend').innerHTML=pl.map(([c,t,k])=>`<i style="color:${c}">${k&&INDSET[k]?`<button class="gear" data-k="${k}" aria-label="${esc(t)} settings">⚙</button> `:''}${esc(t)}</i>`).join('');
@@ -627,7 +628,7 @@ function drawInd(g,right){
     const top=Math.min(y1,y2),hh=Math.max(2,Math.abs(y2-y1)),c=f.up?'52,211,153':'167,139,250';g.fillStyle='rgba('+c+',.10)';g.fillRect(x,top,right-x,hh);
     g.strokeStyle='rgba('+c+',.35)';g.lineWidth=1;g.beginPath();g.moveTo(x,top+.5);g.lineTo(right,top+.5);g.moveTo(x,top+hh-.5);g.lineTo(right,top+hh-.5);g.stroke();
     if(hh>=11){g.font='600 9px -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif';const t=f.up?'FVG ↑':'FVG ↓',tw=g.measureText(t).width;g.fillStyle='rgba('+c+',.9)';g.fillText(t,right-tw-6,top+Math.min(hh-2,10))}});
-  if(MSB)MSB.breaks.forEach(b=>{const y=ser.priceToCoordinate(b.p);if(y==null)return;let x1=X(b.t1),x2=X(b.t2);if(x2==null||x2<0)return;if(x1==null)x1=0;x2=Math.min(x2,right);if(x1>=right)return;
+  if(MSB&&MSB.breaks)MSB.breaks.forEach(b=>{const y=ser.priceToCoordinate(b.p);if(y==null)return;let x1=X(b.t1),x2=X(b.t2);if(x2==null||x2<0)return;if(x1==null)x1=0;x2=Math.min(x2,right);if(x1>=right)return;
     const col=b.bull?'#26a69a':'#ef5350';g.strokeStyle=col;g.lineWidth=1;g.setLineDash([5,4]);g.beginPath();g.moveTo(x1,y+.5);g.lineTo(x2,y+.5);g.stroke();g.setLineDash([]);
     g.font='700 '+(PHONE()?9:10)+'px -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif';const t=b.kind,tw=g.measureText(t).width,lx=Math.max(2,Math.min((x1+x2)/2-tw/2,right-tw-2)),ly=b.bull?y-4:y+11;
     g.fillStyle='rgba(19,23,34,.75)';g.fillRect(lx-2,ly-9,tw+4,11);g.fillStyle=col;g.fillText(t,lx,ly)});
@@ -772,11 +773,13 @@ function drawZones0(){
   if(!w)return;
   if(zc.width!==Math.round(w*dpr)||zc.height!==Math.round(h*dpr)){zc.width=Math.round(w*dpr);zc.height=Math.round(h*dpr)}   // only reallocate when the size changes
   const g=zc.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);g.setLineDash([]);g.globalAlpha=1;
-  if(!LW||(!drawnZ.length&&!S.aiZones.length&&!EQ.length&&!FVG.length&&!S.gcd&&!S.ribd&&!paneOn()&&!MSB&&!IND.vp&&!(PEN.strokes.length||PEN.live)&&!(CT.win&&cur.bms<W)))return;
+  if(!LW||(!drawnZ.length&&!S.aiZones.length&&!EQ.length&&!FVG.length&&!S.gcd&&!S.ribd&&!paneOn()&&!MSB&&!IND.vp&&!(PEN.strokes.length||PEN.live)&&!(CT.win&&cur.bms<W)&&!(BQ.OF&&BQ.OF.anyOn())))return;
   let psw=60;try{psw=LW.priceScale('right').width()}catch(e){}
   const right=w-psw,tsc=LW.timeScale();
   g.font='bold '+(PHONE()?11:10)+'px -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif';
   try{drawWindow(g,right,tsc)}catch(e){}g.setLineDash([]);
+  // Order Flow layers (orderflow.js), drawn first so the chart's own marks sit on top
+  if(BQ.OF&&BQ.OF.anyOn()){let ph=h;try{ph=LW.paneSize().height}catch(e){}try{BQ.OF.draw(g,right,{h:ph,bms:cur.bms,phone:PHONE(),x:t=>{const l=idxOfT(t);return l==null?null:tsc.logicalToCoordinate(l)},y:p=>ser.priceToCoordinate(p)})}catch(e){console.warn('[BQ orderflow draw]',e)}g.setLineDash([]);g.globalAlpha=1}
   drawInd(g,right);
   (S.aiZones.length&&(!S.aiMeta||S.aiMeta.tf===cur.k)?[]:drawnZ).forEach(z=>{const y1=ser.priceToCoordinate(z.top),y2=ser.priceToCoordinate(z.bot);if(y1==null||y2==null)return;
     let x=tsc.timeToCoordinate(Math.floor(z.t/1000));if(x==null)x=0;if(x>=right)return;

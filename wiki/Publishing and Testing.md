@@ -9,6 +9,8 @@
 - `node tests/memory.test.js`
 - `node tests/flow.test.js`: order-flow wall tracking.
 - `tests/simulate.js` also walks the Main Menu, ETH, a stock search, a stock page and the Pro Chart on each, and checks Bitcoin's engines keep running.
+- `node tests/orderflow.test.js`: Spike Guard on/off rule, window blocking, value area.
+- `node tests/early.test.js`: early-learning weight ramp.
 - `node tests/journal.test.js`: market journal (one read per 6-hour slot, graded on the close 24h later, Obsidian notes).
 - `node tests/paths.test.js`: price paths are deterministic, drift-free and widen with the horizon.
 - `node tests/trader.test.js`: chart trader has no look-ahead; R math for stop and targets.

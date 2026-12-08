@@ -458,6 +458,7 @@ function qEv(e) {
     case 'memory': return [`Agent memory rescored ${e.n} resolved forecast${e.n === 1 ? '' : 's'}`, 'ops'];
     case 'smc.signal': return [e.txt, 'ops'];
     case 'asset': return [e.txt, 'ops'];
+    case 'orderflow': return [e.txt, 'ops'];
     case 'trader.plan': return [e.txt, 'ops'];
     case 'flow.wall': return [e.txt, e.kind === 'pulled' ? 'risk' : 'ops'];
     case 'memory.lesson': return [`${N(e.id)}: ${e.txt || (e.strong ? 'trusted more' : 'trusted less')}`, 'ops'];
@@ -1131,7 +1132,11 @@ page({ id: 'pm', title: 'Prediction Markets', cls: 'pmpage',
 function pmLine(m) {
   const P = PMk(), L = P && P.line[m]; if (!L) return K.wait(P && P.state === 'blocked' ? P.note : 'Waiting for the Polymarket line…');
   const gap = L.price - L.ptb, en = m === '5m' ? E.E5 : E.E15, c = en && en.cur, botUp = P.botUp(m, L.t0), botNow = c && c.t0 === L.t0 && c.P ? c.P[0] / (c.P[0] + c.P[2]) : NaN, rc = P.win[m].get(L.t0), left = Math.max(0, Math.round((L.t1 - U.now()) / 1000));
-  return K.kv([['Window', U.hm(L.t0) + ' → ' + U.hm(L.t1) + ' · ' + Math.floor(left / 60) + 'm ' + String(left % 60).padStart(2, '0') + 's left'], ['BRTI price', U.usd(L.price, 2)], ['Price to beat', U.usd(L.ptb, 2) + (L.status ? ' · ' + L.status : '')], ['Above / below the line', (gap >= 0 ? '+' : '') + U.usd(gap, 2), sgnCls(gap)], ['Crowd now', U.pct(L.up, 1) + ' UP · ' + U.pct(1 - L.up, 1) + ' DOWN', sgnCls(L.up - 0.5)], ['Crowd at the open', rc && fin(rc.up0) ? U.pct(rc.up0, 1) + ' UP (' + rc.up0s + 's in)' : 'not caught', rc && fin(rc.up0) ? sgnCls(rc.up0 - 0.5) : ''], ['Bot at the open', fin(botUp) ? U.pct(botUp, 1) + ' UP' : 'no forecast for this window', fin(botUp) ? sgnCls(botUp - 0.5) : ''], fin(botNow) && ['Bot now (revised)', U.pct(botNow, 1) + ' UP', sgnCls(botNow - 0.5)]]);
+  return K.kv([['Window', U.hm(L.t0) + ' → ' + U.hm(L.t1) + ' · ' + Math.floor(left / 60) + 'm ' + String(left % 60).padStart(2, '0') + 's left'], ['BRTI price', U.usd(L.price, 2)], ['Price to beat', U.usd(L.ptb, 2) + (L.status ? ' · ' + L.status : '')], ['Above / below the line', (gap >= 0 ? '+' : '') + U.usd(gap, 2), sgnCls(gap)], ['Crowd now', U.pct(L.up, 1) + ' UP · ' + U.pct(1 - L.up, 1) + ' DOWN', sgnCls(L.up - 0.5)], ['Crowd at the open', rc && fin(rc.up0) ? U.pct(rc.up0, 1) + ' UP (' + rc.up0s + 's in)' : 'not caught', rc && fin(rc.up0) ? sgnCls(rc.up0 - 0.5) : ''], ['Bot at the open', fin(botUp) ? U.pct(botUp, 1) + ' UP' : 'no forecast for this window', fin(botUp) ? sgnCls(botUp - 0.5) : ''], fin(botNow) && ['Bot now (revised)', U.pct(botNow, 1) + ' UP', sgnCls(botNow - 0.5)], (() => { const lean = fin(botNow) ? botNow : botUp; if (!fin(lean)) return null;
+      if (BQ.OF && BQ.OF.blocked(m, L.t0)) return ['Bot pick', 'STAY OUT (spike)', 'd'];
+      const up = lean > 0.5, px = up ? L.upP : L.dnP; if (fin(px) && px >= 0.80) return ['Bot pick', `NO EDGE (low payout: ${up ? 'UP' : 'DOWN'} costs ${Math.round(px * 100)}¢)`, ''];
+      const early = U.now() - L.t0 < 120000;   // spec: the first 2 minutes of a window are low-trust
+      return ['Bot pick', (up ? 'UP' : 'DOWN') + (fin(px) ? ` at ${Math.round(px * 100)}¢` : '') + (early ? ' · low-trust (first 2 min)' : ''), up ? 'u' : 'd']; })()].filter(Boolean));
 }
 
 /* Engine Tournament: results of tools/tournament.py (database kb/tournament) and the promoted fade agents */

@@ -152,6 +152,7 @@ const Paper = BQ.Paper = {
   auto(env, f) {
     const c = BQ.cfg.paper[env === 'day' ? 'day' : env]; if (!c || !c.auto) return null;
     const edge = f.p[0] - f.p[2]; if (ab(edge) < c.edge || f.cf < c.conf) return null;
+    if (f.spk) return null;                                   // Spike Guard: no paper trade in a guarded window
     return { sd: edge > 0 ? 1 : -1, n: BQ.cfg.paper.notional, fee: BQ.cfg.paper.fee };
   },
   settle(pt, s, e) { if (!pt || !(s > 0) || !(e > 0)) return; pt.pnl = pt.sd * (e / s - 1) * pt.n - 2 * pt.fee / 1e4 * pt.n; pt.ret = pt.sd * (e / s - 1); },
@@ -455,13 +456,14 @@ function windowEngine(o) {
     const nwc = BQ.News ? BQ.News.confMult() : 1; // breaking headlines: trim confidence (the headline feed lags price, so it never sets direction here)
     const confOf = ag => Math.round(100 * dq * nwc * (ano && ano.confMult ? ano.confMult : 1) * (0.25 + 0.75 * (0.4 * skill + 0.35 * ag + 0.25 * cl(ab(d) / 0.3, 0, 1))));
     const conf = confOf(agreeF), conf0 = confOf(agreeF0), confE = confOf(agreeFE);
-    const edge = P[0] - P[2], call = P[1] > Math.max(P[0], P[2]) ? 'NEUTRAL' : conf >= 35 && ab(edge) >= 0.04 ? (edge > 0 ? 'UP' : 'DOWN') : 'NO EDGE';
+    const spk = !!(BQ.OF && BQ.OF.blocked(en.id, t0));   // Spike Guard (orderflow.js): stay out during a spike and the window after
+    const edge = P[0] - P[2], call = spk ? 'STAY OUT' : P[1] > Math.max(P[0], P[2]) ? 'NEUTRAL' : conf >= 35 && ab(edge) >= 0.04 ? (edge > 0 ? 'UP' : 'DOWN') : 'NO EDGE';
     if (w.lastP && Math.max(...P.map((p, i) => ab(p - w.lastP[i]))) >= 0.01) { w.revs++; w.lastRevT = now; w.lastP = P.slice(); } else if (!w.lastP) { w.lastP = P.slice(); w.lastRevT = now; }
-    en.cur = { t0, t1, start: w.start, sConf: w.sConf, rel, frac, P, pBin, P0, mu, sig, sr, nu, d, b, conf, call, edge, agree, disagree, neutral: dirs.length - agree - disagree, agreeF, top: mdl.contrib.slice(0, 5), regime, conf0, confE, revs: w.revs, lastRevT: w.lastRevT,
+    en.cur = { t0, t1, start: w.start, sConf: w.sConf, rel, frac, P, pBin, P0, mu, sig, sr, nu, d, b, conf, call, edge, agree, disagree, neutral: dirs.length - agree - disagree, agreeF, top: mdl.contrib.slice(0, 5), regime, conf0, confE, spk, revs: w.revs, lastRevT: w.lastRevT,
       range: [0.05, 0.25, 0.5, 0.75, 0.95].map(q => E.qPrice(w.start || M.price, rel, mu, sr, nu, q)), vol: va, x: c.x, dq };
     if (!w.issued && U.fin(w.start) && now >= t0 + 2500 && age < 15000) {
       const P1 = E.probs(0, d * sig, sig, nu, b), r4 = v => Math.round(v * 1e4) / 1e4, late = now - t0 > 0.1 * H;
-      const f = { id: en.id + '-' + t0, env: en.id, t0, t1, iss: now, late, s: w.start, b, p: (late ? P : P1).map(r4), p0: P0.map(r4), pb: r4(late ? pBin : E.pBin(0, d * sig, sig, nu)), mu: d * sig, sg: sig, nu: r4(nu), d: r4(d), cf: conf, cf0: conf0, cfE: confE, rg: regime.code,
+      const f = { id: en.id + '-' + t0, env: en.id, t0, t1, iss: now, late, s: w.start, b, p: (late ? P : P1).map(r4), p0: P0.map(r4), pb: r4(late ? pBin : E.pBin(0, d * sig, sig, nu)), mu: d * sig, sg: sig, nu: r4(nu), d: r4(d), cf: conf, cf0: conf0, cfE: confE, spk: spk ? 1 : 0, rg: regime.code,
         ag: agree, dg: disagree, a: Object.fromEntries(en.agents.map(a => [a.id, Math.round(a.out.s * 100)])), x: c.x.map(v => Math.round(v * 1000) / 1000), rv: [], st: 'open' };
       const nzv = BQ.News ? BQ.News.metrics() : null; if (nzv && nzv.live && U.fin(nzv.pr)) f.nz = Math.round(nzv.pr * 100) / 100;
       f.pt = Paper.auto(en.id, f); w.issued = f; Ledger.put(f);
