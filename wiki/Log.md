@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-07: Early-learning shadow test (owner approved): findings nudge agent weights from 15 forecasts (±15% to ±30%), graded on every forecast against the current rule and no weights. Live forecasts unchanged. See [[Learning Loop]], `Performance/Early Learning`.
 - 2026-12-07: FMP connected by the owner. Stocks now use FMP for whole-market trending, search, quotes and daily candles; Twelve Data for intraday candles; each backs up the other. FMP calls capped at 200 a day. See [[Stocks Mode]].
 - 2026-12-07: Brain for other markets: [[Research Findings]], [[Market Backdrop]], [[Ethereum]], [[Solana]], [[Stock Watchlist]] with a note per stock (wiki/Stocks/). New market journal in the app: grades its own ETH, SOL and stock reads after 24h and writes `Performance/Market - …` notes through the nightly sync.
 - 2026-12-07: Stock search suggests as you type and handles misspellings ("nvidea" → NVDA, "telsa" → TSLA, "bitcon etf" → IBIT, GBTC), from a built-in list of about 150 popular US stocks and ETFs. Instant and free; the real search still confirms the symbol.

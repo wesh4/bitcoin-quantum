@@ -83,3 +83,12 @@ evidence-based proposals. Proposals are never applied without the owner's approv
 - **Agent-vs-agent disagreement notes:** the ledger keeps each forecast's readings, but pairwise disagreement isn't analysed yet.
 - **Experiments notes:** proposals with isolated test results.
 - **Semantic search inside the app:** queries are keyword-based; semantic neighbours come only from Smart Connections' index once synced.
+
+## Early learning (shadow test, started 2026-12-07)
+Owner's idea: let findings start nudging agent weights before they pass the full bar, so the bot can build on them sooner. Approved as a shadow test, not a live change.
+- From 15 forecasts, a record at ≥ 2 standard errors nudges the agent's weight by up to ±15%, growing to ±30% by 30 forecasts. Past the normal bar (30 forecasts, 3 SE in a condition or 2.5 SE overall) it uses the normal full range (×0.5 to ×1.5). (`multEarly`, `trustEarly` in `memory.js`.)
+- Weights only change confidence, and confidence decides whether a forecast becomes a call (paper-desk rule: confidence ≥ 40 and edge ≥ the threshold). Direction always comes from the model.
+- Every forecast now stores three confidences: `cf` (current weights, live), `cf0` (no weights) and `cfE` (early learning, shadow). `Mem.shadow()` grades the calls each would have made on the same forecasts.
+- Results: page "What Obsidian Is Learning" → Early learning card, and the note `Performance/Early Learning` (written by the nightly sync).
+- Decision rule: after about 300 compared forecasts, if early learning picks clearly better calls than the current weights, it is proposed to the owner as the main rule; otherwise the current rule stays and the reason is recorded.
+- Why not simply drop the bar: with hundreds of findings, about 1 in 20 look strong at 2 SE by luck alone. Acting on those fully would chase noise; small, capped nudges keep the cost of a lucky finding low.
