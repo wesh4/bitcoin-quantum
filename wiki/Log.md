@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-08: New look across the whole bot (owner choice from the design mockups): the login screen's ember colours, glass panels, pill controls and a Bitcoin Desk hero; no features changed, Pro Chart untouched; the sidebar is replaced by tabs in the top bar (every page still under All sections). What Obsidian Is Learning becomes a zoomable solar system of the vault's folders with live panels (note map kept). See [[Look and Feel]].
 - 2026-12-08: Entry screen accepts FRBR, frbr, 123 or wes (any upper/lower case; phone keyboards no longer force capitals).
 - 2026-12-08: Order Flow + Spike Guard (owner spec v1): Pro Chart Order Flow panel and layers for every asset, Spike Guard (STAY OUT on Bitcoin 5m/15m, paper and picks blocked), low-payout rule, low-trust first 2 minutes, Obsidian notes. Backtest: absorption no edge; Spike Guard helps 5m only. Gamma, liquidations, funding not available (no data source); levels marked proxy. See [[output/Order Flow and Spike Guard 2026-12-08]]. Also fixed a chart crash when market-structure breaks were missing.
 - 2026-12-08: Cinematic redesign (owner request): light-beam canvas background (`fx.js`), passcode gate (FRBR, remembered for the browser session; it keeps casual eyes out, not real security), frameless tabs (hairlines and whitespace instead of boxes, frosted panels only behind dense charts and tables), full-screen section index. Functionality unchanged. Owner said it is not quite what they want yet: more design passes to come.

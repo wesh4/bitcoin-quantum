@@ -18,6 +18,7 @@ Start here. Claude reads this page and the pages it links before working on the 
 - [[Learning Loop]]: findings, testing on later data, and how the vault feeds back into the bot; the app's What Obsidian Is Learning page.
 - [[Quantum City]]: the city view of the agents.
 - [[Pro Chart]]: the BLINKO chart and the classic chart.
+- [[Look and Feel]]: the ember theme, the Bitcoin Desk hero and the solar-system brain.
 - [[Publishing and Testing]]: how changes are tested, pushed and published.
 
 ## The owner

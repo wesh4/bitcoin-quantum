@@ -127,10 +127,11 @@ const page = def => { PAGES.push(def); return def; };
 
 /* Overview */
 page({ id: 'overview', title: 'Overview',
-  html: () => `<section class="hero"><div class="hd"><h1>Bitcoin Quantum</h1>${K.slot('ov-head', 'headline')}</div>${K.slot('ov-envs', 'envtiles')}<p class="qc-enter"><a class="btn" href="#city">Enter Quantum City →</a></p></section>
+  html: () => `<section class="hero"><div class="hd"><h1>Bitcoin Quantum</h1>${K.slot('ov-head', 'headline')}</div>${K.slot('ov-hero', 'dhwrap')}${K.slot('ov-envs', 'envtiles')}<p class="qc-enter"><a class="btn" href="#city">Enter Quantum City →</a></p></section>
   <div class="cols">${K.card('Central Market Intelligence', K.slot('ov-ci'), { sub: 'One engine reading all three environments. It never forces a direction when the evidence is thin.' })}
   <div class="stackc">${K.card('Alignment across environments', K.slot('ov-align'))}${K.card('Newswire', K.slot('ov-news'), { sub: 'Bitcoin headlines from CoinGecko, shown as published. Never rated bullish or bearish here.' })}${K.card('BTC/USD · last hour', K.fig('ov-chart', 230))}${K.card('Data & infrastructure', K.slot('ov-data'))}</div></div>`,
   slots: {
+    'ov-hero': () => deskHero(),
     'ov-head': () => { const ci = X.ci; return `<p class="lede">${esc(ci ? ci.head : BQ.Feed.state === 'live' ? 'Warming up the three engines…' : BQ.Feed.note)}</p>`; },
     'ov-envs': () => [['5m', E.E5, 'm5', '5 min', 'Microstructure'], ['15m', E.E15, 'm15', '15 min', 'Short-term trend'], ['day', E.ED, 'day', 'Multi-hour', 'Intraday structure']].map(([k, en, href, hz, focus]) => {
       const c = en.cur, isDay = k === 'day', h = isDay && en.hz && en.hz[1];
@@ -793,6 +794,48 @@ const tvUrl = () => { const A = BQ.Asset, c = A.cur; return 'https://www.trading
 const assetBar = () => { const A = BQ.Asset; if (!A) return ''; const t = A.tick(), px = A.price(), ch = A.isBTC() ? (BQ.M.t24 ? BQ.M.t24.chg : null) : t ? t.chg : null;
   return `<div class="abar"><span>Showing</span><b>${esc(A.label())}</b><em>${esc(A.cur.name || '')}</em>${A.isStock() ? `<i class="${A.marketOpen() ? 'u' : ''}">${A.marketOpen() ? 'market open' : 'market closed'}</i>` : ''}<a href="#menu">Change</a><a href="#asset">Overview</a><a href="${tvUrl()}" target="_blank" rel="noopener">Open in TradingView ↗</a></div>`; };
 const lineCell = (L, k) => { const x = L && L[k]; if (!x || x.up_price == null) return '<span class="note">no line</span>'; return `<span class="u">Up ${(x.up_price * 100).toFixed(0)}¢</span> · <span class="d">Down ${(x.down_price * 100).toFixed(0)}¢</span>`; };
+
+/* Bitcoin Desk hero (owner-approved design, Dec 8): the live price inside a 24-hour ring with the last 6 hours drawn through it,
+   the three calls, the Polymarket line, Spike Guard, the best agents right now and buy/sell pressure. Every value comes from the
+   live engines, the trade feed and the brain summary; nothing new is computed for trading. */
+function deskHero() {
+  const M = BQ.M, px = M.price, chg = M.t24 && M.t24.chg, m1 = (BQ.S.m1 && BQ.S.m1()) || [], now = U.now();
+  const c5 = E.E5.cur, c15 = E.E15.cur, cd = E.ED.cur, call5 = c5 && !c5.waiting ? c5.call : null, call15 = c15 && !c15.waiting ? c15.call : null, assess = cd && cd.assess;
+  const pct = x => (fin(x) ? (x >= 0 ? '+' : '') + (x * 100).toFixed(2) + '%' : '—');
+  // ring: elapsed UTC day; line: 5-minute closes over the last 6 hours
+  const R = 186, C = 2 * Math.PI * R, frac = ((now % 86400e3) / 86400e3), arc = C * frac, ang = -Math.PI / 2 + frac * 2 * Math.PI;
+  const bars = m1.filter(b => b.t >= now - 6 * 3600e3), pts = []; for (let i = 0; i < bars.length; i += 5) pts.push(bars[i].c); if (bars.length) pts.push(bars[bars.length - 1].c);
+  let line = '', area = '';
+  if (pts.length > 2) { const lo = Math.min(...pts), hi = Math.max(...pts), sp = hi - lo || 1, xy = pts.map((v, i) => [30 + 340 * i / (pts.length - 1), 300 - 90 * (v - lo) / sp]);
+    line = xy.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' '); area = `M${xy[0][0]},${xy[0][1]} L${line.split(' ').join(' L')} L370,400 L30,400 Z`; }
+  const svg = `<svg class="dh-ring" viewBox="0 0 400 400" role="img" aria-label="Bitcoin price, with the last six hours drawn inside a ring that fills as the UTC day passes">
+    <defs><linearGradient id="dhrg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff4038"/><stop offset="1" stop-color="#ffd68c"/></linearGradient><linearGradient id="dhar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6236" stop-opacity=".32"/><stop offset="1" stop-color="#ff4038" stop-opacity="0"/></linearGradient><clipPath id="dhcp"><circle cx="200" cy="200" r="172"/></clipPath></defs>
+    <circle cx="200" cy="200" r="${R}" fill="none" stroke="#2a1512" stroke-width="2"/>
+    <circle cx="200" cy="200" r="${R}" fill="none" stroke="url(#dhrg)" stroke-width="3" stroke-linecap="round" stroke-dasharray="${arc.toFixed(1)} ${(C - arc).toFixed(1)}" transform="rotate(-90 200 200)"/>
+    <circle cx="${(200 + R * Math.cos(ang)).toFixed(1)}" cy="${(200 + R * Math.sin(ang)).toFixed(1)}" r="10" fill="#ff6236" opacity=".28"/><circle cx="${(200 + R * Math.cos(ang)).toFixed(1)}" cy="${(200 + R * Math.sin(ang)).toFixed(1)}" r="4" fill="#fffaf4"/>
+    ${line ? `<g clip-path="url(#dhcp)"><path d="${area}" fill="url(#dhar)"/><polyline points="${line}" fill="none" stroke="#ff963c" stroke-width="7" opacity=".2"/><polyline points="${line}" fill="none" stroke="#ffd68c" stroke-width="2.2"/></g>` : ''}
+  </svg>`;
+  // buy/sell pressure: taker buy vs sell volume in the last 5 one-minute bars
+  let bv = 0, sv = 0; for (const b of m1.slice(-5)) { bv += b.bv || 0; sv += b.sv || 0; }
+  const tot = bv + sv, buy = tot ? bv / tot : null;
+  const press = buy == null ? '<p class="note">Waiting for trades.</p>' : `<div class="dh-pv"><div><b class="u">${Math.round(buy * 100)}%</b><small>buying</small></div><div><b class="d">${100 - Math.round(buy * 100)}%</b><small>selling</small></div></div>
+    <div class="dh-bar"><i class="u" style="width:${(buy * 100).toFixed(1)}%"></i><i class="d"></i></div><p class="dh-say">${buy >= 0.55 ? 'Buyers in control' : buy <= 0.45 ? 'Sellers in control' : 'Balanced'}</p>`;
+  // best agents right now: highest hit rate among agents with at least 10 scored calls in the last 24 hours
+  const sm = BQ.Brain ? BQ.Brain.summary('day') : { agents: [], envs: [] }, best = sm.agents.filter(a => a.n >= 10).sort((a, b) => b.rate - a.rate).slice(0, 3);
+  const ag = best.length ? best.map(a => `<div class="dh-ag"><div><span>${esc(a.name)} <small>${esc(ENVN[a.env] ? ENVN[a.env].split(' ')[0] : a.env)}</small></span><b>${Math.round(a.rate * 100)}%</b></div><i style="width:${Math.round(a.rate * 100)}%"></i><small>${a.hit} of ${a.n} right</small></div>`).join('')
+    : '<p class="note">No agent has 10 scored calls in the last 24 hours yet.</p>';
+  const btc = BQ.Asset && BQ.Asset.CRYPTO ? BQ.Asset.CRYPTO.find(c => c.sym === 'BTC') : null, L5 = BQ.Asset && BQ.Asset.menu && BQ.Asset.menu.lines['5m'];
+  const sp = BQ.OF && BQ.OF.btcSpike ? BQ.OF.btcSpike() : null, rem = c5 && c5.t1 ? U.dur(c5.t1 - now) : null;
+  const rec = sm.envs.map(e => `${esc(e.name.split(' ')[0].replace('-Minute', 'm').replace('Day-Trading', 'day'))} ${fin(e.dirAcc) ? Math.round(e.dirAcc * 100) + '%' : '—'}`).join(' · ');
+  return `<div class="dhero">
+    <div class="dh-l"><p class="dh-k">Right now the bot says</p><p class="dh-call ${callCls(call5)}">${esc(call5 || (c5 && c5.waiting) || '—')}</p><p class="dh-s">next 5 minutes${c5 && fin(c5.conf) ? ' · confidence ' + c5.conf : ''}${rem ? ' · ' + esc(rem) + ' left' : ''}</p>
+      <div class="dh-rows"><div><span>15 minutes</span><b class="${callCls(call15)}">${esc(call15 || '—')}</b></div><div><span>Today</span><b>${esc(assess || '—')}</b></div>
+      <div><span>Polymarket 5m</span><b>${btc ? lineCell(L5, btc.pm) : '—'}</b></div><div><span>Spike Guard</span><b class="${sp && sp.on ? 'd' : ''}">${sp && sp.on ? 'Spike: staying out' : 'Clear'}</b></div></div></div>
+    <div class="dh-c">${svg}<div class="dh-px"><span>Bitcoin</span><b>${fin(px) ? '$' + px.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '—'}</b><em class="${fin(chg) ? (chg >= 0 ? 'u' : 'd') : ''}">${pct(chg)} today</em></div></div>
+    <div class="dh-r"><p class="dh-k">Best agents right now</p>${ag}<p class="dh-k dh-k2">Buy / sell pressure <small>last 5 minutes of trades</small></p>${press}</div>
+    <p class="dh-f">Direction right, last 24 hours: ${rec || '—'}</p>
+  </div>`;
+}
 const trendRows = L => L.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name || x.sym)}">${esc(x.sym)}</button>` }, x.name || '', fmtPx(x.price, 2), { v: (x.pct >= 0 ? '+' : '') + x.pct.toFixed(2) + '%', c: sgnCls(x.pct) }, x.rv ? x.rv.toFixed(1) + '×' : '—']);
 page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
   html: () => `<section class="hero"><div class="hd"><h1>Main Menu</h1><p class="lede">Pick a market. Bitcoin runs the full forecasting desk with its learning agents. Ethereum, Solana and stocks get the Pro Chart, Smart Money, Price Paths and the Chart Trader. Paper only; not financial advice.</p></div></section>
@@ -1222,7 +1265,7 @@ function update(force) {
 
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
 const NAVL = { menu: 'Main Menu', asset: 'Asset Overview', overview: 'Bitcoin Desk', paths: 'Price Paths', trader: 'AI Chart Trader', smc: 'Smart Money', flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
-const NAVK = { m5: '#27d3f5', m15: '#a78bfa', day: '#ff9f43', city: '#3ee0c8', chart: '#27d3f5', brain: '#ff5a4e' };
+const NAVK = { m5: '#ffd68c', m15: '#ff9f6a', day: '#ff6a4a', city: '#8fe3ea', chart: '#ffbe5a', brain: '#ff6236' };
 const ICO = { more: 'M4 6h16M4 12h16M4 18h16', menu: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', asset: 'M3 17l5-5 4 4 8-8M15 8h5v5', paths: 'M3 12h4M7 12l14-8M7 12l14 0M7 12l14 8', trader: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v4l3 2M3 12h2M19 12h2', smc: 'M3 17l5-6 4 4 4-8 5 6M3 21h18', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
   city: 'M3 21h18M5 21V9l5-3v15M10 21V4l9 5v12M13 11h3M13 15h3', brain: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M5 7.5h14M5 16.5h14M12 12m-1.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0', compare: 'M8 3v18M16 3v18M3 8h5M16 16h5', tracker: 'M3 12h4l3-8 4 16 3-8h4', agents: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-2-5.6-5-6.5', options: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
   vol: 'M2 12c3-8 5-8 8 0s5 8 8 0c1-2.5 2-4 4-4', liq: 'M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z', structure: 'M4 20l5-8 4 5 7-13M16 4h4v4', models: 'M7 7h10v10H7zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3', perf: 'M4 20h16M7 16v-5M12 16V6M17 16v-8', config: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z' };
@@ -1232,6 +1275,7 @@ const GROUPS = [['Start', ['menu', 'asset']], ['Markets', ['overview', 'desk', '
 function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div><b>Bitcoin Quantum</b><small>BTC intelligence terminal</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;
+  const tn = $('#tnav'); if (tn) tn.innerHTML = [['menu', 'Menu'], ['overview', 'Desk'], ['m5', '5m'], ['m15', '15m'], ['day', 'Day'], ['chart', 'Chart'], ['brain', 'Brain']].map(([id, l]) => `<a href="#${id}" data-nav="${id}">${esc(l)}</a>`).join('');
   $('#bnav').innerHTML = [['menu', 'Menu'], ['asset', 'Asset'], ['chart', 'Chart'], ['m5', '5m'], ['m15', '15m']].map(([id, l]) => navA(id, l)).join('') + `<button type="button" id="more-b">${ico('more')}<span>More</span></button>`;
   const listed = new Set(GROUPS.flatMap(g => g[1])), rest = PAGES.filter(p => !listed.has(p.id)).map(p => p.id);
   $('#more-g').innerHTML = GROUPS.concat(rest.length ? [['More', rest]] : []).map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('');
