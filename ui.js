@@ -1206,28 +1206,6 @@ function update(force) {
   const now = Date.now(); for (const c of cur.charts) if (force || now - c.last >= c.every) { c.last = now; c.inst.redraw(); }
 }
 
-/* ---------- starfield: static stars drawn once per resize, a few twinkle at ~12 fps, paused when hidden ---------- */
-function starfield() {
-  if (document.getElementById('bq-stars')) return; const cv = document.createElement('canvas'); cv.id = 'bq-stars'; cv.setAttribute('aria-hidden', 'true'); document.body.prepend(cv);
-  const g = cv.getContext('2d'), still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; let W = 0, H = 0, dpr = 1, stars = [], tw = [], base = null, last = 0;
-  let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
-  const COL = ['255,255,255', '200,235,255', '220,210,255', '255,236,200'];
-  function build() {
-    dpr = Math.min(2, window.devicePixelRatio || 1); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; sd = 7;
-    const n = Math.round(W * H / 2600); stars = Array.from({ length: n }, () => ({ x: rnd() * W, y: rnd() * H, r: rnd() < 0.92 ? 0.35 + rnd() * 0.6 : 0.9 + rnd() * 0.9, a: 0.25 + rnd() * 0.7, c: COL[(rnd() * 4.8) | 0] || COL[0] }));
-    tw = stars.filter(s => s.r > 0.8).slice(0, 60).map(s => ({ ...s, ph: rnd() * 6.28, sp: 0.6 + rnd() * 1.6 }));
-    base = document.createElement('canvas'); base.width = cv.width; base.height = cv.height; const b = base.getContext('2d'); b.scale(dpr, dpr);
-    for (const s of stars) { b.fillStyle = `rgba(${s.c},${s.a})`; b.beginPath(); b.arc(s.x, s.y, s.r, 0, 6.283); b.fill(); }
-    draw(0);
-  }
-  function draw(t) {
-    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height); g.drawImage(base, 0, 0); g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    for (const s of tw) { const k = 0.5 + 0.5 * Math.sin(s.ph + t / 1000 * s.sp); const gr = g.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 5); gr.addColorStop(0, `rgba(${s.c},${0.55 * k})`); gr.addColorStop(1, `rgba(${s.c},0)`); g.fillStyle = gr; g.beginPath(); g.arc(s.x, s.y, s.r * 5, 0, 6.283); g.fill(); }
-  }
-  function loop(t) { if (!document.hidden && t - last > 80) { last = t; draw(t); } requestAnimationFrame(loop); }
-  let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(build, 150); });
-  build(); if (!still) requestAnimationFrame(loop);
-}
 
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
 const NAVL = { menu: 'Main Menu', asset: 'Asset Overview', overview: 'Bitcoin Desk', paths: 'Price Paths', trader: 'AI Chart Trader', smc: 'Smart Money', flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
@@ -1242,8 +1220,11 @@ function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div><b>Bitcoin Quantum</b><small>BTC intelligence terminal</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;
   $('#bnav').innerHTML = [['menu', 'Menu'], ['asset', 'Asset'], ['chart', 'Chart'], ['m5', '5m'], ['m15', '15m']].map(([id, l]) => navA(id, l)).join('') + `<button type="button" id="more-b">${ico('more')}<span>More</span></button>`;
-  $('#more-g').innerHTML = PAGES.map(p => navA(p.id)).join('');
-  const more = $('#more'); $('#more-b').addEventListener('click', () => { more.hidden = false; }); $('#more-x').addEventListener('click', () => { more.hidden = true; });
+  const listed = new Set(GROUPS.flatMap(g => g[1])), rest = PAGES.filter(p => !listed.has(p.id)).map(p => p.id);
+  $('#more-g').innerHTML = GROUPS.concat(rest.length ? [['More', rest]] : []).map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('');
+  const more = $('#more'), openMore = () => { const id = (location.hash || '#menu').slice(1); more.querySelectorAll('a').forEach(a => a.classList.toggle('on', a.dataset.nav === id)); more.hidden = false; };
+  $('#more-b').addEventListener('click', openMore); const sb = $('#secb'); if (sb) sb.addEventListener('click', openMore);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !more.hidden) more.hidden = true; }); $('#more-x').addEventListener('click', () => { more.hidden = true; });
   more.addEventListener('click', e => { if (e.target === more || e.target.closest('a')) more.hidden = true; });
 }
 function strip() {
@@ -1274,7 +1255,7 @@ function boot() {
     const id = a.getAttribute('href').slice(1); if (!PAGES.some(p => p.id === id)) return; e.preventDefault();
     try { history.replaceState(null, '', '#' + id); } catch (x) { /* sandboxed viewer */ } route(id);
   });
-  buildNav(); try { starfield(); } catch (e) { /* decorative only */ }
+  buildNav();   // background: fx.js (light-beam canvas)
   setInterval(() => { try { smcWatch(); } catch (e) { console.warn('[BQ smc]', e); } }, 15000);
   setInterval(() => ctTick().catch(e => console.warn('[BQ trader]', e)), 60000);
   setInterval(() => { const id = cur && cur.def.id; if (id === 'menu' || id === 'asset') BQ.Asset.menuTick().catch(() => {}); BQ.Asset.trendRefresh().catch(e => console.warn('[BQ trending]', e));

@@ -6,6 +6,7 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   const errs = []; p.on('pageerror', e => errs.push('pageerror: ' + e.message)); p.on('console', m => { if ((m.type() === 'error' || /\[BQ/.test(m.text())) && !/fonts\.g|Failed to load resource/.test(m.text())) errs.push(m.type() + ': ' + m.text().slice(0, 200)); });
   await p.clock.install({ time: new Date('2026-12-05T14:00:00Z') });
   await p.addInitScript({ content: fs.readFileSync(path.join(__dirname, 'mock-claude.js'), 'utf8') });
+  await p.addInitScript(() => { try { sessionStorage.setItem('bq.auth', '1'); } catch (e) {} });   // past the passcode gate (fx.js)
   // an open 5-minute forecast saved by an earlier session: it must resolve after loading (the database returns read-only documents)
   await p.addInitScript(() => { const t0 = Date.parse('2026-12-05T13:50:00Z'), id = '5m-' + t0; window.__db['ledger/5m-20261205'] = { env: '5m', day: '20261205', f: { [id]: { id, env: '5m', t0, t1: t0 + 300000, iss: t0 + 3000, late: false, s: 1, b: 0.0004, p: [0.4, 0.2, 0.4], p0: [0.4, 0.2, 0.4], pb: 0.5, mu: 0, sg: 0.002, nu: 5, d: 0, cf: 40, cf0: 40, rg: 'NM', a: { l5: 40 }, x: [], rv: [], st: 'open' } } }; });
   const TOURFIX = JSON.parse(require('fs').readFileSync(path.join(__dirname, 'tournament-fixture.json'), 'utf8'));

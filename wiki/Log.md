@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-08: Cinematic redesign (owner request): light-beam canvas background (`fx.js`), passcode gate (FRBR, remembered for the browser session; it keeps casual eyes out, not real security), frameless tabs (hairlines and whitespace instead of boxes, frosted panels only behind dense charts and tables), full-screen section index. Functionality unchanged. Owner said it is not quite what they want yet: more design passes to come.
 - 2026-12-07: Early-learning shadow test (owner approved): findings nudge agent weights from 15 forecasts (±15% to ±30%), graded on every forecast against the current rule and no weights. Live forecasts unchanged. See [[Learning Loop]], `Performance/Early Learning`.
 - 2026-12-07: FMP connected by the owner. Stocks now use FMP for whole-market trending, search, quotes and daily candles; Twelve Data for intraday candles; each backs up the other. FMP calls capped at 200 a day. See [[Stocks Mode]].
 - 2026-12-07: Brain for other markets: [[Research Findings]], [[Market Backdrop]], [[Ethereum]], [[Solana]], [[Stock Watchlist]] with a note per stock (wiki/Stocks/). New market journal in the app: grades its own ETH, SOL and stock reads after 24h and writes `Performance/Market - …` notes through the nightly sync.
