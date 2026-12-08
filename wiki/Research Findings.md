@@ -7,6 +7,7 @@ tags: [research, findings, summary]
 Every test run on Bitcoin so far, newest first, with the numbers that matter. Each was graded on data it did not see while being built. Full reports are in `output/`. Paper research, not financial advice. See [[Learning Loop]] and [[Market Backdrop]].
 
 ## What works
+- **Spike Guard on 5m.** During spikes the best 5m rule fell from 53.3% to 52.2% right (below break-even), so staying out helps; on 15m no difference. ([[output/Order Flow and Spike Guard 2026-12-08]])
 - **Short-term snap-back, as direction calls.** After a sharp 5m or 15m move, the next candle leans the other way. Held through the whole Sep 2025 → Dec 2026 crash, every quarter. The fast-RSI fade alone: 53.5% right on 5m (27,892 calls), 53.9% on 15m (9,893). ([[output/Predictor Search 2026-12-07]])
 - **Combining information, betting only when confident.** Models that combine indicators, chart structure, backdrop, time of day, buyer flow and bigger timeframes. Their most confident 10% of 15m calls were about 57–58% right on the crash; all of the top 50 engines were profitable at $0.53 a share. 1h about 56%, 5m about 55%, 4h failed. ([[output/Engine Search 2026-12-07]])
 - **Live-style race over Sep 7 → Dec 6 2026:** 154 bots, $1,000 each, Up/Down at $0.53. All 62 model bots on 5m and 15m finished up; every control bot went broke. Best: 5m model on everything, top 20% → $2,890 (55.3% right, 4,428 bets, worst drop 14%). ([[output/Bot Race 2026-12-07]])
@@ -14,6 +15,7 @@ Every test run on Bitcoin so far, newest first, with the numbers that matter. Ea
 - **Price Paths range.** The 48h fan's middle 50% band is honest (53%); the 90% band is a little narrow (85–87%). ([[output/Price Paths 2026-12-06]])
 
 ## What does not work
+- **Absorption (order flow).** Heavy one-sided aggression that price refuses: 49–51% right after 5, 15 and 60 minutes on 5 years, at key levels or not, confirmed or not. Chart-only. ([[output/Order Flow and Spike Guard 2026-12-08]])
 - **Anything short-term as a trade after fees.** 6 bp round trip eats the edge on 5m/15m/1h. ~227,000 systems; none survived after fees. ([[output/Predictor Search 2026-12-07]], [[output/Strategy Lab 2026-12-06]])
 - **Classic chart patterns on their own.** Supply/demand zones, order blocks, fair value gaps and liquidity sweeps were coin flips on the crash, drawn on wicks or bodies, as bounces or breaks. Day trading them lost every time. ([[output/Price-Action Search 2026-12-07]])
 - **Being barely right.** The 5m RSI fade alone was 52.9% right in the race, just under the 53% break-even at $0.53, and went broke over 10,883 bets.

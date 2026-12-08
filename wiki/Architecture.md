@@ -10,6 +10,8 @@ through claude.ai connectors and history is saved in the artifact's database. Se
 | `quant.js` | `BQ.Q` | Pure maths: statistics, GARCH, HMM, ridge regression, Hurst. No DOM. |
 | `core.js` | `BQ.U`, `BQ.M`, `BQ.S`, `BQ.Feed`, `BQ.Bus`, `BQ.Store` | Live Crypto.com feed, market state, candle store, event bus, database storage. |
 | `news.js` | | Bitcoin headlines from CoinGecko, shown as published, never rated bullish or bearish. |
+| `fx.js` | `BQ.FX` | Cinematic background (light-beam canvas, 30 fps cap, paused in background tabs, still under reduce-motion) and the passcode gate (remembered per browser session; not real security). |
+| `orderflow.js` | `BQ.OF` | Order Flow + Spike Guard (owner spec v1): Pro Chart layers (bubbles, absorption, key levels with confluence, heatmap, delta strip, spike bands), Spike Guard → STAY OUT on Bitcoin 5m/15m and blocked paper trades/picks, absorption log and Obsidian notes. See [[output/Order Flow and Spike Guard 2026-12-08]]. |
 | `asset.js` | `BQ.Asset` | Multi-asset: the selected asset and a separate feed for ETH, SOL and stocks (Crypto.com + Twelve Data through a rate-limited queue), stock search, trending watchlist, US market hours. Bitcoin's feed and agents are untouched. See [[Multi-Asset]]. |
 | `paths.js` | `BQ.Paths` | Price Paths: 1,000 bootstrapped 48h paths from closed 1h candles (fan, level odds, Chart Trader plan replay). 5-year calibration in `kb/paths` (`tools/paths_bt.js`). |
 | `trader.js` | `BQ.Trader` | AI Chart Trader: fixed 0–100 checklist on closed 4h candles, paper plans (entry, 1.5 ATR stop, 1R/2R targets) stored in `trader/desk`; 5-year backtest in `kb/chartrader` (`tools/chart_trader_bt.js`). |
