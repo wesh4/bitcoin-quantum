@@ -556,13 +556,15 @@ page({ id: 'city', title: 'Quantum City', cls: 'city',
 });
 
 /* What Obsidian Is Learning: what the bot learned in a period, and the brain as a 3D station */
-let obPer = 'day';
+let obPer = 'day', obView = (() => { try { return localStorage.getItem('bq.obView') || 'solar'; } catch (e) { return 'solar'; } })();
+const obMountStage = root => { const el = (root || document).querySelector('#ob-stage'); if (!el) return; const G = BQ.Brain.graph; G.unmount(); if (BQ.Solar) BQ.Solar.unmount(); el.classList.toggle('ob-solar', obView === 'solar');
+  if (obView === 'solar' && BQ.Solar) { G.build(); BQ.Solar.mount(el, { per: () => obPer }); } else G.mount(el); };
 const obText = t => String(t || '').replace(/\[\[([^\]|\\]+)(?:\\?\|([^\]]+))?\]\]/g, (m, a, b) => b || a.split('/').pop()).replace(/^\|?[-| :]+\|?$/gm, '').replace(/^\| ?| ?\|$/gm, '').replace(/ ?\| ?/g, '  ·  ').replace(/^#+ /gm, '').replace(/\*\*/g, '').replace(/\n{3,}/g, '\n\n').trim();
 const obNext = () => { const n = new Date(), t = Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate(), 22, 13); return t > n.getTime() ? t : t + DAY; };
 page({ id: 'brain', title: 'What Obsidian Is Learning', cls: 'obpage',
   html: () => `<section class="hero"><div class="hd"><h1>What Obsidian Is Learning</h1><p class="lede">What the bot learned from its scored forecasts, and the Obsidian brain it keeps. Everything here is counted from real forecasts and notes; small samples are labelled as such.</p></div></section>
-  <section class="card obcard"><h3>The brain<span class="r">${K.slot('ob-legend-n')}</span></h3><p class="sub">Every light is a note, every beam a [[link]], dashed lines join notes similar in content that are not linked (suggestions, never written into your notes), the red core is the Bitcoin Quantum hub. Drag to turn, tap a light to open the note. Pulses run along the links when an agent looks up a finding or a forecast resolves.</p>
-  <div class="ob-stage" id="ob-stage"></div>${K.slot('ob-legend')}${K.slot('ob-sel')}</section>
+  <section class="card obcard"><h3>The brain<span class="r">${K.slot('ob-legend-n')}</span></h3><div class="obview">${K.slot('ob-view')}</div>${K.slot('ob-sub')}
+  <div class="ob-stage${obView === 'solar' ? ' ob-solar' : ''}" id="ob-stage"></div>${K.slot('ob-legend')}${K.slot('ob-sel')}</section>
   ${K.card('What it learned', K.slot('ob-per') + K.slot('ob-sum'))}
   ${K.card('Early learning (shadow test)', K.slot('ob-early'), { sub: 'Owner request, Dec 7: findings nudge agent weights from 15 calls (±15%, up to ±30% by 30 calls) instead of waiting for the full bar. Runs alongside, changes nothing live. Each version graded on the same forecasts with the paper-desk rule; weights only decide which forecasts become calls.' })}
   <div class="cols">${K.card('Agents in this period', K.slot('ob-ag'), { sub: 'Calls are readings of at least 0.10 on forecasts that resolved up or down. Trust changes after 30 calls: overall at 2.5 standard errors, or in one condition at 3.' })}${K.card('Findings and brain activity', K.slot('ob-fd'))}</div>
@@ -601,16 +603,22 @@ page({ id: 'brain', title: 'What Obsidian Is Learning', cls: 'obpage',
     'ob-brief': () => { const KB = BQ.KB, AG = E.AG; if (!KB) return ''; const bs = Object.values(KB.brief).sort((a, b) => b.at - a.at).slice(0, 8);
       if (!bs.length) return '<p class="note">No briefings yet: agents are briefed at the start of each forecast window.</p>';
       return `<ul class="qfeed">${bs.map(b => `<li><time>${esc(U.time(b.at))}</time><span><b>${esc(AG[b.id] ? AG[b.id].name : b.id)}</b> · ${b.use.length} finding${b.use.length === 1 ? '' : 's'} to use, ${b.mistakes.length} past mistake${b.mistakes.length === 1 ? '' : 's'}${b.notes.length ? '<br><small>' + b.notes.map(n => `<button type="button" class="oblink" data-act="obSel" data-p="${esc(n.p)}">${esc(n.title)}</button> <i>(${esc(n.why)})</i>`).join(' · ') + '</small>' : ''}</span></li>`).join('')}</ul>`; },
+    'ob-view': () => K.seg('obView', [['solar', 'Solar system'], ['map', 'Note map']], obView),
+    'ob-sub': () => obView === 'solar' ? '<p class="sub">The glowing centre is the Bitcoin Quantum hub note. Each planet is a folder of the brain, lit from the centre; the agents that made calls in the period chosen below orbit the Agents planet as moons. Tap a planet to fly in and read what it holds; + and − (or pinch) zoom, drag to look around. Sparks in the Findings rings are findings formed or judged in the period; pulses from the centre run to folders whose notes changed in the last hour.</p>'
+      : '<p class="sub">Every light is a note, every beam a [[link]], dashed lines join notes similar in content that are not linked (suggestions, never written into your notes), the red core is the Bitcoin Quantum hub. Drag to turn, tap a light to open the note. Pulses run along the links when an agent looks up a finding or a forecast resolves.</p>',
     'ob-legend-n': () => { const g = BQ.Brain.graph.stats(); return `${g.notes} notes · ${g.links} links · ${g.similar} similar`; },
-    'ob-legend': () => { const g = BQ.Brain.graph.stats(), C = BQ.Brain.COL; return `<div class="oblegend">${Object.keys(C).filter(k => g.by[k]).map(k => `<span><i style="background:${C[k]}"></i>${esc(BQ.Brain.NAME[k])} ${g.by[k]}</span>`).join('')}</div>`; },
-    'ob-sel': () => { const G = BQ.Brain.graph, x = G.sel; if (!x) return '<p class="note">Tap a light to read its note here.</p>';
+    'ob-legend': () => { if (obView === 'solar') return ''; const g = BQ.Brain.graph.stats(), C = BQ.Brain.COL; return `<div class="oblegend">${Object.keys(C).filter(k => g.by[k]).map(k => `<span><i style="background:${C[k]}"></i>${esc(BQ.Brain.NAME[k])} ${g.by[k]}</span>`).join('')}</div>`; },
+    'ob-sel': () => { const G = BQ.Brain.graph, x = G.sel; if (!x) return `<p class="note">${obView === 'solar' ? 'Open a planet and tap one of its notes to read it here.' : 'Tap a light to read its note here.'}</p>`;
       const n = x.n, nb = G.neighbors(x), txt = obText(n.text).slice(0, 900);
       return `<div class="obsel"><button class="qclose" type="button" data-act="obSel" data-p="" aria-label="Close">×</button><div class="qh"><i class="obdot" style="background:${BQ.Brain.COL[x.g]}"></i>${esc(n.title)}</div><p class="qmeta">${esc(n.p)}.md · ${esc(BQ.Brain.NAME[x.g] || x.g)} ${kbStatusPill(n.status)}</p><p class="obtxt">${esc(txt)}${obText(n.text).length > 900 ? '…' : ''}</p>`
         + (nb.length ? `<h4>Linked notes (${nb.length})</h4><div class="oblinks">${nb.slice(0, 40).map(y => `<button type="button" data-act="obSel" data-p="${esc(y.p)}"><i style="background:${BQ.Brain.COL[y.g]}"></i>${esc(y.n.title)}</button>`).join('')}</div>` : '') + '</div>'; },
   },
-  events: { obPer: b => { obPer = b.dataset.v; update(true); }, obSel: b => { BQ.Brain.graph.select(b.dataset.p || null); update(true); } },
-  onMount: root => { const G = BQ.Brain.graph; G.onSelect = () => update(true); G.mount(root.querySelector('#ob-stage')); },
-  onLeave: () => { const G = BQ.Brain.graph; G.onSelect = null; G.unmount(); },
+  events: { obPer: b => { obPer = b.dataset.v; update(true); },
+    obSel: b => { const G = BQ.Brain.graph; if (!G.nodes.length) G.build(); G.select(b.dataset.p || null); update(true);
+      if (obView === 'solar' && b.dataset.p && b.closest('.solp')) setTimeout(() => { const n = document.querySelector('.obsel'); if (n) n.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 60); },
+    obView: b => { obView = b.dataset.v === 'map' ? 'map' : 'solar'; try { localStorage.setItem('bq.obView', obView); } catch (e) {} update(true); obMountStage(); } },
+  onMount: root => { const G = BQ.Brain.graph; G.onSelect = () => update(true); obMountStage(root); },
+  onLeave: () => { const G = BQ.Brain.graph; G.onSelect = null; G.unmount(); if (BQ.Solar) BQ.Solar.unmount(); },
 });
 
 page({ id: 'compare', title: 'Three-Environment Comparison',

@@ -495,6 +495,39 @@ input:focus,select:focus{outline:0;border-bottom-color:var(--amber)!important}
 .ofr input{margin:2px 0 0!important;padding:0!important;border:0!important;accent-color:#ffb04a;width:16px;height:16px}.ofr span{display:flex;flex-direction:column;gap:2px}.ofr small{color:var(--mute);font-size:12px;line-height:1.35}.ofr em{font-style:normal;font-size:12px;color:#ffb04a}
 .ofr.off{opacity:.5;cursor:not-allowed}.ofn{margin:8px 0 0;font-size:11.5px;color:var(--mute);line-height:1.4}
 #bk-ofbtn.on{color:#ffb04a}
+
+/* ===== Solar system brain (solar.js) ===== */
+.obview{margin:4px 0 2px}
+.ob-stage.ob-solar{height:clamp(440px,74vh,720px);background:#050507;cursor:grab}
+.sol canvas{display:block;touch-action:none}
+.solui{position:absolute;inset:0;pointer-events:none;font-family:Inter,var(--sans)}
+.solui button{pointer-events:auto;font:inherit}
+.solc{position:absolute;left:14px;bottom:14px;display:flex;gap:6px}
+.solc button{min-width:44px;height:44px;padding:0 14px;border:1px solid rgba(255,190,140,.28);border-radius:6px;background:rgba(12,6,6,.62);color:#ffd68c;font-size:14px;letter-spacing:.06em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.solc button:hover,.solnav button:hover{border-color:rgba(255,190,140,.6);color:#fff}
+.solhint{position:absolute;right:16px;bottom:22px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,230,210,.55)}
+.sol-open .solhint{display:none}
+.solnav{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;pointer-events:auto}
+.solnav::-webkit-scrollbar{display:none}
+.solnav button{flex:none;padding:7px 12px;border:1px solid rgba(255,190,140,.16);border-radius:999px;background:rgba(12,6,6,.5);color:#e9d9cf;font-size:12px;letter-spacing:.08em;cursor:pointer}
+.solp{position:absolute;right:14px;top:58px;bottom:14px;width:330px;overflow:auto;padding:20px 20px 16px;border:1px solid rgba(255,190,140,.2);border-radius:8px;background:rgba(12,6,6,.66);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 0 50px -20px rgba(255,98,54,.6);color:#fff4ec;pointer-events:auto}
+.solp[hidden]{display:none}
+.solx0{position:absolute;right:8px;top:6px;width:44px;height:44px;border:0;background:none;color:#e9d9cf;font-size:22px;cursor:pointer}
+.solk{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#ffbe5a;padding-right:36px}
+.solt{font-size:24px;font-weight:300;margin-top:6px;color:#fff;text-shadow:0 0 18px rgba(255,140,90,.4)}
+.solw{font-size:14px;line-height:1.55;color:#e9d9cf;margin:8px 0 10px}
+.solp h5{margin:14px 0 6px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#b9a49a}
+.solr{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid rgba(255,190,140,.12);font-size:13px}
+.solr span{color:#c9b5aa}.solr b{font-weight:500;font-family:var(--mono);text-align:right}
+.solp .u{color:#8fe3ea}.solp .d{color:#ff8a7a}
+.solx{width:100%;border-collapse:collapse;font-size:12.5px}.solx th{text-align:left;font-weight:500;color:#b9a49a;padding:4px 4px 4px 0}.solx td{padding:5px 4px 5px 0;border-top:1px solid rgba(255,190,140,.1);font-family:var(--mono)}.solx td:first-child{font-family:inherit}.solx small{color:#9c877d}
+.soll{margin:0;padding-left:16px;font-size:13px;line-height:1.5;color:#e9d9cf}.soll li{margin:3px 0}
+.soln{display:flex;flex-wrap:wrap;gap:6px}.soln button{padding:5px 10px;border:1px solid rgba(255,190,90,.3);border-radius:3px;background:none;color:#ffd68c;font-size:12px;cursor:pointer;text-align:left}
+.soln0{font-size:12.5px;color:#b9a49a}
+.solsr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sol-phone .solp{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:52%}
+.sol-phone.sol-open .solc{bottom:auto;top:56px}
+.sol-phone .solhint{left:0;right:0;text-align:center;bottom:70px;font-size:10px}
 </style>
 <main class="view" id="view"><section class="hero"><div class="hd"><h1>Bitcoin Quantum</h1><p class="lede">Connecting to the live Bitcoin feed…</p></div></section></main>
 <p class="foot">Bitcoin Quantum · live data from Crypto.com (BTC_USD, BTCUSD-PERP) and headlines from CoinGecko via your connectors · statistical forecasts, not financial advice · paper trading only, no real orders.</p>
@@ -512,6 +545,7 @@ input:focus,select:focus{outline:0;border-bottom-color:var(--amber)!important}
 <script src="memory.js"></script>
 <script src="kb.js"></script>
 <script src="brain.js"></script>
+<script src="solar.js"></script>
 <script src="analytics.js"></script>
 <script src="charts.js"></script>
 <script src="city.js"></script>
