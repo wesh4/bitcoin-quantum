@@ -3,10 +3,11 @@
    breathing focal point over an obsidian void, with light pulses running along them. The focal point drifts gently with the
    mouse or touch. Rays are drawn once to an off-screen canvas (redrawn on resize); each frame only moves pulses and the glow,
    capped at 30 frames a second, paused in background tabs, and still under "reduce motion".
-   Gate: passcode screen over the same canvas. The bot keeps running behind it (feeds, forecasts, learning).
+   Gate: passcode screen over the same canvas (codes: FRBR / frbr, 123, wes; any case). The bot keeps running behind it (feeds, forecasts, learning).
    The passcode lives in this page's code, so it keeps casual eyes out; it is not real security. */
 (function () {
-const PASS = 'FRBR', KEY = 'bq.auth';
+const PASS = ['frbr', '123', 'wes'], KEY = 'bq.auth';      // any of these, upper or lower case (FRBR, frbr, 123, wes)
+const okPass = v => PASS.includes(String(v || '').trim().toLowerCase());
 const still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const root = document.documentElement;
 let authed = false; try { authed = sessionStorage.getItem(KEY) === '1'; } catch (e) {}
@@ -74,12 +75,12 @@ let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout
 function gate() {
   if (authed) return;
   const el = document.createElement('div'); el.id = 'bq-gate'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Enter passcode');
-  el.innerHTML = `<div class="gt-in"><h1>Bitcoin Quantum</h1><form autocomplete="off"><input id="gt-pass" type="password" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="Enter passcode…" aria-label="Passcode"><button type="submit" aria-label="Enter">→</button></form><p id="gt-msg" aria-live="polite"></p></div>`;
+  el.innerHTML = `<div class="gt-in"><h1>Bitcoin Quantum</h1><form autocomplete="off"><input id="gt-pass" type="password" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Enter passcode…" aria-label="Passcode"><button type="submit" aria-label="Enter">→</button></form><p id="gt-msg" aria-live="polite"></p></div>`;
   document.body.appendChild(el);
   const inp = el.querySelector('input'), msg = el.querySelector('#gt-msg');
   const open = () => { authed = true; try { sessionStorage.setItem(KEY, '1'); } catch (e) {} el.classList.add('out'); root.classList.remove('gated'); setTimeout(() => el.remove(), 900); };
-  inp.addEventListener('input', () => { msg.textContent = ''; if (inp.value === PASS) open(); });
-  el.querySelector('form').addEventListener('submit', e => { e.preventDefault(); if (inp.value === PASS) return open(); msg.textContent = inp.value ? 'Incorrect passcode' : ''; el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); inp.select(); });
+  inp.addEventListener('input', () => { msg.textContent = ''; if (okPass(inp.value)) open(); });
+  el.querySelector('form').addEventListener('submit', e => { e.preventDefault(); if (okPass(inp.value)) return open(); msg.textContent = inp.value ? 'Incorrect passcode' : ''; el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); inp.select(); });
   setTimeout(() => { try { inp.focus(); } catch (e) {} }, 300);
 }
 function start() { document.body.prepend(vig); document.body.prepend(cv); build(); if (!still) requestAnimationFrame(loop); gate(); }
