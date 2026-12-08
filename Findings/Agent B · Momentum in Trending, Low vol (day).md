@@ -9,11 +9,11 @@ formed: 2026-12-06
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: -3.33
-updated: 2026-12-07T22:02:14.007Z
+updated: 2026-12-08T22:03:49.987Z
 ---
 # Agent B · Momentum: worse than a coin flip in Trending · Low vol
 
-**Status:** hypothesis. Waiting for evidence: 5 of 30 later forecasts so far.
+**Status:** hypothesis. Waiting for evidence: 10 of 30 later forecasts so far.
 
 | Field | Value |
 |---|---|
@@ -24,7 +24,7 @@ updated: 2026-12-07T22:02:14.007Z
 | Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
 | Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
 | Evidence when formed (2026-12-06) | right 22% of 36 (z = -3.33) |
-| Evidence since (out of sample) | right 80% of 5 (z = 1.34) |
+| Evidence since (out of sample) | right 60% of 10 (z = 0.63) |
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-06|2026-12-06]]

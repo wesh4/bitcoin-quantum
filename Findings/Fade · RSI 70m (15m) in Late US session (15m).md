@@ -9,11 +9,11 @@ formed: Engine Tournament (historical, Sep–Dec 2026)
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.21
-updated: 2026-12-07T22:02:14.007Z
+updated: 2026-12-08T22:03:49.987Z
 ---
 # Fade · RSI 70m (15m): better than a coin flip in Late US session
 
-**Status:** hypothesis. Waiting for evidence: 11 of 30 later forecasts so far.
+**Status:** hypothesis. Waiting for evidence: 17 of 30 later forecasts so far.
 
 | Field | Value |
 |---|---|
@@ -24,7 +24,7 @@ updated: 2026-12-07T22:02:14.007Z
 | Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
 | Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
 | Evidence when formed (Engine Tournament (historical, Sep–Dec 2026)) | right 55% of 556 (z = 2.21) |
-| Evidence since (out of sample) | right 45% of 11 (z = -0.30) |
+| Evidence since (out of sample) | right 53% of 17 (z = 0.24) |
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Engine Tournament 2026-12-05]]
@@ -35,4 +35,4 @@ Closest notes by content (keyword similarity 0.19, 0.18); review before acting:
 - [[output/Engine Tournament 2026-12-05|Engine Tournament 2026-12-05]]
 
 ## Reuse
-Used in 8 weighted forecasts; the agent was right in 50% of them (too few to judge).
+Used in 13 weighted forecasts; the agent was right in 54% of them (too few to judge).

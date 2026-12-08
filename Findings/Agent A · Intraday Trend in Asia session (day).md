@@ -1,19 +1,19 @@
 ---
-tags: [finding, hypothesis, day, session]
-status: hypothesis
+tags: [finding, failed, day, session]
+status: failed
 agent: "Agent A · Intraday Trend"
 environment: day
 horizon: intraday
 condition: "Asia session"
 formed: 2026-12-06
 tested_out_of_sample: true
-knowledge: unverified
+knowledge: rejected
 confidence_z: -3.61
-updated: 2026-12-07T22:02:14.007Z
+updated: 2026-12-08T22:03:49.987Z
 ---
 # Agent A · Intraday Trend: worse than a coin flip in Asia session
 
-**Status:** hypothesis. Waiting for evidence: 24 of 30 later forecasts so far.
+**Status:** failed. Failed: later forecasts did not repeat it. Kept as a record of what did not hold.
 
 | Field | Value |
 |---|---|
@@ -24,7 +24,7 @@ updated: 2026-12-07T22:02:14.007Z
 | Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
 | Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
 | Evidence when formed (2026-12-06) | right 25% of 52 (z = -3.61) |
-| Evidence since (out of sample) | right 83% of 24 (z = 3.27) |
+| Evidence since (out of sample) | right 64% of 42 (z = 1.85) |
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-06|2026-12-06]]

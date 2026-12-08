@@ -9,7 +9,7 @@ formed: 2026-12-05
 tested_out_of_sample: false
 knowledge: unverified
 confidence_z: -2.06
-updated: 2026-12-07T22:02:14.007Z
+updated: 2026-12-08T22:03:49.987Z
 ---
 # Agent D · VWAP: worse than a coin flip in Trending · Normal vol
 

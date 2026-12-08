@@ -9,7 +9,7 @@ formed: Engine Tournament (historical, Sep–Dec 2026)
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 4.09
-updated: 2026-12-07T22:02:14.007Z
+updated: 2026-12-08T22:03:49.987Z
 ---
 # Fade · RSI 70m: better than a coin flip in Europe session
 

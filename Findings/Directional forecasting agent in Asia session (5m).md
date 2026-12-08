@@ -6,14 +6,14 @@ environment: 5m
 horizon: 5 minutes
 condition: "Asia session"
 formed: 2026-12-07
-tested_out_of_sample: false
+tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.40
-updated: 2026-12-07T22:02:14.007Z
+updated: 2026-12-08T22:03:49.987Z
 ---
 # Directional forecasting agent: better than a coin flip in Asia session
 
-**Status:** hypothesis. Waiting for evidence: 0 of 30 later forecasts so far.
+**Status:** hypothesis. Needs more evidence: later forecasts lean the same way, but not clearly enough yet.
 
 | Field | Value |
 |---|---|
@@ -24,7 +24,7 @@ updated: 2026-12-07T22:02:14.007Z
 | Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
 | Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
 | Evidence when formed (2026-12-07) | right 63% of 84 (z = 2.40) |
-| Evidence since (out of sample) | right — of 0 |
+| Evidence since (out of sample) | right 56% of 41 (z = 0.78) |
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-07|2026-12-07]]

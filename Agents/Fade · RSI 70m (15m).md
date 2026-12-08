@@ -1,6 +1,6 @@
 ---
 tags: [agent, 15m]
-scored: 4364
+scored: 4384
 ---
 # Fade · RSI 70m (15m)
 
@@ -8,22 +8,23 @@ Bets against a stretched 70-minute RSI; calls only its strongest half. Engine To
 
 Environment: [[Environments/15-Minute Market|15-Minute Market]]
 
-Overall: right 53% of 4364 scored forecasts. Includes 4326 historical calls from the [[Engine Tournament 2026-12-05|Engine Tournament]].
+Overall: right 53% of 4384 scored forecasts. Includes 4326 historical calls from the [[Engine Tournament 2026-12-05|Engine Tournament]].
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
-| [[Regimes/Trending, Low vol\|Trending, Low vol]] | 25 | 40% | ×1.00 |
-| [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 1 | 100% | ×1.00 |
-| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 12 | 67% | ×1.00 |
-| [[Sessions/Asia session\|Asia session]] | 1303 | 52% | ×1.00 |
+| [[Regimes/Trending, Low vol\|Trending, Low vol]] | 31 | 45% | ×1.00 |
+| [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 3 | 67% | ×1.00 |
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 24 | 63% | ×1.00 |
+| [[Sessions/Asia session\|Asia session]] | 1314 | 52% | ×1.00 |
 | [[Sessions/Europe session\|Europe session]] | 1104 | 52% | ×1.00 |
-| [[Sessions/US session\|US session]] | 1390 | 54% | ×1.00 |
-| [[Sessions/Late US session\|Late US session]] | 567 | 54% | ×1.00 |
+| [[Sessions/US session\|US session]] | 1393 | 54% | ×1.00 |
+| [[Sessions/Late US session\|Late US session]] | 573 | 55% | ×1.00 |
 
 ## Lessons
-- Fade · RSI 70m (15m) was right 53% of 4364 times overall (15-Minute Market) — trusted more wherever no condition record says otherwise.
+- Fade · RSI 70m (15m) was right 53% of 4384 times overall (15-Minute Market) — trusted more wherever no condition record says otherwise.
 
 ## Recent days
+- [[Days/2026-12-08|2026-12-08]]
 - [[Days/2026-12-07|2026-12-07]]
 - [[Days/2026-12-06|2026-12-06]]
 - [[Days/2026-12-05|2026-12-05]]

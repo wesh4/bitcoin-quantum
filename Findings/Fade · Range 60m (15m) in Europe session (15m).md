@@ -9,11 +9,11 @@ formed: Engine Tournament (historical, Sep–Dec 2026)
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.11
-updated: 2026-12-07T22:02:14.007Z
+updated: 2026-12-08T22:03:49.987Z
 ---
 # Fade · Range 60m (15m): better than a coin flip in Europe session
 
-**Status:** hypothesis. Waiting for evidence: 1 of 30 later forecasts so far.
+**Status:** hypothesis. Waiting for evidence: 2 of 30 later forecasts so far.
 
 | Field | Value |
 |---|---|
@@ -24,7 +24,7 @@ updated: 2026-12-07T22:02:14.007Z
 | Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
 | Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
 | Evidence when formed (Engine Tournament (historical, Sep–Dec 2026)) | right 53% of 1069 (z = 2.11) |
-| Evidence since (out of sample) | right 100% of 1 (z = 1.00) |
+| Evidence since (out of sample) | right 50% of 2 (z = 0.00) |
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Engine Tournament 2026-12-05]]

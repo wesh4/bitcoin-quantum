@@ -23,5 +23,6 @@ Agents:
 - [[Findings/Fade · RSI 70m in Late US session (5m)|Fade · RSI 70m in Late US session (5m)]] · hypothesis
 - [[Findings/Microstructure agent in Asia session (5m)|Microstructure agent in Asia session (5m)]] · hypothesis
 - [[Findings/Microstructure agent in US session (5m)|Microstructure agent in US session (5m)]] · hypothesis
+- [[Findings/Fade · RSI 70m in Random-walk, Normal vol (5m)|Fade · RSI 70m in Random-walk, Normal vol (5m)]] · hypothesis
 
 Findings from one environment are never applied to another without being tested there.
