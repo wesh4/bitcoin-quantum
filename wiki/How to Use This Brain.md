@@ -15,3 +15,7 @@ For the owner. See also [[Home]].
 - [[Owner Rules]]: your standing instructions.
 - [[Log]]: what changed and when.
 - [[Bitcoin Quantum]]: what the bot's agents have learned.
+- **Findings:** the `Findings` folder, one note per finding. [[Bitcoin Quantum]] lists them in three groups: Confirmed, Hypotheses (unverified) and Failed. In the graph view, search `tag:#finding` (or `tag:#confirmed`, `tag:#hypothesis`, `tag:#failed`) to see just those.
+- **How the tools do on other markets:** `Performance/Markets` (ETH, SOL, stocks).
+- **Experiments:** `Performance/Early Learning` (the early-learning shadow test).
+- **Research:** [[Research Findings]] sums up every big test; full reports in `output/`.

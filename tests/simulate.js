@@ -90,6 +90,8 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
   await p.screenshot({ path: path.join(S, 'chart-stock.png'), fullPage: true });
   await p.evaluate(() => { location.hash = 'trader'; }); await p.clock.runFor(70000);
   console.log('stock trader:', JSON.stringify(await p.evaluate(() => document.querySelector('#ct-now').innerText.split('\n').slice(0, 6))));
+  await p.evaluate(() => { location.hash = 'brain'; }); await p.clock.runFor(4000);
+  console.log('early learning:', JSON.stringify(await p.evaluate(() => ({ slot: document.querySelector('#ob-early').innerText.split('\n').slice(0, 6), cfE: [...BQ.Ledger.rows['5m'].values()].slice(-3).map(f => [f.cf, f.cf0, f.cfE]), note: Object.keys(BQ.Mem.vault()).filter(k => k.includes('Early')) }))));
   console.log('btc untouched:', JSON.stringify(await p.evaluate(() => ({ btc: BQ.M.price, e5: BQ.E.E5.cur && !!BQ.E.E5.cur.conf, ledger5: BQ.Ledger.rows['5m'].size }))));
   console.log(errs.length ? 'ERRORS:\n' + [...new Set(errs)].slice(0, 15).join('\n') : 'no errors'); await b.close();
 })();

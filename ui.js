@@ -563,11 +563,17 @@ page({ id: 'brain', title: 'What Obsidian Is Learning', cls: 'obpage',
   <section class="card obcard"><h3>The brain<span class="r">${K.slot('ob-legend-n')}</span></h3><p class="sub">Every light is a note, every beam a [[link]], dashed lines join notes similar in content that are not linked (suggestions, never written into your notes), the red core is the Bitcoin Quantum hub. Drag to turn, tap a light to open the note. Pulses run along the links when an agent looks up a finding or a forecast resolves.</p>
   <div class="ob-stage" id="ob-stage"></div>${K.slot('ob-legend')}${K.slot('ob-sel')}</section>
   ${K.card('What it learned', K.slot('ob-per') + K.slot('ob-sum'))}
+  ${K.card('Early learning (shadow test)', K.slot('ob-early'), { sub: 'Owner request, Dec 7: findings nudge agent weights from 15 calls (±15%, up to ±30% by 30 calls) instead of waiting for the full bar. Runs alongside, changes nothing live. Each version graded on the same forecasts with the paper-desk rule; weights only decide which forecasts become calls.' })}
   <div class="cols">${K.card('Agents in this period', K.slot('ob-ag'), { sub: 'Calls are readings of at least 0.10 on forecasts that resolved up or down. Trust changes after 30 calls: overall at 2.5 standard errors, or in one condition at 3.' })}${K.card('Findings and brain activity', K.slot('ob-fd'))}</div>
   ${K.card('Learning pipeline', K.slot('ob-pipe'), { sub: 'Where learning stands, and exactly where it is waiting. Evidence rules are fixed: 30 calls in one condition and 2 standard errors to form a finding, then later-day data to verify or reject it.' })}
   <div class="cols">${K.card('Knowledge retrieval', K.slot('ob-ret'), { sub: 'Each agent is briefed from the brain at the start of every forecast window. Only findings change its weight; notes are context.' })}${K.card('Agent briefings', K.slot('ob-brief'))}</div>
   ${K.card('Brain status', K.slot('ob-st'))}`,
   slots: {
+    'ob-early': () => { const sh = BQ.Mem && BQ.Mem.shadow ? BQ.Mem.shadow() : {}, rate = v => v[0] ? `${v[1]}/${v[0]} · ${Math.round(100 * v[1] / v[0])}%` : '—';
+      const rows = ['5m', '15m', 'day'].map(e => { const r = sh[e] || { n: 0, none: [0, 0], cur: [0, 0], early: [0, 0], differ: 0 }; const better = r.cur[0] && r.early[0] ? (r.early[1] / r.early[0]) - (r.cur[1] / r.cur[0]) : null;
+        return [ENVN[e], String(r.n), rate(r.none), rate(r.cur), { v: rate(r.early), c: better == null ? '' : better > 0 ? 'u' : better < 0 ? 'd' : '' }, String(r.differ)]; });
+      const n = Object.values(sh).reduce((a, r) => a + (r.n || 0), 0);
+      return K.table(['Market', 'Forecasts', 'No weights', 'Current weights', 'Early learning', 'Calls that differ'], rows) + `<p class="note">${n < 300 ? `${n} of about 300 forecasts needed before comparing. Started Dec 7.` : 'Enough forecasts to compare: see the Early Learning note in Obsidian.'} Calls right / calls made.</p>`; },
     'ob-per': () => K.seg('obPer', [['hour', 'Last hour'], ['day', 'Last 24 hours'], ['week', 'Last 7 days']], obPer),
     'ob-sum': () => { const s = BQ.Brain.summary(obPer); return `<ul class="oblines">${s.lines.map(l => `<li>${esc(l)}</li>`).join('')}</ul>`
       + (s.envs.some(e => e.n) ? K.table(['Environment', 'Resolved', 'Skill vs baseline', 'Direction right'], s.envs.map(e => [e.name, String(e.n), fin(e.skill) ? { v: U.pct(e.skill, 1), c: e.skill >= 0 ? 'u' : 'd' } : '—', fin(e.dirAcc) ? U.pct(e.dirAcc, 0) + ' of ' + e.dirN : '—'])) : '')

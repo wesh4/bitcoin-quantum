@@ -47,6 +47,7 @@ function runA(a, ctx) {
   }
   return a.out;
 }
+const trustE = (env, id, rg, t) => (BQ.Mem && BQ.Mem.trustEarly ? BQ.Mem.trustEarly(env, id, rg, t) : 1); // shadow test only (early learning)
 const trust = (env, id, rg, t) => (BQ.Mem ? BQ.Mem.trust(env, id, rg, t) : 1); // agent memory: ×0.5–×1.5 from its record in this regime and session
 E.trust = trust;
 const fmtS = x => (U.fin(x) ? (x >= 0 ? '+' : '−') + ab(x).toFixed(2) : '—');
@@ -445,22 +446,22 @@ function windowEngine(o) {
     const mu = d * sig * frac, sr = sig * sq(Math.max(frac, 1e-4));
     const P = E.probs(rel, mu, sr, nu, b), pBin = E.pBin(rel, mu, sr, nu), P0 = E.probs(0, 0, sig, nu, b);
     const dirs = en.agents.filter(a => a.dir && a.out.c > 0.05), regime = o.regime(c);
-    let sw = 0, sa = 0, sw0 = 0, sa0 = 0; for (const a of dirs) { const tw = trust(en.id, a.id, regime.code, now); sw += tw * a.out.c * ab(a.out.s); sa += tw * a.out.c * a.out.s; sw0 += a.out.c * ab(a.out.s); sa0 += a.out.c * a.out.s; }
-    const agreeF = sw > 0 ? ab(sa) / sw : 0, agreeF0 = sw0 > 0 ? ab(sa0) / sw0 : 0, sgn = Math.sign(d || sa);
+    let sw = 0, sa = 0, sw0 = 0, sa0 = 0, swE = 0, saE = 0; for (const a of dirs) { const tw = trust(en.id, a.id, regime.code, now), te = trustE(en.id, a.id, regime.code, now); sw += tw * a.out.c * ab(a.out.s); sa += tw * a.out.c * a.out.s; sw0 += a.out.c * ab(a.out.s); sa0 += a.out.c * a.out.s; swE += te * a.out.c * ab(a.out.s); saE += te * a.out.c * a.out.s; }
+    const agreeFE = swE > 0 ? ab(saE) / swE : 0, agreeF = sw > 0 ? ab(sa) / sw : 0, agreeF0 = sw0 > 0 ? ab(sa0) / sw0 : 0, sgn = Math.sign(d || sa);
     const agree = dirs.filter(a => ab(a.out.s) >= 0.1 && Math.sign(a.out.s) === sgn).length, disagree = dirs.filter(a => ab(a.out.s) >= 0.1 && Math.sign(a.out.s) === -sgn).length;
     const md = en.model, age = BQ.Feed.age();
     const dq = (age < 6000 ? 1 : age < 20000 ? 0.7 : 0.3) * cl(0.4 + c.bars.length / 200, 0, 1);
     const skill = md.nVal >= 60 ? cl(0.5 + 10 * md.bss, 0, 1) : 0.4;
     const nwc = BQ.News ? BQ.News.confMult() : 1; // breaking headlines: trim confidence (the headline feed lags price, so it never sets direction here)
     const confOf = ag => Math.round(100 * dq * nwc * (ano && ano.confMult ? ano.confMult : 1) * (0.25 + 0.75 * (0.4 * skill + 0.35 * ag + 0.25 * cl(ab(d) / 0.3, 0, 1))));
-    const conf = confOf(agreeF), conf0 = confOf(agreeF0);
+    const conf = confOf(agreeF), conf0 = confOf(agreeF0), confE = confOf(agreeFE);
     const edge = P[0] - P[2], call = P[1] > Math.max(P[0], P[2]) ? 'NEUTRAL' : conf >= 35 && ab(edge) >= 0.04 ? (edge > 0 ? 'UP' : 'DOWN') : 'NO EDGE';
     if (w.lastP && Math.max(...P.map((p, i) => ab(p - w.lastP[i]))) >= 0.01) { w.revs++; w.lastRevT = now; w.lastP = P.slice(); } else if (!w.lastP) { w.lastP = P.slice(); w.lastRevT = now; }
-    en.cur = { t0, t1, start: w.start, sConf: w.sConf, rel, frac, P, pBin, P0, mu, sig, sr, nu, d, b, conf, call, edge, agree, disagree, neutral: dirs.length - agree - disagree, agreeF, top: mdl.contrib.slice(0, 5), regime, conf0, revs: w.revs, lastRevT: w.lastRevT,
+    en.cur = { t0, t1, start: w.start, sConf: w.sConf, rel, frac, P, pBin, P0, mu, sig, sr, nu, d, b, conf, call, edge, agree, disagree, neutral: dirs.length - agree - disagree, agreeF, top: mdl.contrib.slice(0, 5), regime, conf0, confE, revs: w.revs, lastRevT: w.lastRevT,
       range: [0.05, 0.25, 0.5, 0.75, 0.95].map(q => E.qPrice(w.start || M.price, rel, mu, sr, nu, q)), vol: va, x: c.x, dq };
     if (!w.issued && U.fin(w.start) && now >= t0 + 2500 && age < 15000) {
       const P1 = E.probs(0, d * sig, sig, nu, b), r4 = v => Math.round(v * 1e4) / 1e4, late = now - t0 > 0.1 * H;
-      const f = { id: en.id + '-' + t0, env: en.id, t0, t1, iss: now, late, s: w.start, b, p: (late ? P : P1).map(r4), p0: P0.map(r4), pb: r4(late ? pBin : E.pBin(0, d * sig, sig, nu)), mu: d * sig, sg: sig, nu: r4(nu), d: r4(d), cf: conf, cf0: conf0, rg: regime.code,
+      const f = { id: en.id + '-' + t0, env: en.id, t0, t1, iss: now, late, s: w.start, b, p: (late ? P : P1).map(r4), p0: P0.map(r4), pb: r4(late ? pBin : E.pBin(0, d * sig, sig, nu)), mu: d * sig, sg: sig, nu: r4(nu), d: r4(d), cf: conf, cf0: conf0, cfE: confE, rg: regime.code,
         ag: agree, dg: disagree, a: Object.fromEntries(en.agents.map(a => [a.id, Math.round(a.out.s * 100)])), x: c.x.map(v => Math.round(v * 1000) / 1000), rv: [], st: 'open' };
       const nzv = BQ.News ? BQ.News.metrics() : null; if (nzv && nzv.live && U.fin(nzv.pr)) f.nz = Math.round(nzv.pr * 100) / 100;
       f.pt = Paper.auto(en.id, f); w.issued = f; Ledger.put(f);
@@ -683,17 +684,17 @@ E.ED = (() => {
     const c = dayCtx(now); if (c.need) { if (!en.cur || en.cur.waiting !== c.need) BQ.Bus.emit('waiting', { env: 'day', need: c.need }); en.cur = { waiting: c.need }; return; }
     for (const a of DA.slice(0, -1)) { const k = a.id; if (k === 'dE' || k === 'dC' || k === 'dG' || k === 'dF' || k === 'dA') { const last = a.out.at || 0; if (now - last < 15000 && !a.out.err && a.out.txt !== 'Waiting for data…') continue; } runA(a, c); }
     const x = DAG.map(id => AG[id].out.s), k30 = Q.exKurt(Q.logRets(c.b30.map(b => b.c)));
-    const dayEnd = U.floorT(now, DAY) + DAY, age = BQ.Feed.age(), dq = age < 6000 ? 1 : age < 20000 ? 0.7 : 0.3, rgD = regimeDay(), tw = Object.fromEntries(DAG.map(id => [id, trust('day', id, rgD, now)]));
+    const dayEnd = U.floorT(now, DAY) + DAY, age = BQ.Feed.age(), dq = age < 6000 ? 1 : age < 20000 ? 0.7 : 0.3, rgD = regimeDay(), tw = Object.fromEntries(DAG.map(id => [id, trust('day', id, rgD, now)])), twE = Object.fromEntries(DAG.map(id => [id, trustE('day', id, rgD, now)]));
     en.hz = HZ.map(h => {
       const mins = h.k === 'rod' ? Math.max(5, (dayEnd - now) / MIN) : h.min, md = en.models[h.k], sp = en.sigPath(c, mins), sig = sq(Q.sum(sp));
       const nm = BQ.News && BQ.News.metrics().m0 > 1.001 ? Q.sum(sp) / Math.max(1e-12, Q.sum(en.sigPath(c, mins, true))) : 1;
       const d = cl(md.kappa * Q.dot(md.w, x), -0.6, 0.6), nu = cl(Q.nuFromKurt(k30 * 30 / Math.max(30, mins)), 3.5, 30), b = U.band(mins);
       const P = E.probs(0, d * sig, sig, nu, b), pBin = E.pBin(0, d * sig, sig, nu), P0 = E.probs(0, 0, sig, nu, b);
-      let sw = 0, sa = 0, sw0 = 0, sa0 = 0; for (const id of DAG) { const o = AG[id].out; sw += tw[id] * o.c * ab(o.s); sa += tw[id] * o.c * o.s; sw0 += o.c * ab(o.s); sa0 += o.c * o.s; }
-      const agreeF = sw ? ab(sa) / sw : 0, agreeF0 = sw0 ? ab(sa0) / sw0 : 0, skill = md.prior ? 0.4 : cl(0.5 + 10 * md.bss, 0, 1);
+      let sw = 0, sa = 0, sw0 = 0, sa0 = 0, swE = 0, saE = 0; for (const id of DAG) { const o = AG[id].out; sw += tw[id] * o.c * ab(o.s); sa += tw[id] * o.c * o.s; sw0 += o.c * ab(o.s); sa0 += o.c * o.s; swE += twE[id] * o.c * ab(o.s); saE += twE[id] * o.c * o.s; }
+      const agreeFE = swE ? ab(saE) / swE : 0, agreeF = sw ? ab(sa) / sw : 0, agreeF0 = sw0 ? ab(sa0) / sw0 : 0, skill = md.prior ? 0.4 : cl(0.5 + 10 * md.bss, 0, 1);
       const confOf = ag => Math.round(100 * dq * (0.25 + 0.75 * (0.4 * skill + 0.35 * ag + 0.25 * cl(ab(d) / 0.3, 0, 1))));
-      const conf = confOf(agreeF), conf0 = confOf(agreeF0);
-      return { k: h.k, lbl: h.lbl, mins, t1: now + mins * MIN, P, pBin, P0, d, sig, nu, b, conf, conf0, nm, mu: d * sig, expRet: d * sig, range: [0.05, 0.5, 0.95].map(q => E.qPrice(c.price, 0, d * sig, sig, nu, q)), ci: [0.16, 0.84].map(q => E.qPrice(c.price, 0, d * sig, sig, nu, q)), persist: AG.dA.out.adx };
+      const conf = confOf(agreeF), conf0 = confOf(agreeF0), confE = confOf(agreeFE);
+      return { k: h.k, lbl: h.lbl, mins, t1: now + mins * MIN, P, pBin, P0, d, sig, nu, b, conf, conf0, confE, nm, mu: d * sig, expRet: d * sig, range: [0.05, 0.5, 0.95].map(q => E.qPrice(c.price, 0, d * sig, sig, nu, q)), ci: [0.16, 0.84].map(q => E.qPrice(c.price, 0, d * sig, sig, nu, q)), persist: AG.dA.out.adx };
     });
     runA(AG.dJ, c);
     if (!en.mc || now - en.mc.at > 20000) en.mc = cached('daymc', 15000, () => dayMC(c, now));
@@ -710,7 +711,7 @@ function issueDay(h, now, c, x) {
   const cad = HZ.find(z => z.k === h.k).every * MIN, slot = U.floorT(now, cad), key = h.k + '-' + slot, en = E.ED;
   if (en.issued[key] || now - slot > Math.min(cad * 0.25, 10 * MIN) || BQ.Feed.age() > 15000) return; en.issued[key] = 1;
   if (h.k === 'rod' && h.mins < 30) return;
-  const r4 = v => Math.round(v * 1e4) / 1e4, f = { id: 'day-' + key, env: 'day', h: h.k, t0: now, t1: now + h.mins * MIN, iss: now, late: false, s: c.price, b: h.b, p: h.P.map(r4), p0: h.P0.map(r4), pb: r4(h.pBin), mu: h.mu, sg: h.sig, nu: r4(h.nu), d: r4(h.d), cf: h.conf, cf0: h.conf0, rg: regimeDay(), a: Object.fromEntries(DAG.map(id => [id, Math.round(AG[id].out.s * 100)])), x: x.map(v => Math.round(v * 1000) / 1000), st: 'open', rv: [] };
+  const r4 = v => Math.round(v * 1e4) / 1e4, f = { id: 'day-' + key, env: 'day', h: h.k, t0: now, t1: now + h.mins * MIN, iss: now, late: false, s: c.price, b: h.b, p: h.P.map(r4), p0: h.P0.map(r4), pb: r4(h.pBin), mu: h.mu, sg: h.sig, nu: r4(h.nu), d: r4(h.d), cf: h.conf, cf0: h.conf0, cfE: h.confE, rg: regimeDay(), a: Object.fromEntries(DAG.map(id => [id, Math.round(AG[id].out.s * 100)])), x: x.map(v => Math.round(v * 1000) / 1000), st: 'open', rv: [] };
   const nzv = BQ.News ? BQ.News.metrics() : null; if (nzv && nzv.live && U.fin(nzv.pr)) { f.nz = Math.round(nzv.pr * 100) / 100; f.nm = Math.round((h.nm || 1) * 1000) / 1000; }
   if (h.k === '1h') f.pt = Paper.auto('day', f);
   Ledger.put(f);
