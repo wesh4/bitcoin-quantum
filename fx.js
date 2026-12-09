@@ -75,7 +75,7 @@ let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout
 function gate() {
   if (authed) return;
   const el = document.createElement('div'); el.id = 'bq-gate'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Enter passcode');
-  el.innerHTML = `<div class="gt-in"><h1>Bitcoin Quantum</h1><form autocomplete="off"><input id="gt-pass" type="password" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Enter passcode…" aria-label="Passcode"><button type="submit" aria-label="Enter">→</button></form><p id="gt-msg" aria-live="polite"></p></div>`;
+  el.innerHTML = `<div class="gt-in"><h1>Lodestar</h1><form autocomplete="off"><input id="gt-pass" type="password" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Enter passcode…" aria-label="Passcode"><button type="submit" aria-label="Enter">→</button></form><p id="gt-msg" aria-live="polite"></p></div>`;
   document.body.appendChild(el);
   const inp = el.querySelector('input'), msg = el.querySelector('#gt-msg');
   const open = () => { authed = true; try { sessionStorage.setItem(KEY, '1'); } catch (e) {} el.classList.add('out'); root.classList.remove('gated'); setTimeout(() => el.remove(), 900); };
