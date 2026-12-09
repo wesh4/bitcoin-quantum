@@ -70,42 +70,58 @@ A.set = a => { const n = a.kind === 'crypto' ? A.CRYPTO.find(x => x.sym === a.sy
 
 /* ---------- the selected asset's feed (idle while Bitcoin is selected: Bitcoin uses core.js) ---------- */
 const F = A.feed = { live: {}, hist: {}, histAt: {}, tick: null, ver: 0, at: {}, err: '' };
-F.reset = () => { F.live = {}; F.hist = {}; F.histAt = {}; F.tick = null; F.ver++; F.at = {}; F.err = ''; };
-const SEC = { tick: 3000, '1m': 15000, '5m': 30000, '15m': 60000, '1h': 300000, '4h': 900000, '1D': 1800000 };
+F.reset = () => { F.live = {}; F.hist = {}; F.histAt = {}; F.tick = null; F.ver++; F.at = {}; F.err = ''; F.lvl = {}; };
+const HC = tf => 'hc.' + (A.cur.kind === 'stock' ? 's.' : 'c.') + A.cur.sym + '.' + tf;
+const histSave = (tf, rows) => { try { const k = HC(tf); LS(k, { at: Date.now(), r: rows.slice(-400).map(b => [b.t, b.o, b.h, b.l, b.c, b.v || 0]) });
+  const idx = (LS('hc.idx') || []).filter(x => x !== k); idx.push(k); while (idx.length > 12) { try { localStorage.removeItem('bq.' + idx.shift()); } catch (e) {} } LS('hc.idx', idx); } catch (e) {} };
+const histLoad = tf => { if (F.hist[tf]) return; const c = LS(HC(tf)); if (c && c.r && Date.now() - c.at < 12 * 3600e3) { F.hist[tf] = c.r.map(a => ({ t: a[0], o: a[1], h: a[2], l: a[3], c: a[4], v: a[5] })); F.ver++; } };
+A.chartTf = null;   // the candle size open on the Pro Chart: its history is fetched first
+const SEC = { tick: 2000, '1m': 15000, '5m': 30000, '15m': 60000, '1h': 300000, '4h': 900000, '1D': 1800000 };
 async function cryptoTick() {
   const a = A.cur, now = Date.now(); if (a.kind !== 'crypto' || a.sym === 'BTC' || !mcp()) return;
-  for (const k of Object.keys(SEC)) { if (now - (F.at[k] || 0) < SEC[k] * (document.hidden ? 4 : 1)) continue; F.at[k] = now;
+  // every request that is due goes out at once, so a freshly opened chart has its candles after one round trip
+  await Promise.all(Object.keys(SEC).map(async k => { if (now - (F.at[k] || 0) < SEC[k] * (document.hidden ? 4 : 1)) return; F.at[k] = now;
     try {
       if (k === 'tick') { const d = U.find(await call('Crypto.com', 'get_ticker', { instrument_name: a.cdc }), o => o.last !== undefined); if (d && A.cur === a) { F.tick = { last: +d.last, high: +d.high, low: +d.low, chg: +d.change, vol: +d.volume_value || +d.volume || 0, t: Date.parse(d.timestamp) || now }; F.ver++; } }
       else { const p = await call('Crypto.com', 'get_candlestick', { instrument_name: a.cdc, timeframe: k }), d = U.find(p, o => Array.isArray(o.data)); if (d && A.cur === a) { F.live[k] = d.data.map(x => ({ t: Date.parse(x.timestamp), o: +x.open, h: +x.high, l: +x.low, c: +x.close, v: +x.volume || 0 })).filter(b => isFinite(b.t) && b.c > 0).sort((x, y) => x.t - y.t); F.ver++; } }
       F.err = '';
     } catch (e) { F.err = (e && e.message) || 'feed error'; F.at[k] = now - SEC[k] * 0.7; }
-  }
+  }));
 }
 async function stockTick() {
   const a = A.cur; if (a.kind !== 'stock' || !mcp()) return; const now = Date.now(), open = A.marketOpen();
-  if (FMP.ok() && now - (F.at.q || 0) > (open ? 2 * MIN : 15 * MIN) && !F.qBusy) { F.at.q = now; F.qBusy = true;
+  if (FMP.ok() && now - (F.at.q || 0) > (open ? (A.chartTf ? 30000 : 2 * MIN) : 15 * MIN) && !F.qBusy && !(open && A.chartTf && now - (F.at.fq || 0) < 2 * MIN)) { F.at.fq = now; F.at.q = now; F.qBusy = true;
     FMP.call('quote', { endpoint: 'quote', symbol: a.sym }).then(r => { const q = r[0]; if (q && A.cur === a && q.price > 0) { F.tick = { last: +q.price, high: +q.dayHigh, low: +q.dayLow, chg: +q.changePercentage / 100, prev: +q.previousClose, vol: +q.volume, avgVol: NaN, name: q.name, exch: q.exchange, open: A.marketOpen(), w52: [+q.yearLow, +q.yearHigh], t: now, src: 'FMP' }; if (q.name && a.name === a.sym) a.name = q.name; F.ver++; } else throw new Error('no quote'); })
       .catch(() => { F.at.q = 0; }).finally(() => { F.qBusy = false; }); return; }
-  if (now - (F.at.q || 0) > (open ? 60000 : 15 * MIN) && !F.qBusy) { F.at.q = now; F.qBusy = true;
+  if (now - (F.at.q || 0) > (open ? (A.chartTf ? 30000 : 60000) : 15 * MIN) && !F.qBusy) { F.at.q = now; F.qBusy = true;   // every 30 s while the Pro Chart is open (Twelve Data free plan: 8 calls a minute)
     A.td('get_quote', { symbol: a.sym }, 3).then(p => { const q = A.parseQuote(p); if (q && A.cur === a) { F.tick = { last: +q.close, high: +q.high, low: +q.low, chg: +q.percent_change / 100, prev: +q.previous_close, vol: +q.volume, avgVol: +q.average_volume, name: q.name, exch: q.exchange, open: q.is_market_open === 'true' || q.is_market_open === true, w52: [+q.fifty_two_week_low, +q.fifty_two_week_high], t: now }; if (q.name && a.name === a.sym) a.name = q.name; F.ver++; } }, e => { F.err = e.message; }).finally(() => { F.qBusy = false; }); }
 }
 setInterval(() => { cryptoTick().catch(() => {}); stockTick(); }, 1000);
 
 /* history: crypto 400 candles (Twelve Data) under Crypto.com's live ones; stocks 400 candles of everything */
 const STALE = tf => A.isStock() ? (A.marketOpen() ? { '1m': 2, '5m': 5, '15m': 10, '1h': 20, '4h': 60, '1D': 120 }[tf] : 240) * MIN : 30 * MIN;
-function needHist(tf) { const a = A.cur; if (A.isBTC() || !mcp() || (F.histAt[tf] && Date.now() - F.histAt[tf] < STALE(tf))) return; F.histAt[tf] = Date.now();
-  if (a.kind === 'crypto' && ['1m', '5m', '15m'].includes(tf)) return;               // Crypto.com covers these
+function needHist(tf) { const a = A.cur; if (A.isBTC()) return; histLoad(tf); if (!mcp() || (F.histAt[tf] && Date.now() - F.histAt[tf] < STALE(tf))) return; F.histAt[tf] = Date.now();
   if (a.kind === 'stock' && tf === '1D' && FMP.ok()) { const from = new Date(Date.now() - 730 * 86400000).toISOString().slice(0, 10);
-    FMP.call('chart', { endpoint: 'historical-price-eod-full', symbol: a.sym, from_date: from }).then(r => { if (A.cur !== a) return; const rows = r.map(x => ({ t: Date.parse(x.date + 'T00:00:00Z'), o: +x.open, h: +x.high, l: +x.low, c: +x.close, v: +x.volume || 0 })).filter(b => isFinite(b.t) && b.c > 0).sort((x, y) => x.t - y.t); if (rows.length) { F.hist['1D'] = rows; F.ver++; } else throw new Error('no candles'); })
+    FMP.call('chart', { endpoint: 'historical-price-eod-full', symbol: a.sym, from_date: from }).then(r => { if (A.cur !== a) return; const rows = r.map(x => ({ t: Date.parse(x.date + 'T00:00:00Z'), o: +x.open, h: +x.high, l: +x.low, c: +x.close, v: +x.volume || 0 })).filter(b => isFinite(b.t) && b.c > 0).sort((x, y) => x.t - y.t); if (rows.length) { F.hist['1D'] = rows; F.ver++; histSave('1D', rows); } else throw new Error('no candles'); })
       .catch(() => { F.histAt[tf] = 0; }); return; }
-  A.td('get_time_series', { symbol: a.td || a.sym, interval: TDI[tf], outputsize: 400 }, 2).then(p => { if (A.cur !== a) return; const rows = A.parseRows(p, a.kind === 'stock'); if (rows.length) { F.hist[tf] = rows; F.ver++; } }, e => { F.err = e.message; F.histAt[tf] = Date.now() - STALE(tf) + 60000; });
+  A.td('get_time_series', { symbol: a.td || a.sym, interval: TDI[tf], outputsize: 400 }, tf === A.chartTf ? 4 : 2).then(p => { if (A.cur !== a) return; const rows = A.parseRows(p, a.kind === 'stock'); if (rows.length) { F.hist[tf] = rows; F.ver++; histSave(tf, rows); } }, e => { F.err = e.message; F.histAt[tf] = Date.now() - STALE(tf) + 60000; });
 }
-A.bars = tf => { if (A.isBTC()) return BQ.S.bars(tf); needHist(tf); const m = new Map();
-  for (const b of F.hist[tf] || []) m.set(b.t, b); for (const b of F.live[tf] || []) m.set(b.t, b);
+const med = a => { const x = a.slice().sort((p, q) => p - q); return x[x.length >> 1]; };
+function level(tf) {   // Twelve Data → Crypto.com price ratio, from the candles both have (stocks: Twelve Data only, ratio 1)
+  const H = F.hist[tf] || [], L = F.live[tf] || []; if (A.isStock() || !H.length) return 1;
+  const key = H.length + ':' + H[H.length - 1].t + ':' + L.length, c = (F.lvl || (F.lvl = {}))[tf]; if (c && c.key === key) return c.k;
+  const lm = new Map(L.map(b => [b.t, b.c])), r = []; for (const b of H) { const x = lm.get(b.t); if (x > 0 && b.c > 0) r.push(x / b.c); }
+  let k = r.length >= 3 ? med(r) : 1; if (!(Math.abs(k - 1) < 0.03)) k = 1;   // far apart means something else is wrong: do not bend prices
+  F.lvl[tf] = { key, k }; return k; }
+A.bars = tf => { if (A.isBTC()) return BQ.S.bars(tf); needHist(tf); const m = new Map(), k = level(tf);
+  for (const b of F.hist[tf] || []) m.set(b.t, k === 1 ? b : { t: b.t, o: b.o * k, h: b.h * k, l: b.l * k, c: b.c * k, v: b.v }); for (const b of F.live[tf] || []) m.set(b.t, b);
   const v = [...m.values()].sort((x, y) => x.t - y.t);
   if (F.tick && v.length) { const L = v[v.length - 1]; if (Date.now() < L.t + TFMS[tf] * MIN) { L.c = F.tick.last; L.h = Math.max(L.h, L.c); L.l = Math.min(L.l, L.c); } }
   return v.slice(-600); };
+A.candleStart = (t, ms) => { if (!A.isStock()) return Math.floor(t / ms) * ms;
+  const p = nyParts(t), day = Date.UTC(p.year, p.month - 1, p.day); if (ms >= 864e5) return day;   // daily stock candles are dated by the New York day
+  const o930 = A.nyToUtc(new Date(day).toISOString().slice(0, 10) + ' 09:30:00'); return t < o930 ? NaN : o930 + Math.floor((t - o930) / ms) * ms; };
+A.liveNow = () => !A.isStock() || A.marketOpen();
 A.closed = tf => { const ms = TFMS[tf] * MIN, now = U.now(); return A.bars(tf).filter(b => b.t + ms <= now).map(b => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v || 0 })).slice(-400); };
 A.price = () => A.isBTC() ? BQ.M.price : F.tick ? F.tick.last : (() => { const b = (F.live['1m'] || F.hist['1h'] || []); return b.length ? b[b.length - 1].c : null; })();
 A.ver = () => A.isBTC() ? BQ.M.ver : F.ver;

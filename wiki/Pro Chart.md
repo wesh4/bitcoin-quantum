@@ -17,3 +17,15 @@ The chart page has two modes, chosen with a toggle and remembered on the device 
 
 ## Classic chart
 `tv.js`, the original Canvas 2D chart. It is kept, not deleted.
+
+## Where the candles come from (checked Dec 8, 2026)
+| Market | Live candles | History | Price for the forming candle |
+|---|---|---|---|
+| Bitcoin | Crypto.com (1-minute bars built from trades, plus Crypto.com candles) | Twelve Data BTC/USD, up to 2,000 candles, scaled to Crypto.com's level | Crypto.com ticker, every second |
+| Ethereum, Solana | Crypto.com candles (the last 50 per size) | Twelve Data, 400 candles per size, scaled to Crypto.com's level | Crypto.com ticker, every 2 seconds |
+| Stocks | none (free plans) | Twelve Data, 400 candles per size, New York session times; FMP for daily | Twelve Data quote every 30 s while the chart is open (FMP every 2 min) |
+
+- Twelve Data averages several exchanges, so its crypto prices sit about 0.06–0.2% above Crypto.com. The chart multiplies its candles by the median ratio over the candles both sources have, so there is no step where history meets live candles.
+- Stock candles run on the session grid: hourly candles start at 9:30, 10:30 … 15:30 New York time, 4-hour at 9:30 and 13:30. The forming candle follows the quote only while the market is open; nothing is drawn after the close.
+- History already fetched is remembered in the browser for 12 hours, so reopening a chart draws at once and refreshes behind it.
+- Checks: `tests/chartcheck.js` (every market and candle size: candle sanity, time grid, history/live seam, live movement, closed-market candles, load time) and `tests/realdata.test.js` (real Twelve Data and Crypto.com answers).

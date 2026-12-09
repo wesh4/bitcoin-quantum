@@ -12,7 +12,7 @@ const CSS = ".bk{color-scheme:dark;--bg:#000000;--panel:#0e0e0f;--panel2:#1a1a1c
 let cssDone = false, live = null;
 BQ.BChart = {
   mount(root) { if (live) live.destroy(); if (!cssDone) { const st = document.createElement('style'); st.id = 'bk-css'; st.textContent = CSS; document.head.appendChild(st); cssDone = true; } live = start(root); return live; },
-  unmount() { if (live) live.destroy(); live = null; },
+  unmount() { if (live) live.destroy(); live = null; if (BQ.Asset) BQ.Asset.chartTf = null; },
   isMounted: () => !!live,
   debug: () => live && live.dbg,
 };
@@ -53,8 +53,11 @@ function parseTD(r) {
   return rows.sort((a, b) => a.t - b.t);
 }
 async function watchView() {
-  const k = cur.k, iv = TDI[k], mcp = BQ.Feed && BQ.Feed.mcp; if (!ISB() || !iv || !mcp || (tdAt[k] && Date.now() - tdAt[k] < 600000)) return; tdAt[k] = Date.now();
-  try { const rows = parseTD(await mcp.callTool('candles', 'get_time_series', { symbol: 'BTC/USD', interval: iv, outputsize: 2000 }, { cache: false })); if (rows.length && alive) { S.tdB[k] = rows; if (k === cur.k) { buildView(); safeRender(); } } }
+  const k = cur.k, iv = TDI[k], mcp = BQ.Feed && BQ.Feed.mcp; if (!ISB() || !iv) return;
+  // history saved last time draws at once; the fresh copy replaces it when it arrives
+  if (!S.tdB[k]) { const c = LS('td.' + k); if (c && c.r && Date.now() - c.at < 12 * 3600e3) { S.tdB[k] = c.r.map(a => ({ t: a[0], o: a[1], h: a[2], l: a[3], c: a[4], v: a[5] })); if (alive) buildView(); } }
+  if (!mcp || (tdAt[k] && Date.now() - tdAt[k] < 600000)) return; tdAt[k] = Date.now();
+  try { const rows = parseTD(await mcp.callTool('candles', 'get_time_series', { symbol: 'BTC/USD', interval: iv, outputsize: 2000 }, { cache: false })); if (rows.length && alive) { S.tdB[k] = rows; LS('td.' + k, { at: Date.now(), r: rows.slice(-600).map(b => [b.t, b.o, b.h, b.l, b.c, b.v || 0]) }); if (k === cur.k) { buildView(); safeRender(); } } }
   catch (e) { tdAt[k] = Date.now() - 480000; showErr('history ' + k, e && (e.code || e.message)); }
 }
 
@@ -102,10 +105,11 @@ const tfLabel=()=>{$('ohlcsym').textContent=AS.stock?AS.sym:AS.sym+'USD';$('tfsr
 function buildView(){
   const k=cur.k,td=S.tdB[k]||[];
   const live=((ISB()?BQ.S.bars(k):BQ.Asset.bars(k))||[]).map(x=>({t:x.t,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v||0}));
-  let d=0;const tm=new Map(td.map(x=>[x.t,x])),diffs=live.map(x=>tm.has(x.t)?x.c-tm.get(x.t).c:null).filter(x=>x!=null).sort((a,b)=>a-b);
-  if(diffs.length)d=diffs[Math.floor(diffs.length/2)];else if(td.length&&S.px)d=S.px-td[td.length-1].c;
-  S.tdDelta[k]=d;
-  const mp=new Map(td.map(x=>[x.t,{t:x.t,o:x.o+d,h:x.h+d,l:x.l+d,c:x.c+d,v:x.v||0}]));live.forEach(x=>mp.set(x.t,{...x}));
+  // Twelve Data averages several exchanges, so its level sits a little off Crypto.com's: scale it (a ratio, so years-old candles stay right)
+  let q=1;const tm=new Map(td.map(x=>[x.t,x])),rs=live.map(x=>tm.has(x.t)&&tm.get(x.t).c>0?x.c/tm.get(x.t).c:null).filter(x=>x!=null).sort((a,b)=>a-b);
+  if(rs.length)q=rs[Math.floor(rs.length/2)];else if(td.length&&S.px)q=S.px/td[td.length-1].c;if(!(Math.abs(q-1)<0.03))q=1;
+  S.tdDelta[k]=q;
+  const mp=new Map(td.map(x=>[x.t,{t:x.t,o:x.o*q,h:x.h*q,l:x.l*q,c:x.c*q,v:x.v||0}]));live.forEach(x=>mp.set(x.t,{...x}));
   S.view=[...mp.values()].sort((a,b)=>a.t-b.t).slice(-2000);S.viewVer=ISB()?BQ.M.ver:BQ.Asset.ver();tfLabel();
 }
 
@@ -115,7 +119,7 @@ function onCdcView(key,d){const c=candlesOf(d);if(!c)return;S.cdcB[key]=(()=>{co
 function selTF(){for(const x of $('tfs').querySelectorAll('button'))x.setAttribute('aria-selected',x.dataset.k===cur.k);for(const x of $('rngs').querySelectorAll('button'))x.setAttribute('aria-selected',S.range&&x.dataset.r===S.rangeK?'true':'false')}
 $('tfs').innerHTML=TF.map(t=>`<button role="tab" aria-selected="${t===cur}" data-k="${t.k}">${t.k}</button>`).join('');
 $('rngs').innerHTML=RANGES.map(r=>`<button data-r="${r[0]}">${r[0]}</button>`).join('');
-function setTF(k){cur=TF.find(t=>t.k===k)||TF[0];LS('oracle.tf',cur.k);S.view=[];S.drawSig=null;S.drawnKey=null;buildView();selTF();watchView();render()}
+function setTF(k){cur=TF.find(t=>t.k===k)||TF[0];LS('oracle.tf',cur.k);if(BQ.Asset)BQ.Asset.chartTf=cur.k;S.view=[];S.drawSig=null;S.drawnKey=null;buildView();selTF();watchView();render()}
 $('tfs').onclick=safe('candle buttons',e=>{const b=e.target.closest('button');if(!b)return;S.range=null;S.rangeK=null;setTF(b.dataset.k)});
 $('rngs').onclick=safe('range buttons',e=>{const b=e.target.closest('button');if(!b)return;const r=RANGES.find(x=>x[0]===b.dataset.r);S.range=r[1];S.rangeK=r[0];setTF(PHONE()?r[3]:r[2])});
 
@@ -701,8 +705,11 @@ function lwDraw(beat){try{lwDraw0(beat)}catch(e){showErr('the chart',e&&e.messag
 function lwDraw0(beat){
   const v=S.view;if(!v.length)return;
   const BMS=cur.bms;
-  if(BMS&&S.px&&!S.demo&&v.length){const lb=v[v.length-1],bt=Math.floor(Date.now()/BMS)*BMS;
-    if(bt>lb.t)v.push({t:bt,o:lb.c,h:S.px,l:S.px,c:S.px});else{lb.c=S.px;lb.h=Math.max(lb.h,S.px);lb.l=Math.min(lb.l,S.px)}}
+  if(BMS&&S.px&&!S.demo&&v.length){const lb=v[v.length-1],now=Date.now(),A=BQ.Asset,open=ISB()||!A||A.liveNow();
+    // the forming candle follows the live price; a new one starts on the market's own grid (stocks: 9:30 New York session), never while the market is closed
+    const bt=ISB()||!A?Math.floor(now/BMS)*BMS:A.candleStart(now,BMS);
+    if(now<lb.t+BMS){if(open){lb.c=S.px;lb.h=Math.max(lb.h,S.px);lb.l=Math.min(lb.l,S.px)}}
+    else if(open&&Number.isFinite(bt)&&bt>lb.t)v.push({t:bt,o:lb.c,h:Math.max(lb.c,S.px),l:Math.min(lb.c,S.px),c:S.px});}
   const last=v[v.length-1];
   const bar=c=>({time:Math.floor(c.t/1000),open:c.o,high:c.h,low:c.l,close:c.c});
   const vb=c=>({time:Math.floor(c.t/1000),value:c.v||0,color:c.c>=c.o?'rgba(38,166,154,.5)':'rgba(239,83,80,.5)'});
@@ -882,6 +889,7 @@ function drawForecast() {
 }
 $('fcbtn').onclick = safe('forecast', () => { S.fcOn = !S.fcOn; $('fcbtn').textContent = S.fcOn ? 'Forecast ✓' : 'Forecast'; if (S.fcOn) drawForecast(); else { ['fc', 'fch', 'fcl'].forEach(k => { try { setLine(k, null); } catch (e) {} }); $('fcmsg').hidden = true; } });
 $('winsel').onclick = safe('window', e => { const b = e.target.closest('button'); if (!b) return; W = +b.dataset.w * 60000; LS('oracle.mkt', +b.dataset.w); S.viewNew = true; S.drawSig = null; safeRender(); });
+if (BQ.Asset) BQ.Asset.chartTf = cur.k;
 initLW(); chartButtons(); drawUI(); buildView(); selTF(); watchView(); safeRender();
 timer = setInterval(() => { if (!document.hidden) safeRender(); }, 1000);
 return {
