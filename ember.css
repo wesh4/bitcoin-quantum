@@ -186,3 +186,54 @@ input,select,textarea{color:#fff!important}
   .bnav svg{display:none!important}
   .bnav a.on,.bnav a[aria-current]{color:#fff!important;background:linear-gradient(90deg,rgba(255,98,54,.26),rgba(255,190,90,.18))!important;box-shadow:0 0 18px -6px rgba(255,98,54,.6)}
 }
+/* ---------- Trading Simulator (owner request, Dec 9) ---------- */
+.prmenu{display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;color:inherit;margin:0 0 16px;border-color:rgba(255,150,60,.3)!important;background:linear-gradient(120deg,rgba(255,98,54,.16),rgba(255,190,90,.06) 60%,rgba(12,6,5,.6))!important}
+.prmenu h3{margin:2px 0 6px}.prmenu p{margin:0;color:#d8c6bc;font-size:14px;line-height:1.45;max-width:680px}.prmenu b{white-space:nowrap;color:#ffbe5a;font-weight:500}
+.prmk{display:inline-block;font-size:10px;letter-spacing:.14em;color:#ffbe5a;border:1px solid rgba(255,190,90,.4);border-radius:999px;padding:2px 8px}
+@media(max-width:640px){.prmenu{flex-direction:column;align-items:flex-start}}
+.prpage .prgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:999px){.prpage .prgrid{grid-template-columns:1fr}}
+.prpage .prsym{display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
+.prpage .prchips,.prpage .prpct{display:flex;flex-wrap:wrap;gap:6px}
+.prpage .chip{cursor:pointer;border:1px solid rgba(255,150,60,.18);background:rgba(255,255,255,.03);color:#d8c6bc;border-radius:999px;padding:5px 11px;font-size:12.5px}
+.prpage .chip.on{color:#fff;background:linear-gradient(90deg,rgba(255,98,54,.3),rgba(255,190,90,.2));border-color:rgba(255,150,60,.45)}
+.prpage .chip.u{color:#3ddc97;border-color:rgba(61,220,151,.35)}.prpage .chip.d{color:#ff6b6f;border-color:rgba(255,90,95,.35)}
+.prq{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:4px 0 8px}.prq .prqp{font-size:24px;font-weight:300;text-align:right;font-variant-numeric:tabular-nums}
+.prq .prqba{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#c4ada2}.prq .note{grid-column:1/-1;margin:0}
+.prform{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 14px;margin:12px 0}
+.prform label{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:#c4ada2}
+.prform input,.prform select{width:100%;min-width:0;font-size:15px}
+.prform .prrow{display:flex;gap:6px}.prform .prrow input{flex:1}.prform .prrow select{width:auto;flex:none}
+.prform label.tg{flex-direction:row;align-items:center;grid-column:1/-1}
+.prprev{width:100%;font-size:13px}.prprev th,.prprev td{padding:6px 8px;text-align:left;white-space:nowrap}.prprev small{font-size:11.5px}
+.prbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.prbtns button,.prgo{border:0;border-radius:14px;padding:15px 10px;font:500 16px/1 Inter,var(--sans);cursor:pointer;color:#fff;letter-spacing:.02em}
+.prlong{background:linear-gradient(180deg,#1fae74,#138a5a);box-shadow:0 8px 24px -10px rgba(61,220,151,.6)}
+.prshort{background:linear-gradient(180deg,#e2474c,#b5262b);box-shadow:0 8px 24px -10px rgba(255,90,95,.6)}
+.prgo{background:linear-gradient(90deg,#ff6236,#ffa64a);padding:15px 22px;white-space:nowrap;box-shadow:0 10px 30px -10px rgba(255,98,54,.7)}
+.prbtns button:active,.prgo:active{transform:translateY(1px)}
+.prstart{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.prstart h3{margin:0 0 4px}
+.prsesc .tiles{margin-bottom:8px}.prsesb{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap}.prsesb .warn{margin:0;flex:1;color:#f5b942}
+.prnote{margin:0 0 14px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,150,60,.25);background:rgba(20,10,8,.85);font-size:14px}
+.prnote.u{border-color:rgba(61,220,151,.35)}.prnote.d{border-color:rgba(255,90,95,.4)}
+.prpos{display:flex;flex-direction:column;gap:10px}
+.prp{border:1px solid rgba(255,150,60,.14);border-radius:14px;padding:12px;background:rgba(255,255,255,.02)}
+.prph{display:flex;align-items:center;gap:8px}.prph .prpl{margin-left:auto;font-size:17px;font-variant-numeric:tabular-nums}.prph .prpl small{font-size:12px;opacity:.8}
+.prpk{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:#c4ada2;margin:8px 0}.prpk b{color:#f3e9e2;font-weight:500}.prpk b.d{color:#ff6b6f}.prpk b.u{color:#3ddc97}
+.prpb{display:flex;gap:8px;flex-wrap:wrap}.prx{border-color:rgba(255,90,95,.4)!important}
+.predit{margin-top:12px;padding:12px;border-radius:14px;border:1px solid rgba(255,190,90,.3);background:rgba(255,190,90,.05)}
+.prtr{display:grid;grid-template-columns:1fr auto auto;gap:10px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.05);font-size:13.5px}
+.prcal .r{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.pcg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.pch{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9d8a80;text-align:center;padding:4px 0}
+.pcd{min-height:74px;border:1px solid rgba(255,255,255,.06);border-radius:12px;background:rgba(255,255,255,.02);color:#d8c6bc;display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:7px 8px;text-align:left;cursor:pointer;font:inherit;min-width:0}
+.pcd.x{border:0;background:none;cursor:default}
+.pcd i{font-style:normal;font-size:12px;color:#9d8a80}.pcd b{font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pcd small{font-size:10.5px;color:#9d8a80}
+.pcd.u{background:rgba(61,220,151,.1);border-color:rgba(61,220,151,.3)}.pcd.u b{color:#3ddc97}
+.pcd.d{background:rgba(255,90,95,.1);border-color:rgba(255,90,95,.32)}.pcd.d b{color:#ff6b6f}
+.pcd.now{box-shadow:inset 0 0 0 1px #ffbe5a}.pcd.sel{outline:2px solid rgba(255,190,90,.7);outline-offset:1px}
+@media(max-width:640px){.pcg{gap:3px}.pcd{min-height:56px;padding:5px 4px;border-radius:9px}.pcd b{font-size:11px}.pcd small{display:none}}
+.prset summary{cursor:pointer;font-size:16px}.prnotes{margin:10px 0 0;padding-left:18px;color:#d0beb4;font-size:13.5px;line-height:1.5}.prnotes li{margin:6px 0}
+.prpage .pramt{display:flex;flex-direction:column;gap:6px}.prpage .pramt label{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:#c4ada2}
+.pcd b{white-space:nowrap}
+@media(max-width:640px){.prpage .tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pcd b{font-size:10.5px;letter-spacing:-.02em}}

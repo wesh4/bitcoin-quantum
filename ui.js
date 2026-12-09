@@ -844,6 +844,7 @@ function deskHero() {
 const trendRows = L => L.map(x => [{ h: `<button type="button" class="alink" data-act="pickStock" data-v="${esc(x.sym)}" data-n="${esc(x.name || x.sym)}">${esc(x.sym)}</button>` }, x.name || '', fmtPx(x.price, 2), { v: (x.pct >= 0 ? '+' : '') + x.pct.toFixed(2) + '%', c: sgnCls(x.pct) }, x.rv ? x.rv.toFixed(1) + '×' : '—']);
 page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
   html: () => `<section class="hero"><div class="hd"><h1>Main Menu</h1><p class="lede">Pick a market. Bitcoin runs the full forecasting desk with its learning agents. Ethereum, Solana and stocks get the Pro Chart, Smart Money, Price Paths and the Chart Trader. Paper only; not financial advice.</p></div></section>
+  <a class="card prmenu" href="#practice"><div><span class="prmk">NEW</span><h3>Trading Simulator</h3><p>Practice day trading with live prices: $500 every session, long or short any crypto or stock, stop loss and take profit, and a daily calendar of your wins and losses.</p></div><b>Open simulator →</b></a>
   <div class="mtabs">${K.seg('menuTab', [['crypto', 'Crypto'], ['stocks', 'Stocks']], AM.tab)}</div>
   ${AM.tab === 'crypto' ? K.slot('mn-crypto') : `<section class="card"><h3>Search stocks</h3><div class="srch"><input id="stk-q" type="search" data-act="stkType" placeholder="Ticker or company, e.g. NVDA or Tesla (typos are fine)" autocomplete="off" spellcheck="false" value="${esc(AM.typed || BQ.Asset.menu.search.q)}"><button type="button" data-act="stkSearch">Search</button></div>${K.slot('mn-sugg')}${K.slot('mn-search')}</section>${K.slot('mn-trend')}`}`,
   slots: {
@@ -872,6 +873,137 @@ page({ id: 'menu', title: 'Main Menu', cls: 'menupage',
     stkType: b => { AM.typed = b.value || ''; if (BQ.Asset.menu.search.q !== AM.typed.trim()) BQ.Asset.menu.search.res = null; update(true); },
   },
 });
+/* ---------- Trading Simulator (owner request, Dec 9): practice day trading, $500 per session, paper money only ---------- */
+const PR = { kind: (() => { try { return localStorage.getItem('bq.prKind') || 'crypto'; } catch (e) { return 'crypto'; } })(), mon: 0, day: null, edit: null };
+const Pr = () => BQ.Practice;
+const $$ = v => (v < 0 ? '−' : '') + '$' + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const $s = v => (v >= 0 ? '+' : '−') + '$' + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const pxf = v => fin(v) ? v.toLocaleString('en-US', { minimumFractionDigits: v < 1 ? 5 : v < 10 ? 4 : 2, maximumFractionDigits: v < 1 ? 5 : v < 10 ? 4 : 2 }) : '—';
+const held = ms => { const m = Math.round(ms / 60000); return m < 60 ? m + ' min' : m < 1440 ? Math.floor(m / 60) + ' h ' + (m % 60) + ' min' : Math.floor(m / 1440) + ' d'; };
+const prNum = id => { const e = document.getElementById(id); const v = e && e.value !== '' ? +e.value : NaN; return v; };
+const prLevels = (side, px) => { const m = id => (document.getElementById(id) || {}).value, sl = prNum('pr-sl'), tp = prNum('pr-tp');
+  const lv = (v, mode, sgn) => !fin(v) || v <= 0 ? null : mode === 'px' ? v : px * (1 + sgn * v / 100);
+  return { sl: lv(sl, m('pr-slm'), -side), tp: lv(tp, m('pr-tpm'), side) }; };
+const prOrder = side => { const P = Pr(), a = P.sel; const px = a && P.fill(a, side); const L = prLevels(side, px || 0); P.order(side, { usd: prNum('pr-amt'), lev: prNum('pr-lev') || 1, sl: L.sl, tp: L.tp }); update(true); };
+const whyCls = w => /Take profit/.test(w) ? 'u' : /Stop|Liquid/.test(w) ? 'd' : '';
+page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
+  html: () => { const P = Pr(), L = PR.kind === 'crypto' ? P.CRYPTO : P.STOCKS, sym = P.sel && P.sel.kind === PR.kind ? P.sel.sym : '';
+    return `<section class="hero"><div class="hd"><h1>Trading Simulator</h1><p class="lede">Practice day trading with live prices and paper money. Every session starts with $${(+P.S.set.start || 500).toFixed(0)}. Go long or short on any crypto or US stock, set a stop loss and a take profit, and see each day's wins and losses on the calendar. Practice only; no real orders; not financial advice.</p></div></section>
+    ${K.slot('pr-ses')}${K.slot('pr-msg')}
+    <div class="prgrid">
+      <section class="card prticket"><h3>New trade</h3>
+        <div class="prsym">${K.seg('prKind', [['crypto', 'Crypto'], ['stock', 'Stocks']], PR.kind)}
+          <div class="srch"><input id="pr-q" type="search" placeholder="${PR.kind === 'crypto' ? 'Any coin, e.g. BTC, DOGE, PEPE' : 'Any US stock or ETF, e.g. NVDA, SPY'}" value="${esc(sym)}" autocomplete="off" spellcheck="false" autocapitalize="characters"><button type="button" class="btn" data-act="prLoad">Load</button></div>
+          <div class="prchips">${L.map(s => `<button type="button" class="chip${s === sym ? ' on' : ''}" data-act="prPick" data-v="${s}">${s}</button>`).join('')}</div></div>
+        ${K.slot('pr-quote')}${K.fig('pr-fig', 230)}
+        <div class="prform">
+          <div class="pramt"><label>Amount (your money, $)<input id="pr-amt" type="number" min="1" step="1" value="100" inputmode="decimal"></label>
+          <div class="prpct">${[10, 25, 50, 100].map(v => `<button type="button" class="chip" data-act="prPct" data-v="${v}">${v}%</button>`).join('')}</div></div>
+          <label>Leverage<select id="pr-lev">${(PR.kind === 'crypto' ? [1, 2, 3, 5, 10] : [1, 2, 4]).map(v => `<option value="${v}">${v}×${v === 1 ? ' (none)' : ''}</option>`).join('')}</select></label>
+          <label>Stop loss<span class="prrow"><input id="pr-sl" type="number" step="any" min="0" value="1" placeholder="none"><select id="pr-slm"><option value="pct">% away</option><option value="px">price</option></select></span></label>
+          <label>Take profit<span class="prrow"><input id="pr-tp" type="number" step="any" min="0" value="2" placeholder="none"><select id="pr-tpm"><option value="pct">% away</option><option value="px">price</option></select></span></label>
+        </div>
+        ${K.slot('pr-prev')}
+        <div class="prbtns"><button type="button" class="prlong" data-act="prBuy">▲ Buy / Long</button><button type="button" class="prshort" data-act="prSell">▼ Sell / Short</button></div>
+      </section>
+      <div class="prside"><section class="card"><h3>Open positions</h3>${K.slot('pr-pos')}<div id="pr-editbox"></div></section>${K.slot('pr-today')}</div>
+    </div>
+    ${K.slot('pr-cal')}${K.slot('pr-day')}${K.slot('pr-stats')}
+    <details class="card prset" id="pr-set"><summary>Settings and how the fills work</summary>
+      <div class="prform">
+        <label>Money per session ($)<input type="number" min="50" step="50" data-prs="start" value="${+P.S.set.start || 500}"></label>
+        <label>Crypto fee per side (%)<input type="number" min="0" step="0.01" data-prs="feeC" value="${P.S.set.feeC}"></label>
+        <label>Stock fee per side (%)<input type="number" min="0" step="0.01" data-prs="feeS" value="${P.S.set.feeS}"></label>
+        <label class="tg"><input type="checkbox" data-prs="autoClose"${P.S.set.autoClose ? ' checked' : ''}> Close stock trades at 4:00 PM New York (day trading)</label>
+      </div>
+      <ul class="prnotes">
+        <li><b>Crypto</b> fills at the real best ask (buy) or best bid (sell) on Crypto.com, refreshed every 2.5 seconds, so you pay the real spread. The default 0.10% fee per side is a typical exchange taker fee; set yours.</li>
+        <li><b>Stocks</b> use Twelve Data's 1-minute prices (refreshed once a minute on the free plan) plus a modeled spread of at least 1 cent. Most US brokers charge no commission, so the fee starts at 0. Stock orders only while the market is open (9:30 AM–4:00 PM New York, weekdays).</li>
+        <li><b>Stops</b> fill at the first price seen past them, so fast moves can fill worse than your stop (slippage), like a real stop-market order. <b>Targets</b> fill at their price or better. If one candle touches both, the stop counts first.</li>
+        <li><b>Leverage</b> multiplies the position (crypto up to 10×, stocks up to 4×). You are liquidated about 90% of the way to losing your whole amount, and lose that amount.</li>
+        <li><b>Page closed?</b> When you come back, the candles for the time you were away decide whether a stop or target was hit and when.</li>
+        <li><b>Real-world check:</b> in the US, shorting stocks needs a margin account, and 4 or more same-day stock round trips in 5 business days with under $25,000 marks you a pattern day trader. This simulator warns you but lets you practice.</li>
+      </ul></details>`; },
+  slots: {
+    'pr-ses': () => { const P = Pr(), S = P.S;
+      if (!S.loaded) return K.wait('Loading your simulator history…');
+      if (!S.ses) return `<section class="card prstart"><div><h3>No session running</h3><p class="sub">Start a session to get $${(+S.set.start || 500).toFixed(0)} of paper money. End it whenever you are done; each session is saved to your calendar.</p></div><button type="button" class="prgo" data-act="prStart">Start session · $${(+S.set.start || 500).toFixed(0)}</button></section>`;
+      const tr = P.sesTrades(), st = P.stats(tr), eq = P.equity(), pl = eq - S.ses.bal0, pdt = P.pdt();
+      return `<section class="card prsesc"><div class="tiles">${K.tileH('Equity', `<span class="${sgnCls(pl)}">${$$(eq)}</span>`, 'started with ' + $$(S.ses.bal0))}${K.tile('Free cash', $$(S.ses.cash), S.pos.length ? S.pos.length + ' open' : 'nothing open')}${K.tileH('Session P&L', `<span class="${sgnCls(pl)}">${$s(pl)}</span>`, ((pl / S.ses.bal0) * 100).toFixed(2) + '%')}${K.tile('Trades', String(st.n), st.n ? `${st.w} won · ${st.l} lost` : 'none yet')}${K.tile('Running', held(Date.now() - S.ses.start), new Date(S.ses.start).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }))}</div>
+        <div class="prsesb">${pdt >= 4 ? `<p class="note warn">Real-world check: ${pdt} same-day stock round trips this week. Under $25,000 a US broker would flag you as a pattern day trader.</p>` : ''}<button type="button" class="btn" data-act="prEnd">End session</button></div></section>`; },
+    'pr-msg': () => { const n = Pr().note; return n && Date.now() - n.t < 12000 ? `<p class="prnote ${n.cls}">${esc(n.txt)}</p>` : ''; },
+    'pr-quote': () => { const P = Pr(), a = P.sel; if (!a) return '<p class="note">Pick a symbol above.</p>'; const q = P.quote(a) || {};
+      if (q.loading && !fin(q.last)) return K.wait('Loading ' + a.sym + '…'); if (q.err && !fin(q.last)) return `<p class="errt">${esc(q.err)}</p>`; if (!fin(q.last)) return K.wait('Waiting for ' + a.sym + '…');
+      const sp = q.ask - q.bid, open = a.kind === 'crypto' || BQ.Asset.marketOpen(), old = P.stale(a);
+      return `<div class="prq"><div><b>${esc(a.sym)}</b> <small>${a.kind === 'crypto' ? esc((q.inst || '').replace('_', '/')) + ' · Crypto.com' : 'US stock · Twelve Data'}</small></div><div class="prqp">${pxf(q.last)}${fin(q.chg) && a.kind === 'crypto' ? ` <small class="${sgnCls(q.chg)}">${q.chg >= 0 ? '+' : ''}${(q.chg * 100).toFixed(2)}% 24h</small>` : ''}</div>
+        <div class="prqba"><span>Bid <b class="d">${pxf(q.bid)}</b></span><span>Ask <b class="u">${pxf(q.ask)}</b></span><span>Spread ${pxf(sp)} (${(sp / q.last * 100).toFixed(3)}%${a.kind === 'stock' ? ', modeled' : ''})</span></div>
+        <p class="note">${!open ? 'Market closed: stock orders open at 9:30 AM New York.' : old ? 'Price is updating…' : a.kind === 'crypto' ? 'Live · updates every 2.5 s' : 'Live · 1-minute prices'}</p></div>`; },
+    'pr-prev': () => { const P = Pr(), a = P.sel, q = a && P.quote(a); if (!q || !fin(q.last)) return '';
+      const usd = prNum('pr-amt'), lev = prNum('pr-lev') || 1; if (!(usd > 0)) return '<p class="note">Enter an amount.</p>';
+      const fr = (a.kind === 'crypto' ? P.S.set.feeC : P.S.set.feeS) / 100, size = usd * lev, fee = size * fr;
+      const col = side => { const px = P.fill(a, side), L = prLevels(side, px), qty = size / px, liq = P.liqPx(side, px, lev), out = x => side * (x - px) * qty - x * qty * fr - fee;
+        const risk = L.sl ? out(L.sl) : null, rew = L.tp ? out(L.tp) : null;
+        return `<td>${pxf(px)}</td><td>${L.sl ? pxf(L.sl) + ` <small class="d">${$s(risk)}</small>` : '—'}</td><td>${L.tp ? pxf(L.tp) + ` <small class="u">${$s(rew)}</small>` : '—'}</td><td>${risk && rew ? (rew / -risk).toFixed(2) : '—'}</td>${lev > 1 ? `<td>${pxf(liq)}</td>` : ''}`; };
+      return `<p class="sub">Position size ${$$(size)}${lev > 1 ? ` (${lev}×)` : ''} · fees about ${$$(fee * 2)} round trip${P.S.ses ? ' · free cash ' + $$(P.S.ses.cash) : ''}</p>
+        <div class="scroll"><table class="prprev"><thead><tr><th></th><th>Entry</th><th>Stop (if hit)</th><th>Target (if hit)</th><th>Reward : risk</th>${lev > 1 ? '<th>Liquidation</th>' : ''}</tr></thead><tbody><tr><th class="u">Long</th>${col(1)}</tr><tr><th class="d">Short</th>${col(-1)}</tr></tbody></table></div>`; },
+    'pr-pos': () => { const P = Pr(), L = P.S.pos; if (!L.length) return '<p class="note">No open positions.</p>';
+      return `<div class="prpos">${L.map(p => { const m = P.mark(p), u = P.upnl(p) - p.fee, r = u / p.margin, q = P.quote(p);
+        return `<div class="prp"><div class="prph"><b>${esc(p.sym)}</b> <span class="chip ${p.side > 0 ? 'u' : 'd'}">${p.side > 0 ? 'LONG' : 'SHORT'}${p.lev > 1 ? ' ' + p.lev + '×' : ''}</span><span class="prpl ${sgnCls(u)}">${$s(u)} <small>${(r * 100).toFixed(2)}%</small></span></div>
+          <div class="prpk"><span>Entry <b>${pxf(p.entry)}</b></span><span>Now <b>${q && fin(q.last) ? pxf(m) : '…'}</b></span><span>Size <b>${$$(p.qty * p.entry)}</b></span><span>Stop <b class="d">${p.sl ? pxf(p.sl) : 'none'}</b></span><span>Target <b class="u">${p.tp ? pxf(p.tp) : 'none'}</b></span>${p.liq ? `<span>Liq. <b class="d">${pxf(p.liq)}</b></span>` : ''}<span>Open <b>${held(Date.now() - p.t)}</b></span></div>
+          <div class="prpb"><button type="button" class="btn" data-act="prEdit" data-v="${p.id}">Edit stop / target</button><button type="button" class="btn prx" data-act="prClose" data-v="${p.id}">Close at market</button></div></div>`; }).join('')}</div>`; },
+    'pr-today': () => { const P = Pr(), d = P.dayOf(Date.now()), L = P.on(d).slice(-6).reverse(); if (!L.length) return '';
+      return K.card('Closed today', L.map(t => `<div class="prtr"><span><b>${esc(t.sym)}</b> ${t.side > 0 ? 'long' : 'short'}</span><span class="${whyCls(t.why)}">${esc(t.why)}</span><b class="${sgnCls(t.pnl)}">${$s(t.pnl)}</b></div>`).join('')); },
+    'pr-cal': () => { const P = Pr(), now = new Date(), m0 = new Date(now.getFullYear(), now.getMonth() + PR.mon, 1), Y = m0.getFullYear(), Mo = m0.getMonth(), days = new Date(Y, Mo + 1, 0).getDate(), D = P.days(), today = P.dayOf(Date.now());
+      const cells = []; for (let i = 0; i < m0.getDay(); i++) cells.push('<div class="pcd x"></div>');
+      let tot = 0, n = 0, g = 0, r = 0, w = 0;
+      for (let d = 1; d <= days; d++) { const k = Y + '-' + String(Mo + 1).padStart(2, '0') + '-' + String(d).padStart(2, '0'), x = D[k];
+        if (x) { tot += x.pnl; n += x.n; w += x.w; if (x.pnl > 0) g++; else r++; }
+        cells.push(`<button type="button" class="pcd${x ? (x.pnl > 0 ? ' u' : ' d') : ''}${k === today ? ' now' : ''}${k === PR.day ? ' sel' : ''}" data-act="prDay" data-v="${k}"><i>${d}</i>${x ? `<b>${(x.pnl >= 0 ? '+' : '−') + '$' + (Math.abs(x.pnl) >= 100 ? Math.round(Math.abs(x.pnl)).toLocaleString('en-US') : Math.abs(x.pnl).toFixed(2))}</b><small>${x.n} trade${x.n === 1 ? '' : 's'}</small>` : ''}</button>`); }
+      const mname = m0.toLocaleDateString([], { month: 'long', year: 'numeric' });
+      return `<section class="card prcal"><h3>Daily calendar<span class="r"><button type="button" class="btn" data-act="prMon" data-v="-1" aria-label="Previous month">‹</button> ${esc(mname)} <button type="button" class="btn" data-act="prMon" data-v="1" aria-label="Next month"${PR.mon >= 0 ? ' disabled' : ''}>›</button></span></h3>
+        <p class="sub">${n ? `<b class="${sgnCls(tot)}">${$s(tot)}</b> this month · ${n} trade${n === 1 ? '' : 's'} · win rate ${Math.round(w / n * 100)}% · ${g} green day${g === 1 ? '' : 's'}, ${r} red` : 'No trades this month yet.'} Tap a day to see its trades.</p>
+        <div class="pcg">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(x => `<div class="pch">${x}</div>`).join('')}${cells.join('')}</div></section>`; },
+    'pr-day': () => { const P = Pr(), d = PR.day || P.dayOf(Date.now()), L = P.on(d), st = P.stats(L), lab = new Date(d + 'T12:00:00').toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' });
+      if (!L.length) return K.card(lab, '<p class="note">No closed trades on this day.</p>');
+      return K.card(lab, `<div class="tiles">${K.tileH('Day P&L', `<span class="${sgnCls(st.pnl)}">${$s(st.pnl)}</span>`, `${st.n} trade${st.n === 1 ? '' : 's'}`)}${K.tile('Win rate', Math.round(st.wr * 100) + '%', `${st.w} won · ${st.l} lost`)}${K.tile('Average win', st.avgW != null ? $$(st.avgW) : '—')}${K.tile('Average loss', st.avgL != null ? $$(st.avgL) : '—')}${K.tile('Fees', $$(st.fees))}</div>` +
+        K.table(['Closed', 'Symbol', 'Side', 'Entry → exit', 'Size', 'Held', 'Why', 'P&L'], L.slice().reverse().map(t => [new Date(t.t1).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }), t.sym, (t.side > 0 ? 'Long' : 'Short') + (t.lev > 1 ? ' ' + t.lev + '×' : ''), pxf(t.entry) + ' → ' + pxf(t.exit), $$(t.qty * t.entry), held(t.t1 - t.t0), { h: `<span class="${whyCls(t.why)}">${esc(t.why)}</span>` }, { h: `<b class="${sgnCls(t.pnl)}">${$s(t.pnl)}</b>` }]))); },
+    'pr-stats': () => { const P = Pr(), L = P.S.trades; if (!L.length) return ''; const st = P.stats(L), D = Object.entries(P.days()).sort((a, b) => a[1].pnl - b[1].pnl), ses = P.S.sessions.filter(s => s.end);
+      return K.card('All-time practice record', `<div class="tiles">${K.tileH('Total P&L', `<span class="${sgnCls(st.pnl)}">${$s(st.pnl)}</span>`, `${st.n} trade${st.n === 1 ? '' : 's'} over ${D.length} day${D.length === 1 ? '' : 's'}`)}${K.tile('Win rate', Math.round(st.wr * 100) + '%')}${K.tile('Profit factor', st.pf == null ? '—' : st.pf === Infinity ? 'all wins' : st.pf.toFixed(2), 'wins ÷ losses in $')}${K.tile('Avg win / loss', (st.avgW != null ? $$(st.avgW) : '—') + ' / ' + (st.avgL != null ? $$(st.avgL) : '—'))}${K.tile('Best day', D.length ? $s(D[D.length - 1][1].pnl) : '—', D.length ? D[D.length - 1][0] : '')}${K.tile('Worst day', D.length ? $s(D[0][1].pnl) : '—', D.length ? D[0][0] : '')}${K.tile('Sessions finished', String(ses.length), ses.length ? `${ses.filter(s => s.pnl > 0).length} up · ${ses.filter(s => s.pnl <= 0).length} down` : '')}${K.tile('Fees paid', $$(st.fees))}</div>`); },
+  },
+  charts: {
+    'pr-fig': { every: 2500, draw: (g, W, H) => { const P = Pr(), a = P.sel, q = a && P.quote(a);
+      if (!q || !q.bars || q.bars.length < 2) return Ch.empty(g, W, H, a ? 'Loading ' + a.sym + ' candles…' : 'Pick a symbol');
+      const lv = []; for (const p of P.S.pos) if (p.kind === a.kind && p.sym === a.sym) { lv.push({ p: p.entry, color: '#e9dccf', label: (p.side > 0 ? 'Long ' : 'Short ') + 'entry', tag: true, fit: true });
+        if (p.sl) lv.push({ p: p.sl, color: '#ff5a5f', label: 'Stop', tag: true, fit: true }); if (p.tp) lv.push({ p: p.tp, color: '#3ddc97', label: 'Target', tag: true, fit: true }); if (p.liq) lv.push({ p: p.liq, color: '#f5b942', label: 'Liquidation', tag: true }); }
+      return Ch.candles(g, W, H, { bars: q.bars, n: 60, levels: lv, empty: 'Loading candles…' }); } },
+  },
+  onMount: root => { const P = Pr(); P.pageOn = true;
+    if (!P.sel || P.sel.kind !== PR.kind) { let s = null; try { s = JSON.parse(localStorage.getItem('bq.prSel')); } catch (e) {} P.select(PR.kind, s && s.kind === PR.kind ? s.sym : PR.kind === 'crypto' ? 'BTC' : 'NVDA'); }
+    const q = root.querySelector('#pr-q'); if (q) q.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); root.querySelector('[data-act="prLoad"]').click(); } });
+    root.addEventListener('input', e => { if (e.target.closest('.prticket')) update(true); });
+    root.addEventListener('change', e => { const t = e.target; if (t.closest('.prticket')) update(true); const k = t.dataset && t.dataset.prs; if (!k) return;
+      const S = P.S.set; if (k === 'autoClose') S.autoClose = t.checked; else { const v = +t.value; if (fin(v) && v >= 0) S[k] = k === 'start' ? Math.max(50, Math.round(v)) : Math.min(5, v); }
+      P.saveSettings(); update(true); }); },
+  onLeave: () => { const P = Pr(); if (P) P.pageOn = false; PR.edit = null; },
+  events: {
+    prKind: b => { PR.kind = b.dataset.v; try { localStorage.setItem('bq.prKind', PR.kind); } catch (e) {} mount(PAGES.find(p => p.id === 'practice')); },
+    prPick: b => { const q = document.getElementById('pr-q'); if (q) q.value = b.dataset.v; Pr().select(PR.kind, b.dataset.v); try { localStorage.setItem('bq.prSel', JSON.stringify({ kind: PR.kind, sym: b.dataset.v })); } catch (e) {} document.querySelectorAll('.prchips .chip').forEach(c => c.classList.toggle('on', c === b)); update(true); },
+    prLoad: () => { const q = document.getElementById('pr-q'), v = q && q.value.trim().toUpperCase(); if (!v) return; Pr().select(PR.kind, v); try { localStorage.setItem('bq.prSel', JSON.stringify({ kind: PR.kind, sym: v })); } catch (e) {} document.querySelectorAll('.prchips .chip').forEach(c => c.classList.toggle('on', c.dataset.v === v)); update(true); },
+    prPct: b => { const P = Pr(), a = document.getElementById('pr-amt'); if (!P.S.ses || !a) return; const fr = ((P.sel && P.sel.kind === 'stock' ? P.S.set.feeS : P.S.set.feeC) / 100) * (prNum('pr-lev') || 1);
+      a.value = Math.max(0, Math.floor(P.S.ses.cash * (+b.dataset.v / 100) / (1 + fr) * 100) / 100); update(true); },
+    prBuy: () => prOrder(1), prSell: () => prOrder(-1),
+    prStart: () => { Pr().start(); update(true); },
+    prEnd: () => confirmBox(`End this session? Open positions close at the market price and the result goes on today's calendar.`, () => { Pr().end().then(() => update(true)); }),
+    prClose: b => { Pr().close(b.dataset.v).then(() => update(true)); },
+    prEdit: b => { const p = Pr().S.pos.find(x => x.id === b.dataset.v), box = document.getElementById('pr-editbox'); if (!p || !box) return; PR.edit = p.id;
+      box.innerHTML = `<div class="predit"><b>${esc(p.sym)} ${p.side > 0 ? 'long' : 'short'}</b> · now ${pxf(Pr().mark(p))}<div class="prform"><label>Stop loss price<input id="pr-esl" type="number" step="any" value="${p.sl || ''}" placeholder="none"></label><label>Take profit price<input id="pr-etp" type="number" step="any" value="${p.tp || ''}" placeholder="none"></label></div><div class="prpb"><button type="button" class="btn" data-act="prEditSave">Save</button><button type="button" class="btn" data-act="prEditX">Cancel</button></div></div>`; },
+    prEditSave: () => { const g = id => document.getElementById(id).value; Pr().edit(PR.edit, g('pr-esl'), g('pr-etp')); PR.edit = null; document.getElementById('pr-editbox').innerHTML = ''; update(true); },
+    prEditX: () => { PR.edit = null; document.getElementById('pr-editbox').innerHTML = ''; },
+    prMon: b => { PR.mon = Math.min(0, PR.mon + +b.dataset.v); update(true); },
+    prDay: b => { PR.day = b.dataset.v; update(true); const el = document.getElementById('pr-day'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); },
+  },
+});
+
 page({ id: 'asset', title: 'Asset Overview',
   html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>${esc(BQ.Asset.cur.name || BQ.Asset.cur.sym)}</h1><p class="lede">${BQ.Asset.isStock() ? 'US stock prices from FMP (every 2 minutes while the market is open), intraday candles from Twelve Data; each backs up the other.' : 'Live prices from Crypto.com.'} Quick read from the Smart Money, Chart Trader and Price Paths tools on this ${BQ.Asset.isStock() ? 'stock' : 'coin'}. Paper only; not financial advice.</p></div>${K.slot('as-top', 'tiles')}</section>
     <div class="alinks"><a href="#chart">Pro Chart</a><a href="#smc">Smart Money</a><a href="#paths">Price Paths</a><a href="#trader">Chart Trader</a>${BQ.Asset.isBTC() ? '<a href="#overview">Bitcoin desk</a><a href="#m5">5-Minute</a><a href="#m15">15-Minute</a>' : ''}<a href="#menu">Main Menu</a><a href="${tvUrl()}" target="_blank" rel="noopener">Open in TradingView ↗</a></div>
@@ -1270,14 +1402,14 @@ function update(force) {
 
 
 /* ---------- app shell navigation: sidebar (desktop), tab bar + sheet (phone) ---------- */
-const NAVL = { menu: 'Main Menu', asset: 'Asset Overview', overview: 'Bitcoin Desk', paths: 'Price Paths', trader: 'AI Chart Trader', smc: 'Smart Money', flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
+const NAVL = { menu: 'Main Menu', practice: 'Trading Simulator', asset: 'Asset Overview', overview: 'Bitcoin Desk', paths: 'Price Paths', trader: 'AI Chart Trader', smc: 'Smart Money', flow: 'Order Flow', sim: 'Session Replay', vs: 'Bitcoin vs Markets', pm: 'Prediction Markets', tour: 'Engine Tournament', desk: 'Quant Desk', chart: 'Pro Chart', city: 'Quantum City', brain: 'What Obsidian Is Learning', m5: '5-Minute Market', m15: '15-Minute Market', day: 'Day-Trading Terminal', overview: 'Overview', compare: 'Comparison', tracker: 'Live Bitcoin Tracker', agents: 'AI Agent Center', options: 'Options Analytics', vol: 'Volatility Intelligence', liq: 'Liquidity Analytics', structure: 'Market Structure', models: 'Quantitative Models', perf: 'Performance & Backtesting', config: 'Settings' };
 const NAVK = { m5: '#ffd68c', m15: '#ff9f6a', day: '#ff6a4a', city: '#8fe3ea', chart: '#ffbe5a', brain: '#ff6236' };
-const ICO = { more: 'M4 6h16M4 12h16M4 18h16', menu: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', asset: 'M3 17l5-5 4 4 8-8M15 8h5v5', paths: 'M3 12h4M7 12l14-8M7 12l14 0M7 12l14 8', trader: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v4l3 2M3 12h2M19 12h2', smc: 'M3 17l5-6 4 4 4-8 5 6M3 21h18', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
+const ICO = { more: 'M4 6h16M4 12h16M4 18h16', practice: 'M4 19V9M9 19V5M14 19v-7M19 19V8M3 21h18', menu: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', asset: 'M3 17l5-5 4 4 8-8M15 8h5v5', paths: 'M3 12h4M7 12l14-8M7 12l14 0M7 12l14 8', trader: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v4l3 2M3 12h2M19 12h2', smc: 'M3 17l5-6 4 4 4-8 5 6M3 21h18', flow: 'M3 5h18M3 9h12M3 13h16M3 17h8M3 21h14', sim: 'M5 3l14 9-14 9z', vs: 'M3 17l5-5 4 3 9-9M3 21h18M15 6h6v6', pm: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', tour: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4', desk: 'M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 2 2 4-4',  overview: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', chart: 'M6 3v18M4 8h4v7H4zM12 3v18M10 6h4v9h-4zM18 5v14M16 9h4v6h-4z', m5: 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', m15: 'M12 3a9 9 0 1 0 9 9M12 7v5h5M16 3h5v5', day: 'M3 17l6-6 4 4 8-8M15 7h6v6',
   city: 'M3 21h18M5 21V9l5-3v15M10 21V4l9 5v12M13 11h3M13 15h3', brain: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M5 7.5h14M5 16.5h14M12 12m-1.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0', compare: 'M8 3v18M16 3v18M3 8h5M16 16h5', tracker: 'M3 12h4l3-8 4 16 3-8h4', agents: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-2-5.6-5-6.5', options: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
   vol: 'M2 12c3-8 5-8 8 0s5 8 8 0c1-2.5 2-4 4-4', liq: 'M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z', structure: 'M4 20l5-8 4 5 7-13M16 4h4v4', models: 'M7 7h10v10H7zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3', perf: 'M4 20h16M7 16v-5M12 16V6M17 16v-8', config: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z' };
 const ico = id => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[id] || ICO.overview}"/></svg>`;
 const navA = (id, short) => `<a href="#${id}" data-nav="${id}"${NAVK[id] ? ` style="--k:${NAVK[id]}"` : ''}>${ico(id)}<span>${esc(short || NAVL[id])}</span>${NAVK[id] && !short ? '<i></i>' : ''}</a>`;
-const GROUPS = [['Start', ['menu', 'asset']], ['Markets', ['overview', 'desk', 'chart', 'smc', 'trader', 'paths', 'flow', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
+const GROUPS = [['Start', ['menu', 'practice', 'asset']], ['Markets', ['overview', 'desk', 'chart', 'smc', 'trader', 'paths', 'flow', 'm5', 'm15', 'day', 'pm', 'sim']], ['Intelligence', ['city', 'brain', 'agents', 'compare', 'vs']], ['Analytics', ['tracker', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'tour']], ['System', ['config']]];
 function buildNav() {
   const brand = document.querySelector('.brand svg'), side = $('#side');
   side.innerHTML = `<a class="sbrand" href="#overview">${brand ? brand.outerHTML : ''}<div>${(document.querySelector('.brand .wm') || {}).outerHTML || '<b>Lodestar</b>'}<small>Crypto and stock intelligence</small></div></a>` + GROUPS.map(([h, ids]) => `<h6>${esc(h)}</h6>` + ids.filter(id => PAGES.some(p => p.id === id)).map(id => navA(id)).join('')).join('') + `<p class="sfoot">Statistical forecasts, not financial advice. Paper trading only.</p>`;
