@@ -2,6 +2,8 @@
 
 **Name:** Lodestar (owner choice, Dec 8; the star you steer by). Shown on the login, top bar and browser tab. Internal names are unchanged: the repository, the `BQ` code namespace, database keys and the hub note `Bitcoin Quantum.md`.
 
+**Logo:** a tall candle (the stem) and a short candle (the foot) form an L, made of light, with the login screen's beams converging behind it (`img/logo.svg`; `img/logo-icon.svg` is the small version without beams for the top bar and browser tab). The name is written L✦DESTAR, the star standing in for the O.
+
 How the bot looks, and why. Set by the owner on 2026-12-08 after comparing mockups in the design canvas "Bitcoin Quantum: five looks".
 
 ## The ember theme

@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-08: New logo (owner choice, "E · full bleed"): two glowing candles forming an L in the login screen's converging light; the name is written L✦DESTAR (the star is the O) in the top bar, phone header and login. Files `img/logo.svg`, `img/logo-icon.svg`. See [[Look and Feel]].
 - 2026-12-08: Renamed on screen to **Lodestar** (owner choice): login, top bar, browser tab, page texts; the Overview title is now Bitcoin Desk. Internal names stay (repository, `BQ` code namespace, database keys, and the hub note `Bitcoin Quantum.md`, so no Obsidian links break). See [[Look and Feel]].
 - 2026-12-08: New look across the whole bot (owner choice from the design mockups): the login screen's ember colours, glass panels, pill controls and a Bitcoin Desk hero; no features changed, Pro Chart untouched; the sidebar is replaced by tabs in the top bar (every page still under All sections). What Obsidian Is Learning becomes a zoomable solar system of the vault's folders with live panels (note map kept). See [[Look and Feel]].
 - 2026-12-08: Entry screen accepts FRBR, frbr, 123 or wes (any upper/lower case; phone keyboards no longer force capitals).

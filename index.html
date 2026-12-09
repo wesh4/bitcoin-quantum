@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lodestar</title>
+<link rel="icon" type="image/svg+xml" href="img/logo-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@200;300;400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -74,8 +75,15 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);ov
 <div class="chrome">
   <header class="top">
     <a class="brand" href="#overview" aria-label="Lodestar overview">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.8" fill="#e8eef5"/><path d="M16 9.4a6.6 6.6 0 0 1 6.6 6.6" fill="none" stroke="#27d3f5" stroke-width="2.6" stroke-linecap="round"/><path d="M5.6 16A10.4 10.4 0 0 1 16 5.6M26.4 16A10.4 10.4 0 0 1 16 26.4" fill="none" stroke="#a78bfa" stroke-width="2.6" stroke-linecap="round"/><path d="M16 2.2A13.8 13.8 0 0 1 29.8 16M2.2 16A13.8 13.8 0 0 0 9 27.9" fill="none" stroke="#ff9f43" stroke-width="2.6" stroke-linecap="round"/></svg>
-      <div><b>Lodestar</b><span>Crypto and stock intelligence</span></div>
+      <svg class="lmk" viewBox="0 0 200 200" aria-hidden="true"><defs>
+<linearGradient id="hotls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf4"/><stop offset=".35" stop-color="#ffd2a8"/><stop offset="1" stop-color="#ff5a3a"/></linearGradient>
+<linearGradient id="warmls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6c4"/><stop offset=".5" stop-color="#ffaa66"/><stop offset="1" stop-color="#ff4a32"/></linearGradient>
+<linearGradient id="wkls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd68c" stop-opacity="0"/><stop offset=".25" stop-color="#ffd68c"/><stop offset=".75" stop-color="#ff963c"/><stop offset="1" stop-color="#ff963c" stop-opacity="0"/></linearGradient>
+<radialGradient id="orbls" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd2b0" stop-opacity=".85"/><stop offset=".3" stop-color="#ff7a4a" stop-opacity=".42"/><stop offset=".65" stop-color="#ff4038" stop-opacity=".1"/><stop offset="1" stop-color="#ff4038" stop-opacity="0"/></radialGradient>
+<filter id="glls" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="gl2ls" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs><circle cx="100" cy="120" r="96" fill="url(#orbls)"/><line x1="82" y1="4" x2="82" y2="196" stroke="#ffcf8a" stroke-width="3.6" stroke-linecap="round"/><rect x="69.0" y="22" width="26" height="138" rx="5.7" fill="url(#hotls)"/><line x1="122" y1="100" x2="122" y2="178" stroke="#ffcf8a" stroke-width="3.6" stroke-linecap="round"/><rect x="109.0" y="124" width="26" height="36" rx="5.7" fill="url(#warmls)"/></svg>
+      <div><b class="wm" aria-label="Lodestar">L<i class="wmo" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100.00,8.00 Q105.33,94.67 158.00,100.00 Q105.33,105.33 100.00,192.00 Q94.67,105.33 42.00,100.00 Q94.67,94.67 100.00,8.00 Z" fill="#fff4ec"/></svg></i>DESTAR</b><span>Crypto and stock intelligence</span></div>
     </a>
     <nav class="tnav" id="tnav" aria-label="Main sections"></nav>
     <a class="apill" id="apill" href="#menu" title="Change asset (Main Menu)">BTC</a>

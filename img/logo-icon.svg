@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs>
+<linearGradient id="hotls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf4"/><stop offset=".35" stop-color="#ffd2a8"/><stop offset="1" stop-color="#ff5a3a"/></linearGradient>
+<linearGradient id="warmls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6c4"/><stop offset=".5" stop-color="#ffaa66"/><stop offset="1" stop-color="#ff4a32"/></linearGradient>
+<linearGradient id="wkls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd68c" stop-opacity="0"/><stop offset=".25" stop-color="#ffd68c"/><stop offset=".75" stop-color="#ff963c"/><stop offset="1" stop-color="#ff963c" stop-opacity="0"/></linearGradient>
+<radialGradient id="orbls" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd2b0" stop-opacity=".85"/><stop offset=".3" stop-color="#ff7a4a" stop-opacity=".42"/><stop offset=".65" stop-color="#ff4038" stop-opacity=".1"/><stop offset="1" stop-color="#ff4038" stop-opacity="0"/></radialGradient>
+<filter id="glls" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="gl2ls" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs><circle cx="100" cy="120" r="96" fill="url(#orbls)"/><line x1="82" y1="4" x2="82" y2="196" stroke="#ffcf8a" stroke-width="3.6" stroke-linecap="round"/><rect x="69.0" y="22" width="26" height="138" rx="5.7" fill="url(#hotls)"/><line x1="122" y1="100" x2="122" y2="178" stroke="#ffcf8a" stroke-width="3.6" stroke-linecap="round"/><rect x="109.0" y="124" width="26" height="36" rx="5.7" fill="url(#warmls)"/></svg>
