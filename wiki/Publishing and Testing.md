@@ -20,3 +20,6 @@
 - A smoke test visits all 17 pages, on desktop and phone.
 
 Order: test → commit → push → publish → tell the owner what changed. See [[Owner Rules]].
+
+## Click-through audit
+`NODE_PATH=$(npm root -g) LWC=<lightweight-charts.standalone.production.js> node tests/clickall.js <out dir>` clicks every control on every page (desktop and phone) and every Pro Chart combination, and reports script errors, chart warnings, NaN/undefined on screen, sideways overflow, covered buttons, broken images and dialogs that will not close. About 55 minutes for everything; `PAGES=a,b`, `ASSETS=BTC`, `SCEN="market open"` or `NOCHART=1` narrow it. `LWC` points at a local copy of the chart library (`npm pack lightweight-charts@4.2.0`), because the test browser cannot reach unpkg; without it the chart runs its fallback and the test says so.
