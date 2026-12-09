@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-08: Renamed on screen to **Lodestar** (owner choice): login, top bar, browser tab, page texts; the Overview title is now Bitcoin Desk. Internal names stay (repository, `BQ` code namespace, database keys, and the hub note `Bitcoin Quantum.md`, so no Obsidian links break). See [[Look and Feel]].
 - 2026-12-08: New look across the whole bot (owner choice from the design mockups): the login screen's ember colours, glass panels, pill controls and a Bitcoin Desk hero; no features changed, Pro Chart untouched; the sidebar is replaced by tabs in the top bar (every page still under All sections). What Obsidian Is Learning becomes a zoomable solar system of the vault's folders with live panels (note map kept). See [[Look and Feel]].
 - 2026-12-08: Entry screen accepts FRBR, frbr, 123 or wes (any upper/lower case; phone keyboards no longer force capitals).
 - 2026-12-08: Order Flow + Spike Guard (owner spec v1): Pro Chart Order Flow panel and layers for every asset, Spike Guard (STAY OUT on Bitcoin 5m/15m, paper and picks blocked), low-payout rule, low-trust first 2 minutes, Obsidian notes. Backtest: absorption no edge; Spike Guard helps 5m only. Gamma, liquidations, funding not available (no data source); levels marked proxy. See [[output/Order Flow and Spike Guard 2026-12-08]]. Also fixed a chart crash when market-structure breaks were missing.

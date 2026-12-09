@@ -1,6 +1,8 @@
 # Look and Feel
 
-How Bitcoin Quantum looks, and why. Set by the owner on 2026-12-08 after comparing mockups in the design canvas "Bitcoin Quantum: five looks".
+**Name:** Lodestar (owner choice, Dec 8; the star you steer by). Shown on the login, top bar and browser tab. Internal names are unchanged: the repository, the `BQ` code namespace, database keys and the hub note `Bitcoin Quantum.md`.
+
+How the bot looks, and why. Set by the owner on 2026-12-08 after comparing mockups in the design canvas "Bitcoin Quantum: five looks".
 
 ## The ember theme
 - Taken from the login screen: near-black ground, light beams in ember red → orange → amber → peach, a white-hot centre.
