@@ -44,7 +44,7 @@ async function poll(m) {
     BQ.Bus && BQ.Bus.emit('feed', { key: 'pm-' + m, ms: Date.now() - sent });
   } catch (e) {
     const code = (e && e.code) || 'upstream_error'; PM.fails++; PM.err = code;
-    const hard = { needs_reauth: 'Blinko line needs to be reconnected in claude.ai Settings → Connectors.', server_not_connected: 'The Blinko line connector isn’t connected for this account.', approval_required: 'Bitcoin Quantum needs your OK to read the Blinko line connector.' };
+    const hard = { needs_reauth: 'Blinko line needs to be reconnected in claude.ai Settings → Connectors.', server_not_connected: 'The Blinko line connector isn’t connected for this account.', approval_required: 'Lodestar needs your OK to read the Blinko line connector.' };
     if (hard[code]) { PM.state = 'blocked'; PM.note = hard[code]; } else { PM.state = 'retry'; PM.note = 'Line did not answer (' + code + '). Retrying…'; PM.last[m] = Date.now() + Math.min(5 * MIN, 15000 * 2 ** Math.min(4, PM.fails)); }
   } finally { PM.busy[m] = false; }
 }

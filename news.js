@@ -108,7 +108,7 @@ const NW = BQ.News = {
     if (s) { s.fails = (s.fails || 0) + 1; s.err = code; }
     const hard = { needs_reauth: 'CoinGecko needs to be reconnected in claude.ai Settings → Connectors. Then tap Retry.', server_not_connected: 'CoinGecko isn’t connected for this account. Add it in claude.ai Settings → Connectors, then tap Retry.', selection_required: 'Choose which CoinGecko connector to use when Claude asks, then tap Retry.', not_in_manifest: 'CoinGecko was turned off for this page. Allow it, then tap Retry.', blocked_by_policy: 'Your organization’s policy blocks CoinGecko for this page.', consent_required: 'Allow CoinGecko for this page to read Bitcoin headlines, then tap Retry.', server_not_found: 'The CoinGecko connector is no longer available.', not_granted: 'This view has no connector access.', capability_disabled: 'This view has no connector access.', capability_removed: 'This view has no connector access.', user_changed: 'The signed-in account changed. Reload the page.' };
     if (hard[code]) { this.set('blocked', hard[code], code); return; }
-    if (code === 'approval_required') { this.set('approval', 'Bitcoin Quantum needs your OK to read Bitcoin headlines from CoinGecko.', code); return; }
+    if (code === 'approval_required') { this.set('approval', 'Lodestar needs your OK to read Bitcoin headlines from CoinGecko.', code); return; }
     const wait = Math.min(15 * MIN, Math.max(20000, (e && e.retryAfterMs) || 0, 30000 * 2 ** Math.min(5, ((s && s.fails) || 1) - 1)));
     if (s) s.until = Date.now() + wait;
     if (this.state !== 'live') this.set('connecting', 'CoinGecko did not answer (' + code + '). Retrying in ' + U.dur(wait) + '…', code);

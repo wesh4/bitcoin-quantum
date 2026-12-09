@@ -4,10 +4,10 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
 (async () => {
   const dir = path.join(__dirname, '..'), out = process.argv[2] || require('os').tmpdir(), hashes = process.argv.slice(3).length ? process.argv.slice(3) : ['menu'];
   fs.mkdirSync(out, { recursive: true });
-  const b = await chromium.launch(), errs = [];
+  const b = await chromium.launch(), errs = [], LWC = process.env.LWC && fs.readFileSync(process.env.LWC, 'utf8');
   for (const [tag, vp] of [['desk', { width: 1300, height: 900 }], ['phone', { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }]]) {
     const ctx = await b.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, deviceScaleFactor: vp.deviceScaleFactor || 1 });
-    const p = await ctx.newPage();
+    const p = await ctx.newPage(); if (LWC) await p.route(/unpkg\.com\/lightweight-charts/, r => r.fulfill({ status: 200, contentType: 'text/javascript', body: LWC }));
     p.on('pageerror', e => errs.push(tag + ' pageerror: ' + e.message));
     p.on('console', m => { if (m.type() === 'error' && !/fonts\.g|Failed to load resource|unpkg/.test(m.text())) errs.push(tag + ' console: ' + m.text().slice(0, 200)); });
     await p.clock.install({ time: new Date('2026-12-05T14:00:00Z') });

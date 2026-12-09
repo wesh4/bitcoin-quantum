@@ -293,7 +293,7 @@ const S = {
     // labels stay the same size on screen
     const ph = this.phone();
     for (const p of P) { const [x, y] = this.toScr(p.x, p.y), d = p.d * z, n = labelNum(p, md); label(g, x, y + d / 2 + (ph ? 12 : 16), p.name.toUpperCase(), n != null ? String(n) : '', ph ? 9 : 11, false); }
-    label(g, sx0, sy0 + Math.max(34, 34 * z), 'THE BRAIN', '', ph ? 9 : 11, false);
+    label(g, sx0, ph ? sy0 - Math.max(30, 30 * z) : sy0 + Math.max(34, 34 * z), 'THE BRAIN', '', ph ? 9 : 11, false);   // phone: above the sun, clear of the Sessions label
     if (this.sel === 'hub') ring(g, sx0, sy0, Math.max(26, 30 * z));
   },
 };
@@ -302,7 +302,9 @@ function ring(g, x, y, r) { g.strokeStyle = 'rgba(255,214,140,.85)'; g.lineWidth
 function label(g, x, y, txt, num, px, mono) {
   g.font = `${mono ? '400' : '300'} ${px}px ${mono ? '"IBM Plex Mono",monospace' : 'Inter,"IBM Plex Sans",sans-serif'}`; g.textAlign = 'center'; g.textBaseline = 'middle';
   if ('letterSpacing' in g) g.letterSpacing = mono ? '0.5px' : `${Math.round(px * 0.22)}px`;
-  const s = num ? txt + '  ' + num : txt; g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 6; g.fillStyle = '#fff4ec'; g.fillText(s, x, y); g.shadowBlur = 0;
+  const s = num ? txt + '  ' + num : txt, cw = g.canvas.width / (g.getTransform().a || 1), hw = g.measureText(s).width / 2 + 4;
+  if (cw > 2 * hw) x = Math.min(cw - hw, Math.max(hw, x));                     // keep the whole label on the canvas
+  g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 6; g.fillStyle = '#fff4ec'; g.fillText(s, x, y); g.shadowBlur = 0;
   if ('letterSpacing' in g) g.letterSpacing = '0px';
 }
 

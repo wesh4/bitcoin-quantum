@@ -80,7 +80,7 @@ C.candles = (g, W, H, o, inst) => {
 /* ---------- multi-series line chart ---------- */
 C.lines = (g, W, H, o) => {
   const ser = (o.series || []).filter(s => s.x && s.x.length > 1); if (!ser.length) return C.empty(g, W, H, o.empty);
-  const hasR = ser.some(s => s.axis === 'R'), padL = o.padL || (W < 440 ? 40 : 52), padR = hasR ? (W < 440 ? 40 : 52) : 10, padT = o.legend === false ? 8 : 24, padB = o.xLabel ? 30 : 20, cw = W - padL - padR, ch = H - padT - padB;
+  let hasR = ser.some(s => s.axis === 'R'), padL = o.padL || (W < 440 ? 40 : 52), padR = hasR ? (W < 440 ? 40 : 52) : 10, padT = o.legend === false ? 8 : 24, padB = o.xLabel ? 30 : 20, cw = W - padL - padR, ch = H - padT - padB;
   let x0 = Infinity, x1 = -Infinity; const rng = { L: [Infinity, -Infinity], R: [Infinity, -Infinity] };
   for (const s of ser) { const ax = s.axis === 'R' ? 'R' : 'L'; s.x.forEach((xv, i) => { const yv = s.y[i]; if (!U.fin(xv) || !U.fin(yv)) return; x0 = Math.min(x0, xv); x1 = Math.max(x1, xv); rng[ax][0] = Math.min(rng[ax][0], yv); rng[ax][1] = Math.max(rng[ax][1], yv); if (s.y2) { const v2 = s.y2[i]; if (U.fin(v2)) { rng[ax][0] = Math.min(rng[ax][0], v2); rng[ax][1] = Math.max(rng[ax][1], v2); } } }); }
   for (const r of o.refs || []) { const ax = r.axis === 'R' ? 'R' : 'L'; if (U.fin(r.y)) { rng[ax][0] = Math.min(rng[ax][0], r.y); rng[ax][1] = Math.max(rng[ax][1], r.y); } }
@@ -90,6 +90,7 @@ C.lines = (g, W, H, o) => {
   const X = v => padL + (v - x0) / (x1 - x0) * cw, Y = (v, ax) => { const r = rng[ax === 'R' ? 'R' : 'L']; return padT + (r[1] - v) / (r[1] - r[0]) * ch; };
   g.strokeStyle = P.grid; g.lineWidth = 1; g.font = FONTS; g.fillStyle = P.axis; g.textBaseline = 'middle';
   const tl = C.ticks(rng.L[0], rng.L[1], Math.max(3, Math.floor(ch / 42)));
+  if (!o.padL) { const wm = Math.max(0, ...tl.map(v => g.measureText(o.yFmt ? o.yFmt(v) : fmtAxis(v, rng.L[1] - rng.L[0])).width)) + 9; if (wm > padL) { cw -= wm - padL; padL = wm; } }   // room for the widest price label (phone)
   for (const v of tl) { const yy = Math.round(Y(v, 'L')) + 0.5; if (yy < padT - 1 || yy > padT + ch + 1) continue; g.beginPath(); g.moveTo(padL, yy); g.lineTo(padL + cw, yy); g.stroke(); g.textAlign = 'right'; g.fillText(o.yFmt ? o.yFmt(v) : fmtAxis(v, rng.L[1] - rng.L[0]), padL - 5, yy); }
   if (hasR) for (const v of C.ticks(rng.R[0], rng.R[1], Math.max(3, Math.floor(ch / 42)))) { const yy = Y(v, 'R'); if (yy < padT || yy > padT + ch) continue; g.textAlign = 'left'; g.fillText(o.yFmtR ? o.yFmtR(v) : fmtAxis(v, rng.R[1] - rng.R[0]), padL + cw + 5, yy); }
   g.save(); g.beginPath(); g.rect(padL, padT, cw, ch); g.clip();

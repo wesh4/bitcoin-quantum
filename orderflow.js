@@ -108,8 +108,8 @@ function grade() { const d = OF.book.doc; if (!d) return; const B = bars1m(), k 
 OF.draw = (g, right, map) => { if (!OF.anyOn()) return; const ph = map.h, xs = map.x, ys = map.y, phone = map.phone, cap = OF.caps(), now = U.now();
   g.save(); g.beginPath(); g.rect(0, 0, right, ph); g.clip();
   if (OF.on.spike) { const s = isBTC() ? OF.btcSpike() : OF.spikeOf(bars1m().slice(-240));             // shaded bands over spike candles
-    g.fillStyle = 'rgba(255,90,60,.10)'; let lastX = -99; for (const t of s.minutes) { const x0 = xs(t), x1 = xs(t + MIN); if (x0 == null || x1 == null) continue; g.fillRect(x0, 0, Math.max(2, x1 - x0), ph); if (x0 - lastX > 80) { g.fillStyle = 'rgba(255,140,110,.9)'; g.fillText(phone ? 'SPIKE' : 'Spike, stay out', x0 + 3, 12); g.fillStyle = 'rgba(255,90,60,.10)'; } lastX = x0; }
-    if (s.on) { g.fillStyle = 'rgba(255,140,110,.95)'; g.fillText('SPIKE GUARD ON · stay out', 8, 26); } }
+    g.fillStyle = 'rgba(255,90,60,.10)'; let lastX = -99; for (const t of s.minutes) { const x0 = xs(t), x1 = xs(t + MIN); if (x0 == null || x1 == null) continue; g.fillRect(x0, 0, Math.max(2, x1 - x0), ph); if (x0 - lastX > 80) { g.fillStyle = 'rgba(255,140,110,.9)'; g.fillText(phone ? 'SPIKE' : 'Spike, stay out', x0 + 3, ph - 8); g.fillStyle = 'rgba(255,90,60,.10)'; } lastX = x0; }
+    if (s.on) { g.fillStyle = 'rgba(255,140,110,.95)'; g.fillText('SPIKE GUARD ON · stay out', 8, ph - 22); } }
   if (OF.on.heat && isBTC() && BQ.Flow && BQ.Flow.snaps) { const S = BQ.Flow.snaps; let mx = 0; const all = []; for (const s of S) for (const q of s.lv.values()) { all.push(q); if (q > mx) mx = q; }
     all.sort((x, y) => x - y); const med = all[all.length >> 1] || 0;                       // only where liquidity piles up (≥ 2× the usual level), faintly
     for (let i = 0; i < S.length; i++) { const s = S[i], x0 = xs(s.t), x1 = i + 1 < S.length ? xs(S[i + 1].t) : right; if (x0 == null) continue;

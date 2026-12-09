@@ -233,10 +233,10 @@ const Feed = BQ.Feed = {
   order: ['ticker', 'trades', 'book', 'c1m', 'c5m', 'c15m', 'c1h', 'c30m', 'c4h', 'c1D', 'perp'],
   set(state, note, code) { this.state = state; this.note = note || ''; this.code = code || ''; },
   async start() {
-    if (!(window.claude && typeof window.claude.use === 'function')) { this.set('nomcp', 'This view cannot reach your connectors. Open Bitcoin Quantum on claude.ai or in the Claude app.'); return; }
+    if (!(window.claude && typeof window.claude.use === 'function')) { this.set('nomcp', 'This view cannot reach your connectors. Open Lodestar on claude.ai or in the Claude app.'); return; }
     let mcp = null;
     try { mcp = await Promise.race([window.claude.use('mcp'), U.sleep(11000).then(() => null)]); } catch (e) { mcp = null; }
-    if (!mcp) { this.set('nomcp', 'Connector access is not available in this view. Open Bitcoin Quantum from your artifacts on claude.ai or in the Claude app.'); return; }
+    if (!mcp) { this.set('nomcp', 'Connector access is not available in this view. Open Lodestar from your artifacts on claude.ai or in the Claude app.'); return; }
     this.mcp = mcp; this.first();
   },
   async first() {
@@ -270,7 +270,7 @@ const Feed = BQ.Feed = {
     if (s) { s.fails = (s.fails || 0) + 1; s.err = code; }
     const hard = { needs_reauth: 'Crypto.com needs to be reconnected. Reconnect it in claude.ai Settings → Connectors, then tap Retry.', server_not_connected: 'Crypto.com isn’t connected for this account. Add it in claude.ai Settings → Connectors, then tap Retry.', selection_required: 'Choose which Crypto.com connector to use when Claude asks, then tap Retry.', not_in_manifest: 'Crypto.com was turned off for this page. Allow it, then tap Retry.', blocked_by_policy: 'Your organization’s policy blocks Crypto.com for this page.', consent_required: 'Allow Crypto.com for this page, then tap Retry.', server_not_found: 'The Crypto.com connector is no longer available.', not_granted: 'This view has no connector access.', capability_disabled: 'This view has no connector access.', capability_removed: 'This view has no connector access.', user_changed: 'The signed-in account changed. Reload the page.' };
     if (hard[code]) { this.set('blocked', hard[code], code); return; }
-    if (code === 'approval_required') { this.set('approval', 'Bitcoin Quantum needs your OK to read live BTC data from Crypto.com.', code); return; }
+    if (code === 'approval_required') { this.set('approval', 'Lodestar needs your OK to read live BTC data from Crypto.com.', code); return; }
     const wait = Math.min(30000, Math.max(800, (e && e.retryAfterMs) || 1200) * 2 ** Math.min(5, (s && s.fails) || 1));
     if (s) s.until = Date.now() + wait;
     if (first) { this.set('connecting', 'Crypto.com did not answer (' + code + '). Retrying…', code); setTimeout(() => { if (this.state === 'connecting') this.first(); }, wait); }

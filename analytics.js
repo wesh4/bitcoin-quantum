@@ -157,7 +157,7 @@ X.backtest = async (env, progress) => {
     if (res.length % 150 === 0) { if (progress) progress(k / rows.length); await U.sleep(0); }
   }
   const n = res.length, out = { env, n, rows: rows.length, span: rows.length ? [rows[0].t, rows[rows.length - 1].t] : null };
-  if (n < 10) { out.note = `Only ${n} test windows in the available history — not enough for a backtest. History grows while Bitcoin Quantum runs (1-minute archive).`; return out; }
+  if (n < 10) { out.note = `Only ${n} test windows in the available history — not enough for a backtest. History grows while Lodestar runs (1-minute archive).`; return out; }
   let br = 0, br0 = 0, ll = 0, acc = 0, dirN = 0, dirHit = 0; const bins = Array.from({ length: 10 }, () => ({ p: 0, o: 0, n: 0 })), dif = [];
   const cfg = BQ.cfg.paper[env] || BQ.cfg.paper.day, fee = BQ.cfg.paper.fee / 1e4, N = BQ.cfg.paper.notional; let eq = 0, peak = 0, dd = 0, trades = 0, wins = 0; const curve = [];
   for (const q of res) {
