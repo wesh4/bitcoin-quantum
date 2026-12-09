@@ -9,7 +9,7 @@ formed: 2026-12-07
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: -2.19
-updated: 2026-12-08T22:03:49.987Z
+updated: 2026-12-09T15:46:18.756Z
 ---
 # Agent H · Macro Intelligence: worse than a coin flip in US session
 

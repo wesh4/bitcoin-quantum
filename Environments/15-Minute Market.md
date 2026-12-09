@@ -20,6 +20,7 @@ Agents:
 - [[Findings/Fade · Range 60m (15m) in Late US session (15m)|Fade · Range 60m (15m) in Late US session (15m)]] · hypothesis
 - [[Findings/Fade · Range 60m (15m) in US session (15m)|Fade · Range 60m (15m) in US session (15m)]] · hypothesis
 - [[Findings/Fade · RSI 70m (15m) in Late US session (15m)|Fade · RSI 70m (15m) in Late US session (15m)]] · hypothesis
+- [[Findings/15-minute forecast model in US session (15m)|15-minute forecast model in US session (15m)]] · hypothesis
 - [[Findings/Fade · Range 60m (15m) in Europe session (15m)|Fade · Range 60m (15m) in Europe session (15m)]] · hypothesis
 
 Findings from one environment are never applied to another without being tested there.

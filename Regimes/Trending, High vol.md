@@ -6,17 +6,17 @@ tags: [regime]
 | Agent | Forecasts | Right | Trust |
 |---|---|---|---|
 | [[Agents/Agent E · Support & Resistance\|Agent E · Support & Resistance]] | 12 | 100% | ×1.00 |
-| [[Agents/Microstructure agent\|Microstructure agent]] | 16 | 63% | ×1.00 |
-| [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 11 | 64% | ×1.00 |
+| [[Agents/Hurst agent\|Hurst agent]] | 25 | 64% | ×1.00 |
+| [[Agents/Microstructure agent\|Microstructure agent]] | 27 | 59% | ×1.00 |
 | [[Agents/Momentum Analysis Agent\|Momentum Analysis Agent]] | 1 | 100% | ×1.00 |
-| [[Agents/Hurst agent\|Hurst agent]] | 15 | 47% | ×1.00 |
-| [[Agents/Fade · Range 240m\|Fade · Range 240m]] | 5 | 40% | ×1.00 |
+| [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 19 | 53% | ×1.00 |
+| [[Agents/Fade · Range 240m\|Fade · Range 240m]] | 7 | 43% | ×1.00 |
 | [[Agents/Trend Persistence Agent\|Trend Persistence Agent]] | 1 | 0% | ×1.00 |
 | [[Agents/Liquidity Analysis Agent\|Liquidity Analysis Agent]] | 1 | 0% | ×1.00 |
 | [[Agents/Price Distribution Agent\|Price Distribution Agent]] | 1 | 0% | ×1.00 |
 | [[Agents/Agent C · Volume Profile\|Agent C · Volume Profile]] | 18 | 44% | ×1.00 |
-| [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] | 12 | 42% | ×1.00 |
-| [[Agents/Liquidity agent\|Liquidity agent]] | 5 | 20% | ×1.00 |
+| [[Agents/Liquidity agent\|Liquidity agent]] | 8 | 38% | ×1.00 |
+| [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] | 15 | 40% | ×1.00 |
 | [[Agents/Agent D · VWAP\|Agent D · VWAP]] | 17 | 35% | ×1.00 |
 | [[Agents/Agent A · Intraday Trend\|Agent A · Intraday Trend]] | 18 | 33% | ×1.00 |
 | [[Agents/Agent B · Momentum\|Agent B · Momentum]] | 18 | 33% | ×1.00 |

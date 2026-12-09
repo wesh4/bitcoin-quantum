@@ -3,34 +3,34 @@ tags: [market, stocks, trending]
 ---
 # Trending stocks
 
-Last snapshot: 2026-12-08 20:51 UTC. Movers among the 25 watchlist stocks and ETFs (free data plan). See [[Stocks Mode]] and [[Stock Watchlist]].
+Last snapshot: 2026-12-09 15:46 UTC. Movers among the 25 watchlist stocks and ETFs (free data plan). See [[Stocks Mode]] and [[Stock Watchlist]].
 
 ## Top gainers
-- [[RPGL]] Republic Power Group Limited: +59.04% at $16.72
-- [[SPWR]] SunPower Inc.: +43.02% at $5.1200
-- [[SENS]] Senseonics Holdings, Inc.: +26.05% at $11.98
-- [[APPX]] Tradr 2X Long APP Daily ETF: +22.45% at $20.29
-- [[FRHC]] Freedom Holding Corp.: +22.15% at $174.71
-- [[EZGO]] EZGO Technologies Ltd.: +20.29% at $6.3150
-- [[RC]] Ready Capital Corporation: +19.10% at $5.3000
-- [[BBUL]] GraniteShares 2x Long BB Daily ETF: +16.35% at $18.22
+- [[MBX]] MBX Biosciences, Inc. Common Stock: +61.07% at $78.91
+- [[AVXX]] Defiance Daily Target 2X Long AVAV ETF: +56.84% at $15.46
+- [[NUS]] Nu Skin Enterprises, Inc.: +41.55% at $5.1100
+- [[BNAI]] Brand Engagement Network, Inc.: +33.63% at $16.49
+- [[MRAL]] GraniteShares 2x Long MARA Daily ETF: +30.95% at $6.4950
+- [[AVAV]] AeroVironment, Inc.: +28.56% at $134.52
+- [[FXHO]] UTime Limited: +28.48% at $5.9100
+- [[CHWY]] Chewy, Inc.: +28.00% at $26.33
 
 ## Top losers
-- [[FVN]] Future Vision II Acquisition Corp.: -55.70% at $10.50
-- [[AGXI]] Ace Green Holdings, Inc. Common Stock: -40.72% at $77.07
-- [[TANH]] Tantech Holdings Ltd: -39.13% at $18.99
-- [[BUFMX]] Buffalo Mid Cap Fund: -33.21% at $8.6900
-- [[COGT]] Cogent Biosciences, Inc.: -32.07% at $26.13
-- [[CGOAX]] Columbia Small Cap Growth A: -27.09% at $23.12
-- [[RYDE]] Ryde Group Ltd: -24.78% at $29.29
-- [[NXTC]] NextCure, Inc.: -24.68% at $6.5300
+- [[AGXI]] Ace Green Holdings, Inc. Common Stock: -48.00% at $39.00
+- [[MAMA]] Mama's Creations, Inc.: -29.37% at $8.3910
+- [[SCIRX]] Columbia Seligman Technology and Information Fund Class R: -26.92% at $136.48
+- [[SLMCX]] Columbia Seligman Technology and Information Fund Class A: -26.74% at $155.14
+- [[SCMIX]] Columbia Seligman Technology and Information Fund Institutional 2 Class: -26.34% at $191.24
+- [[CCIZX]] Columbia Seligman Technology and Information Fund Class I: -26.32% at $189.33
+- [[CHRN]] ChronoScale Corporation: -24.62% at $8.4800
+- [[APGAX]] AB Large Cap Growth Fund Class A: -23.32% at $71.75
 
 ## Most active (volume vs average)
-- [[NVDA]] NVIDIA Corporation: — normal volume
 - [[SOXL]] Direxion Daily Semiconductor Bull 3X ETF: — normal volume
+- [[NVDA]] NVIDIA Corporation: — normal volume
 - [[IBIT]] iShares Bitcoin Trust ETF: — normal volume
-- [[ANT]] Anthropic PBC: — normal volume
-- [[SNDK]] Sandisk Corporation: — normal volume
-- [[SOFI]] SoFi Technologies, Inc.: — normal volume
+- [[SPCX]] Space Exploration Technologies Corp.: — normal volume
 - [[SOXS]] Direxion Daily Semiconductor Bear 3X ETF: — normal volume
-- [[SPDN]] Direxion Daily S&P 500 Bear 1X ETF: — normal volume
+- [[SNDK]] Sandisk Corporation: — normal volume
+- [[TQQQ]] ProShares UltraPro QQQ: — normal volume
+- [[NU]] Nu Holdings Ltd.: — normal volume

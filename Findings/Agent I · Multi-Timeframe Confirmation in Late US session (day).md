@@ -6,14 +6,14 @@ environment: day
 horizon: intraday
 condition: "Late US session"
 formed: 2026-12-07
-tested_out_of_sample: false
+tested_out_of_sample: true
 knowledge: unverified
 confidence_z: -2.65
-updated: 2026-12-08T22:03:49.987Z
+updated: 2026-12-09T15:46:18.756Z
 ---
 # Agent I · Multi-Timeframe Confirmation: worse than a coin flip in Late US session
 
-**Status:** hypothesis. Waiting for evidence: 0 of 30 later forecasts so far.
+**Status:** hypothesis. Waiting for evidence: 6 of 30 later forecasts so far.
 
 | Field | Value |
 |---|---|
@@ -24,7 +24,7 @@ updated: 2026-12-08T22:03:49.987Z
 | Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
 | Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
 | Evidence when formed (2026-12-07) | right 29% of 41 (z = -2.65) |
-| Evidence since (out of sample) | right — of 0 |
+| Evidence since (out of sample) | right 17% of 6 (z = -1.63) |
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-07|2026-12-07]]
@@ -32,3 +32,6 @@ See also: [[Bitcoin Quantum]] · [[Days/2026-12-07|2026-12-07]]
 ## Related research
 Closest notes by content (keyword similarity 0.17); review before acting:
 - [[wiki/Environments and Agents|Environments and Agents]]
+
+## Reuse
+Used in 1 weighted forecast; the agent was right in 100% of them (too few to judge).
