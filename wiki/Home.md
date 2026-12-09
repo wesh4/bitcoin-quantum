@@ -33,3 +33,4 @@ Start here. Claude reads this page and the pages it links before working on the 
 - `raw/`: inbox for clippings and notes. Claude compiles them into the wiki.
 - `wiki/`: these pages.
 - `output/`: finished reports and plans.
+- [[Trading Simulator]]: practice day trading, $500 per session, daily calendar
