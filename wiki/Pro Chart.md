@@ -29,3 +29,6 @@ The chart page has two modes, chosen with a toggle and remembered on the device 
 - Stock candles run on the session grid: hourly candles start at 9:30, 10:30 … 15:30 New York time, 4-hour at 9:30 and 13:30. The forming candle follows the quote only while the market is open; nothing is drawn after the close.
 - History already fetched is remembered in the browser for 12 hours, so reopening a chart draws at once and refreshes behind it.
 - Checks: `tests/chartcheck.js` (every market and candle size: candle sanity, time grid, history/live seam, live movement, closed-market candles, load time) and `tests/realdata.test.js` (real Twelve Data and Crypto.com answers).
+
+## Full screen (phones too)
+⛶ Full in the toolbar. Real browser full screen where allowed; otherwise (iPhone, the Claude app) the chart covers the screen itself. In full screen, Horizontal / Vertical: landscape lock where the phone allows it, otherwise the chart is turned 90° and drag (scroll), pinch (zoom) and tap (crosshair) are re-mapped; the pen is off while turned. Exit full screen (or Escape) puts the chart back.

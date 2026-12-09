@@ -29,3 +29,6 @@ The Overview page opens with the owner-approved hero: the live price inside a ri
 - Planet pictures are rendered by `tools/render_planets.py` (procedural surfaces lit from the centre) and stored in `img/planets/`. Code: `solar.js`.
 
 See also: [[Architecture]] · [[Learning Loop]] · [[Log]]
+
+## Phone bottom bar
+Same look as the desktop top tabs: a floating glass pill bar with text tabs (Menu, Asset, Chart, 5m, 15m, More); the open page is lit in ember. It stays at the bottom on phones (owner choice, Dec 9).
