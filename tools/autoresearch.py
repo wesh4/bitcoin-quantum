@@ -311,7 +311,14 @@ def main():
 
     # crowd mood and market pulse
     label, score, stest = sentiment(st, feed, now)
-    news = [{"title": clean(n.get("title"), 200), "src": clean(n.get("src"), 40), "t": num(n.get("t"))} for n in (feed.get("news") or [])[:8] if isinstance(n, dict) and n.get("title")]
+    news, seen_t = [], set()
+    for n in (feed.get("news") or [])[:12]:
+        if not isinstance(n, dict) or not n.get("title"):
+            continue
+        t_ = re.sub(r"\s+[—–-]\s+[^—–-]{2,40}$", "", clean(n.get("title"), 200))       # "Headline — TradingView News" → "Headline"
+        if t_.lower() not in seen_t:
+            seen_t.add(t_.lower()); news.append({"title": t_, "src": clean(n.get("src"), 40), "t": num(n.get("t"))})
+    news = news[:8]
     macro = [{"name": clean(m.get("name"), 120), "t": clean(m.get("t"), 40)} for m in (feed.get("macro") or [])[:6] if isinstance(m, dict) and m.get("name")]
     deriv = feed.get("deriv") or {}
     if stest and abs(stest["z"]) >= 2 and not st.get("sentAlerted"):
@@ -390,7 +397,7 @@ def main():
     if num((feed.get("sn") or {}).get("galaxy")):
         mp.append(f"- Galaxy score: {feed['sn']['galaxy']:.0f}\n")
     if num(deriv.get("funding")) is not None:
-        mp.append(f"- Funding rate: {deriv['funding']:.4f}%\n")
+        mp.append(f"- Funding rate (blended across exchanges, as CoinMarketCap reports it): {deriv['funding']:.5f}\n")
     if num(deriv.get("oi")):
         mp.append(f"- Open interest: ${deriv['oi'] / 1e9:,.1f}B\n")
     mp.append("\n## Does the crowd lead price?\n")
@@ -402,7 +409,7 @@ def main():
     if hs:
         mp.append("\n## Last 24 samples\n| Time (UTC) | BTC | Sentiment | Funding |\n|---|---|---|---|\n")
         for x in reversed(hs):
-            mp.append(f"| {datetime.fromtimestamp(x['t'] / 1000, timezone.utc).strftime('%m-%d %H:%M')} | {format(x['px'], ',.0f') if x.get('px') else '—'} | {('%.0f%%' % x['score']) if x.get('score') is not None else '—'} | {('%.4f%%' % x['funding']) if x.get('funding') is not None else '—'} |\n")
+            mp.append(f"| {datetime.fromtimestamp(x['t'] / 1000, timezone.utc).strftime('%m-%d %H:%M')} | {format(x['px'], ',.0f') if x.get('px') else '—'} | {('%.0f%%' % x['score']) if x.get('score') is not None else '—'} | {('%.5f' % x['funding']) if x.get('funding') is not None else '—'} |\n")
     write(g.vault, "Market Pulse.md", "".join(mp)); notes += 1
 
     sp = [fm(["research", "strategies"]), "# Strategies\n\nOnce a day the research run downloads the last 45 days of Binance BTCUSDT 1-minute data.\n\n",
