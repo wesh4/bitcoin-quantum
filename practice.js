@@ -34,6 +34,20 @@ function save(tr, ses) {
   if (tr) St.patch('practice/m-' + monOf(tr.t1), {}, { t: { [tr.id]: tr } });
   if (ses) St.patch('practice/m-' + monOf(ses.start), {}, { s: { [ses.id]: ses } });
 }
+// Dec 9 (owner request): crypto trades opened before the fee fix were charged the old 0.10% default instead of a real
+// futures fee. Re-price them at 0.05% per side and give the difference back, once.
+const FEE_FIX_T = Date.UTC(2026, 11, 10, 0, 45);
+function fixOldFees() {
+  const fr = 0.0005, back = {}; let n = 0;
+  for (const t of S.trades) { if (t.kind !== 'crypto' || t.t0 >= FEE_FIX_T || t.why === 'Liquidated') continue;
+    const f = t.qty * (t.entry + t.exit) * fr, d = t.fee - f; if (!(d > 1e-6)) continue;
+    t.fee = f; t.pnl += d; t.feeFixed = d; back[t.sid] = (back[t.sid] || 0) + d; n++; save(t); }
+  for (const p of S.pos) { if (p.kind !== 'crypto' || p.t >= FEE_FIX_T) continue; const f = p.qty * p.entry * fr, d = p.fee - f; if (d > 1e-6) { p.fee = f; back[p.sid] = (back[p.sid] || 0) + d; n++; } }
+  for (const sid in back) { if (S.ses && S.ses.id === sid) S.ses.cash += back[sid];
+    const r = S.sessions.find(x => x.id === sid); if (r && r.end) { r.pnl = (r.pnl || 0) + back[sid]; r.bal1 = (r.bal1 || 0) + back[sid]; save(null, r); } }
+  S.set.feeFix = 1; save();
+  if (n) { const tot = Object.values(back).reduce((a, b) => a + b, 0); say(`Fixed ${n} earlier trade${n === 1 ? '' : 's'} that were charged the old 0.10% fee: $${tot.toFixed(2)} added back.`, 'u'); }
+}
 async function load() {
   try { const L = JSON.parse(localStorage.getItem(LSK)); if (L) { Object.assign(S, L); S.set = Object.assign({ start: 500, feeC: 0.05, feeS: 0, autoClose: true }, L.set); } } catch (e) {}
   const St = BQ.Store;
@@ -50,6 +64,7 @@ async function load() {
     S.trades = [...T.values()].sort((a, b) => a.t1 - b.t1); S.sessions = [...SS.values()].sort((a, b) => a.start - b.start);
   }
   if (!S.set.feeV) { if (S.set.feeC === 0.10) S.set.feeC = 0.05; S.set.feeV = 2; }   // Dec 9: the old 0.10% default becomes the futures taker fee
+  if (!S.set.feeFix) fixOldFees();
   S.loaded = true;
 }
 

@@ -2,6 +2,7 @@
 
 Newest first. One line per change.
 
+- 2026-12-09: Simulator: trades opened before the fee fix (charged the old 0.10% default) are re-priced once at 0.05% per side and the difference is added back to the session (owner request). Owner's 4 trades: +$3.40 back.
 - 2026-12-09: Simulator fees and chart (owner: "BTC is up and I'm still losing"). The math was right but the 0.10% per-side fee on a 3× position cost more than a 0.14% move made. Default crypto fee now 0.05% (futures taker, checked against Kraken/Crypto.com/Coinbase schedules), with presets; position cards show price move, fees, net and break-even; preview shows the break-even move. Chart: live P&L tag beside the price label; other position lines have no labels.
 - 2026-12-09: Trading Simulator now shows the real Pro Chart (owner request) with entry, stop, target and liquidation lines for open positions; picking a symbol there selects it app-wide. Small-priced coins get more decimals on the chart.
 - 2026-12-09: New [[Trading Simulator]] (owner request): practice day trading with live prices, $500 per session, long/short any crypto or US stock, stop loss / take profit, optional leverage, realistic fills (real bid/ask for crypto, modeled spread for stocks, fees, slippage on stops, market hours), catch-up when the page was closed, and a daily calendar of wins and losses. Tile on the Main Menu. Paper only.

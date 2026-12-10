@@ -73,3 +73,14 @@ const P = ctx.BQ.Practice, S = P.S, near = (a, b, e = 1e-6) => assert(Math.abs(a
   assert(JSON.parse(store['bq.practice']).trades.length === n);
   console.log('practice tests passed');
 })().catch(e => { console.error(e); process.exit(1); });
+
+// old-fee repair: trades opened before the fix at 0.10% are re-priced at 0.05% once, and the money comes back
+(async () => {
+  const st = { 'bq.practice': JSON.stringify({ upd: 1, ses: { id: 's1', start: 0, bal0: 500, cash: 498 }, pos: [], set: { start: 500, feeC: 0.10, feeS: 0, autoClose: true }, sessions: [{ id: 's1', start: 0, bal0: 500 }],
+    trades: [{ id: 't1', sid: 's1', kind: 'crypto', sym: 'BTC', side: 1, qty: 0.01, lev: 3, entry: 50000, exit: 50100, t0: Date.UTC(2026, 11, 10, 0, 10), t1: Date.UTC(2026, 11, 10, 0, 20), fee: 0.01 * (50000 + 50100) * 0.001, margin: 166.67, pnl: 1 - 0.01 * 100100 * 0.001, why: 'Closed by you' }] }) };
+  const c2 = Object.assign({}, ctx, { localStorage: { getItem: k => st[k] || null, setItem: (k, v) => { st[k] = v; } } }); c2.window = c2; c2.BQ = Object.assign({}, ctx.BQ); delete c2.BQ.Practice;
+  vm.createContext(c2); vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'practice.js'), 'utf8'), c2); const Q = c2.BQ.Practice; await Q._load();
+  const tr = Q.S.trades[0]; near(tr.fee, 0.01 * 100100 * 0.0005); near(tr.pnl, 1 - 0.01 * 100100 * 0.0005); near(Q.S.ses.cash, 498 + 0.01 * 100100 * 0.0005); near(Q.S.set.feeC, 0.05);
+  const again = Q.S.ses.cash; await Q._load(); near(Q.S.ses.cash, again);   // only once
+  console.log('fee repair tests passed');
+})().catch(e => { console.error(e); process.exit(1); });
