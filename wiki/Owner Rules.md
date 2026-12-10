@@ -10,3 +10,4 @@ Standing instructions from the owner. They apply to every task.
 6. Design should look distinctive, not generic. [[Quantum City]] agents move only on real events.
 7. Statistical forecasts, not financial advice. Paper trading only.
 8. Follow the Karpathy coding guidelines in `CLAUDE.md`: think first, keep it simple, make surgical changes, verify.
+9. **Full autonomy for the Autopilot** (2026-12-10). The [[Autopilot]] may bench agents, nudge trust in confirmed conditions and tune the fade agents' settings on its own, inside the limits in `auto.js`, logging every change to `Research/` and keeping Undo in the app. Code, formulas, risk controls and the limits themselves still need the owner's approval.

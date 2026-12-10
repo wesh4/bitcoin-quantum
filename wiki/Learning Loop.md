@@ -22,6 +22,7 @@ One forecast can never create or settle a finding.
 - **Bot → vault:** the app saves its notes to its database every 10 minutes. The daily sync writes them into this vault.
 - **Vault → bot:** the daily sync also indexes `wiki/`, `raw/` and `output/` (`tools/vault_index.py`) into the
   database (`kb/vault`). The app searches them in Quantum City → Knowledge search, alongside its own live notes.
+- **Autopilot:** every hour a research run writes `Research/` notes (patterns, agent clinic, market pulse, strategies, log); see [[Autopilot]]. `Research/` is indexed into `kb/vault` too.
 - **Prose vs findings:** your prose notes don't change agent maths. They are searchable knowledge for you and for
   Claude, who reads them to propose upgrades. Only tested findings feed back into the agents.
 
