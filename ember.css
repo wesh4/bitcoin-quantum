@@ -248,3 +248,9 @@ input,select,textarea{color:#fff!important}
 .prset .prpct{margin-top:6px}
 .prpage .pramt label{flex:none}.prpage .prform label{flex:none}
 .bk-ptag{position:absolute;z-index:4;pointer-events:none;height:20px;line-height:20px;padding:0 8px;border-radius:4px;color:#fff;font:600 12px/20px -apple-system,BlinkMacSystemFont,Inter,Roboto,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+/* Autopilot card */
+.autob{margin:10px 0 12px;display:flex;gap:8px;flex-wrap:wrap}
+.autol{display:flex;flex-direction:column;gap:8px}
+.autor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid rgba(255,150,60,.16);border-radius:12px;background:rgba(255,255,255,.02);font-size:13.5px}
+.autor small{display:block;color:#9d8a80;font-size:12px;margin-top:3px}.autor.off{opacity:.6}
+.autotop{margin:6px 0 0;padding-left:18px;font-size:13.5px;line-height:1.5;color:#d8c6bc}.autotop small{color:#9d8a80}

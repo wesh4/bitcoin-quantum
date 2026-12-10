@@ -15,6 +15,7 @@ Start here. Claude reads this page and the pages it links before working on the 
 - [[Data Sources]]: where every number comes from.
 - [[Environments and Agents]]: the three forecasting environments and their 29 agents.
 - [[Agent Memory]]: how agents are scored and trusted, and how that reaches this vault.
+- [[Autopilot]]: the autonomous research system (Research Lab in the app + hourly research run), its limits and controls; notes in [[Research/Research Lab|Research/]].
 - [[Learning Loop]]: findings, testing on later data, and how the vault feeds back into the bot; the app's What Obsidian Is Learning page.
 - [[Quantum City]]: the city view of the agents.
 - [[Pro Chart]]: the BLINKO chart and the classic chart.

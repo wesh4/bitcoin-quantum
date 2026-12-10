@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index the owner's Obsidian notes (wiki/, raw/, output/) so the Bitcoin Quantum app can search them.
+"""Index the owner's Obsidian notes (wiki/, raw/, output/) and the Autopilot's Research/ notes so the Bitcoin Quantum app can search them.
 
 Usage: python3 -I tools/vault_index.py <vault folder> <out.json>
        python3 -I tools/vault_index.py --save-sc <vault folder>   (saves Smart Connections neighbours to smart-connections.json)
@@ -11,7 +11,7 @@ If the Smart Connections plugin's index (.smart-env/) is in the vault, its seman
 """
 import json, os, re, struct, subprocess, sys
 
-DIRS = ("wiki", "raw", "output")
+DIRS = ("wiki", "raw", "output", "Research")   # Research/: the Autopilot's notes (Days/ logs and .data/ are skipped)
 MAX_NOTES, MAX_TEXT = 400, 3000
 SC_FILE = "smart-connections.json"   # saved neighbours, written with --save-sc on the computer that has .smart-env
 LINK = re.compile(r"\[\[([^\]|\\#]+)")
@@ -134,7 +134,7 @@ def main(vault, out):
     for top in DIRS:
         base = os.path.join(vault, top)
         for root, dirs, files in os.walk(base):
-            dirs[:] = [d for d in dirs if not d.startswith(".")]
+            dirs[:] = [d for d in dirs if not d.startswith(".") and not (top == "Research" and d == "Days")]
             for name in sorted(files):
                 if not name.endswith(".md") or name.startswith("."):
                     continue

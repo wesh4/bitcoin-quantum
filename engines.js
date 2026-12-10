@@ -48,7 +48,7 @@ function runA(a, ctx) {
   return a.out;
 }
 const trustE = (env, id, rg, t) => (BQ.Mem && BQ.Mem.trustEarly ? BQ.Mem.trustEarly(env, id, rg, t) : 1); // shadow test only (early learning)
-const trust = (env, id, rg, t) => (BQ.Mem ? BQ.Mem.trust(env, id, rg, t) : 1); // agent memory: ×0.5–×1.5 from its record in this regime and session
+const trust = (env, id, rg, t) => { const m = BQ.Mem ? BQ.Mem.trust(env, id, rg, t) : 1; return BQ.Auto ? BQ.Auto.trust(m, env, id, t) : m; }; // agent memory: ×0.5–×1.5 from its record in this regime and session; Autopilot (auto.js) may bench (0) or nudge it, inside the same limits
 E.trust = trust;
 const fmtS = x => (U.fin(x) ? (x >= 0 ? '+' : '−') + ab(x).toFixed(2) : '—');
 
@@ -235,8 +235,9 @@ function fadeX(k, n, now, bars) {   // bars: contiguous 1-minute bars ending at 
 }
 /* Re-check a fade agent on the app's own recorded 1-minute history: the same signal and cut-off, every window it can see. */
 E.FADE = FADE;
+E.fadeSet = id => { const f = FADE[id], A = BQ.Auto; return { n: Math.min(f.k === 'rsi' ? 300 : 700, A ? A.param(id, 'n', f.n) : f.n), th: A ? A.param(id, 'th', f.th) : f.th }; };   // tested defaults, or Autopilot's bounded change
 E.fadeCheck = id => {
-  const f = FADE[id], hz = AG[id].env === '5m' ? 5 : 15, all = S.m1(), byT = new Map(all.map((b, i) => [b.t, i]));
+  const f = Object.assign({}, FADE[id], E.fadeSet(id)), hz = AG[id].env === '5m' ? 5 : 15, all = S.m1(), byT = new Map(all.map((b, i) => [b.t, i]));
   let n = 0, hit = 0, calls = 0, from = null, to = null;
   for (let i = 0; i < all.length; i++) {
     const t0 = all[i].t + MIN; if (t0 % (hz * MIN)) continue;              // decision at the window start, from bars up to i
@@ -251,11 +252,11 @@ E.fadeCheck = id => {
 function fadeAgent(id, env, name, role) {
   const f = FADE[id];
   return agent(id, env, name, role, true, c => {
-    const r = fadeX(f.k, f.n, c.now || U.now()); if (r.need) return { s: 0, c: 0, txt: r.need };
-    const on = ab(r.x) > f.th, s = on ? -Math.sign(r.x) * cl(0.5 + 0.5 * (ab(r.x) / f.th - 1), 0.5, 1) : 0;
-    const lvl = f.k === 'rsi' ? `RSI(${f.n}m) ${(50 + 100 * r.x).toFixed(1)}` : `price at ${Math.round(50 + 50 * r.x * 2)}% of its ${f.n}-minute range`;
+    const fx = E.fadeSet(id), r = fadeX(f.k, fx.n, c.now || U.now()); if (r.need) return { s: 0, c: 0, txt: r.need };
+    const on = ab(r.x) > fx.th, s = on ? -Math.sign(r.x) * cl(0.5 + 0.5 * (ab(r.x) / fx.th - 1), 0.5, 1) : 0;
+    const lvl = f.k === 'rsi' ? `RSI(${fx.n}m) ${(50 + 100 * r.x).toFixed(1)}` : `price at ${Math.round(50 + 50 * r.x * 2)}% of its ${fx.n}-minute range`;
     return { s, c: on ? 0.5 : 0, txt: on ? `${lvl} · stretched ${r.x > 0 ? 'up' : 'down'} → fades it (${s > 0 ? 'UP' : 'DOWN'})` : `${lvl} · not stretched enough to call`,
-      m: [[f.k === 'rsi' ? 'Signal (RSI − 50%)' : 'Range position', r.x.toFixed(3)], ['Call threshold', '±' + f.th], ['Call', on ? (s > 0 ? 'UP' : 'DOWN') : 'none'], ['Tested', 'Engine Tournament, Jun–Dec 2026']] };
+      m: [[f.k === 'rsi' ? 'Signal (RSI − 50%)' : 'Range position', r.x.toFixed(3)], ['Call threshold', '±' + (+fx.th.toFixed(4)) + (fx.th !== f.th || fx.n !== f.n ? ' (Autopilot)' : '')], ['Call', on ? (s > 0 ? 'UP' : 'DOWN') : 'none'], ['Tested', 'Engine Tournament, Jun–Dec 2026']] };
   });
 }
 
@@ -446,7 +447,7 @@ function windowEngine(o) {
     const b = U.band(en.hMin), frac = cl((t1 - now) / H, 0, 1), rel = U.fin(w.start) && U.fin(M.price) ? ln(M.price / w.start) : 0;
     const mu = d * sig * frac, sr = sig * sq(Math.max(frac, 1e-4));
     const P = E.probs(rel, mu, sr, nu, b), pBin = E.pBin(rel, mu, sr, nu), P0 = E.probs(0, 0, sig, nu, b);
-    const dirs = en.agents.filter(a => a.dir && a.out.c > 0.05), regime = o.regime(c);
+    const dirs = en.agents.filter(a => a.dir && a.out.c > 0.05 && !(BQ.Auto && BQ.Auto.benched(a.id))), regime = o.regime(c);   // benched agents still run and are scored (f.a), they just don't count
     let sw = 0, sa = 0, sw0 = 0, sa0 = 0, swE = 0, saE = 0; for (const a of dirs) { const tw = trust(en.id, a.id, regime.code, now), te = trustE(en.id, a.id, regime.code, now); sw += tw * a.out.c * ab(a.out.s); sa += tw * a.out.c * a.out.s; sw0 += a.out.c * ab(a.out.s); sa0 += a.out.c * a.out.s; swE += te * a.out.c * ab(a.out.s); saE += te * a.out.c * a.out.s; }
     const agreeFE = swE > 0 ? ab(saE) / swE : 0, agreeF = sw > 0 ? ab(sa) / sw : 0, agreeF0 = sw0 > 0 ? ab(sa0) / sw0 : 0, sgn = Math.sign(d || sa);
     const agree = dirs.filter(a => ab(a.out.s) >= 0.1 && Math.sign(a.out.s) === sgn).length, disagree = dirs.filter(a => ab(a.out.s) >= 0.1 && Math.sign(a.out.s) === -sgn).length;
@@ -463,7 +464,7 @@ function windowEngine(o) {
       range: [0.05, 0.25, 0.5, 0.75, 0.95].map(q => E.qPrice(w.start || M.price, rel, mu, sr, nu, q)), vol: va, x: c.x, dq };
     if (!w.issued && U.fin(w.start) && now >= t0 + 2500 && age < 15000) {
       const P1 = E.probs(0, d * sig, sig, nu, b), r4 = v => Math.round(v * 1e4) / 1e4, late = now - t0 > 0.1 * H;
-      const f = { id: en.id + '-' + t0, env: en.id, t0, t1, iss: now, late, s: w.start, b, p: (late ? P : P1).map(r4), p0: P0.map(r4), pb: r4(late ? pBin : E.pBin(0, d * sig, sig, nu)), mu: d * sig, sg: sig, nu: r4(nu), d: r4(d), cf: conf, cf0: conf0, cfE: confE, spk: spk ? 1 : 0, rg: regime.code,
+      const f = { id: en.id + '-' + t0, env: en.id, t0, t1, iss: now, late, s: w.start, b, p: (late ? P : P1).map(r4), p0: P0.map(r4), pb: r4(late ? pBin : E.pBin(0, d * sig, sig, nu)), mu: d * sig, sg: sig, nu: r4(nu), d: r4(d), cf: conf, cf0: conf0, cfE: confE, spk: spk ? 1 : 0, rg: regime.code, ...(BQ.Auto && BQ.Auto.snNow() ? { sn: BQ.Auto.snNow() } : {}),
         ag: agree, dg: disagree, a: Object.fromEntries(en.agents.map(a => [a.id, Math.round(a.out.s * 100)])), x: c.x.map(v => Math.round(v * 1000) / 1000), rv: [], st: 'open' };
       const nzv = BQ.News ? BQ.News.metrics() : null; if (nzv && nzv.live && U.fin(nzv.pr)) f.nz = Math.round(nzv.pr * 100) / 100;
       f.pt = Paper.auto(en.id, f); w.issued = f; Ledger.put(f);
@@ -713,7 +714,7 @@ function issueDay(h, now, c, x) {
   const cad = HZ.find(z => z.k === h.k).every * MIN, slot = U.floorT(now, cad), key = h.k + '-' + slot, en = E.ED;
   if (en.issued[key] || now - slot > Math.min(cad * 0.25, 10 * MIN) || BQ.Feed.age() > 15000) return; en.issued[key] = 1;
   if (h.k === 'rod' && h.mins < 30) return;
-  const r4 = v => Math.round(v * 1e4) / 1e4, f = { id: 'day-' + key, env: 'day', h: h.k, t0: now, t1: now + h.mins * MIN, iss: now, late: false, s: c.price, b: h.b, p: h.P.map(r4), p0: h.P0.map(r4), pb: r4(h.pBin), mu: h.mu, sg: h.sig, nu: r4(h.nu), d: r4(h.d), cf: h.conf, cf0: h.conf0, cfE: h.confE, rg: regimeDay(), a: Object.fromEntries(DAG.map(id => [id, Math.round(AG[id].out.s * 100)])), x: x.map(v => Math.round(v * 1000) / 1000), st: 'open', rv: [] };
+  const r4 = v => Math.round(v * 1e4) / 1e4, f = { id: 'day-' + key, env: 'day', h: h.k, t0: now, t1: now + h.mins * MIN, iss: now, late: false, s: c.price, b: h.b, p: h.P.map(r4), p0: h.P0.map(r4), pb: r4(h.pBin), mu: h.mu, sg: h.sig, nu: r4(h.nu), d: r4(h.d), cf: h.conf, cf0: h.conf0, cfE: h.confE, rg: regimeDay(), ...(BQ.Auto && BQ.Auto.snNow() ? { sn: BQ.Auto.snNow() } : {}), a: Object.fromEntries(DAG.map(id => [id, Math.round(AG[id].out.s * 100)])), x: x.map(v => Math.round(v * 1000) / 1000), st: 'open', rv: [] };
   const nzv = BQ.News ? BQ.News.metrics() : null; if (nzv && nzv.live && U.fin(nzv.pr)) { f.nz = Math.round(nzv.pr * 100) / 100; f.nm = Math.round((h.nm || 1) * 1000) / 1000; }
   if (h.k === '1h') f.pt = Paper.auto('day', f);
   Ledger.put(f);
