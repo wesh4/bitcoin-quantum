@@ -16,6 +16,8 @@ vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(__dirname, '..'
 const P = ctx.BQ.Practice, S = P.S, near = (a, b, e = 1e-6) => assert(Math.abs(a - b) < e, `${a} ≠ ${b}`);
 (async () => {
   await P._load(); P.pageOn = true;   // the simulator page is open
+  near(S.set.feeC, 0.05);   // default: futures taker fee
+  S.set.feeC = 0.10;        // the numbers below use 0.10% per side
   // 1) no session → no orders; start gives $500
   await P.select('crypto', 'ETH'); P.order(1, { usd: 100, lev: 1 }); assert(/Start a session/.test(P.note.txt));
   P.start(); near(S.ses.cash, 500);
@@ -55,6 +57,11 @@ const P = ctx.BQ.Practice, S = P.S, near = (a, b, e = 1e-6) => assert(Math.abs(a
   open = false; now = Date.UTC(2026, 11, 9, 21, 5); tdRows = [{ t: Date.UTC(2026, 11, 9, 20, 59), o: 181, h: 181, l: 181, c: 181 }, { t: Date.UTC(2026, 11, 9, 21, 0), o: 182, h: 182, l: 182, c: 182 }];
   P.S.pos[0].seen = now - 1000; await P._tick(); for (let i = 0; i < 6; i++) await new Promise(r => setImmediate(r));
   t = S.trades[S.trades.length - 1]; assert.strictEqual(t.why, 'Market close (day trade)'); near(t.exit, 181 - Math.max(0.005, 181 * 1e-4)); assert.strictEqual(S.pos.length, 0);
+  // break-even: closing exactly there nets zero
+  open = true; await P.select('crypto', 'ETH');
+  now += 3000; quote = { last: 100, bid: 99.9, ask: 100.1 }; await P._tick(); await new Promise(r => setImmediate(r));
+  for (const sd of [1, -1]) { const q0 = P.order(sd, { usd: 100, lev: 3 }), be = P.be(q0); quote = { last: be, bid: be, ask: be }; P.Q['crypto:ETH'].bid = be; P.Q['crypto:ETH'].ask = be; P.Q['crypto:ETH'].got = now;
+    near(P.upnl(q0) - q0.fee, 0, 1e-9); const tr = await P.close(q0.id); near(tr.pnl, 0, 1e-9); quote = { last: 100, bid: 99.9, ask: 100.1 }; Object.assign(P.Q['crypto:ETH'], quote); }
   // 8) end session: recorded; calendar and stats add up
   const n = S.trades.length, sum = S.trades.reduce((s, x) => s + x.pnl, 0); await P.end(); assert.strictEqual(S.ses, null);
   const ses = S.sessions[S.sessions.length - 1]; near(ses.pnl, sum); near(ses.bal1, 500 + sum, 1e-6); assert.strictEqual(ses.n, n);

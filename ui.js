@@ -892,9 +892,17 @@ const prSelect = async (kind, sym) => { const P = Pr(); await P.select(kind, sym
   const h = P.pageOn && document.getElementById('pr-bk'); if (h && BQ.BChart && (BQ.Asset.cur !== was || !BQ.BChart.isMounted())) BQ.BChart.mount(h);   // the chart reads the asset when it starts
   update(true); };
 // open positions on this symbol, drawn on the Pro Chart as price lines
-const prLines = () => { const P = Pr(), a = P && P.sel; if (!a) return []; const out = [];
-  for (const p of P.S.pos) { if (p.kind !== a.kind || p.sym !== a.sym) continue; const s = p.side > 0 ? 'Long' : 'Short';
-    out.push({ p: p.entry, color: '#e9dccf', title: s + ' entry', dash: true }); if (p.sl) out.push({ p: p.sl, color: '#ff5a5f', title: 'Stop', w: 2 }); if (p.tp) out.push({ p: p.tp, color: '#3ddc97', title: 'Target', w: 2 }); if (p.liq) out.push({ p: p.liq, color: '#f5b942', title: 'Liquidation', dash: true }); }
+// open positions on this symbol, drawn on the Pro Chart. Only your live profit/loss sits by the price; entry, stop, target and
+// liquidation are plain lines with no axis labels so they do not pile up there (owner request, Dec 9). Break-even stays in the card.
+// your live profit/loss as a tag right next to the current price label
+const prTag = () => { const P = Pr(), a = P && P.sel; if (!a) return null; const mine = P.S.pos.filter(p => p.kind === a.kind && p.sym === a.sym); if (!mine.length) return null;
+  const sum = mine.reduce((s, p) => s + P.upnl(p) - p.fee, 0), mg = mine.reduce((s, p) => s + p.margin, 0);
+  return { text: $s(sum) + ' (' + (sum / mg * 100 >= 0 ? '+' : '') + (sum / mg * 100).toFixed(1) + '%)', color: sum >= 0 ? '#1fae74' : '#e2474c' }; };
+const prLines = () => { const P = Pr(), a = P && P.sel; if (!a) return []; const out = [], mine = P.S.pos.filter(p => p.kind === a.kind && p.sym === a.sym); if (!mine.length) return out;
+  const q = P.quote(a), sum = mine.reduce((s, p) => s + P.upnl(p) - p.fee, 0);
+  let now = q && q.last; try { const D = BQ.BChart.debug && BQ.BChart.debug(); if (D && fin(D.S.px) && BQ.Asset.cur.sym === a.sym) now = D.S.px; } catch (e) {}   // sit on the chart's own last candle
+  for (const p of mine) { out.push({ p: p.entry, color: 'rgba(233,220,207,.55)', title: '', dash: true, axis: false });
+    if (p.sl) out.push({ p: p.sl, color: '#ff5a5f', title: '', axis: false }); if (p.tp) out.push({ p: p.tp, color: '#3ddc97', title: '', axis: false }); if (p.liq) out.push({ p: p.liq, color: 'rgba(245,185,66,.6)', title: '', dash: true, axis: false }); }
   return out.slice(0, 12); };
 const whyCls = w => /Take profit/.test(w) ? 'u' : /Stop|Liquid/.test(w) ? 'd' : '';
 page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
@@ -925,12 +933,12 @@ page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
     <details class="card prset" id="pr-set"><summary>Settings and how the fills work</summary>
       <div class="prform">
         <label>Money per session ($)<input type="number" min="50" step="50" data-prs="start" value="${+P.S.set.start || 500}"></label>
-        <label>Crypto fee per side (%)<input type="number" min="0" step="0.01" data-prs="feeC" value="${P.S.set.feeC}"></label>
+        <label>Crypto fee per side (%)<input type="number" min="0" step="0.01" data-prs="feeC" id="pr-feec" value="${P.S.set.feeC}"><span class="prpct">${[['0.05', 'Futures 0.05%'], ['0.5', 'Spot 0.50%'], ['0', 'No fees']].map(([v, l]) => `<button type="button" class="chip${+v === +P.S.set.feeC ? ' on' : ''}" data-act="prFee" data-v="${v}">${l}</button>`).join('')}</span></label>
         <label>Stock fee per side (%)<input type="number" min="0" step="0.01" data-prs="feeS" value="${P.S.set.feeS}"></label>
         <label class="tg"><input type="checkbox" data-prs="autoClose"${P.S.set.autoClose ? ' checked' : ''}> Close stock trades at 4:00 PM New York (day trading)</label>
       </div>
       <ul class="prnotes">
-        <li><b>Crypto</b> fills at the real best ask (buy) or best bid (sell) on Crypto.com, refreshed every 2.5 seconds, so you pay the real spread. The default 0.10% fee per side is a typical exchange taker fee; set yours.</li>
+        <li><b>Crypto</b> fills at the real best ask (buy) or best bid (sell) on Crypto.com, refreshed every 2.5 seconds, so you pay the real spread. Shorting and leverage are futures (perpetuals) products, so the default fee is a futures taker fee: 0.05% per side (Kraken Futures' first tier; Crypto.com derivatives start near 0.034%). Buying coins on a spot exchange costs far more for small accounts (Crypto.com 0.50%, Kraken 0.80%, Coinbase US 0.90% taker) and spot cannot short. Fees are charged on the whole position, leverage included, so at 3× they are 3× bigger compared with your money. Futures also charge a small funding fee every few hours, not modeled here.</li>
         <li><b>Stocks</b> use Twelve Data's 1-minute prices (refreshed once a minute on the free plan) plus a modeled spread of at least 1 cent. Most US brokers charge no commission, so the fee starts at 0. Stock orders only while the market is open (9:30 AM–4:00 PM New York, weekdays).</li>
         <li><b>Stops</b> fill at the first price seen past them, so fast moves can fill worse than your stop (slippage), like a real stop-market order. <b>Targets</b> fill at their price or better. If one candle touches both, the stop counts first.</li>
         <li><b>Leverage</b> multiplies the position (crypto up to 10×, stocks up to 4×). You are liquidated about 90% of the way to losing your whole amount, and lose that amount.</li>
@@ -957,12 +965,15 @@ page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
       const col = side => { const px = P.fill(a, side), L = prLevels(side, px), qty = size / px, liq = P.liqPx(side, px, lev), out = x => side * (x - px) * qty - x * qty * fr - fee;
         const risk = L.sl ? out(L.sl) : null, rew = L.tp ? out(L.tp) : null;
         return `<td>${pxf(px)}</td><td>${L.sl ? pxf(L.sl) + ` <small class="d">${$s(risk)}</small>` : '—'}</td><td>${L.tp ? pxf(L.tp) + ` <small class="u">${$s(rew)}</small>` : '—'}</td><td>${risk && rew ? (rew / -risk).toFixed(2) : '—'}</td>${lev > 1 ? `<td>${pxf(liq)}</td>` : ''}`; };
+      const spr = (P.fill(a, 1) - P.fill(a, -1)) / q.last, beMove = 2 * fr + spr;
       return `<p class="sub">Position size ${$$(size)}${lev > 1 ? ` (${lev}×)` : ''} · fees about ${$$(fee * 2)} round trip${P.S.ses ? ' · free cash ' + $$(P.S.ses.cash) : ''}</p>
+        <p class="note">To break even, the price has to move <b>${(beMove * 100).toFixed(3)}%</b> your way (fees in and out${spr > 0 ? ' plus the spread' : ''}) ≈ ${pxf(q.last * beMove)} on ${esc(a.sym)}. Every 1% move is ${$$(size / 100)} on this size.</p>
         <div class="scroll"><table class="prprev"><thead><tr><th></th><th>Entry</th><th>Stop (if hit)</th><th>Target (if hit)</th><th>Reward : risk</th>${lev > 1 ? '<th>Liquidation</th>' : ''}</tr></thead><tbody><tr><th class="u">Long</th>${col(1)}</tr><tr><th class="d">Short</th>${col(-1)}</tr></tbody></table></div>`; },
     'pr-pos': () => { const P = Pr(), L = P.S.pos; if (!L.length) return '<p class="note">No open positions.</p>';
       return `<div class="prpos">${L.map(p => { const m = P.mark(p), u = P.upnl(p) - p.fee, r = u / p.margin, q = P.quote(p);
         return `<div class="prp"><div class="prph"><b>${esc(p.sym)}</b> <span class="chip ${p.side > 0 ? 'u' : 'd'}">${p.side > 0 ? 'LONG' : 'SHORT'}${p.lev > 1 ? ' ' + p.lev + '×' : ''}</span><span class="prpl ${sgnCls(u)}">${$s(u)} <small>${(r * 100).toFixed(2)}%</small></span></div>
           <div class="prpk"><span>Entry <b>${pxf(p.entry)}</b></span><span>Now <b>${q && fin(q.last) ? pxf(m) : '…'}</b></span><span>Size <b>${$$(p.qty * p.entry)}</b></span><span>Stop <b class="d">${p.sl ? pxf(p.sl) : 'none'}</b></span><span>Target <b class="u">${p.tp ? pxf(p.tp) : 'none'}</b></span>${p.liq ? `<span>Liq. <b class="d">${pxf(p.liq)}</b></span>` : ''}<span>Open <b>${held(Date.now() - p.t)}</b></span></div>
+          <p class="prwhy">Price move <b class="${sgnCls(P.gross(p))}">${$s(P.gross(p))}</b> · fees <b class="d">−${$$(p.fee + P.mark(p) * p.qty * P.feeRate(p.kind)).replace('−', '')}</b> (in ${$$(p.fee)}, out ${$$(P.mark(p) * p.qty * P.feeRate(p.kind))}) · you are ${u >= 0 ? 'up' : 'down'} <b class="${sgnCls(u)}">${$$(Math.abs(u))}</b>. Break-even <b>${pxf(P.be(p))}</b> (${((P.be(p) / p.entry - 1) * 100).toFixed(3)}% from entry).</p>
           <div class="prpb"><button type="button" class="btn" data-act="prEdit" data-v="${p.id}">Edit stop / target</button><button type="button" class="btn prx" data-act="prClose" data-v="${p.id}">Close at market</button></div></div>`; }).join('')}</div>`; },
     'pr-today': () => { const P = Pr(), d = P.dayOf(Date.now()), L = P.on(d).slice(-6).reverse(); if (!L.length) return '';
       return K.card('Closed today', L.map(t => `<div class="prtr"><span><b>${esc(t.sym)}</b> ${t.side > 0 ? 'long' : 'short'}</span><span class="${whyCls(t.why)}">${esc(t.why)}</span><b class="${sgnCls(t.pnl)}">${$s(t.pnl)}</b></div>`).join('')); },
@@ -985,13 +996,13 @@ page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
   },
   onMount: root => { const P = Pr(); P.pageOn = true;
     if (!P.sel || P.sel.kind !== PR.kind) { let s = null; try { s = JSON.parse(localStorage.getItem('bq.prSel')); } catch (e) {} prSelect(PR.kind, s && s.kind === PR.kind ? s.sym : PR.kind === 'crypto' ? 'BTC' : 'NVDA'); } else prSelect(P.sel.kind, P.sel.sym);
-    if (BQ.BChart) { BQ.BChart.extLines = prLines; const h = root.querySelector('#pr-bk'); if (h) BQ.BChart.mount(h); }
+    if (BQ.BChart) { BQ.BChart.extLines = prLines; BQ.BChart.extTag = prTag; const h = root.querySelector('#pr-bk'); if (h) BQ.BChart.mount(h); }
     const q = root.querySelector('#pr-q'); if (q) q.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); root.querySelector('[data-act="prLoad"]').click(); } });
     root.addEventListener('input', e => { if (e.target.closest('.prticket')) update(true); });
     root.addEventListener('change', e => { const t = e.target; if (t.closest('.prticket')) update(true); const k = t.dataset && t.dataset.prs; if (!k) return;
       const S = P.S.set; if (k === 'autoClose') S.autoClose = t.checked; else { const v = +t.value; if (fin(v) && v >= 0) S[k] = k === 'start' ? Math.max(50, Math.round(v)) : Math.min(5, v); }
       P.saveSettings(); update(true); }); },
-  onLeave: () => { const P = Pr(); if (P) P.pageOn = false; PR.edit = null; if (BQ.BChart) { BQ.BChart.extLines = null; BQ.BChart.unmount(); } },
+  onLeave: () => { const P = Pr(); if (P) P.pageOn = false; PR.edit = null; if (BQ.BChart) { BQ.BChart.extLines = null; BQ.BChart.extTag = null; BQ.BChart.unmount(); } },
   events: {
     prKind: b => { PR.kind = b.dataset.v; try { localStorage.setItem('bq.prKind', PR.kind); } catch (e) {} mount(PAGES.find(p => p.id === 'practice')); },
     prPick: b => { const q = document.getElementById('pr-q'); if (q) q.value = b.dataset.v; prSelect(PR.kind, b.dataset.v); try { localStorage.setItem('bq.prSel', JSON.stringify({ kind: PR.kind, sym: b.dataset.v })); } catch (e) {} document.querySelectorAll('.prchips .chip').forEach(c => c.classList.toggle('on', c === b)); update(true); },
@@ -1006,6 +1017,7 @@ page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
       box.innerHTML = `<div class="predit"><b>${esc(p.sym)} ${p.side > 0 ? 'long' : 'short'}</b> · now ${pxf(Pr().mark(p))}<div class="prform"><label>Stop loss price<input id="pr-esl" type="number" step="any" value="${p.sl || ''}" placeholder="none"></label><label>Take profit price<input id="pr-etp" type="number" step="any" value="${p.tp || ''}" placeholder="none"></label></div><div class="prpb"><button type="button" class="btn" data-act="prEditSave">Save</button><button type="button" class="btn" data-act="prEditX">Cancel</button></div></div>`; },
     prEditSave: () => { const g = id => document.getElementById(id).value; Pr().edit(PR.edit, g('pr-esl'), g('pr-etp')); PR.edit = null; document.getElementById('pr-editbox').innerHTML = ''; update(true); },
     prEditX: () => { PR.edit = null; document.getElementById('pr-editbox').innerHTML = ''; },
+    prFee: b => { const P = Pr(); P.S.set.feeC = +b.dataset.v; P.saveSettings(); const i = document.getElementById('pr-feec'); if (i) i.value = b.dataset.v; document.querySelectorAll('[data-act="prFee"]').forEach(c => c.classList.toggle('on', c === b)); update(true); },
     prMon: b => { PR.mon = Math.min(0, PR.mon + +b.dataset.v); update(true); },
     prDay: b => { PR.day = b.dataset.v; update(true); const el = document.getElementById('pr-day'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); },
   },

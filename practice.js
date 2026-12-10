@@ -18,7 +18,7 @@ const monOf = t => dayOf(t).slice(0, 7).replace('-', '');
 const key = a => a.kind + ':' + a.sym;
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
-const S = P.S = { upd: 0, ses: null, pos: [], trades: [], sessions: [], set: { start: 500, feeC: 0.10, feeS: 0, autoClose: true }, loaded: false };
+const S = P.S = { upd: 0, ses: null, pos: [], trades: [], sessions: [], set: { start: 500, feeC: 0.05, feeS: 0, autoClose: true, feeV: 2 }, loaded: false };
 const Q = P.Q = {};                    // live quotes and 1-minute bars per symbol
 P.sel = null; P.pageOn = false; P.note = null;
 P.CRYPTO = ['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'ADA', 'AVAX', 'LINK', 'LTC', 'SUI'];
@@ -35,7 +35,7 @@ function save(tr, ses) {
   if (ses) St.patch('practice/m-' + monOf(ses.start), {}, { s: { [ses.id]: ses } });
 }
 async function load() {
-  try { const L = JSON.parse(localStorage.getItem(LSK)); if (L) { Object.assign(S, L); S.set = Object.assign({ start: 500, feeC: 0.10, feeS: 0, autoClose: true }, L.set); } } catch (e) {}
+  try { const L = JSON.parse(localStorage.getItem(LSK)); if (L) { Object.assign(S, L); S.set = Object.assign({ start: 500, feeC: 0.05, feeS: 0, autoClose: true }, L.set); } } catch (e) {}
   const St = BQ.Store;
   for (let i = 0; i < 30 && St && St.state === 'init'; i++) await U.sleep(500);
   if (St && St.ok) {
@@ -49,6 +49,7 @@ async function load() {
       for (const id in doc.s || {}) if (doc.s[id]) SS.set(id, Object.assign({}, SS.get(id) || {}, doc.s[id])); }
     S.trades = [...T.values()].sort((a, b) => a.t1 - b.t1); S.sessions = [...SS.values()].sort((a, b) => a.start - b.start);
   }
+  if (!S.set.feeV) { if (S.set.feeC === 0.10) S.set.feeC = 0.05; S.set.feeV = 2; }   // Dec 9: the old 0.10% default becomes the futures taker fee
   S.loaded = true;
 }
 
@@ -104,6 +105,9 @@ const feeRate = kind => (kind === 'crypto' ? S.set.feeC : S.set.feeS) / 100;
 P.liqPx = (side, entry, lev) => lev > 1 ? entry * (1 - side * 0.9 / lev) : null;   // close to where an exchange would force-close (90% of the margin gone)
 P.mark = p => { const a = p, px = P.fill(a, -p.side); return fin(px) ? px : p.entry; };
 P.upnl = p => { const px = P.mark(p); return p.side * (px - p.entry) * p.qty - px * p.qty * feeRate(p.kind); };   // after the exit fee
+P.feeRate = feeRate;
+P.gross = p => p.side * (P.mark(p) - p.entry) * p.qty;                       // price move only, before fees
+P.be = p => { const fr = feeRate(p.kind); return (p.entry * p.qty + p.side * p.fee) / (p.qty * (1 - p.side * fr)); };   // exit price where net P&L is zero
 P.equity = () => !S.ses ? 0 : S.ses.cash + S.pos.reduce((s, p) => s + p.margin + P.upnl(p), 0);
 P.sesTrades = () => S.ses ? S.trades.filter(t => t.sid === S.ses.id) : [];
 

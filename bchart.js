@@ -775,7 +775,11 @@ function lwDraw0(beat){
   const o0=OFF();
   {const bp=beatPrice(Date.now()),off=/official/i.test(bp.src||''),pxn=S.px!=null?S.px+o0:last.c+o0,above=beat!=null&&pxn>=beat;
    setLine('beat',CT.beat&&cur.beat&&beat?+(beat-o0).toFixed(AS.dp):null,{color:above?'#3ddc97':'#ff5a5f',lineStyle:off?0:2,lineWidth:off?2:1,axisLabelVisible:true,title:'Window open'+(off?'':' (est.)')});}
-  {const XL=(BQ.BChart.extLines&&BQ.BChart.extLines())||[];for(let i=0;i<12;i++){const L=XL[i];setLine('x'+i,L?+(L.p-o0).toFixed(AS.dp):null,{color:L?L.color:'#fff',lineStyle:L&&L.dash?2:0,lineWidth:L&&L.w||1,title:L?L.title:''})}}   /* Trading Simulator positions (entry, stop, target) */
+  {const XL=(BQ.BChart.extLines&&BQ.BChart.extLines())||[];for(let i=0;i<12;i++){const L=XL[i],k='x'+i,o=lines[k];if(!L){if(o){try{ser.removePriceLine(o.h)}catch(e){}delete lines[k]}continue}const pr=+(L.p-o0).toFixed(AS.dp),opt={price:pr,color:L.color,lineStyle:L.dash?2:0,lineWidth:L.w||1,title:L.title||'',axisLabelVisible:L.axis!==false};if(!o)lines[k]={price:pr,sig:'',h:ser.createPriceLine(opt)};const sig=pr+'|'+opt.title+'|'+opt.color+'|'+opt.axisLabelVisible;if(lines[k].sig!==sig){try{lines[k].h.applyOptions(opt)}catch(e){}lines[k].price=pr;lines[k].sig=sig}}}   /* Trading Simulator positions (entry, stop, target) */
+  {const T=BQ.BChart.extTag&&BQ.BChart.extTag(),fig=$('bigfig');let tg=fig&&fig.querySelector('.bk-ptag');   /* Trading Simulator: live P&L tag beside the price label */
+   if(!T||!fig||S.px==null){if(tg)tg.style.display='none'}else{if(!tg){tg=document.createElement('div');tg.className='bk-ptag';fig.appendChild(tg)}
+    const y=ser.priceToCoordinate(S.px-o0);let w=56;try{w=LW.priceScale('right').width()}catch(e){}
+    if(y==null){tg.style.display='none'}else{tg.style.display='block';tg.textContent=T.text;tg.style.background=T.color;tg.style.top=(Math.round(y)-10)+'px';tg.style.right=(w+4)+'px'}}}
   for(let i=0;i<12;i++){setLine('u'+i,ULINES[i]!=null?ULINES[i]:null,{color:'#2962ff',lineWidth:PHONE()?1:2,lineStyle:0,title:''})}
   for(let i=0;i<6;i++){const L=S.shotLevels[i];setLine('shot'+i,L?L.price:null,{color:'#f5b942',lineStyle:1,title:L?L.kind:''})}
   drawnZ=!CT.zones?[]:pickZones(zones(v.slice(-80)),S.px?S.px:v[v.length-1].c);drawZones();

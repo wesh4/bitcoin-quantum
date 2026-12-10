@@ -244,3 +244,7 @@ input,select,textarea{color:#fff!important}
 .prpage .prsymc .prsym{flex-direction:row;flex-wrap:wrap;align-items:center}
 .prpage .prsymc .srch{flex:1;min-width:220px}
 .prpage .prsymc .prchips{flex-basis:100%}
+.prwhy{margin:0 0 10px;font-size:12.5px;line-height:1.5;color:#c4ada2}.prwhy b{color:#f3e9e2;font-weight:500}.prwhy b.u{color:#3ddc97}.prwhy b.d{color:#ff6b6f}
+.prset .prpct{margin-top:6px}
+.prpage .pramt label{flex:none}.prpage .prform label{flex:none}
+.bk-ptag{position:absolute;z-index:4;pointer-events:none;height:20px;line-height:20px;padding:0 8px;border-radius:4px;color:#fff;font:600 12px/20px -apple-system,BlinkMacSystemFont,Inter,Roboto,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.45)}
