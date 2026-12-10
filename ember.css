@@ -237,3 +237,10 @@ input,select,textarea{color:#fff!important}
 .prpage .pramt{display:flex;flex-direction:column;gap:6px}.prpage .pramt label{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:#c4ada2}
 .pcd b{white-space:nowrap}
 @media(max-width:640px){.prpage .tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pcd b{font-size:10.5px;letter-spacing:-.02em}}
+/* Trading Simulator: the real Pro Chart, sized for the page */
+.prpage .prchart{margin:0 0 16px}
+.prpage .prchart .bk .bigfig{height:520px!important;min-height:0!important}
+@media(max-width:640px){.prpage .prchart .bk .bigfig{height:420px!important}}
+.prpage .prsymc .prsym{flex-direction:row;flex-wrap:wrap;align-items:center}
+.prpage .prsymc .srch{flex:1;min-width:220px}
+.prpage .prsymc .prchips{flex-basis:100%}

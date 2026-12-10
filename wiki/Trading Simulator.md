@@ -8,6 +8,9 @@ Practice day trading inside Lodestar (page `#practice`, tile at the top of the M
 - **Orders:** Buy/Long or Sell/Short at market. Amount = your money; optional leverage (crypto 1–10×, stocks 1–4×). Stop loss and take profit as % away or a price; editable while open. A preview shows the size, fees, $ at the stop and target, reward:risk and the liquidation price for both directions.
 - **Calendar:** month grid of each day's closed-trade P&L (green/red), tap a day for its trades and stats. All-time record: total P&L, win rate, profit factor, average win/loss, best and worst day, sessions, fees.
 
+## Chart
+The simulator uses the real Pro Chart (BLINKO / TradingView-style chart with all its indicators, timeframes, drawing and full screen). Picking a symbol in the simulator makes it the app's selected asset, and open positions on that symbol show on the chart as price lines: entry, stop (red), target (green), liquidation (amber). Added the same evening after the owner asked for the real chart instead of the simple one.
+
 ## How fills work (realism)
 - Crypto: real best ask (buy) / best bid (sell) from Crypto.com, refreshed every 2.5 s. Fee per side setting, default 0.10%.
 - Stocks: Twelve Data 1-minute bars once a minute (free plan: 8 calls/min, 800/day), modeled spread of at least 1 cent (0.01%). Fee default 0. Orders only 9:30 AM–4:00 PM New York; open stock trades close at 4:00 PM (setting).

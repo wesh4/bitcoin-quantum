@@ -775,6 +775,7 @@ function lwDraw0(beat){
   const o0=OFF();
   {const bp=beatPrice(Date.now()),off=/official/i.test(bp.src||''),pxn=S.px!=null?S.px+o0:last.c+o0,above=beat!=null&&pxn>=beat;
    setLine('beat',CT.beat&&cur.beat&&beat?+(beat-o0).toFixed(AS.dp):null,{color:above?'#3ddc97':'#ff5a5f',lineStyle:off?0:2,lineWidth:off?2:1,axisLabelVisible:true,title:'Window open'+(off?'':' (est.)')});}
+  {const XL=(BQ.BChart.extLines&&BQ.BChart.extLines())||[];for(let i=0;i<12;i++){const L=XL[i];setLine('x'+i,L?+(L.p-o0).toFixed(AS.dp):null,{color:L?L.color:'#fff',lineStyle:L&&L.dash?2:0,lineWidth:L&&L.w||1,title:L?L.title:''})}}   /* Trading Simulator positions (entry, stop, target) */
   for(let i=0;i<12;i++){setLine('u'+i,ULINES[i]!=null?ULINES[i]:null,{color:'#2962ff',lineWidth:PHONE()?1:2,lineStyle:0,title:''})}
   for(let i=0;i<6;i++){const L=S.shotLevels[i];setLine('shot'+i,L?L.price:null,{color:'#f5b942',lineStyle:1,title:L?L.kind:''})}
   drawnZ=!CT.zones?[]:pickZones(zones(v.slice(-80)),S.px?S.px:v[v.length-1].c);drawZones();

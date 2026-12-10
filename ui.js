@@ -885,17 +885,30 @@ const prLevels = (side, px) => { const m = id => (document.getElementById(id) ||
   const lv = (v, mode, sgn) => !fin(v) || v <= 0 ? null : mode === 'px' ? v : px * (1 + sgn * v / 100);
   return { sl: lv(sl, m('pr-slm'), -side), tp: lv(tp, m('pr-tpm'), side) }; };
 const prOrder = side => { const P = Pr(), a = P.sel; const px = a && P.fill(a, side); const L = prLevels(side, px || 0); P.order(side, { usd: prNum('pr-amt'), lev: prNum('pr-lev') || 1, sl: L.sl, tp: L.tp }); update(true); };
+// the simulator's symbol becomes the app's asset, so the Pro Chart (same chart, same indicators) shows it
+const prSelect = async (kind, sym) => { const P = Pr(); await P.select(kind, sym); const a = P.sel, q = a && P.quote(a); if (!a || !q || q.err && !fin(q.last)) return; const was = BQ.Asset.cur;
+  if (kind === 'crypto') { if (!q.inst) return; BQ.Asset.set({ kind: 'crypto', sym: a.sym, name: a.sym, cdc: q.inst, td: a.sym + '/USD', px: q.last }); }
+  else BQ.Asset.set({ kind: 'stock', sym: a.sym, name: a.name, px: q.last });
+  const h = P.pageOn && document.getElementById('pr-bk'); if (h && BQ.BChart && (BQ.Asset.cur !== was || !BQ.BChart.isMounted())) BQ.BChart.mount(h);   // the chart reads the asset when it starts
+  update(true); };
+// open positions on this symbol, drawn on the Pro Chart as price lines
+const prLines = () => { const P = Pr(), a = P && P.sel; if (!a) return []; const out = [];
+  for (const p of P.S.pos) { if (p.kind !== a.kind || p.sym !== a.sym) continue; const s = p.side > 0 ? 'Long' : 'Short';
+    out.push({ p: p.entry, color: '#e9dccf', title: s + ' entry', dash: true }); if (p.sl) out.push({ p: p.sl, color: '#ff5a5f', title: 'Stop', w: 2 }); if (p.tp) out.push({ p: p.tp, color: '#3ddc97', title: 'Target', w: 2 }); if (p.liq) out.push({ p: p.liq, color: '#f5b942', title: 'Liquidation', dash: true }); }
+  return out.slice(0, 12); };
 const whyCls = w => /Take profit/.test(w) ? 'u' : /Stop|Liquid/.test(w) ? 'd' : '';
 page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
   html: () => { const P = Pr(), L = PR.kind === 'crypto' ? P.CRYPTO : P.STOCKS, sym = P.sel && P.sel.kind === PR.kind ? P.sel.sym : '';
     return `<section class="hero"><div class="hd"><h1>Trading Simulator</h1><p class="lede">Practice day trading with live prices and paper money. Every session starts with $${(+P.S.set.start || 500).toFixed(0)}. Go long or short on any crypto or US stock, set a stop loss and a take profit, and see each day's wins and losses on the calendar. Practice only; no real orders; not financial advice.</p></div></section>
     ${K.slot('pr-ses')}${K.slot('pr-msg')}
-    <div class="prgrid">
-      <section class="card prticket"><h3>New trade</h3>
+    <section class="card prsymc"><h3>Symbol</h3>
         <div class="prsym">${K.seg('prKind', [['crypto', 'Crypto'], ['stock', 'Stocks']], PR.kind)}
           <div class="srch"><input id="pr-q" type="search" placeholder="${PR.kind === 'crypto' ? 'Any coin, e.g. BTC, DOGE, PEPE' : 'Any US stock or ETF, e.g. NVDA, SPY'}" value="${esc(sym)}" autocomplete="off" spellcheck="false" autocapitalize="characters"><button type="button" class="btn" data-act="prLoad">Load</button></div>
           <div class="prchips">${L.map(s => `<button type="button" class="chip${s === sym ? ' on' : ''}" data-act="prPick" data-v="${s}">${s}</button>`).join('')}</div></div>
-        ${K.slot('pr-quote')}${K.fig('pr-fig', 230)}
+        ${K.slot('pr-quote')}</section>
+    <div class="prchart"><div class="bkhost" id="pr-bk"></div></div>
+    <div class="prgrid">
+      <section class="card prticket"><h3>New trade</h3>
         <div class="prform">
           <div class="pramt"><label>Amount (your money, $)<input id="pr-amt" type="number" min="1" step="1" value="100" inputmode="decimal"></label>
           <div class="prpct">${[10, 25, 50, 100].map(v => `<button type="button" class="chip" data-act="prPct" data-v="${v}">${v}%</button>`).join('')}</div></div>
@@ -970,25 +983,19 @@ page({ id: 'practice', title: 'Trading Simulator', cls: 'prpage',
     'pr-stats': () => { const P = Pr(), L = P.S.trades; if (!L.length) return ''; const st = P.stats(L), D = Object.entries(P.days()).sort((a, b) => a[1].pnl - b[1].pnl), ses = P.S.sessions.filter(s => s.end);
       return K.card('All-time practice record', `<div class="tiles">${K.tileH('Total P&L', `<span class="${sgnCls(st.pnl)}">${$s(st.pnl)}</span>`, `${st.n} trade${st.n === 1 ? '' : 's'} over ${D.length} day${D.length === 1 ? '' : 's'}`)}${K.tile('Win rate', Math.round(st.wr * 100) + '%')}${K.tile('Profit factor', st.pf == null ? '—' : st.pf === Infinity ? 'all wins' : st.pf.toFixed(2), 'wins ÷ losses in $')}${K.tile('Avg win / loss', (st.avgW != null ? $$(st.avgW) : '—') + ' / ' + (st.avgL != null ? $$(st.avgL) : '—'))}${K.tile('Best day', D.length ? $s(D[D.length - 1][1].pnl) : '—', D.length ? D[D.length - 1][0] : '')}${K.tile('Worst day', D.length ? $s(D[0][1].pnl) : '—', D.length ? D[0][0] : '')}${K.tile('Sessions finished', String(ses.length), ses.length ? `${ses.filter(s => s.pnl > 0).length} up · ${ses.filter(s => s.pnl <= 0).length} down` : '')}${K.tile('Fees paid', $$(st.fees))}</div>`); },
   },
-  charts: {
-    'pr-fig': { every: 2500, draw: (g, W, H) => { const P = Pr(), a = P.sel, q = a && P.quote(a);
-      if (!q || !q.bars || q.bars.length < 2) return Ch.empty(g, W, H, a ? 'Loading ' + a.sym + ' candles…' : 'Pick a symbol');
-      const lv = []; for (const p of P.S.pos) if (p.kind === a.kind && p.sym === a.sym) { lv.push({ p: p.entry, color: '#e9dccf', label: (p.side > 0 ? 'Long ' : 'Short ') + 'entry', tag: true, fit: true });
-        if (p.sl) lv.push({ p: p.sl, color: '#ff5a5f', label: 'Stop', tag: true, fit: true }); if (p.tp) lv.push({ p: p.tp, color: '#3ddc97', label: 'Target', tag: true, fit: true }); if (p.liq) lv.push({ p: p.liq, color: '#f5b942', label: 'Liquidation', tag: true }); }
-      return Ch.candles(g, W, H, { bars: q.bars, n: 60, levels: lv, empty: 'Loading candles…' }); } },
-  },
   onMount: root => { const P = Pr(); P.pageOn = true;
-    if (!P.sel || P.sel.kind !== PR.kind) { let s = null; try { s = JSON.parse(localStorage.getItem('bq.prSel')); } catch (e) {} P.select(PR.kind, s && s.kind === PR.kind ? s.sym : PR.kind === 'crypto' ? 'BTC' : 'NVDA'); }
+    if (!P.sel || P.sel.kind !== PR.kind) { let s = null; try { s = JSON.parse(localStorage.getItem('bq.prSel')); } catch (e) {} prSelect(PR.kind, s && s.kind === PR.kind ? s.sym : PR.kind === 'crypto' ? 'BTC' : 'NVDA'); } else prSelect(P.sel.kind, P.sel.sym);
+    if (BQ.BChart) { BQ.BChart.extLines = prLines; const h = root.querySelector('#pr-bk'); if (h) BQ.BChart.mount(h); }
     const q = root.querySelector('#pr-q'); if (q) q.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); root.querySelector('[data-act="prLoad"]').click(); } });
     root.addEventListener('input', e => { if (e.target.closest('.prticket')) update(true); });
     root.addEventListener('change', e => { const t = e.target; if (t.closest('.prticket')) update(true); const k = t.dataset && t.dataset.prs; if (!k) return;
       const S = P.S.set; if (k === 'autoClose') S.autoClose = t.checked; else { const v = +t.value; if (fin(v) && v >= 0) S[k] = k === 'start' ? Math.max(50, Math.round(v)) : Math.min(5, v); }
       P.saveSettings(); update(true); }); },
-  onLeave: () => { const P = Pr(); if (P) P.pageOn = false; PR.edit = null; },
+  onLeave: () => { const P = Pr(); if (P) P.pageOn = false; PR.edit = null; if (BQ.BChart) { BQ.BChart.extLines = null; BQ.BChart.unmount(); } },
   events: {
     prKind: b => { PR.kind = b.dataset.v; try { localStorage.setItem('bq.prKind', PR.kind); } catch (e) {} mount(PAGES.find(p => p.id === 'practice')); },
-    prPick: b => { const q = document.getElementById('pr-q'); if (q) q.value = b.dataset.v; Pr().select(PR.kind, b.dataset.v); try { localStorage.setItem('bq.prSel', JSON.stringify({ kind: PR.kind, sym: b.dataset.v })); } catch (e) {} document.querySelectorAll('.prchips .chip').forEach(c => c.classList.toggle('on', c === b)); update(true); },
-    prLoad: () => { const q = document.getElementById('pr-q'), v = q && q.value.trim().toUpperCase(); if (!v) return; Pr().select(PR.kind, v); try { localStorage.setItem('bq.prSel', JSON.stringify({ kind: PR.kind, sym: v })); } catch (e) {} document.querySelectorAll('.prchips .chip').forEach(c => c.classList.toggle('on', c.dataset.v === v)); update(true); },
+    prPick: b => { const q = document.getElementById('pr-q'); if (q) q.value = b.dataset.v; prSelect(PR.kind, b.dataset.v); try { localStorage.setItem('bq.prSel', JSON.stringify({ kind: PR.kind, sym: b.dataset.v })); } catch (e) {} document.querySelectorAll('.prchips .chip').forEach(c => c.classList.toggle('on', c === b)); update(true); },
+    prLoad: () => { const q = document.getElementById('pr-q'), v = q && q.value.trim().toUpperCase(); if (!v) return; prSelect(PR.kind, v); try { localStorage.setItem('bq.prSel', JSON.stringify({ kind: PR.kind, sym: v })); } catch (e) {} document.querySelectorAll('.prchips .chip').forEach(c => c.classList.toggle('on', c.dataset.v === v)); update(true); },
     prPct: b => { const P = Pr(), a = document.getElementById('pr-amt'); if (!P.S.ses || !a) return; const fr = ((P.sel && P.sel.kind === 'stock' ? P.S.set.feeS : P.S.set.feeC) / 100) * (prNum('pr-lev') || 1);
       a.value = Math.max(0, Math.floor(P.S.ses.cash * (+b.dataset.v / 100) / (1 + fr) * 100) / 100); update(true); },
     prBuy: () => prOrder(1), prSell: () => prOrder(-1),

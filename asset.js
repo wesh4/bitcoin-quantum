@@ -64,8 +64,8 @@ A.cur = LS('asset') || A.CRYPTO[0];
 A.isBTC = () => A.cur.kind === 'crypto' && A.cur.sym === 'BTC';
 A.isStock = () => A.cur.kind === 'stock';
 A.label = () => A.isStock() ? A.cur.sym : A.cur.sym + '/USD';
-A.dp = () => { const p = A.price(); return p && p < 10 ? 4 : 2; };
-A.set = a => { const n = a.kind === 'crypto' ? A.CRYPTO.find(x => x.sym === a.sym) || a : { kind: 'stock', sym: String(a.sym).toUpperCase(), name: a.name || a.sym, exch: a.exch || '' };
+A.dp = () => { const p = A.price() || A.cur.px; return !p ? 2 : p < 0.0001 ? 8 : p < 0.01 ? 6 : p < 10 ? 4 : 2; };   // px: a price hint from the Trading Simulator before the feed answers
+A.set = a => { const n = a.kind === 'crypto' ? A.CRYPTO.find(x => x.sym === a.sym) || a : { kind: 'stock', sym: String(a.sym).toUpperCase(), name: a.name || a.sym, exch: a.exch || '', px: a.px };
   if (n.sym === A.cur.sym && n.kind === A.cur.kind) return; A.cur = n; LS('asset', n); F.reset(); BQ.Bus.emit('asset', { txt: `Now showing ${n.name} (${n.sym})` }); };
 
 /* ---------- the selected asset's feed (idle while Bitcoin is selected: Bitcoin uses core.js) ---------- */
