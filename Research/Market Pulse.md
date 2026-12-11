@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,840
+- BTC: $46,657
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00005
-- Open interest: $284.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00001
+- Open interest: $282.5B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 13 samples so far.
+Needs 48 hourly pairs; 14 samples so far.
 
 ## Headlines
-- Bitcoin options traders target $45K and $35K puts as downside fears persist: QCP (coinmarketcap.com)
-- Coinbase Sets Jan. 19, 2027 Target for Quantum-Resistant Bitcoin (coinmarketcap.com)
-- Satoshi Nakamoto's Identity Revealed? Fresh Theories Reignite Bitcoin's Biggest Mystery (cryptopotato.com)
-- TradFi News Oil Falls 4% to Lowest Since August as Dollar Eases After Fed Hike Binance News on Binance Square (www.binance.com)
-- Ledger warns Bitcoin users to move funds over Taproot wallet security risk (crypto.news)
-- Global Bitcoin ATM network shrinks over 30% so far in 2026 (finbold.com)
-- CoinShares says Bitcoin RSI fell below 30, lowest since 2018, and calls quantum fears overdone (www.tradingview.com)
+- Bitcoin RSI hits lowest level since 2018 as CoinShares says quantum fears are overdone (crypto.news)
+- Ledger Identifies About 1 BTC in Suspected Taproot Exploits (coinmarketcap.com)
+- S&P Dow Jones Indices to adopt Kaiko Benchmark Reference Rates for crypto indices in 2026 (coinmarketcap.com)
+- Binance Market Update Bitcoin Eyes Record 10th Weekly Loss as S&P 500 Sheds $1T, KOSPI and TAIEX Drop 5%, Oil Falls 4% Binance News on Binance Square (www.binance.com)
+- Upbit Warns of Quantum Wallet Scams After Moving Bitcoin to New Cold Wallets (coinmarketcap.com)
+- Europe Wants to Cap Your Digital Euro Wallet at €3,000 (finance.yahoo.com)
+- Exposed BTC Falls 371,000 Coins as Holders Shift Funds Ahead of a Quantum Fix (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 12:48 | 46,657 | 68% | 0.00001 |
 | 12-11 11:48 | 46,840 | 68% | 0.00005 |
 | 12-11 10:48 | 46,717 | 68% | 0.00021 |
 | 12-11 09:48 | 46,579 | 68% | -0.00005 |
