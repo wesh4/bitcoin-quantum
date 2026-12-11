@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,864
+- BTC: $46,789
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00056
-- Open interest: $298.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00066
+- Open interest: $297.4B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 19 samples so far.
+Needs 48 hourly pairs; 20 samples so far.
 
 ## Headlines
-- Bitcoin risks record 10th consecutive weekly loss as $16.4 billion in losses mount (coinmarketcap.com)
-- US Department of Labor finalizes 401(k) rule easing the path for crypto funds (www.tradingview.com)
-- Gold's 19% five-year annualized return beat Bitcoin's 6%, per Cointelegraph (www.tradingview.com)
-- Bill Gates warns AI could threaten Bitcoin cryptography (coinmarketcap.com)
-- This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise (finance.yahoo.com)
-- Goldman Sachs Drops Bitcoin Income ETF as Crypto Portfolio Grows (cointelegraph.com)
-- Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (coinmarketcap.com)
+- Ledger finds seven more apps at risk after Bitcoin security alert (crypto.news)
+- Blockchain.com wins Nigerian SEC approval in under four months (coinmarketcap.com)
+- Blockchain.com wins full Nigerian SEC registration (crypto.news)
+- Bitcoin Trades Below 21shares’ $59,000 Base for $130,000 Projection (tokenpost.com)
+- Tony G Corp Buys 72.12470881 Bitcoin After Selling HYPE Reserve (tokenpost.com)
+- Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 18:48 | 46,789 | 68% | 0.00066 |
 | 12-11 17:48 | 46,864 | 68% | 0.00056 |
 | 12-11 16:48 | 46,546 | 68% | 0.00043 |
 | 12-11 15:48 | 46,351 | 68% | 0.00094 |
