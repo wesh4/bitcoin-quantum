@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,558
+- BTC: $46,638
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00161
-- Open interest: $296.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00117
+- Open interest: $299.2B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 22 samples so far.
+Needs 48 hourly pairs; 23 samples so far.
 
 ## Headlines
-- Former Ripple Director Names XRP as Bitcoin’s Replacement, Cites Original Design (coinmarketcap.com)
-- Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year (news.bitcoin.com)
-- Hashcover Proposal Pushes Leaner Path for Bitcoin Cryptography Upgrade (tokenpost.com)
-- House Lawmakers Seek Faster Post-Quantum Cryptography Transition (tokenpost.com)
-- Bitcoin could reach $300,000 as Scaramucci holds through quantum computing concerns (tokenpost.com)
-- Hashcover proposal offers Bitcoin optional quantum-safe signatures (www.tradingview.com)
-- 129,583 BTC exposed after Bitcoin Cash transactions reveal public keys (coinmarketcap.com)
-- Bitcoin Risks Falling Below $45,000 as Stock Rebound Fails to Lift Crypto (tokenpost.com)
+- Has Bitcoin Finally Bottomed? Three Market Signals to Watch (finance.yahoo.com)
+- Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. (finance.yahoo.com)
+- Taipei 12-07 22:00｜ETH shifted from slightly strong to oscillating ETH 1,455.76 USDT, currently oscillating. A (www.okx.com)
+- TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets (finance.yahoo.com)
+- Ledger urges Bitcoin holders to act quickly over app flaw (finance.yahoo.com)
+- Ki Young Ju Says Quantum Security Could Drive Bitcoin’s Next Bull Market (tokenpost.com)
+- Strategy Says $45 Billion in Liquid Assets Cover $6.7 Billion Debt (tokenpost.com)
+- CryptoQuant CEO Says Quantum Fears Could Fuel Bitcoin’s Next Bull Run (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 21:48 | 46,638 | 68% | 0.00117 |
 | 12-11 20:48 | 46,558 | 68% | 0.00161 |
 | 12-11 19:47 | 46,677 | 68% | 0.00134 |
 | 12-11 18:48 | 46,789 | 68% | 0.00066 |
