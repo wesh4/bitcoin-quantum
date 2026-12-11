@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,768
+- BTC: $46,924
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00101
-- Open interest: $298.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00105
+- Open interest: $296.1B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 24 samples so far.
+Needs 48 hourly pairs; 25 samples so far.
 
 ## Headlines
-- Binance's Bitcoin Reserve Ratio Falls Close to 100%: What Does It Mean? (coinmarketcap.com)
-- Ledger releases security fix after Bitcoin Taproot vulnerability found (coinmarketcap.com)
-- Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks (finance.yahoo.com)
-- Bitcoin Mining Revenue Hits Historic Low, Raising Fears of Fresh BTC Sell-Off (news.bitcoin.com)
-- Strategy Uses 92% of Common Stock Sale Proceeds to Buy Back STRC (coinmarketcap.com)
-- Bitcoin Flashes 2022 Warning as Bloomberg Strategist Predicts 20% Stock Market Correction (coinmarketcap.com)
-- Ledger Issues Step-by-Step Guide on How to Secure Your Bitcoin (u.today)
+- Gold vs. Bitcoin: Which Asset Is Holding Up Better Against the Fed's Rate Hikes? (coinmarketcap.com)
+- Arca’s David Nage urges quantum readiness as key factor in blockchain investment (coinmarketcap.com)
+- GameStop's $10.5 Billion Asset Portfolio: Is GME Becoming an Investment Company? (coinmarketcap.com)
+- Litecoin Rally Coincides With $1.19 Million in Short Liquidations (tokenpost.com)
+- Binance reports 100.15% Bitcoin reserve ratio, maintains full asset backing in December (coinmarketcap.com)
+- Babylon Moves About 3,000 Bitcoin After Staking Proposal (tokenpost.com)
+- Ledger fixes Taproot vulnerability, urges users to update wallets and apps (coinmarketcap.com)
+- Coinbase Markets says 41% of Bitcoin options open interest expires December 25 (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 23:48 | 46,924 | 68% | 0.00105 |
 | 12-11 22:48 | 46,768 | 68% | 0.00101 |
 | 12-11 21:48 | 46,638 | 68% | 0.00117 |
 | 12-11 20:48 | 46,558 | 68% | 0.00161 |
@@ -52,4 +54,3 @@ None listed.
 | 12-11 02:48 | 46,849 | 69% | 0.00353 |
 | 12-11 01:47 | 47,078 | 69% | 0.00379 |
 | 12-11 00:48 | 47,073 | 69% | 0.00378 |
-| 12-10 19:45 | 47,400 | 71% | 0.00390 |
