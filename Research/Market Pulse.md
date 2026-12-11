@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,677
+- BTC: $46,558
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00134
-- Open interest: $298.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00161
+- Open interest: $296.5B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 21 samples so far.
+Needs 48 hourly pairs; 22 samples so far.
 
 ## Headlines
-- Galaxy Research Says an Old Ledger Bitcoin App Puts 1,211 BTC at Risk, Users Who Reused Taproot Addresses Are (coinmarketcap.com)
-- Block and OKX Prepare Their Bitcoin Wallets For a Quantum-Safe Upgrade (coinmarketcap.com)
-- Ledger App Flaw Exposes Bitcoin Taproot Keys, Triggering Urgent Updates and Fund Moves (dailyhodl.com)
-- Bitcoin whale awakens May 2009 mining rewards as transfers hit $1B (coinmarketcap.com)
-- Bitcoin miner moves $1B as May 2009 mining rewards awaken (crypto.news)
-- Goldman Sachs Abandons Plans to Launch Bitcoin Premium Income ETF (news.bitcoin.com)
-- Bitcoin’s Quantum Debate and the Fate of Satoshi’s Coins (news.bitcoin.com)
+- Former Ripple Director Names XRP as Bitcoin’s Replacement, Cites Original Design (coinmarketcap.com)
+- Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year (news.bitcoin.com)
+- Hashcover Proposal Pushes Leaner Path for Bitcoin Cryptography Upgrade (tokenpost.com)
+- House Lawmakers Seek Faster Post-Quantum Cryptography Transition (tokenpost.com)
+- Bitcoin could reach $300,000 as Scaramucci holds through quantum computing concerns (tokenpost.com)
+- Hashcover proposal offers Bitcoin optional quantum-safe signatures (www.tradingview.com)
+- 129,583 BTC exposed after Bitcoin Cash transactions reveal public keys (coinmarketcap.com)
+- Bitcoin Risks Falling Below $45,000 as Stock Rebound Fails to Lift Crypto (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 20:48 | 46,558 | 68% | 0.00161 |
 | 12-11 19:47 | 46,677 | 68% | 0.00134 |
 | 12-11 18:48 | 46,789 | 68% | 0.00066 |
 | 12-11 17:48 | 46,864 | 68% | 0.00056 |
