@@ -7,9 +7,9 @@ Started 2026-12-07 at the owner's request. Question: does letting findings nudge
 
 | Environment | Forecasts compared | Calls: no weights | Calls: current weights | Calls: early learning | Calls that differ |
 |---|---|---|---|---|---|
-| [[Environments/5-Minute Market|5-Minute Market]] | 158 | 31 of 45 (69%) | 31 of 45 (69%) | 31 of 45 (69%) | 0 |
-| [[Environments/15-Minute Market|15-Minute Market]] | 57 | 6 of 7 (86%) | 6 of 7 (86%) | 6 of 7 (86%) | 0 |
-| [[Environments/Day-Trading Terminal|Day-Trading Terminal]] | 92 | — | — | — | 0 |
+| [[Environments/5-Minute Market|5-Minute Market]] | 201 | 36 of 52 (69%) | 36 of 52 (69%) | 36 of 52 (69%) | 0 |
+| [[Environments/15-Minute Market|15-Minute Market]] | 73 | 7 of 9 (78%) | 7 of 9 (78%) | 7 of 9 (78%) | 0 |
+| [[Environments/Day-Trading Terminal|Day-Trading Terminal]] | 121 | — | — | — | 0 |
 
 The plan: after about 300 compared forecasts, if early learning picks clearly better calls than the current weights, propose it to the owner as the main rule. If not, keep the current rule and record why. Until then this is a hypothesis.
 

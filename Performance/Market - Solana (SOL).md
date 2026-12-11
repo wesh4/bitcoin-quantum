@@ -1,26 +1,32 @@
 ---
 tags: [market, crypto]
 symbol: SOL
-reads: 8
-graded: 4
+reads: 14
+graded: 8
 ---
 # Solana (SOL)
 
 Written by Bitcoin Quantum's market journal (`asset.js`). Every 6 hours the bot records its own read of this market; 24 hours later it checks the Price Paths range and the Chart Trader direction against where the price went. These tools were built on Bitcoin, so this note is how we find out whether they work here.
 
 ## Record so far
-- Reads: 8 (since 2026-12-07 20:00 UTC)
-- Price Paths 24h 90% range held: 4 of 4 (100%; a well-sized range holds about 90%)
-- Chart Trader calls at 70+ that pointed the right way 24h later: 1 of 4
+- Reads: 14 (since 2026-12-07 20:00 UTC)
+- Price Paths 24h 90% range held: 8 of 8 (100%; a well-sized range holds about 90%)
+- Chart Trader calls at 70+ that pointed the right way 24h later: 2 of 8
 - Too few graded reads to draw conclusions until there are at least 30.
 
 ## Latest reads
 | Time | Price | Structure (1h) | Chart Trader (4h) | 24h range (90%) | 24h later |
 |---|---|---|---|---|---|
-| 2026-12-09 14:00 UTC | $62.92 | CHoCH bullish | 75 SHORT | $57.88 – $67.67 | pending |
-| 2026-12-09 06:00 UTC | $59.47 | CHoCH bullish | 100 SHORT | $54.77 – $64.01 | pending |
-| 2026-12-09 00:00 UTC | $59.80 | CHoCH bullish | 100 SHORT | $54.89 – $64.33 | pending |
-| 2026-12-08 18:00 UTC | $60.67 | BOS bearish | 85 SHORT | $54.97 – $64.82 | pending |
+| 2026-12-11 02:00 UTC | $57.92 | BOS bearish | 85 SHORT | $53.78 – $61.88 | pending |
+| 2026-12-10 18:00 UTC | $59.08 | BOS bearish | 85 SHORT | $55.00 – $63.35 | pending |
+| 2026-12-10 16:00 UTC | $59.26 | BOS bearish | 85 SHORT | $55.05 – $62.93 | pending |
+| 2026-12-10 06:00 UTC | $60.94 | — | — | — | pending |
+| 2026-12-10 00:00 UTC | $61.41 | — | — | — | $58.63 |
+| 2026-12-09 22:00 UTC | $62.21 | — | — | — | $58.16 |
+| 2026-12-09 14:00 UTC | $62.92 | CHoCH bullish | 75 SHORT | $57.88 – $67.67 | $59.59 (inside) |
+| 2026-12-09 06:00 UTC | $59.47 | CHoCH bullish | 100 SHORT | $54.77 – $64.01 | $60.94 (inside) |
+| 2026-12-09 00:00 UTC | $59.80 | CHoCH bullish | 100 SHORT | $54.89 – $64.33 | $61.41 (inside) |
+| 2026-12-08 18:00 UTC | $60.67 | BOS bearish | 85 SHORT | $54.97 – $64.82 | $62.45 (inside) |
 | 2026-12-08 12:00 UTC | $59.88 | BOS bearish | 100 SHORT | $54.37 – $64.68 | $61.80 (inside) |
 | 2026-12-08 06:00 UTC | $59.85 | BOS bearish | 100 SHORT | $53.29 – $64.66 | $59.47 (inside) |
 | 2026-12-08 00:00 UTC | $58.94 | BOS bullish | 100 SHORT | $53.15 – $64.11 | $59.80 (inside) |

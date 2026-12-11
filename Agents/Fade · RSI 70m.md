@@ -1,6 +1,6 @@
 ---
 tags: [agent, 5m]
-scored: 13350
+scored: 13351
 ---
 # Fade · RSI 70m
 
@@ -8,7 +8,7 @@ Bets against a stretched 70-minute RSI; calls only its strongest half. Engine To
 
 Environment: [[Environments/5-Minute Market|5-Minute Market]]
 
-Overall: right 53% of 13350 scored forecasts. Includes 13159 historical calls from the [[Engine Tournament 2026-12-05|Engine Tournament]].
+Overall: right 53% of 13351 scored forecasts. Includes 13159 historical calls from the [[Engine Tournament 2026-12-05|Engine Tournament]].
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
@@ -19,16 +19,16 @@ Overall: right 53% of 13350 scored forecasts. Includes 13159 historical calls fr
 | [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 1 | 100% | ×1.00 |
 | [[Regimes/Mean-reverting, Normal vol\|Mean-reverting, Normal vol]] | 2 | 50% | ×1.00 |
 | [[Regimes/Random-walk, High vol\|Random-walk, High vol]] | 31 | 65% | ×1.00 |
-| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 42 | 55% | ×1.00 |
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 43 | 56% | ×1.00 |
 | [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 41 | 66% | ×1.00 |
 | [[Sessions/Asia session\|Asia session]] | 4031 | 51% | ×1.00 |
 | [[Sessions/Europe session\|Europe session]] | 3338 | 54% | ×1.14 |
-| [[Sessions/US session\|US session]] | 4243 | 54% | ×1.18 |
+| [[Sessions/US session\|US session]] | 4244 | 54% | ×1.18 |
 | [[Sessions/Late US session\|Late US session]] | 1738 | 53% | ×1.00 |
 
 ## Lessons
-- Fade · RSI 70m was right 53% of 13350 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
-- Fade · RSI 70m was right 54% of 4243 times in US session (5-Minute Market) — trusted more there.
+- Fade · RSI 70m was right 53% of 13351 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
+- Fade · RSI 70m was right 54% of 4244 times in US session (5-Minute Market) — trusted more there.
 - Fade · RSI 70m was right 54% of 3338 times in Europe session (5-Minute Market) — trusted more there.
 
 ## Recent days

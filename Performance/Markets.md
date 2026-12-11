@@ -7,8 +7,8 @@ Bitcoin Quantum's record of how its tools do outside Bitcoin. Bitcoin itself is 
 
 | Market | Kind | Reads | 24h range held | Chart Trader right |
 |---|---|---|---|---|
-| [[Performance/Market - Ethereum (ETH)\|Ethereum]] | crypto | 8 | 4 of 4 | 3 of 3 |
-| [[Performance/Market - Solana (SOL)\|Solana]] | crypto | 8 | 4 of 4 | 1 of 4 |
+| [[Performance/Market - Ethereum (ETH)\|Ethereum]] | crypto | 14 | 8 of 8 | 4 of 7 |
+| [[Performance/Market - Solana (SOL)\|Solana]] | crypto | 14 | 8 of 8 | 2 of 8 |
 | [[Performance/Market - Microsoft (MSFT)\|Microsoft]] | stock | 1 | — | — |
 | [[Performance/Market - Spotify (SPOT)\|Spotify]] | stock | 1 | — | — |
 | [[Performance/Market - Tesla (TSLA)\|Tesla]] | stock | 1 | — | — |

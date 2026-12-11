@@ -1,6 +1,6 @@
 ---
 tags: [agent, 5m]
-scored: 5249
+scored: 5250
 ---
 # Fade · Range 240m
 
@@ -8,7 +8,7 @@ Bets against price stretched to the edge of its 4-hour range; strongest fifth on
 
 Environment: [[Environments/5-Minute Market|5-Minute Market]]
 
-Overall: right 54% of 5249 scored forecasts. Includes 5176 historical calls from the [[Engine Tournament 2026-12-05|Engine Tournament]].
+Overall: right 54% of 5250 scored forecasts. Includes 5176 historical calls from the [[Engine Tournament 2026-12-05|Engine Tournament]].
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
@@ -19,16 +19,16 @@ Overall: right 54% of 5249 scored forecasts. Includes 5176 historical calls from
 | [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 3 | 67% | ×1.00 |
 | [[Regimes/Mean-reverting, Normal vol\|Mean-reverting, Normal vol]] | 1 | 100% | ×1.00 |
 | [[Regimes/Random-walk, High vol\|Random-walk, High vol]] | 6 | 67% | ×1.00 |
-| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 12 | 58% | ×1.00 |
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 13 | 62% | ×1.00 |
 | [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 19 | 58% | ×1.00 |
 | [[Sessions/Asia session\|Asia session]] | 1645 | 52% | ×1.00 |
 | [[Sessions/Europe session\|Europe session]] | 1224 | 56% | ×1.23 |
-| [[Sessions/US session\|US session]] | 1731 | 55% | ×1.20 |
+| [[Sessions/US session\|US session]] | 1732 | 55% | ×1.21 |
 | [[Sessions/Late US session\|Late US session]] | 649 | 55% | ×1.00 |
 
 ## Lessons
-- Fade · Range 240m was right 54% of 5249 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
-- Fade · Range 240m was right 55% of 1731 times in US session (5-Minute Market) — trusted more there.
+- Fade · Range 240m was right 54% of 5250 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
+- Fade · Range 240m was right 55% of 1732 times in US session (5-Minute Market) — trusted more there.
 - Fade · Range 240m was right 56% of 1224 times in Europe session (5-Minute Market) — trusted more there.
 
 ## Recent days

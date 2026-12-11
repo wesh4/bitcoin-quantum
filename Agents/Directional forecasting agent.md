@@ -1,6 +1,6 @@
 ---
 tags: [agent, 5m]
-scored: 328
+scored: 355
 ---
 # Directional forecasting agent
 
@@ -8,7 +8,7 @@ Ridge model trained on this environment’s own 1-minute history and resolved fo
 
 Environment: [[Environments/5-Minute Market|5-Minute Market]]
 
-Overall: right 54% of 328 scored forecasts.
+Overall: right 55% of 355 scored forecasts.
 
 | Condition | Forecasts | Right | Trust |
 |---|---|---|---|
@@ -17,19 +17,20 @@ Overall: right 54% of 328 scored forecasts.
 | [[Regimes/Trending, Normal vol\|Trending, Normal vol]] | 30 | 50% | ×1.00 |
 | [[Regimes/Mean-reverting, High vol\|Mean-reverting, High vol]] | 11 | 45% | ×1.00 |
 | [[Regimes/Mean-reverting, Low vol\|Mean-reverting, Low vol]] | 20 | 50% | ×1.00 |
-| [[Regimes/Mean-reverting, Normal vol\|Mean-reverting, Normal vol]] | 9 | 67% | ×1.00 |
-| [[Regimes/Random-walk, High vol\|Random-walk, High vol]] | 43 | 58% | ×1.00 |
-| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 84 | 55% | ×1.00 |
-| [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 57 | 56% | ×1.00 |
-| [[Sessions/Asia session\|Asia session]] | 161 | 60% | ×1.00 |
+| [[Regimes/Mean-reverting, Normal vol\|Mean-reverting, Normal vol]] | 11 | 55% | ×1.00 |
+| [[Regimes/Random-walk, High vol\|Random-walk, High vol]] | 49 | 59% | ×1.00 |
+| [[Regimes/Random-walk, Low vol\|Random-walk, Low vol]] | 96 | 55% | ×1.00 |
+| [[Regimes/Random-walk, Normal vol\|Random-walk, Normal vol]] | 64 | 58% | ×1.00 |
+| [[Sessions/Asia session\|Asia session]] | 183 | 60% | ×1.00 |
 | [[Sessions/Europe session\|Europe session]] | 14 | 36% | ×1.00 |
-| [[Sessions/US session\|US session]] | 76 | 50% | ×1.00 |
-| [[Sessions/Late US session\|Late US session]] | 77 | 49% | ×1.00 |
+| [[Sessions/US session\|US session]] | 77 | 49% | ×1.00 |
+| [[Sessions/Late US session\|Late US session]] | 81 | 51% | ×1.00 |
 
 ## Lessons
 _None yet: no condition is clearly better or worse than a coin flip._
 
 ## Recent days
+- [[Days/2026-12-10|2026-12-10]]
 - [[Days/2026-12-09|2026-12-09]]
 - [[Days/2026-12-08|2026-12-08]]
 - [[Days/2026-12-07|2026-12-07]]

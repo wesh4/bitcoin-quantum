@@ -9,7 +9,7 @@ formed: 2026-12-09
 tested_out_of_sample: false
 knowledge: unverified
 confidence_z: -2.12
-updated: 2026-12-09T15:46:18.756Z
+updated: 2026-12-11T04:48:27.974Z
 ---
 # 15-minute forecast model: worse than a coin flip in US session
 

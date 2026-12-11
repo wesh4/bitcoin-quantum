@@ -8,12 +8,12 @@ condition: "Mean-reverting · Low vol"
 formed: 2026-12-08
 tested_out_of_sample: true
 knowledge: unverified
-confidence_z: -3.36
-updated: 2026-12-09T15:46:18.756Z
+confidence_z: -3.20
+updated: 2026-12-11T04:48:27.974Z
 ---
 # Agent I · Multi-Timeframe Confirmation: worse than a coin flip in Mean-reverting · Low vol
 
-**Status:** hypothesis. Waiting for evidence: 23 of 30 later forecasts so far.
+**Status:** hypothesis. Needs more evidence: later forecasts lean the same way, but not clearly enough yet.
 
 | Field | Value |
 |---|---|
@@ -23,8 +23,8 @@ updated: 2026-12-09T15:46:18.756Z
 | Research question | Does this agent point the right way more (or less) often than 50% in this condition? |
 | Data source | Bitcoin Quantum forecast ledger: Crypto.com prices, forecasts resolved UP or DOWN |
 | Method | Hit rate of the agent's side (reading ≥ 0.10). Formed when the running record reached 30+ forecasts and 2+ standard errors from 50%; tested only on forecasts from later days (walk-forward, no look-ahead). |
-| Evidence when formed (2026-12-08) | right 28% of 60 (z = -3.36) |
-| Evidence since (out of sample) | right 30% of 23 (z = -1.88) |
+| Evidence when formed (2026-12-08) | right 30% of 61 (z = -3.20) |
+| Evidence since (out of sample) | right 33% of 30 (z = -1.83) |
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-08|2026-12-08]]

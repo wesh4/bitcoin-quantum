@@ -18,6 +18,7 @@ Agents:
 ## Findings in this environment
 - [[Findings/Fade · RSI 70m (15m) in US session (15m)|Fade · RSI 70m (15m) in US session (15m)]] · hypothesis
 - [[Findings/Fade · Range 60m (15m) in Late US session (15m)|Fade · Range 60m (15m) in Late US session (15m)]] · hypothesis
+- [[Findings/Trend Persistence Agent in Asia session (15m)|Trend Persistence Agent in Asia session (15m)]] · hypothesis
 - [[Findings/Fade · Range 60m (15m) in US session (15m)|Fade · Range 60m (15m) in US session (15m)]] · hypothesis
 - [[Findings/Fade · RSI 70m (15m) in Late US session (15m)|Fade · RSI 70m (15m) in Late US session (15m)]] · hypothesis
 - [[Findings/15-minute forecast model in US session (15m)|15-minute forecast model in US session (15m)]] · hypothesis

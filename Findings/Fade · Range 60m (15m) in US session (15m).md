@@ -9,7 +9,7 @@ formed: Engine Tournament (historical, Sep–Dec 2026)
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.26
-updated: 2026-12-09T15:46:18.756Z
+updated: 2026-12-11T04:48:27.974Z
 ---
 # Fade · Range 60m (15m): better than a coin flip in US session
 

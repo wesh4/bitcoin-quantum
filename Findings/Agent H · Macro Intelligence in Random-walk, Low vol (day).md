@@ -9,7 +9,7 @@ formed: 2026-12-08
 tested_out_of_sample: false
 knowledge: unverified
 confidence_z: 2.69
-updated: 2026-12-09T15:46:18.756Z
+updated: 2026-12-11T04:48:27.974Z
 ---
 # Agent H · Macro Intelligence: better than a coin flip in Random-walk · Low vol
 
