@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,924
+- BTC: $46,351
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00158
-- Open interest: $276.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00094
+- Open interest: $299.5B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 16 samples so far.
+Needs 48 hourly pairs; 17 samples so far.
 
 ## Headlines
-- Binance launches post-quantum security hub as crypto prepares for future threats (coinmarketcap.com)
-- Bitcoin ETFs Add 17,400 BTC After 95K BTC Sell-Off as Coinbase Premium Recovers (coinmarketcap.com)
-- SideShift founder predicts $250K Bitcoin in 2027, warns of another block size war (coinmarketcap.com)
-- Goldman Sachs Bitcoin ETF Plans Pulled Before Launch (coinmarketcap.com)
-- Bitcoin Heads For Record Losing Streak (finance.yahoo.com)
-- Goldman Sachs Cancels Bitcoin Income ETF Before It Launches (finance.yahoo.com)
-- Bitcoin UTXO Consolidation Hits Record 175,000 BTC: Analyst (coinmarketcap.com)
+- Bitcoin Plunges to 3-Year Low, Fed Spoils Recovery, BTC on Verge of Unwanted Record: Weekly Crypto Recap (coinmarketcap.com)
+- The best-performing major crypto of 2026 has beaten Bitcoin by more than 1200 percentage points (finbold.com)
+- User claims first quantum-resistant multisig Bitcoin transaction (www.tradingview.com)
+- Bitcoin's 2022 Repeat Threatens U.S. Stocks With 20% Correction (u.today)
+- Bitcoin price slips below $46K, has the bear market bottomed? (crypto.news)
+- Bitcoin ETF inflows pause with $41 million outflow as altcoin funds rise (coinmarketcap.com)
+- Bitcoin miners earn 63% less per unit of computing power than at 2022 low (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 15:48 | 46,351 | 68% | 0.00094 |
 | 12-11 14:47 | 45,924 | 68% | 0.00158 |
 | 12-11 13:48 | 46,670 | 68% | 0.00124 |
 | 12-11 12:48 | 46,657 | 68% | 0.00001 |
