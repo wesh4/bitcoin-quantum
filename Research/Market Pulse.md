@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 03:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,849
+- BTC: $46,624
 - Crowd sentiment (LunarCrush): 69% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00353
-- Open interest: $278.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00386
+- Open interest: $280.6B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 4 samples so far.
+Needs 48 hourly pairs; 5 samples so far.
 
 ## Headlines
-- Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface (news.bitcoin.com)
-- Adam Back Urges Gradual Bitcoin Upgrade Against Quantum Threats (tokenpost.com)
-- Bitway Jumps 34.69% as 75 of 89 Crypto Assets Decline (tokenpost.com)
-- Bitcoin Transfer Leads $498.5 Million in Three-Hour Crypto Moves (tokenpost.com)
-- Researchers Warn Old Ledger Firmware May Expose Taproot Funds (tokenpost.com)
-- Researcher Warns of Potential Taproot Key Risk in Older Ledger Devices (tokenpost.com)
-- Solana Leads Funding Rates at 9.2% as Crypto Open Interest Falls (tokenpost.com)
-- Crypto Liquidations Hit $38.51 Million in One Hour, 99% Long (tokenpost.com)
+- Tezos proposes quantum-resistant rescue key for user fund recovery (coinmarketcap.com)
+- Stacks Co-Founder Muneeb Urges Optional Post-Quantum Upgrade for Bitcoin (tokenpost.com)
+- S&P 500 Sheds $1 Trillion as VIX Logs One of Year's Biggest Daily Jumps Binance News on Binance Square (www.binance.com)
+- Coinbase Targets Bitcoin Cold-Storage Migration Completion Around Jan. 19 (tokenpost.com)
+- Bitcoin Long Liquidations Reach $224 Million as BITH Lists (tokenpost.com)
+- Bitcoin Long Liquidations Top $220M on 3x ETF Launch Day (bitcoinist.com)
+- Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys (www.tradingview.com)
+- Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 03:47 | 46,624 | 69% | 0.00386 |
 | 12-11 02:48 | 46,849 | 69% | 0.00353 |
 | 12-11 01:47 | 47,078 | 69% | 0.00379 |
 | 12-11 00:48 | 47,073 | 69% | 0.00378 |
