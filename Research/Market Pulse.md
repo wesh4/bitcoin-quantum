@@ -3,19 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,717
+- BTC: $46,840
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00021
-- Open interest: $283.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00005
+- Open interest: $284.1B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 12 samples so far.
+Needs 48 hourly pairs; 13 samples so far.
 
 ## Headlines
-None this hour.
+- Bitcoin options traders target $45K and $35K puts as downside fears persist: QCP (coinmarketcap.com)
+- Coinbase Sets Jan. 19, 2027 Target for Quantum-Resistant Bitcoin (coinmarketcap.com)
+- Satoshi Nakamoto's Identity Revealed? Fresh Theories Reignite Bitcoin's Biggest Mystery (cryptopotato.com)
+- TradFi News Oil Falls 4% to Lowest Since August as Dollar Eases After Fed Hike Binance News on Binance Square (www.binance.com)
+- Ledger warns Bitcoin users to move funds over Taproot wallet security risk (crypto.news)
+- Global Bitcoin ATM network shrinks over 30% so far in 2026 (finbold.com)
+- CoinShares says Bitcoin RSI fell below 30, lowest since 2018, and calls quantum fears overdone (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -23,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 11:48 | 46,840 | 68% | 0.00005 |
 | 12-11 10:48 | 46,717 | 68% | 0.00021 |
 | 12-11 09:48 | 46,579 | 68% | -0.00005 |
 | 12-11 08:48 | 46,663 | 68% | 0.00088 |
