@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,789
+- BTC: $46,677
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00066
-- Open interest: $297.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00134
+- Open interest: $298.3B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 20 samples so far.
+Needs 48 hourly pairs; 21 samples so far.
 
 ## Headlines
-- Ledger finds seven more apps at risk after Bitcoin security alert (crypto.news)
-- Blockchain.com wins Nigerian SEC approval in under four months (coinmarketcap.com)
-- Blockchain.com wins full Nigerian SEC registration (crypto.news)
-- Bitcoin Trades Below 21shares’ $59,000 Base for $130,000 Projection (tokenpost.com)
-- Tony G Corp Buys 72.12470881 Bitcoin After Selling HYPE Reserve (tokenpost.com)
-- Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower (news.bitcoin.com)
+- Galaxy Research Says an Old Ledger Bitcoin App Puts 1,211 BTC at Risk, Users Who Reused Taproot Addresses Are (coinmarketcap.com)
+- Block and OKX Prepare Their Bitcoin Wallets For a Quantum-Safe Upgrade (coinmarketcap.com)
+- Ledger App Flaw Exposes Bitcoin Taproot Keys, Triggering Urgent Updates and Fund Moves (dailyhodl.com)
+- Bitcoin whale awakens May 2009 mining rewards as transfers hit $1B (coinmarketcap.com)
+- Bitcoin miner moves $1B as May 2009 mining rewards awaken (crypto.news)
+- Goldman Sachs Abandons Plans to Launch Bitcoin Premium Income ETF (news.bitcoin.com)
+- Bitcoin’s Quantum Debate and the Fate of Satoshi’s Coins (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 19:47 | 46,677 | 68% | 0.00134 |
 | 12-11 18:48 | 46,789 | 68% | 0.00066 |
 | 12-11 17:48 | 46,864 | 68% | 0.00056 |
 | 12-11 16:48 | 46,546 | 68% | 0.00043 |
