@@ -3,36 +3,34 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,473
+- BTC: $46,663
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
-- Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00241
-- Open interest: $278.8B
+- Galaxy score: 44
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00088
+- Open interest: $280.0B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 9 samples so far.
+Needs 48 hourly pairs; 10 samples so far.
 
 ## Headlines
-- Bitcoin falls to $46,600, bearish momentum persists as macro pressures build (coinmarketcap.com)
-- Bitcoin Price Slides to $46K as Trump Says Fed Is 'Killing the Market' (news.bitcoin.com)
-- 5 reasons the crypto market could recover soon (crypto.news)
-- Crypto Bloodbath: Bitcoin Falls Below $47K as XRP, Solana and Zcash Tumble (coinmarketcap.com)
-- Nasdaq 100, S&P 500 and Asian stocks fall as AI investment worries mount (coinmarketcap.com)
-- Bitcoin drops 4.5% to $46,520 as $9.97 billion in futures long positions liquidated (coinmarketcap.com)
-- Ledger faces potential Taproot private key vulnerability, experts urge urgent update (coinmarketcap.com)
+- Bitcoin falls 4% to $46,663 as inflation data hits and spot ETF inflows reverse (coinmarketcap.com)
+- Samson Mow Slams Ledger Over Bitcoin Security Flaw, Urges Users to Move Funds (coinmarketcap.com)
+- Bitcoin (BTC) Ledger Taproot Flaw Exposure Put at 1,211 BTC by Galaxy (coinmarketcap.com)
+- Ledger silent as researcher reports Taproot key flaw (cryptonews.com)
+- Ledger silent as researcher reports Taproot private-key flaw on pre-2.6.0 firmware (www.tradingview.com)
+- Bitcoin Long Term Holder Inflows to Binance Average 1,700 BTC (bitcoinist.com)
+- BlackRock Says the BTC Thesis Is Intact, Blames Hedge Funds for ETF Outflows (coinmarketcap.com)
+- Figure issues AAA-rated bonds on-chain in $261 million securitization (crypto.news)
 
 ## Upcoming events
-- South Korea to start taxing virtual asset income (1 January 2027)
-- GENIUS Act comes into effect (18 January 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 08:48 | 46,663 | 68% | 0.00088 |
 | 12-11 07:48 | 46,473 | 68% | 0.00241 |
 | 12-11 06:47 | 46,841 | 69% | 0.00279 |
 | 12-11 05:47 | 46,583 | 69% | 0.00299 |
