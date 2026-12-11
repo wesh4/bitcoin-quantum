@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 05:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 06:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,583
+- BTC: $46,841
 - Crowd sentiment (LunarCrush): 69% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00299
-- Open interest: $276.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00279
+- Open interest: $276.4B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 7 samples so far.
+Needs 48 hourly pairs; 8 samples so far.
 
 ## Headlines
-- Nestlé confirms $80 million Bitcoin, Monero ransom demand after data breach (coinmarketcap.com)
-- Ledger users urged to update after Taproot security flaw puts Bitcoin at risk (coinmarketcap.com)
-- Trader Ansem Sees Bitcoin Rangebound at $38,000-$44,000 for Months (tokenpost.com)
-- AI Research Adds Urgency to Bitcoin and Ethereum Post-Quantum Plans (tokenpost.com)
-- Ondo (ONDO) Falls 4.49% as Broader Crypto Market Drops 5.56% (tokenpost.com)
-- Crypto Faces Quantum Phishing Risks Before Protocol Upgrades Begin (tokenpost.com)
-- "Rich Dad Poor Dad" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move. (finance.yahoo.com)
-- Vitalik Buterin Proposes Two Bitcoin Changes to Counter Quantum Threats, Including SHRINCS Signatures (coinmarketcap.com)
+- Former Ripple executive says XRP’s growth opportunity rivals Bitcoin (coinmarketcap.com)
+- Goldman Sachs Withdraws Planned Bitcoin Income ETF Before Launch (tokenpost.com)
+- Fidelity’s FBTC loses $41.23 million as spot Bitcoin ETFs return to outflows (tokenpost.com)
+- Ledger Bitcoin wallet flaw could expose over 1,200 BTC, Galaxy warns (crypto.news)
+- Bitcoin price falls below $47K after US CPI as ETF outflows return (crypto.news)
+- ETH Worth Less Than a Fifth of Bitcoin After a 50% Yearly Drop: What's Next? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 06:47 | 46,841 | 69% | 0.00279 |
 | 12-11 05:47 | 46,583 | 69% | 0.00299 |
 | 12-11 04:48 | 46,791 | 69% | 0.00382 |
 | 12-11 03:47 | 46,624 | 69% | 0.00386 |
