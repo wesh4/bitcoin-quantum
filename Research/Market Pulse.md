@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,670
+- BTC: $45,924
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00124
-- Open interest: $278.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00158
+- Open interest: $276.5B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 15 samples so far.
+Needs 48 hourly pairs; 16 samples so far.
 
 ## Headlines
-- Binance News Binance Launches Post-Quantum Security Hub to Track Its Quantum-Readiness Work Binance News on Binance Square (www.binance.com)
-- Stock Market Today: Futures Hold Steady as Market Looks to Rebound from AI Sell-Off; Major Indexes on Pace for Big Weekly Losses (www.investopedia.com)
-- Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today (www.tradingview.com)
-- Bitcoin ETFs Bleed, Ethereum, Solana, XRP Ride $40 Billion RWA Boom: Main Crypto News This Morning (u.today)
-- Kalshi traders price 35–41% chance Bitcoin hits $25,000 before $100,000 (www.tradingview.com)
-- Bitcoin stalls near $51,100 after Fed hike as ETF outflows persist (coinmarketcap.com)
-- BIT Global plans to move WBTC's bitcoin reserves to new addresses over potential quantum risks (www.tradingview.com)
-- AVAX Holds Up Better Than Bitcoin as NYSE Picks Avalanche for Tokenized Stock Trades (coinmarketcap.com)
+- Binance launches post-quantum security hub as crypto prepares for future threats (coinmarketcap.com)
+- Bitcoin ETFs Add 17,400 BTC After 95K BTC Sell-Off as Coinbase Premium Recovers (coinmarketcap.com)
+- SideShift founder predicts $250K Bitcoin in 2027, warns of another block size war (coinmarketcap.com)
+- Goldman Sachs Bitcoin ETF Plans Pulled Before Launch (coinmarketcap.com)
+- Bitcoin Heads For Record Losing Streak (finance.yahoo.com)
+- Goldman Sachs Cancels Bitcoin Income ETF Before It Launches (finance.yahoo.com)
+- Bitcoin UTXO Consolidation Hits Record 175,000 BTC: Analyst (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 14:47 | 45,924 | 68% | 0.00158 |
 | 12-11 13:48 | 46,670 | 68% | 0.00124 |
 | 12-11 12:48 | 46,657 | 68% | 0.00001 |
 | 12-11 11:48 | 46,840 | 68% | 0.00005 |
