@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,657
+- BTC: $46,670
 - Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00001
-- Open interest: $282.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00124
+- Open interest: $278.2B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 14 samples so far.
+Needs 48 hourly pairs; 15 samples so far.
 
 ## Headlines
-- Bitcoin RSI hits lowest level since 2018 as CoinShares says quantum fears are overdone (crypto.news)
-- Ledger Identifies About 1 BTC in Suspected Taproot Exploits (coinmarketcap.com)
-- S&P Dow Jones Indices to adopt Kaiko Benchmark Reference Rates for crypto indices in 2026 (coinmarketcap.com)
-- Binance Market Update Bitcoin Eyes Record 10th Weekly Loss as S&P 500 Sheds $1T, KOSPI and TAIEX Drop 5%, Oil Falls 4% Binance News on Binance Square (www.binance.com)
-- Upbit Warns of Quantum Wallet Scams After Moving Bitcoin to New Cold Wallets (coinmarketcap.com)
-- Europe Wants to Cap Your Digital Euro Wallet at €3,000 (finance.yahoo.com)
-- Exposed BTC Falls 371,000 Coins as Holders Shift Funds Ahead of a Quantum Fix (coinmarketcap.com)
+- Binance News Binance Launches Post-Quantum Security Hub to Track Its Quantum-Readiness Work Binance News on Binance Square (www.binance.com)
+- Stock Market Today: Futures Hold Steady as Market Looks to Rebound from AI Sell-Off; Major Indexes on Pace for Big Weekly Losses (www.investopedia.com)
+- Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today (www.tradingview.com)
+- Bitcoin ETFs Bleed, Ethereum, Solana, XRP Ride $40 Billion RWA Boom: Main Crypto News This Morning (u.today)
+- Kalshi traders price 35–41% chance Bitcoin hits $25,000 before $100,000 (www.tradingview.com)
+- Bitcoin stalls near $51,100 after Fed hike as ETF outflows persist (coinmarketcap.com)
+- BIT Global plans to move WBTC's bitcoin reserves to new addresses over potential quantum risks (www.tradingview.com)
+- AVAX Holds Up Better Than Bitcoin as NYSE Picks Avalanche for Tokenized Stock Trades (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 13:48 | 46,670 | 68% | 0.00124 |
 | 12-11 12:48 | 46,657 | 68% | 0.00001 |
 | 12-11 11:48 | 46,840 | 68% | 0.00005 |
 | 12-11 10:48 | 46,717 | 68% | 0.00021 |
