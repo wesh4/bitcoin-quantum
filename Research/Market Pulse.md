@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-11 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,638
-- Crowd sentiment (LunarCrush): 68% (not labelled yet: needs 24 hourly samples)
+- BTC: $46,768
+- Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00117
-- Open interest: $299.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00101
+- Open interest: $298.5B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 23 samples so far.
+Needs 48 hourly pairs; 24 samples so far.
 
 ## Headlines
-- Has Bitcoin Finally Bottomed? Three Market Signals to Watch (finance.yahoo.com)
-- Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. (finance.yahoo.com)
-- Taipei 12-07 22:00｜ETH shifted from slightly strong to oscillating ETH 1,455.76 USDT, currently oscillating. A (www.okx.com)
-- TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets (finance.yahoo.com)
-- Ledger urges Bitcoin holders to act quickly over app flaw (finance.yahoo.com)
-- Ki Young Ju Says Quantum Security Could Drive Bitcoin’s Next Bull Market (tokenpost.com)
-- Strategy Says $45 Billion in Liquid Assets Cover $6.7 Billion Debt (tokenpost.com)
-- CryptoQuant CEO Says Quantum Fears Could Fuel Bitcoin’s Next Bull Run (coinmarketcap.com)
+- Binance's Bitcoin Reserve Ratio Falls Close to 100%: What Does It Mean? (coinmarketcap.com)
+- Ledger releases security fix after Bitcoin Taproot vulnerability found (coinmarketcap.com)
+- Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks (finance.yahoo.com)
+- Bitcoin Mining Revenue Hits Historic Low, Raising Fears of Fresh BTC Sell-Off (news.bitcoin.com)
+- Strategy Uses 92% of Common Stock Sale Proceeds to Buy Back STRC (coinmarketcap.com)
+- Bitcoin Flashes 2022 Warning as Bloomberg Strategist Predicts 20% Stock Market Correction (coinmarketcap.com)
+- Ledger Issues Step-by-Step Guide on How to Secure Your Bitcoin (u.today)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-11 22:48 | 46,768 | 68% | 0.00101 |
 | 12-11 21:48 | 46,638 | 68% | 0.00117 |
 | 12-11 20:48 | 46,558 | 68% | 0.00161 |
 | 12-11 19:47 | 46,677 | 68% | 0.00134 |
