@@ -13,12 +13,12 @@ tags: [regime]
 | [[Agents/Agent E · Support & Resistance\|Agent E · Support & Resistance]] | 100 | 53% | ×1.00 |
 | [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] | 1 | 100% | ×1.00 |
 | [[Agents/Fade · Range 240m\|Fade · Range 240m]] | 3 | 67% | ×1.00 |
+| [[Agents/Liquidity agent\|Liquidity agent]] | 16 | 50% | ×1.00 |
 | [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 20 | 50% | ×1.00 |
 | [[Agents/Statistical Regime Agent\|Statistical Regime Agent]] | 2 | 50% | ×1.00 |
 | [[Agents/15-minute forecast model\|15-minute forecast model]] | 10 | 50% | ×1.00 |
 | [[Agents/Fade · Range 60m (15m)\|Fade · Range 60m (15m)]] | 6 | 50% | ×1.00 |
-| [[Agents/Microstructure agent\|Microstructure agent]] | 21 | 48% | ×1.00 |
-| [[Agents/Liquidity agent\|Liquidity agent]] | 15 | 47% | ×1.00 |
+| [[Agents/Microstructure agent\|Microstructure agent]] | 22 | 45% | ×1.00 |
 | [[Agents/Price Distribution Agent\|Price Distribution Agent]] | 22 | 41% | ×1.00 |
 | [[Agents/Volume Confirmation Agent\|Volume Confirmation Agent]] | 14 | 36% | ×1.00 |
 | [[Agents/Momentum Analysis Agent\|Momentum Analysis Agent]] | 20 | 35% | ×1.00 |

@@ -23,8 +23,8 @@ Agents:
 - [[Findings/Fade · Range 240m in Late US session (5m)|Fade · Range 240m in Late US session (5m)]] · hypothesis
 - [[Findings/Directional forecasting agent in Asia session (5m)|Directional forecasting agent in Asia session (5m)]] · hypothesis
 - [[Findings/Fade · RSI 70m in Random-walk, Normal vol (5m)|Fade · RSI 70m in Random-walk, Normal vol (5m)]] · hypothesis
-- [[Findings/Microstructure agent in US session (5m)|Microstructure agent in US session (5m)]] · hypothesis
 - [[Findings/Microstructure agent in Trending, Low vol (5m)|Microstructure agent in Trending, Low vol (5m)]] · hypothesis
 - [[Findings/Hurst agent in Asia session (5m)|Hurst agent in Asia session (5m)]] · hypothesis
+- [[Findings/Microstructure agent in US session (5m)|Microstructure agent in US session (5m)]] · failed
 
 Findings from one environment are never applied to another without being tested there.

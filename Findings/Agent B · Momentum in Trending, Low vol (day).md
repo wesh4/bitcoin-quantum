@@ -9,7 +9,7 @@ formed: 2026-12-06
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: -3.33
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Agent B · Momentum: worse than a coin flip in Trending · Low vol
 
@@ -28,3 +28,8 @@ updated: 2026-12-11T04:48:27.974Z
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-06|2026-12-06]]
+
+## Related research
+Closest notes by content (keyword similarity 0.15, 0.13); review before acting:
+- [[wiki/Environments and Agents|Environments and Agents]]
+- [[output/Price-Action Search 2026-12-07|Price-Action Search 2026-12-07]]

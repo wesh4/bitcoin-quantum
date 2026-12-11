@@ -5,9 +5,9 @@ tags: [regime]
 
 | Agent | Forecasts | Right | Trust |
 |---|---|---|---|
-| [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] | 31 | 65% | ×1.00 |
+| [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] | 32 | 66% | ×1.00 |
 | [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 49 | 59% | ×1.00 |
-| [[Agents/Microstructure agent\|Microstructure agent]] | 63 | 57% | ×1.00 |
+| [[Agents/Microstructure agent\|Microstructure agent]] | 65 | 58% | ×1.00 |
 | [[Agents/Fade · Range 240m\|Fade · Range 240m]] | 6 | 67% | ×1.00 |
 | [[Agents/Liquidity agent\|Liquidity agent]] | 34 | 56% | ×1.00 |
 | [[Agents/Momentum Analysis Agent\|Momentum Analysis Agent]] | 1 | 100% | ×1.00 |

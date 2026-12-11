@@ -9,7 +9,7 @@ formed: 2026-12-07
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.40
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Directional forecasting agent: better than a coin flip in Asia session
 
@@ -30,6 +30,6 @@ updated: 2026-12-11T04:48:27.974Z
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-07|2026-12-07]]
 
 ## Related research
-Closest notes by content (keyword similarity 0.18, 0.13); review before acting:
+Closest notes by content (keyword similarity 0.18, 0.14); review before acting:
 - [[wiki/Environments and Agents|Environments and Agents]]
 - [[wiki/Agent Memory|Agent Memory]]

@@ -9,7 +9,7 @@ formed: 2026-12-10
 tested_out_of_sample: false
 knowledge: unverified
 confidence_z: 2.29
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Trend Persistence Agent: better than a coin flip in Asia session
 
@@ -30,7 +30,7 @@ updated: 2026-12-11T04:48:27.974Z
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-10|2026-12-10]]
 
 ## Related research
-Closest notes by content (keyword similarity 0.13); review before acting:
+Closest notes by content (keyword similarity 0.14); review before acting:
 - [[wiki/Environments and Agents|Environments and Agents]]
 
 ## Reuse

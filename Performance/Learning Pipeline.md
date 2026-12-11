@@ -1,26 +1,26 @@
 ---
 tags: [performance, learning]
-updated: 2026-12-11T04:48:27.992Z
+updated: 2026-12-11T17:59:23.560Z
 findings: 43
 ---
 # Learning pipeline
 
 [[Bitcoin Quantum]] · [[Learning Loop]]
 
-**Where it stands:** 43 findings: 3 confirmed, 39 still being tested, 1 rejected.
+**Where it stands:** 43 findings: 3 confirmed, 38 still being tested, 2 rejected.
 
 ## Funnel
 | Stage | Count |
 |---|---|
-| Forecasts scored | 1065 |
-| Agent calls scored | 31344 |
-| Records (agent × condition) | 240 |
+| Forecasts scored | 1073 |
+| Agent calls scored | 31374 |
+| Records (agent × condition) | 246 |
 | Records with 30+ calls | 124 |
-| … of those 2+ SE from a coin flip | 37 |
+| … of those 2+ SE from a coin flip | 36 |
 | Findings (hypotheses formed) | 43 |
-| Tested on later data | 36 |
+| Tested on later data | 37 |
 | Verified (confirmed) | 3 |
-| Rejected (failed) | 1 |
+| Rejected (failed) | 2 |
 | Duplicate findings | 0 (one finding per agent, condition and environment) |
 
 ## Closest to a finding (knowledge gaps)
@@ -36,18 +36,18 @@ findings: 43
 ## Retrieval
 | Measure | Count |
 |---|---|
-| Knowledge searches (agent briefings) | 12369 |
-| Items retrieved | 32624 |
-| Notes given as context | 29538 |
-| Findings used in weighting | 2053 |
-| Past mistakes recalled | 101 |
-| Semantic (Smart Connections) neighbours | 1712 |
-| Findings reused on scored forecasts | 524 (agent right 55%) |
+| Knowledge searches (agent briefings) | 12759 |
+| Items retrieved | 33733 |
+| Notes given as context | 30533 |
+| Findings used in weighting | 2139 |
+| Past mistakes recalled | 108 |
+| Semantic (Smart Connections) neighbours | 1754 |
+| Findings reused on scored forecasts | 527 (agent right 55%) |
 
 Counted since 2026-12-05. Prose notes are context; only findings change an agent's weight.
 
 ## Proposed improvements (need the owner's approval)
 - **Review Agent A · Intraday Trend in Late US session (Day-Trading Terminal).** Evidence: confirmed worse than a coin flip: right 29% of 31 later forecasts (z -2.3). Test before adopting: paper re-scoring of past forecasts with this agent left out in this condition, compared on Brier score.
-- **Review the Day-Trading Terminal model.** Evidence: its probabilities are worse than the no-edge baseline over 362 forecasts (z -4.3). Test before adopting: walk-forward backtest of a recalibrated model on the same forecasts.
+- **Review the Day-Trading Terminal model.** Evidence: its probabilities are worse than the no-edge baseline over 364 forecasts (z -4.3). Test before adopting: walk-forward backtest of a recalibrated model on the same forecasts.
 
 Nothing here is applied automatically.

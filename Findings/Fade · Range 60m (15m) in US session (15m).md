@@ -9,7 +9,7 @@ formed: Engine Tournament (historical, Sep–Dec 2026)
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.26
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Fade · Range 60m (15m): better than a coin flip in US session
 
@@ -30,10 +30,9 @@ updated: 2026-12-11T04:48:27.974Z
 See also: [[Bitcoin Quantum]] · [[Engine Tournament 2026-12-05]]
 
 ## Related research
-Closest notes by content (keyword similarity 0.25, 0.20, 0.12); review before acting:
+Closest notes by content (keyword similarity 0.27, 0.20); review before acting:
 - [[output/Engine Tournament 2026-12-05|Engine Tournament 2026-12-05]]
 - [[wiki/Environments and Agents|Environments and Agents]]
-- [[wiki/Log|Log]]
 
 ## Reuse
 Used in 7 weighted forecasts; the agent was right in 43% of them (too few to judge).

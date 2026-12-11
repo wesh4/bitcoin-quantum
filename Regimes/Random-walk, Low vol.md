@@ -14,13 +14,13 @@ tags: [regime]
 | [[Agents/Agent I · Multi-Timeframe Confirmation\|Agent I · Multi-Timeframe Confirmation]] | 43 | 60% | ×1.00 |
 | [[Agents/Momentum Analysis Agent\|Momentum Analysis Agent]] | 77 | 57% | ×1.00 |
 | [[Agents/Agent E · Support & Resistance\|Agent E · Support & Resistance]] | 40 | 57% | ×1.00 |
-| [[Agents/Fade · Range 240m\|Fade · Range 240m]] | 13 | 62% | ×1.00 |
-| [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 96 | 55% | ×1.00 |
-| [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] | 43 | 56% | ×1.00 |
+| [[Agents/Directional forecasting agent\|Directional forecasting agent]] | 97 | 55% | ×1.00 |
+| [[Agents/Fade · RSI 70m\|Fade · RSI 70m]] | 44 | 55% | ×1.00 |
+| [[Agents/Fade · Range 240m\|Fade · Range 240m]] | 14 | 57% | ×1.00 |
 | [[Agents/Fade · RSI 70m (15m)\|Fade · RSI 70m (15m)]] | 31 | 55% | ×1.00 |
-| [[Agents/Liquidity agent\|Liquidity agent]] | 73 | 52% | ×1.00 |
-| [[Agents/Microstructure agent\|Microstructure agent]] | 128 | 52% | ×1.00 |
+| [[Agents/Liquidity agent\|Liquidity agent]] | 74 | 53% | ×1.00 |
 | [[Agents/Hurst agent\|Hurst agent]] | 25 | 52% | ×1.00 |
+| [[Agents/Microstructure agent\|Microstructure agent]] | 129 | 51% | ×1.00 |
 | [[Agents/Statistical Regime Agent\|Statistical Regime Agent]] | 6 | 50% | ×1.00 |
 | [[Agents/Volume Confirmation Agent\|Volume Confirmation Agent]] | 59 | 49% | ×1.00 |
 | [[Agents/Fade · Range 60m (15m)\|Fade · Range 60m (15m)]] | 27 | 41% | ×1.00 |

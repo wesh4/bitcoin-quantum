@@ -1,26 +1,28 @@
 ---
 tags: [market, crypto]
 symbol: SOL
-reads: 14
-graded: 8
+reads: 16
+graded: 9
 ---
 # Solana (SOL)
 
 Written by Bitcoin Quantum's market journal (`asset.js`). Every 6 hours the bot records its own read of this market; 24 hours later it checks the Price Paths range and the Chart Trader direction against where the price went. These tools were built on Bitcoin, so this note is how we find out whether they work here.
 
 ## Record so far
-- Reads: 14 (since 2026-12-07 20:00 UTC)
-- Price Paths 24h 90% range held: 8 of 8 (100%; a well-sized range holds about 90%)
-- Chart Trader calls at 70+ that pointed the right way 24h later: 2 of 8
+- Reads: 16 (since 2026-12-07 20:00 UTC)
+- Price Paths 24h 90% range held: 9 of 9 (100%; a well-sized range holds about 90%)
+- Chart Trader calls at 70+ that pointed the right way 24h later: 3 of 9
 - Too few graded reads to draw conclusions until there are at least 30.
 
 ## Latest reads
 | Time | Price | Structure (1h) | Chart Trader (4h) | 24h range (90%) | 24h later |
 |---|---|---|---|---|---|
+| 2026-12-11 13:00 UTC | $57.03 | BOS bearish | 100 SHORT | $52.70 – $60.64 | pending |
+| 2026-12-11 07:00 UTC | $56.62 | BOS bearish | 85 SHORT | $52.30 – $60.60 | pending |
 | 2026-12-11 02:00 UTC | $57.92 | BOS bearish | 85 SHORT | $53.78 – $61.88 | pending |
 | 2026-12-10 18:00 UTC | $59.08 | BOS bearish | 85 SHORT | $55.00 – $63.35 | pending |
-| 2026-12-10 16:00 UTC | $59.26 | BOS bearish | 85 SHORT | $55.05 – $62.93 | pending |
-| 2026-12-10 06:00 UTC | $60.94 | — | — | — | pending |
+| 2026-12-10 16:00 UTC | $59.26 | BOS bearish | 85 SHORT | $55.05 – $62.93 | $56.84 (inside) |
+| 2026-12-10 06:00 UTC | $60.94 | — | — | — | $57.62 |
 | 2026-12-10 00:00 UTC | $61.41 | — | — | — | $58.63 |
 | 2026-12-09 22:00 UTC | $62.21 | — | — | — | $58.16 |
 | 2026-12-09 14:00 UTC | $62.92 | CHoCH bullish | 75 SHORT | $57.88 – $67.67 | $59.59 (inside) |

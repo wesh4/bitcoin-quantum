@@ -3,13 +3,13 @@ tags: [index]
 ---
 # Bitcoin Quantum — master index
 
-Updated 2026-12-11T04:48:27.974Z · 1065 resolved forecasts scored.
+Updated 2026-12-11T17:59:23.456Z · 1073 resolved forecasts scored.
 
 - [[Environments/5-Minute Market|5-Minute Market]]
 - [[Environments/15-Minute Market|15-Minute Market]]
 - [[Environments/Day-Trading Terminal|Day-Trading Terminal]]
 
-Brain: [[Home]] · [[Performance/Learning Pipeline|Learning pipeline]] · Performance: [[Performance/5-Minute Market|5-Minute Market]] · [[Performance/15-Minute Market|15-Minute Market]] · [[Performance/Day-Trading Terminal|Day-Trading Terminal]] · Reviews: [[Reviews/Week of 2026-12-07|Week of 2026-12-07]] · [[Reviews/Week of 2026-11-30|Week of 2026-11-30]] · Days: [[Days/2026-12-10|2026-12-10]] · [[Days/2026-12-09|2026-12-09]] · [[Days/2026-12-08|2026-12-08]] · [[Days/2026-12-07|2026-12-07]] · [[Days/2026-12-06|2026-12-06]] · [[Days/2026-12-05|2026-12-05]] · [[Days/2026-12-04|2026-12-04]]
+Brain: [[Home]] · [[Performance/Learning Pipeline|Learning pipeline]] · Performance: [[Performance/5-Minute Market|5-Minute Market]] · [[Performance/15-Minute Market|15-Minute Market]] · [[Performance/Day-Trading Terminal|Day-Trading Terminal]] · Reviews: [[Reviews/Week of 2026-12-07|Week of 2026-12-07]] · [[Reviews/Week of 2026-11-30|Week of 2026-11-30]] · Days: [[Days/2026-12-11|2026-12-11]] · [[Days/2026-12-10|2026-12-10]] · [[Days/2026-12-09|2026-12-09]] · [[Days/2026-12-08|2026-12-08]] · [[Days/2026-12-07|2026-12-07]] · [[Days/2026-12-06|2026-12-06]] · [[Days/2026-12-05|2026-12-05]] · [[Days/2026-12-04|2026-12-04]]
 
 ## Market conditions
 Every condition the agents are scored in, including ones with no forecasts yet.
@@ -62,26 +62,26 @@ Tested on later data before they count. [[Home]] has the rules.
 - [[Findings/Agent A · Intraday Trend in Random-walk, Low vol (day)|Agent A · Intraday Trend in Random-walk, Low vol (day)]] · hypothesis
 - [[Findings/15-minute forecast model in US session (15m)|15-minute forecast model in US session (15m)]] · hypothesis
 - [[Findings/Fade · Range 60m (15m) in Europe session (15m)|Fade · Range 60m (15m) in Europe session (15m)]] · hypothesis
-- [[Findings/Microstructure agent in US session (5m)|Microstructure agent in US session (5m)]] · hypothesis
 - [[Findings/Agent D · VWAP in Trending, Normal vol (day)|Agent D · VWAP in Trending, Normal vol (day)]] · hypothesis
 - [[Findings/Microstructure agent in Trending, Low vol (5m)|Microstructure agent in Trending, Low vol (5m)]] · hypothesis
 - [[Findings/Hurst agent in Asia session (5m)|Hurst agent in Asia session (5m)]] · hypothesis
 
 ### Failed (kept as mistakes and lessons)
 - [[Findings/Agent B · Momentum in Asia session (day)|Agent B · Momentum in Asia session (day)]] · failed
+- [[Findings/Microstructure agent in US session (5m)|Microstructure agent in US session (5m)]] · failed
 
 ## Strongest lessons
-- Fade · RSI 70m was right 53% of 13351 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
-- Fade · Range 240m was right 54% of 5250 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
-- Fade · RSI 70m was right 54% of 4244 times in US session (5-Minute Market) — trusted more there.
-- Fade · Range 240m was right 55% of 1732 times in US session (5-Minute Market) — trusted more there.
+- Fade · RSI 70m was right 53% of 13353 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
+- Fade · Range 240m was right 54% of 5251 times overall (5-Minute Market) — trusted more wherever no condition record says otherwise.
+- Fade · RSI 70m was right 54% of 4246 times in US session (5-Minute Market) — trusted more there.
+- Fade · Range 240m was right 55% of 1733 times in US session (5-Minute Market) — trusted more there.
 - Fade · Range 240m was right 56% of 1224 times in Europe session (5-Minute Market) — trusted more there.
-- Fade · RSI 70m (15m) was right 53% of 4396 times overall (15-Minute Market) — trusted more wherever no condition record says otherwise.
+- Fade · RSI 70m (15m) was right 53% of 4397 times overall (15-Minute Market) — trusted more wherever no condition record says otherwise.
 - Fade · RSI 70m was right 54% of 3338 times in Europe session (5-Minute Market) — trusted more there.
-- Agent A · Intraday Trend was right 39% of 301 times overall (Day-Trading Terminal) — trusted less wherever no condition record says otherwise.
+- Agent A · Intraday Trend was right 38% of 302 times overall (Day-Trading Terminal) — trusted less wherever no condition record says otherwise.
 - Fade · Range 60m (15m) was right 53% of 4403 times overall (15-Minute Market) — trusted more wherever no condition record says otherwise.
 - Agent I · Multi-Timeframe Confirmation was right 31% of 91 times in Mean-reverting · Low vol (Day-Trading Terminal) — trusted less there.
-- Agent I · Multi-Timeframe Confirmation was right 40% of 291 times overall (Day-Trading Terminal) — trusted less wherever no condition record says otherwise.
+- Agent I · Multi-Timeframe Confirmation was right 40% of 292 times overall (Day-Trading Terminal) — trusted less wherever no condition record says otherwise.
 - Agent A · Intraday Trend was right 29% of 68 times in Late US session (Day-Trading Terminal) — trusted less there.
 - Agent A · Intraday Trend was right 31% of 77 times in Trending · Low vol (Day-Trading Terminal) — trusted less there.
 - Agent C · Volume Profile was right 71% of 62 times in Mean-reverting · Low vol (Day-Trading Terminal) — trusted more there.

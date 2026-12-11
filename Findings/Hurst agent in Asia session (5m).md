@@ -9,7 +9,7 @@ formed: 2026-12-10
 tested_out_of_sample: false
 knowledge: unverified
 confidence_z: 2.04
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Hurst agent: better than a coin flip in Asia session
 

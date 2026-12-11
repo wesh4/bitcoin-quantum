@@ -9,7 +9,7 @@ formed: 2026-12-08
 tested_out_of_sample: false
 knowledge: unverified
 confidence_z: 2.69
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Agent H · Macro Intelligence: better than a coin flip in Random-walk · Low vol
 
@@ -28,3 +28,7 @@ updated: 2026-12-11T04:48:27.974Z
 | Confirmation rule | 30+ later forecasts, 2+ standard errors the same way |
 
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-08|2026-12-08]]
+
+## Related research
+Closest notes by content (keyword similarity 0.13); review before acting:
+- [[wiki/Environments and Agents|Environments and Agents]]

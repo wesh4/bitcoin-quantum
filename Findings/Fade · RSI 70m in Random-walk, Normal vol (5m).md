@@ -9,7 +9,7 @@ formed: 2026-12-08
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.20
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Fade · RSI 70m: better than a coin flip in Random-walk · Normal vol
 
@@ -30,7 +30,7 @@ updated: 2026-12-11T04:48:27.974Z
 See also: [[Bitcoin Quantum]] · [[Days/2026-12-08|2026-12-08]]
 
 ## Related research
-Closest notes by content (keyword similarity 0.14, 0.13); review before acting:
+Closest notes by content (keyword similarity 0.15, 0.14); review before acting:
 - [[wiki/Environments and Agents|Environments and Agents]]
 - [[output/Engine Tournament 2026-12-05|Engine Tournament 2026-12-05]]
 

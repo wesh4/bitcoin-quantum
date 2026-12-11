@@ -9,7 +9,7 @@ formed: 2026-12-08
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.29
-updated: 2026-12-11T04:48:27.974Z
+updated: 2026-12-11T17:59:23.456Z
 ---
 # Agent C · Volume Profile: better than a coin flip in Mean-reverting · Low vol
 
