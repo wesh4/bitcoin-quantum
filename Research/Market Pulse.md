@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,505
+- BTC: $47,525
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00190
-- Open interest: $274.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00253
+- Open interest: $273.3B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 31 samples so far.
+Needs 48 hourly pairs; 32 samples so far.
 
 ## Headlines
+- Crypto ETFs attract $527M as Fidelity leads Bitcoin fund recovery (coinmarketcap.com)
+- Coinbase Scores Major Legal Victory as Washington Judge Rejects $4M Staking Fine (news.bitcoin.com)
+- Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security (finance.yahoo.com)
+- Speculation grows over David Schwartz as Satoshi, XRP called Bitcoin 2.0 (coinmarketcap.com)
+- Bitcoin (BTC) Exchange Outflows Reach 28,000 BTC Since Dec. 5 Low (coinmarketcap.com)
+- S&P Swaps Crypto Benchmarks for Kaiko Rates From Dec 21 (coinmarketcap.com)
 - Bitcoin Reclaims $47K: Scaramucci Sees $30Ks, TD Cowen Cuts Target 34% (news.bitcoin.com)
-- Bitcoin in 401(k)s Could Expand Access for Savers (coinmarketcap.com)
-- Ledger fixes security flaw in Bitcoin Taproot wallets, urges immediate user update (coinmarketcap.com)
-- Nic Carter Gives Bitcoin About 18 Months to Address Quantum Risk (tokenpost.com)
-- Bitcoin holders move $30B from addresses at risk to future quantum computers: Chainalysis (www.tradingview.com)
-- 14 Bitcoin Addresses Labeled Satoshi-Era Add 708 BTC to Active Total (tokenpost.com)
-- NEAR Momentum Turns Bearish Even as 2.26M Tokens Flow to Its Buyback Wallet (coinmarketcap.com)
-- Reports Say Older Ledger Bitcoin App Versions May Expose Taproot Keys (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 06:48 | 47,525 | 69% | 0.00253 |
 | 12-12 05:48 | 47,505 | 69% | 0.00190 |
 | 12-12 04:48 | 47,603 | 68% | 0.00156 |
 | 12-12 03:48 | 47,498 | 68% | 0.00064 |
@@ -53,4 +53,3 @@ None listed.
 | 12-11 09:48 | 46,579 | 68% | -0.00005 |
 | 12-11 08:48 | 46,663 | 68% | 0.00088 |
 | 12-11 07:48 | 46,473 | 68% | 0.00241 |
-| 12-11 06:47 | 46,841 | 69% | 0.00279 |
