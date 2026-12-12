@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,758
-- Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 61
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00370
-- Open interest: $264.1B
+- BTC: $47,783
+- Crowd sentiment (LunarCrush): 68% (neutral)
+- Galaxy score: 63
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00396
+- Open interest: $265.0B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 45 samples so far.
+Needs 48 hourly pairs; 46 samples so far.
 
 ## Headlines
+- Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says (www.tradingview.com)
+- Bitcoin ETFs End Six-Week Outflow Streak With Reported $571M Inflow (coinmarketcap.com)
+- Muneeb Ali Warns Scientists Won't Share Crypto Flaws With BTC (news.bitcoin.com)
 - Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses (www.tradingview.com)
 - Could December Mark the End of the Bitcoin Bear Market in 2026? (coinmarketcap.com)
 - Why Is ATOM Up This Week? Cosmos Tracks Bitcoin's 5% Gain Despite Extreme Fear (coinmarketcap.com)
 - XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? (finance.yahoo.com)
-- Bitcoin Holders’ Unrealized Losses Reach Record $355B (tokenpost.com)
-- Bitcoin holders sit on a record $355 billion in paper losses, Glassnode says (www.tradingview.com)
-- Bitcoin Quantum Debate Splits Over Urgency, Signatures, and Old BTC (cryptopotato.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 20:48 | 47,783 | 68% | 0.00396 |
 | 12-12 19:47 | 47,758 | 69% | 0.00370 |
 | 12-12 18:47 | 47,750 | 69% | 0.00275 |
 | 12-12 17:48 | 47,917 | 70% | 0.00212 |
@@ -52,4 +53,3 @@ None listed.
 | 12-11 23:48 | 46,924 | 68% | 0.00105 |
 | 12-11 22:48 | 46,768 | 68% | 0.00101 |
 | 12-11 21:48 | 46,638 | 68% | 0.00117 |
-| 12-11 20:48 | 46,558 | 68% | 0.00161 |
