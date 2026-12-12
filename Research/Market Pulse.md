@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,396
+- BTC: $47,450
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00006
-- Open interest: $295.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00031
+- Open interest: $294.7B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 27 samples so far.
+Needs 48 hourly pairs; 28 samples so far.
 
 ## Headlines
+- Hyperliquid Whale Holds $79.48 Million in Short Positions (tokenpost.com)
+- Users reportedly exploit XBT Bitcoin fork via Coinbase, claiming $2 million in coins (www.tradingview.com)
+- Goldman Sachs Pulls Bitcoin Income ETF Before Launch (coinmarketcap.com)
+- AguilaTrades Opens 1,500-BTC Long on Hyperliquid at 40x Leverage (tokenpost.com)
+- Jack Dorsey's Block is airing 'Buy Bitcoin' commercials across the US (www.tradingview.com)
 - Arthur Hayes-Linked Wallet Moves $1 Million Into Three Tokens (tokenpost.com)
 - U.S. Rules Advance Bitcoin-Linked 401(k) Funds and Stablecoins (tokenpost.com)
 - Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits (news.bitcoin.com)
-- Bill Gates Says AI Advances May Crack Bitcoin Cryptography (tokenpost.com)
-- Bitcoin Yield Estimates Range From Cents to $204 Across Nine Products (tokenpost.com)
-- Maxwell Warns P-521’s Absence Could Slow Bitcoin’s Quantum-Safe Migration (tokenpost.com)
-- Gregory Maxwell says Bitcoin migration could be about 20 times slower without a P-521 option (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 02:48 | 47,450 | 68% | 0.00031 |
 | 12-12 01:47 | 47,396 | 68% | -0.00006 |
 | 12-12 00:48 | 47,207 | 68% | 0.00087 |
 | 12-11 23:48 | 46,924 | 68% | 0.00105 |
@@ -52,4 +54,3 @@ None listed.
 | 12-11 05:47 | 46,583 | 69% | 0.00299 |
 | 12-11 04:48 | 46,791 | 69% | 0.00382 |
 | 12-11 03:47 | 46,624 | 69% | 0.00386 |
-| 12-11 02:48 | 46,849 | 69% | 0.00353 |
