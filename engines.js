@@ -132,9 +132,9 @@ const Ledger = BQ.Ledger = {
   list(env) { return [...this.rows[env].values()].sort((a, b) => a.t0 - b.t0 || a.iss - b.iss); },
   done(env) { return this.list(env).filter(f => f.st === 'done'); },
   async load() {
-    const days = BQ.Store.days(14);
-    for (const env of ['5m', '15m', 'day']) for (const d of days) {
-      const doc = await BQ.Store.get('ledger/' + env + '-' + d); if (!doc || !doc.f) continue;
+    const days = BQ.Store.days(14), keys = ['5m', '15m', 'day'].flatMap(env => days.map(d => [env, d])), docs = await BQ.Store.getMany(keys.map(([env, d]) => 'ledger/' + env + '-' + d));
+    for (const [ki, [env, d]] of keys.entries()) {
+      const doc = docs[ki]; if (!doc || !doc.f) continue;
       BQ.Store.known.add('ledger/' + env + '-' + d);
       for (const id in doc.f) { const f = doc.f[id]; if (f && f.id && !this.rows[env].has(id)) this.rows[env].set(id, f); }
     }

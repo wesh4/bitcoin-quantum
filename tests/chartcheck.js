@@ -21,6 +21,7 @@ const SCEN = [['weekend (stock market closed)', '2026-12-05T14:00:00Z'], ['Monda
     await p.evaluate(a => BQ.Asset.set(a.kind === 'crypto' ? { kind: 'crypto', sym: a.sym } : a), a);   // saved like a real pick, then a fresh load, as when the user opens the chart
     await p.reload(); await p.clock.runFor(2000);
     await p.evaluate(() => { location.hash = 'chart'; });
+    for (let i = 0; i < 50 && !(await p.evaluate(() => !!(BQ.BChart && BQ.BChart.debug()))); i++) await p.clock.runFor(100);   // pages slide in (fx.js), so wait for the chart
     for (const tf of TFS) {
       await p.evaluate(tf => BQ.BChart.debug().setTF(tf), tf);
       let first = null, full = null, t = 0;
@@ -44,7 +45,7 @@ const SCEN = [['weekend (stock market closed)', '2026-12-05T14:00:00Z'], ['Monda
       await p.clock.runFor(6000);
       const after = await p.evaluate(() => { const D = BQ.BChart.debug(), v = D.S.view; return v.length ? { c: v[v.length - 1].c, px: D.S.px, t: v[v.length - 1].t } : null; });
       // stocks, market closed: nothing may appear after the last real candle
-      const ghost = a.kind === 'stock' ? await p.evaluate(() => { const v = BQ.BChart.debug().S.view, real = (BQ.Asset.feed.hist[BQ.BChart.debug().cur().k] || []); const lastReal = real.length ? real[real.length - 1].t : 0; return v.filter(c => c.t > lastReal).length; }) : 0;
+      const ghost = a.kind === 'stock' ? await p.evaluate(() => { const v = BQ.BChart.debug().S.view, H = BQ.Asset.feed.hist, k = BQ.BChart.debug().cur().k, real = (H[k] && H[k].length ? H[k] : BQ.Asset.provisional && BQ.Asset.provisional(k) ? [].concat(...Object.values(H).filter(x => x && x.length)).sort((x, y) => x.t - y.t) : []); const lastReal = real.length ? real[real.length - 1].t : 0;   /* provisional stock candles are built from a finer size's real history (asset.js) */ return v.filter(c => c.t > lastReal).length; }) : 0;
       const row = { scen, asset: a.sym, tf, firstMs: first, fullMs: full, ...r, moved: before != null && after && after.c !== before, followsPx: after && after.px ? Math.abs(after.c / after.px - 1) < 1e-9 : null, ghost };
       report.push(row);
       const open = scen.startsWith('Monday');

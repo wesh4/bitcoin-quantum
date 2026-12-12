@@ -5,7 +5,8 @@
    What moves means something: sparks around Findings are findings formed or judged in the period, pulses from the centre
    run to folders whose notes changed in the last hour, a moon's ring is teal or coral once its agent is clearly better or
    worse than a coin flip. Every number in the panel is counted from BQ.Mem, BQ.Brain.summary, BQ.KB and the market journal;
-   nothing is invented. Planet pictures are pre-rendered (tools/render_planets.py) and lit from the centre. */
+   nothing is invented. Planet pictures are pre-rendered (tools/render_planets.py) and lit from the centre. Each planet has a crew of
+   little astronauts doing that folder's job (crew.js); what they show is drawn from the same data. */
 (() => {
 'use strict';
 const BQ = window.BQ, U = BQ.U;
@@ -171,7 +172,8 @@ const S = {
     const R2 = rng(9); this.stars = Array.from({ length: 240 }, () => ({ u: R2(), v: R2(), r: R2() < 0.1 ? 1.3 : 0.7, a: 0.15 + 0.45 * R2(), f: R2() * 6 }));
     for (const p of P) img(p.id); for (const [k] of MOONIMG) img(k);
     this.still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-    const size = () => { const r = el.getBoundingClientRect(); this.dpr = Math.min(2, window.devicePixelRatio || 1); this.W = r.width; this.H = r.height; cv.width = Math.round(r.width * this.dpr); cv.height = Math.round(r.height * this.dpr); cv.style.width = r.width + 'px'; cv.style.height = r.height + 'px'; if (!this.sel) this.cam = this.home(); this.tgt = this.sel ? this.focus(this.sel) : this.home(); el.classList.toggle('sol-phone', r.width < 720); };
+    const size = () => { const r = el.getBoundingClientRect(); this.dpr = Math.min(2, window.devicePixelRatio || 1); this.W = r.width; this.H = r.height; cv.width = Math.round(r.width * this.dpr); cv.height = Math.round(r.height * this.dpr); cv.style.width = r.width + 'px'; cv.style.height = r.height + 'px'; if (!this.sel) { const h = this.home(); this.cam = performance.now() < this.flyTo ? Object.assign({}, h, { z: h.z * 0.45 }) : h; } this.tgt = this.sel ? this.focus(this.sel) : this.home(); el.classList.toggle('sol-phone', r.width < 720); };
+    this.flyTo = this.still ? 0 : performance.now() + 500;   // fly in from further out when the page opens (the first sizing passes keep it)
     size(); this.ro = new ResizeObserver(size); this.ro.observe(el);
     if ('IntersectionObserver' in window) { this.io = new IntersectionObserver(es => { this.vis = es.some(x => x.isIntersecting); }); this.io.observe(el); }
     this.input(cv);
@@ -271,15 +273,18 @@ const S = {
     const br = still ? 1 : 1 + 0.07 * Math.sin(t / 700), R1 = 120 * z * br, sg = g.createRadialGradient(sx0, sy0, 0, sx0, sy0, R1);
     sg.addColorStop(0, 'rgba(255,250,244,1)'); sg.addColorStop(0.04, 'rgba(255,220,190,.92)'); sg.addColorStop(0.1, 'rgba(255,150,100,.6)'); sg.addColorStop(0.24, 'rgba(255,70,50,.3)'); sg.addColorStop(0.5, 'rgba(160,20,30,.08)'); sg.addColorStop(1, 'rgba(0,0,0,0)');
     g.fillStyle = sg; g.beginPath(); g.arc(sx0, sy0, R1, 0, Math.PI * 2); g.fill();
-    // planets
+    // planets, each with its crew (crew.js): little astronauts doing what the folder is for
+    const moonScr = this.moonPos(md).map(o => this.toScr(o.x, o.y));
     for (const p of P) {
-      const [x, y] = this.toScr(p.x, p.y), d = p.d * z, im = IMG[p.id];
+      const [x, y] = this.toScr(p.x, p.y), d = p.d * z, im = IMG[p.id], pi = P.indexOf(p);
       if (md.nb.act[md.folderOf(p)] && !still) { const a = 0.18 + 0.12 * Math.sin(t / 600), hg = g.createRadialGradient(x, y, d * 0.5, x, y, d * 1.1); hg.addColorStop(0, `rgba(255,190,90,${a})`); hg.addColorStop(1, 'rgba(255,190,90,0)'); g.fillStyle = hg; g.beginPath(); g.arc(x, y, d * 1.1, 0, Math.PI * 2); g.fill(); }
       if (im && im.complete && im.naturalWidth) { const h = d / 0.86, w = h * (im.naturalWidth / im.naturalHeight); g.drawImage(im, x - w / 2, y - h / 2, w, h); }
       else { g.fillStyle = 'rgba(255,170,110,.5)'; g.beginPath(); g.arc(x, y, d / 2, 0, Math.PI * 2); g.fill(); }
       if (p.id === 'findings' && md.sparks.length) md.sparks.forEach((st, i) => { const a = (i / md.sparks.length) * Math.PI * 2 + (still ? 0 : t / 9000), rx = d * 0.95, ry = d * 0.27, rot = -0.3, ex = rx * Math.cos(a), ey = ry * Math.sin(a);
         const c = st === 'confirmed' ? '143,227,234' : st === 'failed' ? '255,138,122' : '255,214,140'; dot(g, x + ex * Math.cos(rot) - ey * Math.sin(rot), y + ex * Math.sin(rot) + ey * Math.cos(rot), Math.max(1.2, d * 0.025), c, 0.95); });
-      if (this.sel === p.id) ring(g, x, y, (p.ring ? d * 0.62 : d / 2) + 7);
+      if (BQ.Crew) { const u = ((t / 3000 + pi * 0.29) % 1), hop = !still && md.nb.act[md.folderOf(p)] && u > 0.88 ? (u - 0.88) / 0.12 : 0;   // hop as the centre's pulse arrives
+        try { BQ.Crew.draw(g, p, x, y, d / 2, t, md, { still, sun: [sx0, sy0], W, H, hop, moons: p.id === 'agents' ? moonScr : null }); } catch (e) { /* a crew never breaks the map */ } }
+      if (this.sel === p.id) ring(g, x, y, Math.max(p.ring ? d * 0.62 : d / 2, d / 2 + (BQ.Crew ? BQ.Crew.top(d / 2) : 0)) + 7);
     }
     // agent moons, turned so their lit side faces the centre
     for (const o of this.moonPos(md)) {
@@ -292,7 +297,7 @@ const S = {
     }
     // labels stay the same size on screen
     const ph = this.phone();
-    for (const p of P) { const [x, y] = this.toScr(p.x, p.y), d = p.d * z, n = labelNum(p, md); label(g, x, y + d / 2 + (ph ? 12 : 16), p.name.toUpperCase(), n != null ? String(n) : '', ph ? 9 : 11, false); }
+    for (const p of P) { const [x, y] = this.toScr(p.x, p.y), d = p.d * z, n = labelNum(p, md), bl = BQ.Crew ? BQ.Crew.below(p.id, d / 2) : 0; label(g, x, y + d / 2 + bl + (ph ? 12 : 16), p.name.toUpperCase(), n != null ? String(n) : '', ph ? 9 : 11, false); }
     label(g, sx0, ph ? sy0 - Math.max(30, 30 * z) : sy0 + Math.max(34, 34 * z), 'THE BRAIN', '', ph ? 9 : 11, false);   // phone: above the sun, clear of the Sessions label
     if (this.sel === 'hub') ring(g, sx0, sy0, Math.max(26, 30 * z));
   },

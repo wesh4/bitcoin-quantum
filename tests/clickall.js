@@ -103,7 +103,7 @@ async function linksCheck(p, tag) {
 }
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
-  const PAGES = process.env.PAGES ? process.env.PAGES.split(',') : ['menu', 'overview', 'desk', 'm5', 'm15', 'day', 'chart', 'city', 'brain', 'compare', 'tracker', 'agents', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'asset', 'paths', 'trader', 'smc', 'flow', 'sim', 'vs', 'pm', 'tour', 'config'];
+  const PAGES = process.env.PAGES ? process.env.PAGES.split(',') : ['menu', 'practice', 'overview', 'desk', 'm5', 'm15', 'day', 'chart', 'city', 'brain', 'compare', 'tracker', 'agents', 'options', 'vol', 'liq', 'structure', 'models', 'perf', 'asset', 'paths', 'trader', 'smc', 'flow', 'sim', 'vs', 'pm', 'tour', 'config'];
   // ---------- 1) every page, every control ----------
   for (const [tag, vp] of VPS) {
     console.log(`\n== ${tag}: every page ==`);

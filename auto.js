@@ -178,7 +178,8 @@ A.load = load;
 async function boot() {
   const St = BQ.Store; if (!St || !St.ok) return;
   try { const d = await St.get('auto/lab'); if (d) { if (Array.isArray(d.log)) L.log = d.log.slice(-60); for (const b of d.bench || []) if (b && b.id) L.agents[b.id] = { bench: true, at: b.at, n: b.n, r: b.r, why: b.why }; for (const f of d.found || []) if (Array.isArray(f)) L.st[f[0]] = f[1]; } } catch (e) {}
-  for (const dk of St.days(KEEPD)) { try { const doc = await St.get('auto/day-' + dk); if (doc && doc.c) { if (St.known) St.known.add('auto/day-' + dk); L.days[dk] = doc.c; } } catch (e) {} }
+  const ds = St.days(KEEPD), ps = ds.map(dk => 'auto/day-' + dk), docs = St.getMany ? await St.getMany(ps) : await Promise.all(ps.map(x => St.get(x).catch(() => null)));
+  ds.forEach((dk, i) => { const doc = docs[i]; if (doc && doc.c) { if (St.known) St.known.add('auto/day-' + dk); L.days[dk] = doc.c; } });
   BS = benchSet();
 }
 A._boot = boot;

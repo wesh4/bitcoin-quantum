@@ -388,6 +388,10 @@ const Store = BQ.Store = {
       })();
     }
   },
+  // several documents at once, a few requests in flight instead of one after another (start-up loads use it: much quicker to load)
+  async getMany(paths, conc = 6) { const out = new Array(paths.length).fill(null); if (!this.ok || !paths.length) return out; let i = 0;
+    const worker = async () => { while (i < paths.length) { const k = i++; out[k] = await this.get(paths[k]); } };
+    await Promise.all(Array.from({ length: Math.min(conc, paths.length) }, worker)); return out; },
   async get(path) { if (!this.ok) return null; try { const s = await this.db.doc(path).get(); return s.exists ? JSON.parse(JSON.stringify(s.data())) : null; /* the database returns read-only documents; callers update what they load (ledger, paper trades) */ } catch (e) { this.err(e); return null; } },
   async del(path) { if (!this.ok || this.ro) return; try { await this.db.doc(path).delete(); this.known.delete(path); } catch (e) { this.err(e); } },
   days(n, from) { const out = []; const t = U.floorT(from || U.now(), DAY); for (let i = 0; i < n; i++) out.push(U.dayKey(t - i * DAY)); return out; },
@@ -405,8 +409,9 @@ const Store = BQ.Store = {
   },
   async loadArchive(nDays) {
     if (!this.ok) return 0; let got = 0;
-    for (const day of this.days(nDays)) {
-      const d = await this.get('candles/m1-' + day); if (!d || !d.c) continue; this.known.add('candles/m1-' + day);
+    const days = this.days(nDays), docs = await this.getMany(days.map(day => 'candles/m1-' + day));
+    for (const [di, day] of days.entries()) {
+      const d = docs[di]; if (!d || !d.c) continue; this.known.add('candles/m1-' + day);
       const y = +day.slice(0, 4), mo = +day.slice(4, 6) - 1, dd = +day.slice(6, 8);
       for (const hhmm in d.c) {
         const a = d.c[hhmm]; if (!Array.isArray(a) || a.length < 5) continue;

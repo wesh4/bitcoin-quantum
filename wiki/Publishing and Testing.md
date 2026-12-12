@@ -7,6 +7,8 @@
 
 ## Tests (run after every major change)
 - `node tests/memory.test.js`
+- `node tests/crew.test.js`: planet crews draw with empty and full data, at every size, still or moving; flags, crates, the regime board, the scoreboard and the sleeping agents follow the data.
+- `NODE_PATH=$(npm root -g) LWC=<lightweight-charts.standalone.production.js> node tests/chartdata.js`: every Pro Chart shows its own asset (see [[Pro Chart]]).
 - `node tests/flow.test.js`: order-flow wall tracking.
 - `tests/simulate.js` also walks the Main Menu, ETH, a stock search, a stock page and the Pro Chart on each, and checks Bitcoin's engines keep running.
 - `node tests/orderflow.test.js`: Spike Guard on/off rule, window blocking, value area.

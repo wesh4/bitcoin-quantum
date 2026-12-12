@@ -254,3 +254,76 @@ input,select,textarea{color:#fff!important}
 .autor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid rgba(255,150,60,.16);border-radius:12px;background:rgba(255,255,255,.02);font-size:13.5px}
 .autor small{display:block;color:#9d8a80;font-size:12px;margin-top:3px}.autor.off{opacity:.6}
 .autotop{margin:6px 0 0;padding-left:18px;font-size:13.5px;line-height:1.5;color:#d8c6bc}.autotop small{color:#9d8a80}
+
+/* ===== Motion (owner request, Dec 11): passcode intro and warp, page slides, gliding tab highlight, tap sparks, sheets and
+   dialogs rising in, sections unfolding. All of it is off under "reduce motion" (fx.js skips the scripted parts too). ===== */
+@media (prefers-reduced-motion:no-preference){
+  /* passcode screen */
+  #bq-gate form{position:relative}
+  #bq-gate h1 .gl{display:inline-block}
+  #bq-gate.intro .gt-mk{animation:gtMk 1.1s .9s cubic-bezier(.2,.8,.2,1) backwards}
+  #bq-gate .gt-mk>g[mask]{transform-origin:100px 120px;animation:gtSway 12s 2.6s ease-in-out infinite alternate}
+  #bq-gate.intro .gt-mk>g[mask]{animation:gtBeams 1.5s .85s cubic-bezier(.2,.8,.2,1) backwards,gtSway 12s 2.6s ease-in-out infinite alternate}
+  #bq-gate .gt-mk>circle{transform-origin:100px 120px;animation:gtOrb 3.2s ease-in-out infinite}
+  #bq-gate .gt-mk>g[filter]{animation:gtFlick 3.4s linear infinite}
+  #bq-gate .gt-mk>g[filter]+g[filter]{animation-duration:2.7s;animation-delay:-1.1s}
+  #bq-gate .gt-mk>g[filter]>*,#bq-gate .gt-mk>rect,#bq-gate .gt-mk>line{transform-box:fill-box;transform-origin:50% 100%}
+  #bq-gate.intro .gt-mk>g[filter]>*,#bq-gate.intro .gt-mk>rect,#bq-gate.intro .gt-mk>line{animation:gtCandle .9s 1.05s cubic-bezier(.3,1.45,.5,1) backwards}
+  #bq-gate.intro .gt-mk [x="109.0"],#bq-gate.intro .gt-mk [x1="122"]{animation-delay:1.25s}
+  #bq-gate.intro h1 .gl{animation:gtLetter .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(1.3s + var(--i,0) * 75ms)}
+  #bq-gate h1 .wmo{animation:gtTwinkle 6s 3s ease-in-out infinite}
+  #bq-gate.intro h1 .wmo{animation:gtStar 1.1s 1.35s cubic-bezier(.2,.9,.3,1.3) backwards,gtTwinkle 6s 3s ease-in-out infinite}
+  #bq-gate h1{animation:gtGlow 7s 2.5s ease-in-out infinite}
+  #bq-gate.intro form{animation:gtForm .9s 1.85s cubic-bezier(.2,.8,.2,1) backwards}
+  #bq-gate.intro #gt-msg{animation:fxFade .6s 2.2s backwards}
+  #bq-gate .gt-em{position:absolute;bottom:-2px;width:3px;height:3px;margin-left:-1.5px;border-radius:50%;background:#ffe2c4;box-shadow:0 0 8px 2px rgba(255,120,70,.8);pointer-events:none;animation:gtEm 1s ease-out forwards}
+  #bq-gate.warp .gt-in{transition:transform .75s cubic-bezier(.55,0,.85,.35),filter .75s ease-in,opacity .5s .25s;transform:translateY(-4vh) scale(2.2);filter:blur(12px) brightness(2.4);opacity:0}
+  /* arriving in the bot */
+  html.arrive .chrome{animation:arTop .9s cubic-bezier(.2,.8,.2,1) both}
+  html.arrive .bnav{animation:arBot .9s .25s cubic-bezier(.2,.8,.2,1) both}
+  html.arrive #view>*:not(.cols),html.arrive #view>.cols>*{animation:arUp .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.12s + var(--i,0) * 70ms + var(--j,0) * 80ms)}
+  /* page changes: out toward where you came from, in from where you are heading */
+  #view{--pgd:1}
+  #view[data-dir="b"]{--pgd:-1}
+  #view.pg-out{opacity:0;translate:calc(var(--pgd) * -18px) 0;transition:opacity .14s ease-in,translate .14s ease-in}
+  #view.pg-in>*:not(.cols),#view.pg-in>.cols>*{animation:pgIn .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * 45ms + var(--j,0) * 60ms)}
+  /* gliding tab highlight */
+  .tnav{position:relative}
+  .fx-ink{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:999px;background:linear-gradient(90deg,rgba(255,98,54,.26),rgba(255,190,90,.18));box-shadow:0 0 18px -6px rgba(255,98,54,.6);transition:transform .45s cubic-bezier(.3,1.25,.45,1),width .45s cubic-bezier(.3,1.25,.45,1),height .3s,opacity .25s}
+  .tnav.fx-inked a,.bnav.fx-inked a,.bnav.fx-inked button{position:relative;z-index:1}
+  .tnav.fx-inked a.on,.bnav.fx-inked a.on,.bnav.fx-inked a[aria-current]{background:transparent!important;box-shadow:none!important}
+  /* taps */
+  .fx-spk{position:fixed;z-index:300;width:0;height:0;pointer-events:none}
+  .fx-spk::before{content:'';position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(255,196,130,.9);box-shadow:0 0 14px rgba(255,110,60,.65),inset 0 0 8px rgba(255,150,90,.4);animation:spkRing .55s ease-out forwards}
+  .fx-spk b{position:absolute;left:-1.5px;top:-1.5px;width:3px;height:3px;border-radius:50%;background:#ffe2c4;box-shadow:0 0 6px 1px rgba(255,130,70,.9);animation:spkP .6s cubic-bezier(.2,.8,.3,1) forwards}
+  .fx-spk b:nth-child(1){--r:0deg}.fx-spk b:nth-child(2){--r:60deg}.fx-spk b:nth-child(3){--r:120deg}.fx-spk b:nth-child(4){--r:180deg}.fx-spk b:nth-child(5){--r:240deg}.fx-spk b:nth-child(6){--r:300deg}
+  .btn:active:not(:disabled),.atile:active,.solnav button:active,.solc button:active{scale:.97}
+  /* sheets, dialogs, unfolding sections */
+  .modal{animation:fxFade .2s ease both}
+  .modal .box{animation:fxPop .34s cubic-bezier(.2,.9,.3,1.2) both}
+  .more:not([hidden]){animation:fxFade .25s ease both}
+  .more:not([hidden]) .more-g>*{animation:arUp .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * 14ms)}
+  details.fx-open>:not(summary){animation:fxUnfold .35s cubic-bezier(.2,.8,.2,1) both}
+}
+@keyframes gtMk{from{opacity:0;transform:translateY(26px) scale(.82);filter:blur(10px) brightness(2.6)}}
+@keyframes gtBeams{from{opacity:0;transform:scale(.15) rotate(-30deg)}}
+@keyframes gtSway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@keyframes gtOrb{0%,100%{transform:scale(.94);opacity:.85}50%{transform:scale(1.06);opacity:1}}
+@keyframes gtFlick{0%{opacity:.8}11%{opacity:.62}19%{opacity:.86}33%{opacity:.7}47%{opacity:.92}61%{opacity:.66}78%{opacity:.84}89%{opacity:.72}100%{opacity:.8}}
+@keyframes gtCandle{from{transform:scaleY(0)}}
+@keyframes gtLetter{from{opacity:0;filter:blur(12px);transform:translateY(.32em) scale(1.3)}}
+@keyframes gtStar{from{opacity:0;transform:rotate(-220deg) scale(0)}}
+@keyframes gtTwinkle{0%,70%{transform:rotate(0);filter:none}80%{transform:rotate(45deg) scale(1.2);filter:drop-shadow(0 0 8px rgba(255,214,170,.95))}90%,100%{transform:rotate(90deg);filter:none}}
+@keyframes gtGlow{0%,100%{text-shadow:0 0 22px rgba(255,140,90,.55),0 0 60px rgba(255,60,40,.35),0 2px 3px rgba(0,0,0,.6)}50%{text-shadow:0 0 30px rgba(255,160,110,.75),0 0 80px rgba(255,70,45,.5),0 2px 3px rgba(0,0,0,.6)}}
+@keyframes gtForm{from{clip-path:inset(0 50% 0 50%);opacity:.3}}
+@keyframes gtEm{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--dx,0),-48px) scale(.4)}}
+@keyframes arTop{from{opacity:0;translate:0 -20px}}
+@keyframes arBot{from{opacity:0;translate:0 26px}}
+@keyframes arUp{from{opacity:0;translate:0 18px}}
+@keyframes pgIn{from{opacity:0;translate:calc(var(--pgd,1) * 26px) 10px}}
+@keyframes spkRing{from{transform:scale(.3);opacity:1}to{transform:scale(1.5);opacity:0}}
+@keyframes spkP{from{transform:rotate(var(--r)) translateY(0);opacity:1}to{transform:rotate(var(--r)) translateY(-22px);opacity:0}}
+@keyframes fxFade{from{opacity:0}}
+@keyframes fxPop{from{opacity:0;transform:translateY(12px) scale(.95)}}
+@keyframes fxUnfold{from{opacity:0;transform:translateY(-6px)}}
+.bk-wait{margin:0;padding:48px 16px;text-align:center;color:#c4ada2;font-size:14px;letter-spacing:.04em}

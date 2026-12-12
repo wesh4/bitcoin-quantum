@@ -282,7 +282,7 @@ const Mem = BQ.Mem = {
     const S = BQ.Store; if (S && S.ok) { const lg = await S.get('memory/kblog'); if (lg && Array.isArray(lg.log)) this.kbLog = lg.log.slice(-500); }
     if (S && S.ok) { const ks = await S.get('memory/kbstats'); if (ks) { if (ks.reuse && typeof ks.reuse === 'object') this.reuse = ks.reuse; if (BQ.KB && ks.stats && typeof ks.stats === 'object') for (const k in BQ.KB.counts) if (k !== 'since' && Number.isFinite(ks.stats[k])) BQ.KB.counts[k] += ks.stats[k]; if (BQ.KB && ks.stats && ks.stats.since) BQ.KB.counts.since = ks.stats.since; } }
     if (S && S.ok) { const sd = await S.get('memory/seed'); if (sd && sd.c && typeof sd.c === 'object') this.seed = { c: sd.c, src: sd.src }; }
-    if (S && S.ok) for (const d of S.days(KEEP)) { const doc = await S.get('memory/day-' + d); if (doc && doc.c) { S.known.add('memory/day-' + d); this.days[d] = { n: doc.n || 0, c: doc.c }; } }
+    if (S && S.ok) { const ds = S.days(KEEP), ps = ds.map(d => 'memory/day-' + d), docs = S.getMany ? await S.getMany(ps) : await Promise.all(ps.map(x => S.get(x))); for (const [di, d] of ds.entries()) { const doc = docs[di]; if (doc && doc.c) { S.known.add('memory/day-' + d); this.days[d] = { n: doc.n || 0, c: doc.c }; } } }
     this.rebuild(); this.seen = new Set(this.lessons.map(l => l.key + l.strong)); // lessons known at start are not announced again
   },
   async clear() { const S = BQ.Store; for (const d of Object.keys(this.days)) if (S) await S.del('memory/day-' + d); this.days = {}; this.seen.clear(); this.rebuild(); },

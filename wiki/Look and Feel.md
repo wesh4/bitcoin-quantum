@@ -27,8 +27,37 @@ The Overview page opens with the owner-approved hero: the live price inside a ri
 - Sparks in the Findings rings are findings formed or judged in the period. Pulses from the centre run to folders whose notes changed in the last hour.
 - Tap a planet (or its button) to fly in; + / − or pinch to zoom; drag to look around. The panel shows what the folder is, live counts, and its latest notes (tap one to read it).
 - Planet pictures are rendered by `tools/render_planets.py` (procedural surfaces lit from the centre) and stored in `img/planets/`. Code: `solar.js`.
+- Opening the page flies in from further out.
+
+### Planet crews (owner request, Dec 11)
+Little astronauts live on each planet and do that folder's job (`crew.js`). They grow with the zoom: tiny specks on the whole system, readable when you fly in. What they show comes from the same live data as the panels:
+- **Agents:** one crew member types at a console, another carries data cubes to a dish that beams to the nearest agent moon, while agent calls are being scored in the period. When none were, the crew sits and sleeps (z z z).
+- **Findings:** an astronomer at a telescope and an explorer with a magnifier. Teal flags are confirmed findings, amber beacons are hypotheses, and drooping coral flags are failed ones (a few of each).
+- **Regimes:** the windsock and the board show the latest regime. The sock is stiff in a trend, swings when the market ranges, wanders when it's random, and hangs limp when quiet. Wind streaks blow when volatility is high.
+- **Sessions:** the clock tower shows UTC time. The lit lamp is the current session (Asia, EU, US, late US), and the lamplighter stands by it.
+- **Days:** a calendar with today's date. There is one crate per day note (up to 9), carried in by a porter.
+- **Markets:** three runners lap the planet: 5-minute (fastest), 15-minute and day. A runner walks when its market scored nothing in the period.
+- **Scoreboards:** the bars are this period's hit rate per market. The crew raises a trophy when one is at 55% or better.
+- **Reviews:** an inspector ticks a clipboard. Teal ticks and coral crosses float up in the proportion of right and wrong calls.
+- **Market journal:** a scribe writes at a lectern, and a messenger carries pages to the mailbox (its flag is up once reads exist).
+- Every crew hops when the centre's pulse reaches a folder whose notes changed in the last hour. Walking, writing and waving are decoration. Under "reduce motion" the crews stand still.
 
 See also: [[Architecture]] · [[Learning Loop]] · [[Log]]
+
+## Motion (owner request, Dec 11)
+- **Passcode screen:**
+  - The light pours in from both sides, the centre ignites, the candles rise and the name writes itself in, letter by letter.
+  - Typing sends light racing to the centre, with an ember rising from the line.
+  - A wrong code flashes the centre red.
+  - The right one warps into the light: the name rushes toward you, the screen flashes white-hot, and the bot eases in from it.
+  - At rest the candles flicker, the beams sway, the star in the O twinkles and the name's glow breathes.
+- **Pages:** the old page slips out toward where you came from, and the new one slides in from where you're heading, its blocks one after another.
+- **Tabs:** a lit highlight glides between the top tabs (and the phone's bottom bar).
+- **Taps:** a small ember spark where you tap a button, tab or link. There is none on the charts or the passcode screen.
+- **Other:** dialogs and the "All sections" sheet rise in, and opened sections unfold.
+- **Performance:** once unlocked, the background light runs calmer (fewer, simpler pulses at about 18 fps, 9 fps behind the chart, city and brain pages), so the rest stays smooth.
+- **Reduce motion:** everything above is skipped.
+- Code: `fx.js` (scripted parts), `ember.css` (Motion block), `crew.js` (planet crews).
 
 ## Phone bottom bar
 Same look as the desktop top tabs: a floating glass pill bar with text tabs (Menu, Asset, Chart, 5m, 15m, More); the open page is lit in ember. It stays at the bottom on phones (owner choice, Dec 9).

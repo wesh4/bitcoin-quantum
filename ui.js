@@ -1461,7 +1461,12 @@ function strip() {
   const html = t ? [['24h high', U.usd(t.h)], ['24h low', U.usd(t.l)], ['24h volume', fin(t.v) ? U.num(t.v, 0) + ' BTC' : '—'], ['24h turnover', fin(t.vq) ? (t.vq >= 1e9 ? '$' + (t.vq / 1e9).toFixed(2) + 'B' : '$' + (t.vq / 1e6).toFixed(1) + 'M') : '—'], ['Spread', fin(sp) ? '$' + sp.toFixed(2) : '—']].map(([k, v]) => `<div>${esc(k)}<b>${esc(v)}</b></div>`).join('') : '';
   if (el.dataset.h !== html) { el.innerHTML = html; el.dataset.h = html; }
 }
-function route(to) { const id = (typeof to === 'string' ? to : (location.hash || '').replace('#', '')) || 'menu', def = PAGES.find(p => p.id === id) || PAGES[0]; if (!cur || cur.def !== def) { mount(def); window.scrollTo({ top: 0 }); } }
+function route(to) {
+  const id = (typeof to === 'string' ? to : (location.hash || '').replace('#', '')) || 'menu', def = PAGES.find(p => p.id === id) || PAGES[0];
+  if (cur && cur.def === def) return;
+  const go = () => { if (cur && cur.def === def) return; mount(def); window.scrollTo({ top: 0 }); };
+  if (cur && BQ.FX && BQ.FX.swap) BQ.FX.swap(PAGES.indexOf(def) < PAGES.indexOf(cur.def) ? -1 : 1, go); else go();   // fx.js: slide out, slide in
+}
 function topbar() {
   const F = BQ.Feed, tp = $('#tp'), prev = +tp.dataset.p;
   if (fin(M.price)) { tp.textContent = U.usd(M.price); if (fin(prev) && prev !== M.price) { tp.classList.remove('fu', 'fd'); void tp.offsetWidth; tp.classList.add(M.price > prev ? 'fu' : 'fd'); } tp.dataset.p = M.price; }
@@ -1497,4 +1502,5 @@ function boot() {
   setInterval(() => { try { topbar(); strip(); } catch (e) { console.warn(e); } }, 400);
 }
 boot();
+BQ.UI = Object.assign(BQ.UI || {}, { update, page: () => cur && cur.def.id });   // for tests and the performance probe
 })();
