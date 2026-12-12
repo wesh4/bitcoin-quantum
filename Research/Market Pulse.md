@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,101
+- BTC: $47,917
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 68
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00129
-- Open interest: $265.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00212
+- Open interest: $264.6B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 42 samples so far.
+Needs 48 hourly pairs; 43 samples so far.
 
 ## Headlines
+- Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors (coinmarketcap.com)
+- Bitcoin (BTC) Long-Term Holders Send Record 99,000 BTC to Exchanges (coinmarketcap.com)
+- What Happened to XRP? How It Went From $3.65 to 78 Cents (finance.yahoo.com)
+- US CPI Cools as Truflation Urges Fed to Pause Hikes (coinmarketcap.com)
+- Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right? (finance.yahoo.com)
 - Report: Ledger Bitcoin App Vulnerability: What We Know (coinmarketcap.com)
 - Coinbase: Dec. 25 Bitcoin options hold 41% of open interest (coinmarketcap.com)
-- 20,000 BTC Shift Explained: Binance Cofounder Reveals Wallet Reorganization (u.today)
-- Baltimore Sues Bitstop, Express BTM Over Bitcoin ATM Scams (coinmarketcap.com)
-- XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55 (cryptopotato.com)
-- Bitcoin Rises as Funding Rates Signal Bearish Positioning Across Exchanges (tokenpost.com)
-- StoneX Blames Quantum Computing Fears as BTC Slides to $48,000 (coinmarketcap.com)
-- 13 Dormant Bitcoin Wallets Move 550 BTC Worth About $26 Million in 50 Minutes, 54 Seconds Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 17:48 | 47,917 | 70% | 0.00212 |
 | 12-12 16:47 | 48,101 | 70% | 0.00129 |
 | 12-12 15:48 | 48,081 | 69% | 0.00059 |
 | 12-12 14:48 | 48,061 | 69% | 0.00098 |
@@ -53,4 +53,3 @@ None listed.
 | 12-11 20:48 | 46,558 | 68% | 0.00161 |
 | 12-11 19:47 | 46,677 | 68% | 0.00134 |
 | 12-11 18:48 | 46,789 | 68% | 0.00066 |
-| 12-11 17:48 | 46,864 | 68% | 0.00056 |
