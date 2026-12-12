@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,601
+- BTC: $47,859
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00114
-- Open interest: $268.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00186
+- Open interest: $261.8B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 38 samples so far.
+Needs 48 hourly pairs; 39 samples so far.
 
 ## Headlines
-- Bitcoin Price Pulls Back From $51,100 as Daily Death Cross Holds (coinmarketcap.com)
-- Bitcoin holds above $47,000 as extreme fear persists and volume falls (tokenpost.com)
-- XRP vs Bitcoin: ChatGPT picks 2027’s best investment (finbold.com)
-- Cobo Co-Founder 神鱼 Says AI Agent Places $37.6 Million in KAS Into Custody (tokenpost.com)
-- 20,000 BTC Transfer Leads $1.49 Billion in Binance Whale Moves (tokenpost.com)
-- Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? (finance.yahoo.com)
-- Bitcoin options daily: Open interest at $29.62 billion as $55,000 call leads volume (tokenpost.com)
-- Futures traders: Ether coin-margined long positions rise 2.76 percentage points (tokenpost.com)
+- What Is Cryptocurrency Mining and How Does It Work? (coinmarketcap.com)
+- Ether Stays Below Three Daily EMAs as Rebound Takes Shape (tokenpost.com)
+- Bitcoin Tests Hourly $47,862 Resistance as Daily Trend Stays Bearish (tokenpost.com)
+- Bitcoin Income ETF Lost 23.22% In November Despite Distribution (tokenpost.com)
+- Wrapped BTC-Labeled Address Sends Out 2,273 BTC Worth $108M (coinmarketcap.com)
+- Is the Bitcoin Crash a Buying Opportunity? (finance.yahoo.com)
+- U.S. Spot Bitcoin ETFs Draw $571.3 Million This Week (tokenpost.com)
+- Bitcoin is down 47% year to date as AI and quantum encryption worries weigh on investors (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 13:48 | 47,859 | 69% | 0.00186 |
 | 12-12 12:48 | 47,601 | 69% | 0.00114 |
 | 12-12 11:48 | 47,681 | 69% | 0.00034 |
 | 12-12 10:48 | 47,602 | 69% | 0.00068 |
@@ -53,4 +54,3 @@ None listed.
 | 12-11 16:48 | 46,546 | 68% | 0.00043 |
 | 12-11 15:48 | 46,351 | 68% | 0.00094 |
 | 12-11 14:47 | 45,924 | 68% | 0.00158 |
-| 12-11 13:48 | 46,670 | 68% | 0.00124 |
