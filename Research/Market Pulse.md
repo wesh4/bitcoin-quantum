@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,061
+- BTC: $48,081
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00098
-- Open interest: $269.0B
+- Galaxy score: 68
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00059
+- Open interest: $267.1B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 40 samples so far.
+Needs 48 hourly pairs; 41 samples so far.
 
 ## Headlines
-- Bitcoin’s Cryptographic Future Sparks Revolt Over Sidelining secp256k1 (news.bitcoin.com)
-- How a Bitcoin Income ETF Reportedly Lost 23% in November After Payouts (coinmarketcap.com)
-- What Is Cryptocurrency Mining and How Does It Work? (coinmarketcap.com)
-- Ether Stays Below Three Daily EMAs as Rebound Takes Shape (tokenpost.com)
-- Bitcoin Tests Hourly $47,862 Resistance as Daily Trend Stays Bearish (tokenpost.com)
-- Bitcoin Income ETF Lost 23.22% In November Despite Distribution (tokenpost.com)
-- Wrapped BTC-Labeled Address Sends Out 2,273 BTC Worth $108M (coinmarketcap.com)
+- Coinbase CEO Brian Armstrong Says Crypto Will Become AI’s Preferred Currency (coinmarketcap.com)
+- Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg (www.tradingview.com)
+- Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On (coinmarketcap.com)
+- Could Bitcoin price swing around the Dec. 25 options expiry? (crypto.news)
+- Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography (www.tradingview.com)
+- Scaramucci: Bitcoin Could Fall to Low $30,000s in a Panic Selloff (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 15:48 | 48,081 | 69% | 0.00059 |
 | 12-12 14:48 | 48,061 | 69% | 0.00098 |
 | 12-12 13:48 | 47,859 | 69% | 0.00186 |
 | 12-12 12:48 | 47,601 | 69% | 0.00114 |
@@ -52,4 +52,3 @@ None listed.
 | 12-11 18:48 | 46,789 | 68% | 0.00066 |
 | 12-11 17:48 | 46,864 | 68% | 0.00056 |
 | 12-11 16:48 | 46,546 | 68% | 0.00043 |
-| 12-11 15:48 | 46,351 | 68% | 0.00094 |
