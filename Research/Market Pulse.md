@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,602
+- BTC: $47,681
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00068
-- Open interest: $270.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00034
+- Open interest: $269.6B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 36 samples so far.
+Needs 48 hourly pairs; 37 samples so far.
 
 ## Headlines
-- What Is Blockchain Technology? A Complete Beginner’s Guide to How It Works (coinmarketcap.com)
-- Shireh0dl Accuses Coinbase of Replay Flaw in 17,000 XBT Withdrawals (tokenpost.com)
-- Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? (finance.yahoo.com)
-- Bitcoin Migration to More Secure Output Schemes Could Take 20 Times Longer Without P-521 Binance News on Binance Square (www.binance.com)
-- Tony G Corp. Buys 72.12 BTC at Average Cost of $48,471 (coinmarketcap.com)
-- Bitcoin Short-Term Holder Losses Reach 8.4% as STH-SOPR Nears One-Year Low (tokenpost.com)
-- XBT Bitcoin Fork Launched Aug. 8 at Block Height 961,632 (tokenpost.com)
-- Gemini AI Sees DOGE Ending 2027 Near $0.033 if Bears Stay, Yet Calls It the Most Resilient (coinmarketcap.com)
+- Solana Leads Funding Rates as Bitcoin Turns Negative in Dec. 12 Snapshot (tokenpost.com)
+- $393M Crypto Futures Liquidated in 24 Hours as Longs Dominate (coinmarketcap.com)
+- Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak (www.tradingview.com)
+- Ledger Fixes Private-Key Flaw While Some Crypto Funds Remain Exposed (tokenpost.com)
+- Ledger says recovery phrases are safe, but some funds remain at risk (coinmarketcap.com)
+- Ledger fixes private key flaw: Are user funds safe? (crypto.news)
+- Satoshi Nakamoto's Final Public Bitcoin Post Turns 16 (u.today)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 11:48 | 47,681 | 69% | 0.00034 |
 | 12-12 10:48 | 47,602 | 69% | 0.00068 |
 | 12-12 09:47 | 47,577 | 69% | 0.00056 |
 | 12-12 08:48 | 47,511 | 69% | 0.00114 |
@@ -53,4 +53,3 @@ None listed.
 | 12-11 14:47 | 45,924 | 68% | 0.00158 |
 | 12-11 13:48 | 46,670 | 68% | 0.00124 |
 | 12-11 12:48 | 46,657 | 68% | 0.00001 |
-| 12-11 11:48 | 46,840 | 68% | 0.00005 |
