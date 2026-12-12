@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,498
+- BTC: $47,603
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00064
-- Open interest: $293.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00156
+- Open interest: $294.9B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 29 samples so far.
+Needs 48 hourly pairs; 30 samples so far.
 
 ## Headlines
+- Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys (cryptopotato.com)
+- Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis (www.tradingview.com)
+- Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency (finance.yahoo.com)
+- OKX CEO Star Questions Binance Wallet Move Over Public-Key Claim (tokenpost.com)
+- Bitdeer Sells 249.8 Bitcoin From Weekly Output, Keeps Holdings at Zero (tokenpost.com)
 - GameStop Emptied Its Bitcoin Treasury, Selling 3,858 BTC for $328.7 Million (coinmarketcap.com)
-- Bitcoin Supply Held for More Than 10 Years Posts Second Negative Monthly Change (tokenpost.com)
-- US jobless claims hit 193,000, highest since November 14 (coinmarketcap.com)
-- Hyperliquid Whale Holds $79.48 Million in Short Positions (tokenpost.com)
-- Users reportedly exploit XBT Bitcoin fork via Coinbase, claiming $2 million in coins (www.tradingview.com)
-- Goldman Sachs Pulls Bitcoin Income ETF Before Launch (coinmarketcap.com)
-- AguilaTrades Opens 1,500-BTC Long on Hyperliquid at 40x Leverage (tokenpost.com)
-- Jack Dorsey's Block is airing 'Buy Bitcoin' commercials across the US (www.tradingview.com)
+- The Fed can make Bitcoin trades cheaper to finance without cutting interest rates (cryptoslate.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 04:48 | 47,603 | 68% | 0.00156 |
 | 12-12 03:48 | 47,498 | 68% | 0.00064 |
 | 12-12 02:48 | 47,450 | 68% | 0.00031 |
 | 12-12 01:47 | 47,396 | 68% | -0.00006 |
@@ -53,4 +53,3 @@ None listed.
 | 12-11 07:48 | 46,473 | 68% | 0.00241 |
 | 12-11 06:47 | 46,841 | 69% | 0.00279 |
 | 12-11 05:47 | 46,583 | 69% | 0.00299 |
-| 12-11 04:48 | 46,791 | 69% | 0.00382 |
