@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-11 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,924
+- BTC: $47,207
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00105
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00087
 - Open interest: $296.1B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 25 samples so far.
+Needs 48 hourly pairs; 26 samples so far.
 
 ## Headlines
-- Gold vs. Bitcoin: Which Asset Is Holding Up Better Against the Fed's Rate Hikes? (coinmarketcap.com)
-- Arca’s David Nage urges quantum readiness as key factor in blockchain investment (coinmarketcap.com)
-- GameStop's $10.5 Billion Asset Portfolio: Is GME Becoming an Investment Company? (coinmarketcap.com)
-- Litecoin Rally Coincides With $1.19 Million in Short Liquidations (tokenpost.com)
-- Binance reports 100.15% Bitcoin reserve ratio, maintains full asset backing in December (coinmarketcap.com)
-- Babylon Moves About 3,000 Bitcoin After Staking Proposal (tokenpost.com)
-- Ledger fixes Taproot vulnerability, urges users to update wallets and apps (coinmarketcap.com)
-- Coinbase Markets says 41% of Bitcoin options open interest expires December 25 (www.tradingview.com)
+- AguilaTrades Opens $70.07 Million Bitcoin Long Position (tokenpost.com)
+- Arthur Hayes Says His Team Doubled Exposure to UNI, HYPE, ENA and ZEC (tokenpost.com)
+- Nakamoto Moves 400 BTC From Kraken Loan Collateral Wallet (tokenpost.com)
+- RWA Perpetual Trading Volume Hits Record $1.1 Trillion in November (tokenpost.com)
+- Qureshi Says Bitcoin Needs Post-Quantum Cryptography for Trust (tokenpost.com)
+- Crypto Liquidations Reach $209.4 Million as Longs Take 60% (tokenpost.com)
+- Haseeb Qureshi says Bitcoin must adopt post-quantum cryptography to regain institutional trust (www.tradingview.com)
+- Satoshi Index Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Hold 68% Short as Solana (SOL) 7-Day Long Share Rises From 5% to 14% (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 00:48 | 47,207 | 68% | 0.00087 |
 | 12-11 23:48 | 46,924 | 68% | 0.00105 |
 | 12-11 22:48 | 46,768 | 68% | 0.00101 |
 | 12-11 21:48 | 46,638 | 68% | 0.00117 |
@@ -53,4 +54,3 @@ None listed.
 | 12-11 03:47 | 46,624 | 69% | 0.00386 |
 | 12-11 02:48 | 46,849 | 69% | 0.00353 |
 | 12-11 01:47 | 47,078 | 69% | 0.00379 |
-| 12-11 00:48 | 47,073 | 69% | 0.00378 |
