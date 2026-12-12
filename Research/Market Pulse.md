@@ -3,36 +3,34 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,518
+- BTC: $47,511
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00213
-- Open interest: $273.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00114
+- Open interest: $269.5B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 33 samples so far.
+Needs 48 hourly pairs; 34 samples so far.
 
 ## Headlines
-- Fidelity and BlackRock Bitcoin ETFs lead $197.2 million outflow, SoSoValue data shows (coinmarketcap.com)
-- Bitdeer sells 249.8 BTC as Bitcoin holdings stay at zero (crypto.news)
-- Bitdeer sells its entire weekly Bitcoin output, keeps zero BTC (coinmarketcap.com)
-- BitGo CEO Says Bitcoin Would Survive a Dump of Satoshi’s Coins (tokenpost.com)
-- Bitcoin (BTC) $58,000-$60,000 Area May Become Resistance (tokenpost.com)
-- What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped? (cryptopotato.com)
-- FXCM Warns of Identity-Document Exposure as Brokers Expand Products (tokenpost.com)
+- CryptoBriefing Reports Bitcoin Mining Difficulty Fell 7.2% (coinmarketcap.com)
+- Goldman Sachs Scraps Bitcoin Premium Income ETF Before Launch (coinmarketcap.com)
+- Anthony Scaramucci warns Bitcoin could drop to low $30,000s if downturn persists (coinmarketcap.com)
+- Bitcoin falls below $47K, SEC, Sui updates Weekly recap (crypto.news)
+- Bitcoin falls below $47K, SEC proposes crypto custody rules, Sui goes post-quantum Weekly recap (coinmarketcap.com)
+- Bitcoin retail demand growth hits near two-year high: analyst (coinmarketcap.com)
+- Google Paper Models 9.8% Ethereum Quantum Attack Odds (coinmarketcap.com)
+- Bill Gates says AI could threaten Bitcoin’s cryptography, Coinbase sets 2027 upgrade (coinmarketcap.com)
 
 ## Upcoming events
-- South Korea to start taxing virtual asset income (1 January 2027)
-- GENIUS Act provisions automatically take effect (18 January 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 08:48 | 47,511 | 69% | 0.00114 |
 | 12-12 07:49 | 47,518 | 69% | 0.00213 |
 | 12-12 06:48 | 47,525 | 69% | 0.00253 |
 | 12-12 05:48 | 47,505 | 69% | 0.00190 |
@@ -56,4 +54,3 @@ Needs 48 hourly pairs; 33 samples so far.
 | 12-11 11:48 | 46,840 | 68% | 0.00005 |
 | 12-11 10:48 | 46,717 | 68% | 0.00021 |
 | 12-11 09:48 | 46,579 | 68% | -0.00005 |
-| 12-11 08:48 | 46,663 | 68% | 0.00088 |
