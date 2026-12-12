@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,081
-- Crowd sentiment (LunarCrush): 69% (neutral)
+- BTC: $48,101
+- Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 68
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00059
-- Open interest: $267.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00129
+- Open interest: $265.1B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 41 samples so far.
+Needs 48 hourly pairs; 42 samples so far.
 
 ## Headlines
-- Coinbase CEO Brian Armstrong Says Crypto Will Become AI’s Preferred Currency (coinmarketcap.com)
-- Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg (www.tradingview.com)
-- Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On (coinmarketcap.com)
-- Could Bitcoin price swing around the Dec. 25 options expiry? (crypto.news)
-- Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography (www.tradingview.com)
-- Scaramucci: Bitcoin Could Fall to Low $30,000s in a Panic Selloff (coinmarketcap.com)
+- Report: Ledger Bitcoin App Vulnerability: What We Know (coinmarketcap.com)
+- Coinbase: Dec. 25 Bitcoin options hold 41% of open interest (coinmarketcap.com)
+- 20,000 BTC Shift Explained: Binance Cofounder Reveals Wallet Reorganization (u.today)
+- Baltimore Sues Bitstop, Express BTM Over Bitcoin ATM Scams (coinmarketcap.com)
+- XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55 (cryptopotato.com)
+- Bitcoin Rises as Funding Rates Signal Bearish Positioning Across Exchanges (tokenpost.com)
+- StoneX Blames Quantum Computing Fears as BTC Slides to $48,000 (coinmarketcap.com)
+- 13 Dormant Bitcoin Wallets Move 550 BTC Worth About $26 Million in 50 Minutes, 54 Seconds Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 16:47 | 48,101 | 70% | 0.00129 |
 | 12-12 15:48 | 48,081 | 69% | 0.00059 |
 | 12-12 14:48 | 48,061 | 69% | 0.00098 |
 | 12-12 13:48 | 47,859 | 69% | 0.00186 |
@@ -51,4 +54,3 @@ None listed.
 | 12-11 19:47 | 46,677 | 68% | 0.00134 |
 | 12-11 18:48 | 46,789 | 68% | 0.00066 |
 | 12-11 17:48 | 46,864 | 68% | 0.00056 |
-| 12-11 16:48 | 46,546 | 68% | 0.00043 |
