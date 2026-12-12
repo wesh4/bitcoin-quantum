@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,207
+- BTC: $47,396
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 44
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00087
-- Open interest: $296.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00006
+- Open interest: $295.5B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 26 samples so far.
+Needs 48 hourly pairs; 27 samples so far.
 
 ## Headlines
-- AguilaTrades Opens $70.07 Million Bitcoin Long Position (tokenpost.com)
-- Arthur Hayes Says His Team Doubled Exposure to UNI, HYPE, ENA and ZEC (tokenpost.com)
-- Nakamoto Moves 400 BTC From Kraken Loan Collateral Wallet (tokenpost.com)
-- RWA Perpetual Trading Volume Hits Record $1.1 Trillion in November (tokenpost.com)
-- Qureshi Says Bitcoin Needs Post-Quantum Cryptography for Trust (tokenpost.com)
-- Crypto Liquidations Reach $209.4 Million as Longs Take 60% (tokenpost.com)
-- Haseeb Qureshi says Bitcoin must adopt post-quantum cryptography to regain institutional trust (www.tradingview.com)
-- Satoshi Index Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Hold 68% Short as Solana (SOL) 7-Day Long Share Rises From 5% to 14% (tokenpost.com)
+- Arthur Hayes-Linked Wallet Moves $1 Million Into Three Tokens (tokenpost.com)
+- U.S. Rules Advance Bitcoin-Linked 401(k) Funds and Stablecoins (tokenpost.com)
+- Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits (news.bitcoin.com)
+- Bill Gates Says AI Advances May Crack Bitcoin Cryptography (tokenpost.com)
+- Bitcoin Yield Estimates Range From Cents to $204 Across Nine Products (tokenpost.com)
+- Maxwell Warns P-521’s Absence Could Slow Bitcoin’s Quantum-Safe Migration (tokenpost.com)
+- Gregory Maxwell says Bitcoin migration could be about 20 times slower without a P-521 option (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 01:47 | 47,396 | 68% | -0.00006 |
 | 12-12 00:48 | 47,207 | 68% | 0.00087 |
 | 12-11 23:48 | 46,924 | 68% | 0.00105 |
 | 12-11 22:48 | 46,768 | 68% | 0.00101 |
@@ -53,4 +53,3 @@ None listed.
 | 12-11 04:48 | 46,791 | 69% | 0.00382 |
 | 12-11 03:47 | 46,624 | 69% | 0.00386 |
 | 12-11 02:48 | 46,849 | 69% | 0.00353 |
-| 12-11 01:47 | 47,078 | 69% | 0.00379 |
