@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 09:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,511
+- BTC: $47,577
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00114
-- Open interest: $269.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00056
+- Open interest: $273.3B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 34 samples so far.
+Needs 48 hourly pairs; 35 samples so far.
 
 ## Headlines
-- CryptoBriefing Reports Bitcoin Mining Difficulty Fell 7.2% (coinmarketcap.com)
-- Goldman Sachs Scraps Bitcoin Premium Income ETF Before Launch (coinmarketcap.com)
-- Anthony Scaramucci warns Bitcoin could drop to low $30,000s if downturn persists (coinmarketcap.com)
-- Bitcoin falls below $47K, SEC, Sui updates Weekly recap (crypto.news)
-- Bitcoin falls below $47K, SEC proposes crypto custody rules, Sui goes post-quantum Weekly recap (coinmarketcap.com)
-- Bitcoin retail demand growth hits near two-year high: analyst (coinmarketcap.com)
-- Google Paper Models 9.8% Ethereum Quantum Attack Odds (coinmarketcap.com)
-- Bill Gates says AI could threaten Bitcoin’s cryptography, Coinbase sets 2027 upgrade (coinmarketcap.com)
+- Gemini AI Sees DOGE Ending 2027 Near $0.033 if Bears Stay, Yet Calls It the Most Resilient (coinmarketcap.com)
+- "Confirmed Liar": Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin (cryptopotato.com)
+- “Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin (coinmarketcap.com)
+- Scaramucci says Bitcoin may drop into low-30s (cointelegraph.com)
+- Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report (coinmarketcap.com)
+- What Are the Practical Use Cases of Cryptocurrencies? A Complete Guide (coinmarketcap.com)
+- S&P Dow Jones to End Several Bitcoin Index Calculations Dec. 18 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 09:47 | 47,577 | 69% | 0.00056 |
 | 12-12 08:48 | 47,511 | 69% | 0.00114 |
 | 12-12 07:49 | 47,518 | 69% | 0.00213 |
 | 12-12 06:48 | 47,525 | 69% | 0.00253 |
@@ -53,4 +53,3 @@ None listed.
 | 12-11 12:48 | 46,657 | 68% | 0.00001 |
 | 12-11 11:48 | 46,840 | 68% | 0.00005 |
 | 12-11 10:48 | 46,717 | 68% | 0.00021 |
-| 12-11 09:48 | 46,579 | 68% | -0.00005 |
