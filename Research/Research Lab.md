@@ -9,8 +9,8 @@ Lodestar's autonomous learning system (owner decision, Dec 10 2026: full autonom
 - The **hourly research run** (a scheduled Claude task) adds news and crowd sentiment, writes these notes, and once a day re-tests the fade agents' settings and invents new strategies on Binance history.
 - Limits: benching only 5m/15m agents and never more than half a group; confirmed patterns nudge trust ×0.85–×1.15; settings stay within ×0.5–×2 of their tested defaults. Code is never changed. Every change can be undone in the app (Brain page → Autopilot).
 
-## Now (2026-12-12 11:48 UTC)
-- Forecasts studied: 1176 over 8 days (lab digest 5.3 h old — the app was closed)
+## Now (2026-12-12 12:48 UTC)
+- Forecasts studied: 1176 over 8 days
 - Patterns: 2 confirmed, 19 testing, 1 failed
 - Benched: none
 - Crowd: 69% (neutral)

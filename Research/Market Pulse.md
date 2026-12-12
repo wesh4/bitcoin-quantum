@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-12 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,681
+- BTC: $47,601
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00034
-- Open interest: $269.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00114
+- Open interest: $268.8B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 37 samples so far.
+Needs 48 hourly pairs; 38 samples so far.
 
 ## Headlines
-- Solana Leads Funding Rates as Bitcoin Turns Negative in Dec. 12 Snapshot (tokenpost.com)
-- $393M Crypto Futures Liquidated in 24 Hours as Longs Dominate (coinmarketcap.com)
-- Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak (www.tradingview.com)
-- Ledger Fixes Private-Key Flaw While Some Crypto Funds Remain Exposed (tokenpost.com)
-- Ledger says recovery phrases are safe, but some funds remain at risk (coinmarketcap.com)
-- Ledger fixes private key flaw: Are user funds safe? (crypto.news)
-- Satoshi Nakamoto's Final Public Bitcoin Post Turns 16 (u.today)
+- Bitcoin Price Pulls Back From $51,100 as Daily Death Cross Holds (coinmarketcap.com)
+- Bitcoin holds above $47,000 as extreme fear persists and volume falls (tokenpost.com)
+- XRP vs Bitcoin: ChatGPT picks 2027’s best investment (finbold.com)
+- Cobo Co-Founder 神鱼 Says AI Agent Places $37.6 Million in KAS Into Custody (tokenpost.com)
+- 20,000 BTC Transfer Leads $1.49 Billion in Binance Whale Moves (tokenpost.com)
+- Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? (finance.yahoo.com)
+- Bitcoin options daily: Open interest at $29.62 billion as $55,000 call leads volume (tokenpost.com)
+- Futures traders: Ether coin-margined long positions rise 2.76 percentage points (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-12 12:48 | 47,601 | 69% | 0.00114 |
 | 12-12 11:48 | 47,681 | 69% | 0.00034 |
 | 12-12 10:48 | 47,602 | 69% | 0.00068 |
 | 12-12 09:47 | 47,577 | 69% | 0.00056 |
@@ -52,4 +54,3 @@ None listed.
 | 12-11 15:48 | 46,351 | 68% | 0.00094 |
 | 12-11 14:47 | 45,924 | 68% | 0.00158 |
 | 12-11 13:48 | 46,670 | 68% | 0.00124 |
-| 12-11 12:48 | 46,657 | 68% | 0.00001 |
