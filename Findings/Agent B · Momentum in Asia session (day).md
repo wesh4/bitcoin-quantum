@@ -9,7 +9,7 @@ formed: 2026-12-06
 tested_out_of_sample: true
 knowledge: rejected
 confidence_z: -3.31
-updated: 2026-12-11T17:59:23.456Z
+updated: 2026-12-12T10:38:00.203Z
 ---
 # Agent B · Momentum: worse than a coin flip in Asia session
 

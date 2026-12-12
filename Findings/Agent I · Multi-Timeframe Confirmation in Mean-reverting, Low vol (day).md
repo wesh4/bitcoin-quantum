@@ -9,7 +9,7 @@ formed: 2026-12-08
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: -3.20
-updated: 2026-12-11T17:59:23.456Z
+updated: 2026-12-12T10:38:00.203Z
 ---
 # Agent I · Multi-Timeframe Confirmation: worse than a coin flip in Mean-reverting · Low vol
 

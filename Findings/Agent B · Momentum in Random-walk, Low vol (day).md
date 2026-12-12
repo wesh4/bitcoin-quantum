@@ -9,7 +9,7 @@ formed: 2026-12-07
 tested_out_of_sample: true
 knowledge: unverified
 confidence_z: 2.33
-updated: 2026-12-11T17:59:23.456Z
+updated: 2026-12-12T10:38:00.203Z
 ---
 # Agent B · Momentum: better than a coin flip in Random-walk · Low vol
 
