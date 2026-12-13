@@ -3,24 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 22:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 23:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,778
+- BTC: $47,636
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 32
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00172
-- Open interest: $260.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00072
+- Open interest: $261.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 62 hours (-0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 46% of 63 hours (-0.6 SE from a coin flip).
 
 ## Headlines
+- Vitalik ‘Not Selling,’ OG Bitcoin Devs Back Urgent Fork And P-521: Hodler’s Digest (cointelegraph.com)
+- Bitcoin ETF Inflows End Six-Week Outflow Streak (coinmarketcap.com)
+- How Much Would XRP Need to Gain to Recover Its 2026 Losses? (finance.yahoo.com)
+- Ledger Vulnerability: About $37 Million in KAS Transferred to Unlost.money-Linked Address; Authorization Unverified Binance News on Binance Square (www.binance.com)
+- Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves (news.bitcoin.com)
 - Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms (finance.yahoo.com)
-- Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means (www.tradingview.com)
-- NEAR Intents Tops $44B in Swaps as Polosukhin Outlines AI Role (coinmarketcap.com)
-- Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally (news.bitcoin.com)
-- Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor (www.tradingview.com)
-- Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 23:47 | 47,636 | 69% | 0.00072 |
 | 12-13 22:47 | 47,778 | 69% | 0.00172 |
 | 12-13 21:48 | 47,810 | 69% | 0.00191 |
 | 12-13 20:48 | 47,943 | 69% | 0.00230 |
@@ -51,4 +52,3 @@ None listed.
 | 12-12 20:48 | 47,783 | 68% | 0.00396 |
 | 12-12 19:47 | 47,758 | 69% | 0.00370 |
 | 12-12 18:47 | 47,750 | 69% | 0.00275 |
-| 12-12 17:48 | 47,917 | 70% | 0.00212 |
