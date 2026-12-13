@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-12 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,052
+- BTC: $47,902
 - Crowd sentiment (LunarCrush): 68% (neutral)
-- Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00264
-- Open interest: $262.4B
+- Galaxy score: 60
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00077
+- Open interest: $261.7B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 48 samples so far.
+Needs 48 hourly pairs; 49 samples so far.
 
 ## Headlines
-- How Much Bitcoin Would You Need to Become a Millionaire? (finance.yahoo.com)
-- Bitcoin's market cap adds $26 billion in a single day (www.tradingview.com)
-- Bitcoin down about 45% in 2026 as gold slides roughly 14% (www.tradingview.com)
-- BlackRock opens a two-day store that sells nothing (finance.yahoo.com)
-- Bitcoin Cryptographer Says Moving to New Signature Cryptography Is Top Priority Binance News on Binance Square (www.binance.com)
-- Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’ (www.tradingview.com)
-- Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them (finance.yahoo.com)
-- Bitcoin mining difficulty falls 7.18% after hashprice low (www.tradingview.com)
+- Interest in Satoshi Nakamoto Skyrockets Without Bitcoin's Creator Saying a Word (news.bitcoin.com)
+- Bitcoin Leverage Ratio on Binance Hits a 4 Year Low (bitcoinist.com)
+- Bitcoin Whales Stay Active Below $50,000, but Are They Buying? (www.tradingview.com)
+- U.S. Spot Bitcoin ETFs End Six-Week Outflow Streak With $570.9M (tokenpost.com)
+- Wrapped Bitcoin Completes Reserve Address Migration With BitGo (tokenpost.com)
+- Coinbase, PayPal, Ripple Sign 83-Firm Post-Quantum Pledge (coinmarketcap.com)
+- Binance Bitcoin Short Liquidations Implied at Approximately 7,917 BTC (tokenpost.com)
+- Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 02:48 | 47,902 | 68% | 0.00077 |
 | 12-12 22:48 | 48,052 | 68% | 0.00264 |
 | 12-12 21:48 | 48,039 | 68% | 0.00349 |
 | 12-12 20:48 | 47,783 | 68% | 0.00396 |
@@ -53,4 +54,3 @@ None listed.
 | 12-12 02:48 | 47,450 | 68% | 0.00031 |
 | 12-12 01:47 | 47,396 | 68% | -0.00006 |
 | 12-12 00:48 | 47,207 | 68% | 0.00087 |
-| 12-11 23:48 | 46,924 | 68% | 0.00105 |
