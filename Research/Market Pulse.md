@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,219
+- BTC: $47,691
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00234
-- Open interest: $263.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00313
+- Open interest: $263.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 45% of 49 hours (-0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 46% of 50 hours (-0.6 SE from a coin flip).
 
 ## Headlines
-- Armstrong: Crypto Will Be AI’s Preferred Currency (coinmarketcap.com)
-- Bitcoin Shorts Liquidated at 7,917 BTC on Binance in a Week (coinmarketcap.com)
-- Fed's Christopher Waller Takes Aim At ‘DeFi Crypto Bros’: Says 'That World Is Long Gone' As Tokenization Goes Mainstream (finance.yahoo.com)
-- 02:13 is the most dangerous time for traders. Not because the market is particularly bad, but because you are (www.okx.com)
-- $ETH just made a 15-minute surge upward. It touched near the previous high, then closed lower again, leaving a (www.okx.com)
-- Satoshi Index Solana (SOL) 7-Day Long Share of Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Falls From 73% to 50%; HYPE 24-Hour Group Rises to 80% Long (tokenpost.com)
-- Bitcoin Whales Sell $2B as Losses Mount Across the Market, Says Analyst (coinmarketcap.com)
+- Ripple CTO Emeritus Challenges Bitcoin’s Growing Ties With Traditional Banks (coinmarketcap.com)
+- Labor Dept’s $240B Illustration Points 90M Americans to Bitcoin in 401(k)s (coinmarketcap.com)
+- Ledger Says It Has Received Reports of User Asset Losses After Recent Security Incident, Continues Assessing Impact Binance News on Binance Square (www.binance.com)
+- Bitcoin(BTC) Drops Below 48,000 USDT with a Narrowed 0.58% Increase in 24 Hours Binance News on Binance Square (www.binance.com)
+- What Could Block (XYZ) Quantum Security Push Mean For Bitcoin And Payments? (finance.yahoo.com)
+- SlowMist founder criticizes Ledger’s security response after $37 million crypto rescue (coinmarketcap.com)
+- Wallet Attributed to Trump Media Moves Another 150 BTC (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 10:48 | 47,691 | 68% | 0.00313 |
 | 12-13 09:48 | 48,219 | 68% | 0.00234 |
 | 12-13 08:48 | 48,387 | 68% | 0.00071 |
 | 12-13 07:49 | 48,604 | 68% | 0.00118 |
@@ -52,4 +53,3 @@ None listed.
 | 12-12 07:49 | 47,518 | 69% | 0.00213 |
 | 12-12 06:48 | 47,525 | 69% | 0.00253 |
 | 12-12 05:48 | 47,505 | 69% | 0.00190 |
-| 12-12 04:48 | 47,603 | 68% | 0.00156 |
