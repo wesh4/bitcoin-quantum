@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,698
+- BTC: $47,945
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00316
-- Open interest: $265.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00240
+- Open interest: $265.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 46% of 52 hours (-0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 45% of 53 hours (-0.7 SE from a coin flip).
 
 ## Headlines
-- How to Safely Store Bitcoin, Ethereum and Other Cryptocurrencies (coinmarketcap.com)
-- South Korea approves first crypto OTC brokerage service as KDAC expands beyond custody (coinmarketcap.com)
-- Bitcoin Set for a Record 10th Straight Red Week, a First (coinmarketcap.com)
-- Key facts: Bitcoin Drops 50%; MARA, Ionic Sell BTC; AI Threat Unclear (www.tradingview.com)
-- Crypto Security Experts Push Back on Anthropic AI Restrictions (coinmarketcap.com)
-- Scaramucci Reveals How Bitcoin Could Reach a $20 Trillion Market Cap (coinmarketcap.com)
-- BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% (finance.yahoo.com)
+- Uniswap Says It Has Cleared $25 Billion in Stock Token Trades, but UNI Lags Bitcoin (coinmarketcap.com)
+- Bitcoin Whales Shed Nearly $2B as Analysts Split on Whether the Bottom Is In (cryptopotato.com)
+- Galaxy’s Alex Thorn Details Bitcoin Transfers Amid Quantum Security Shift (coinmarketcap.com)
+- Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19 (www.tradingview.com)
+- Crypto holder reportedly loses $282 million after sharing seed phrase with fake support (cryptobriefing.com)
+- The 5 Best Crypto ETFs to Buy for 2027 (finance.yahoo.com)
+- Experts issue updated timelines for when quantum computers will crack Bitcoin (finbold.com)
+- Bitcoin P&L Index Nears 2022 Low: Asia Session Roundup (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 13:48 | 47,945 | 68% | 0.00240 |
 | 12-13 12:48 | 47,698 | 68% | 0.00316 |
 | 12-13 11:48 | 47,602 | 68% | 0.00339 |
 | 12-13 10:48 | 47,691 | 68% | 0.00313 |
@@ -52,4 +54,3 @@ None listed.
 | 12-12 10:48 | 47,602 | 69% | 0.00068 |
 | 12-12 09:47 | 47,577 | 69% | 0.00056 |
 | 12-12 08:48 | 47,511 | 69% | 0.00114 |
-| 12-12 07:49 | 47,518 | 69% | 0.00213 |
