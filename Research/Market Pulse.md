@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 22:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,810
+- BTC: $47,778
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00191
-- Open interest: $263.3B
+- Galaxy score: 32
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00172
+- Open interest: $260.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 48% of 61 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 62 hours (-0.5 SE from a coin flip).
 
 ## Headlines
+- Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms (finance.yahoo.com)
+- Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means (www.tradingview.com)
+- NEAR Intents Tops $44B in Swaps as Polosukhin Outlines AI Role (coinmarketcap.com)
+- Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally (news.bitcoin.com)
+- Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor (www.tradingview.com)
 - Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? (finance.yahoo.com)
-- Trezor User Loses $282 Million After Sharing Seed Phrase With Fake Support; 1,459 BTC and 2.05 Million LTC Stolen Binance News on Binance Square (www.binance.com)
-- What Moved Bitcoin in 2026? Rates, Yields, ETF Flows, Leverage (www.weex.com)
-- Chainalysis Identifies Nearly $1 Billion in Lost Bitcoin Movement (tokenpost.com)
-- Bitcoin Crash Deeper Overall Than FTX Collapse (tokenpost.com)
-- Saylor Hints at Another Bitcoin Buy as Strategy STRC Buybacks Top $2 Billion This Quarter Binance News on Binance Square (www.binance.com)
-- Fed President Kashkari: ‘There’s No Use Case for Crypto’ (u.today)
-- Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 22:47 | 47,778 | 69% | 0.00172 |
 | 12-13 21:48 | 47,810 | 69% | 0.00191 |
 | 12-13 20:48 | 47,943 | 69% | 0.00230 |
 | 12-13 19:48 | 47,920 | 69% | 0.00220 |
@@ -53,4 +52,3 @@ None listed.
 | 12-12 19:47 | 47,758 | 69% | 0.00370 |
 | 12-12 18:47 | 47,750 | 69% | 0.00275 |
 | 12-12 17:48 | 47,917 | 70% | 0.00212 |
-| 12-12 16:47 | 48,101 | 70% | 0.00129 |
