@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,945
+- BTC: $47,899
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00240
-- Open interest: $265.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00166
+- Open interest: $262.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 45% of 53 hours (-0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 46% of 54 hours (-0.5 SE from a coin flip).
 
 ## Headlines
-- Uniswap Says It Has Cleared $25 Billion in Stock Token Trades, but UNI Lags Bitcoin (coinmarketcap.com)
-- Bitcoin Whales Shed Nearly $2B as Analysts Split on Whether the Bottom Is In (cryptopotato.com)
-- Galaxy’s Alex Thorn Details Bitcoin Transfers Amid Quantum Security Shift (coinmarketcap.com)
-- Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19 (www.tradingview.com)
-- Crypto holder reportedly loses $282 million after sharing seed phrase with fake support (cryptobriefing.com)
-- The 5 Best Crypto ETFs to Buy for 2027 (finance.yahoo.com)
-- Experts issue updated timelines for when quantum computers will crack Bitcoin (finbold.com)
-- Bitcoin P&L Index Nears 2022 Low: Asia Session Roundup (coinmarketcap.com)
+- U.S. $10.8 Trillion Retirement Market May Open to Crypto Under Rule Taking Effect in February 2027 Binance News on Binance Square (www.binance.com)
+- Cathie Wood says Bitcoin held its ground against gold during crypto scare (www.tradingview.com)
+- David Schwartz asks whether Bitcoin bank adoption helps or hurts BTC (coinmarketcap.com)
+- ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage (finance.yahoo.com)
+- Bunker Mode (news.bitcoin.com)
+- US accelerates cybersecurity upgrades as researcher predicts major catalyst for quantum security stocks in 2027 (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 14:48 | 47,899 | 68% | 0.00166 |
 | 12-13 13:48 | 47,945 | 68% | 0.00240 |
 | 12-13 12:48 | 47,698 | 68% | 0.00316 |
 | 12-13 11:48 | 47,602 | 68% | 0.00339 |
@@ -53,4 +52,3 @@ None listed.
 | 12-12 11:48 | 47,681 | 69% | 0.00034 |
 | 12-12 10:48 | 47,602 | 69% | 0.00068 |
 | 12-12 09:47 | 47,577 | 69% | 0.00056 |
-| 12-12 08:48 | 47,511 | 69% | 0.00114 |
