@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,064
+- BTC: $47,920
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00194
-- Open interest: $261.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00220
+- Open interest: $261.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 48% of 58 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 59 hours (-0.4 SE from a coin flip).
 
 ## Headlines
+- GameStop Sells 3,858 Bitcoin for $328.7M in Q3 Filing (coinmarketcap.com)
+- Binance cold-wallet moves drove most of Bitcoin's Dec. 6 coin days destroyed spike, CryptoQuant estimates (www.tradingview.com)
+- Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal (www.tradingview.com)
+- Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery? (finance.yahoo.com)
+- Bitcoin Options Expiry: $12.4 Billion on Christmas Day (bitcoinist.com)
 - Bitcoin Cryptographer Urges secp256k1 Exit as Critics Demand Proof (news.bitcoin.com)
 - Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch (coinmarketcap.com)
-- Bhutan Government Sells About 12,500 Bitcoin, Holdings Fall to 500 Binance News on Binance Square (www.binance.com)
-- Coinbase Targets January 19 for Post-Quantum Bitcoin Upgrade (coinmarketcap.com)
-- Ledger Flaw Widens to Seven More Apps Including Kaspa, Qtum (cryptonews.com)
-- BTC Could Revisit $40,000 Before Any Recovery, Analyst Benjamin Cowen Warns (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 19:48 | 47,920 | 69% | 0.00220 |
 | 12-13 18:48 | 48,064 | 69% | 0.00194 |
 | 12-13 17:47 | 47,884 | 69% | 0.00266 |
 | 12-13 16:48 | 47,542 | 69% | 0.00176 |
@@ -51,4 +53,3 @@ None listed.
 | 12-12 16:47 | 48,101 | 70% | 0.00129 |
 | 12-12 15:48 | 48,081 | 69% | 0.00059 |
 | 12-12 14:48 | 48,061 | 69% | 0.00098 |
-| 12-12 13:48 | 47,859 | 69% | 0.00186 |
