@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,542
+- BTC: $47,884
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00176
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00266
 - Open interest: $262.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 46% of 56 hours (-0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 57 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- Vitalik Buterin Says He Will Hold ETH Despite AI Attack Risks (coinmarketcap.com)
-- Dots Don’t Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss (news.bitcoin.com)
-- Ledger says private key flaw in eight apps drained some Bitcoin Taproot accounts (www.tradingview.com)
-- Bitcoin Price Rally Likely to Trigger Bearish Breakdown as Coinbase Raises Loan Caps (coinmarketcap.com)
-- Korean Survey: Bitcoin Bearish Sentiment Eases to 46% (coinmarketcap.com)
-- Developer reportedly inscribes open-source AI language model on Bitcoin to resist censorship (www.tradingview.com)
-- Used Bitcoin mining rigs sell for $38 as testing costs bite (coinmarketcap.com)
-- Bitcoin Could Fall Into the Low $30,000s, Warns SkyBridge Founder Scaramucci (coinmarketcap.com)
+- Bitcoin Options Put-To-Call Ratio Falls Near 1 Amid Caution (tokenpost.com)
+- ARK Invest Flags a Possible Bitcoin Bottom as Gold Prices Fall (coinmarketcap.com)
+- Bitcoin Whale Moves $28M in BTC for the First Time in 15 Years (coinmarketcap.com)
+- Addresses tied to 29 Casascius collectibles move 634 BTC in a single day (www.tradingview.com)
+- Bitcoin mining difficulty slides 7.18% as hash price stays weak (coinmarketcap.com)
+- FDIC Sets GENIUS Act Rules for Bank Stablecoins (coinmarketcap.com)
+- Bitcoin's next halving is about 70,000 blocks away (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 17:47 | 47,884 | 69% | 0.00266 |
 | 12-13 16:48 | 47,542 | 69% | 0.00176 |
 | 12-13 15:48 | 47,858 | 69% | 0.00069 |
 | 12-13 14:48 | 47,899 | 68% | 0.00166 |
@@ -53,4 +53,3 @@ None listed.
 | 12-12 14:48 | 48,061 | 69% | 0.00098 |
 | 12-12 13:48 | 47,859 | 69% | 0.00186 |
 | 12-12 12:48 | 47,601 | 69% | 0.00114 |
-| 12-12 11:48 | 47,681 | 69% | 0.00034 |
