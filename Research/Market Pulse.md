@@ -3,35 +3,33 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,604
+- BTC: $48,387
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00118
-- Open interest: $264.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00071
+- Open interest: $263.3B
 
 ## Does the crowd lead price?
-Needs 48 hourly pairs; 51 samples so far.
+Next-hour BTC moved the way above/below-median sentiment pointed 44% of 48 hours (-0.9 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Exits Exchanges: 28,000 BTC Out Since Dec. 5 Low (coinmarketcap.com)
-- McCullough Calls Fed Hike a Mistake, Sees $30K Bitcoin (coinmarketcap.com)
-- Ripple CTO Emeritus Raises Key Bitcoin Adoption Question (u.today)
-- A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis (www.tradingview.com)
-- Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' (finance.yahoo.com)
-- Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future (www.tradingview.com)
-- Australian Crypto App Bamboo Freezes Withdrawals, Stranding $18.5M (coinmarketcap.com)
+- Bitcoin miners test quantum-safe transactions, but trial is tiny (coinmarketcap.com)
+- ‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again? (coinmarketcap.com)
+- ‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC's Price in Trouble Again? (cryptopotato.com)
+- Michael Saylor Says Quantum Panic Will Make BTC Stronger, but Bitcoin Still Sits Near $49K (coinmarketcap.com)
+- Scaramucci Makes Case for $20 Trillion Bitcoin (u.today)
+- Why is Bitcoin price up today as ETF inflows return despite $2 billion in whale selling? (coinmarketcap.com)
+- Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? (www.tradingview.com)
 
 ## Upcoming events
-- GENIUS Act Effective Date (18 January 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 08:48 | 48,387 | 68% | 0.00071 |
 | 12-13 07:49 | 48,604 | 68% | 0.00118 |
 | 12-13 03:48 | 47,996 | 68% | 0.00109 |
 | 12-13 02:48 | 47,902 | 68% | 0.00077 |
@@ -55,4 +53,3 @@ Needs 48 hourly pairs; 51 samples so far.
 | 12-12 05:48 | 47,505 | 69% | 0.00190 |
 | 12-12 04:48 | 47,603 | 68% | 0.00156 |
 | 12-12 03:48 | 47,498 | 68% | 0.00064 |
-| 12-12 02:48 | 47,450 | 68% | 0.00031 |
