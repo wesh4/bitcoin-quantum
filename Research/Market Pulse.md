@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-13 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-13 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,920
+- BTC: $47,943
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00220
-- Open interest: $261.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00230
+- Open interest: $263.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 59 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 48% of 60 hours (-0.3 SE from a coin flip).
 
 ## Headlines
+- Chainalysis Identifies Nearly $1 Billion in Lost Bitcoin Movement (tokenpost.com)
+- Bitcoin Crash Deeper Overall Than FTX Collapse (tokenpost.com)
+- Saylor Hints at Another Bitcoin Buy as Strategy STRC Buybacks Top $2 Billion This Quarter Binance News on Binance Square (www.binance.com)
+- Fed President Kashkari: ‘There’s No Use Case for Crypto’ (u.today)
+- Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter (www.tradingview.com)
 - GameStop Sells 3,858 Bitcoin for $328.7M in Q3 Filing (coinmarketcap.com)
 - Binance cold-wallet moves drove most of Bitcoin's Dec. 6 coin days destroyed spike, CryptoQuant estimates (www.tradingview.com)
 - Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal (www.tradingview.com)
-- Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery? (finance.yahoo.com)
-- Bitcoin Options Expiry: $12.4 Billion on Christmas Day (bitcoinist.com)
-- Bitcoin Cryptographer Urges secp256k1 Exit as Critics Demand Proof (news.bitcoin.com)
-- Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-13 20:48 | 47,943 | 69% | 0.00230 |
 | 12-13 19:48 | 47,920 | 69% | 0.00220 |
 | 12-13 18:48 | 48,064 | 69% | 0.00194 |
 | 12-13 17:47 | 47,884 | 69% | 0.00266 |
@@ -52,4 +54,3 @@ None listed.
 | 12-12 17:48 | 47,917 | 70% | 0.00212 |
 | 12-12 16:47 | 48,101 | 70% | 0.00129 |
 | 12-12 15:48 | 48,081 | 69% | 0.00059 |
-| 12-12 14:48 | 48,061 | 69% | 0.00098 |
