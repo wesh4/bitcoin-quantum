@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,645
+- BTC: $46,754
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00040
-- Open interest: $259.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00116
+- Open interest: $264.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 48% of 80 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 81 hours (-0.6 SE from a coin flip).
 
 ## Headlines
-- Hyperliquid ETFs Attract Inflows as XRP, Ethereum and Solana Funds Lose $68 Million (coinmarketcap.com)
-- Decade-Old Bitcoin Fortune Goes Up for Grabs After Bizarre Software Error (news.bitcoin.com)
-- BiT Global Moves 115,000 Bitcoin for WBTC Reserve Security (tokenpost.com)
-- Akira ransomware crackdown: Police seize €3M (crypto.news)
-- Maxim Orlovsky Publishes Proposed Code for Quantum-Resistant Bitcoin Upgrade (tokenpost.com)
-- Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up (decrypt.co)
-- David Chaum Releases Open-Source Q-Proof to Protect Bitcoin From Quantum Threats (coinmarketcap.com)
+- Bitcoin Trades Below $47K as Crypto Liquidations Top $177M (cointelegraph.com)
+- Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (coinmarketcap.com)
+- Merlijn The Trader Keeps Around $1 Million Bitcoin Forecast for 2030 (tokenpost.com)
+- Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI (decrypt.co)
+- Crypto fear index sinks to 6 as Bitcoin rally fades (www.tradingview.com)
+- Mega Bullish Bitcoin Prediction Amid Market Chaos: Why This Analyst Still Sees $1M BTC? (coinmarketcap.com)
+- Bitget’s Post-Quantum Plan for Cold-Storage Bitcoin (coinmarketcap.com)
+- Bitcoin Price Slides Below $47K as Analyst Identifies $40K as Potential Support (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 17:48 | 46,754 | 67% | 0.00116 |
 | 12-14 16:48 | 46,645 | 67% | 0.00040 |
 | 12-14 15:48 | 47,112 | 67% | 0.00177 |
 | 12-14 14:47 | 46,688 | 67% | 0.00222 |
@@ -52,4 +54,3 @@ None listed.
 | 12-13 20:48 | 47,943 | 69% | 0.00230 |
 | 12-13 19:48 | 47,920 | 69% | 0.00220 |
 | 12-13 18:48 | 48,064 | 69% | 0.00194 |
-| 12-13 17:47 | 47,884 | 69% | 0.00266 |
