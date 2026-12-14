@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,941
+- BTC: $46,803
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 38
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00430
-- Open interest: $200.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00423
+- Open interest: $253.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 74 hours (-0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 48% of 75 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Ecash Inventor David Chaum Drops a Quantum Shield for Bitcoin, No Fork Needed (news.bitcoin.com)
-- Bitcoin Miner Collects Just $80 in Fees From Busiest Block Since 2015 (coinmarketcap.com)
-- Nearly 1 million Bitcoin addresses now hold at least 1 full BTC (finbold.com)
-- Bitcoin Treasury Companies vs Spot ETFs in Q3 2026: Balance Sheets Drew Down 25,016 BTC as ETFs Added 80,391 (coinmarketcap.com)
-- CoinTelegraph Reports Bitcoin ETFs End Six-Week Outflow Streak (coinmarketcap.com)
-- Bitcoin (BTC) Price Breaks 9-Week Losing Run as Ledger Patches Taproot Wallet Bug (coinmarketcap.com)
-- The CLARITY Act’s stablecoin rewards fight after the FDIC’s final rule (crypto.news)
-- Australian crypto app Bamboo freezes withdrawals as $18.4 million in customer investments hangs in the balance (crypto.news)
+- Bloomberg's McGlone Warns Bitcoin Signals a Massive Bear Market (news.bitcoin.com)
+- Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak (decrypt.co)
+- Bitwise Reportedly Plans 10 Crypto ETP Listings on Italy's Stock Exchange (coinmarketcap.com)
+- Bitcoin SOPR falls to levels seen at the 2018 and 2022 market lows, CryptoQuant says (www.tradingview.com)
+- Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility' (decrypt.co)
+- Ethereum Co-Founder Sees AI Security Crisis as Major Opportunity for ETH (coinmarketcap.com)
+- David Schwartz Drops Truth Bomb for XRP Critics (coinmarketcap.com)
+- DWF Labs backs QMS with $2.5M for post-quantum security (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 11:48 | 46,803 | 66% | 0.00423 |
 | 12-14 10:47 | 46,941 | 66% | 0.00430 |
 | 12-14 09:48 | 46,820 | 67% | 0.00439 |
 | 12-14 08:48 | 46,912 | 67% | 0.00294 |
@@ -53,4 +54,3 @@ None listed.
 | 12-13 14:48 | 47,899 | 68% | 0.00166 |
 | 12-13 13:48 | 47,945 | 68% | 0.00240 |
 | 12-13 12:48 | 47,698 | 68% | 0.00316 |
-| 12-13 11:48 | 47,602 | 68% | 0.00339 |
