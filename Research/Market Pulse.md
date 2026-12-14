@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,820
-- Crowd sentiment (LunarCrush): 67% (bearish)
+- BTC: $46,941
+- Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 38
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00439
-- Open interest: $266.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00430
+- Open interest: $200.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 48% of 73 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 74 hours (-0.5 SE from a coin flip).
 
 ## Headlines
-- Bitcoin ETF Inflows Hit $571M, but BTC Still Faces Key Resistance (coinmarketcap.com)
-- Quantum Security Debate Revives Bitcoin's Blocksize Debate (news.bitcoin.com)
-- CRO and PI Defy Latest Altcoin Slumber, BTC Slips to $47K: Market Watch (cryptopotato.com)
-- Australian Crypto App Bamboo Halts Withdrawals as $18.4 Million in Customer Funds Face Uncertainty (coinmarketcap.com)
-- Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery (coinmarketcap.com)
-- Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December (finance.yahoo.com)
+- Ecash Inventor David Chaum Drops a Quantum Shield for Bitcoin, No Fork Needed (news.bitcoin.com)
+- Bitcoin Miner Collects Just $80 in Fees From Busiest Block Since 2015 (coinmarketcap.com)
+- Nearly 1 million Bitcoin addresses now hold at least 1 full BTC (finbold.com)
+- Bitcoin Treasury Companies vs Spot ETFs in Q3 2026: Balance Sheets Drew Down 25,016 BTC as ETFs Added 80,391 (coinmarketcap.com)
+- CoinTelegraph Reports Bitcoin ETFs End Six-Week Outflow Streak (coinmarketcap.com)
+- Bitcoin (BTC) Price Breaks 9-Week Losing Run as Ledger Patches Taproot Wallet Bug (coinmarketcap.com)
+- The CLARITY Act’s stablecoin rewards fight after the FDIC’s final rule (crypto.news)
+- Australian crypto app Bamboo freezes withdrawals as $18.4 million in customer investments hangs in the balance (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 10:47 | 46,941 | 66% | 0.00430 |
 | 12-14 09:48 | 46,820 | 67% | 0.00439 |
 | 12-14 08:48 | 46,912 | 67% | 0.00294 |
 | 12-14 07:48 | 47,295 | 67% | 0.00254 |
@@ -51,4 +54,3 @@ None listed.
 | 12-13 13:48 | 47,945 | 68% | 0.00240 |
 | 12-13 12:48 | 47,698 | 68% | 0.00316 |
 | 12-13 11:48 | 47,602 | 68% | 0.00339 |
-| 12-13 10:48 | 47,691 | 68% | 0.00313 |
