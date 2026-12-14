@@ -6,6 +6,11 @@ tags: [research, videos, backtesting]
 
 Short trading videos the owner collected (Dec 13, 2026), boiled down to the point each one makes. Sales pitches (links in bio, free e-books, paid bots) are left out. The numbers are the videos' own claims, not verified; Lodestar tests the ideas on its own data. Paper research, not financial advice. See [[Research Findings]] and [[output/Ultra Chart Plan 2026-12-13]].
 
+**Tested (Dec 13):** see [[output/Survivor Search 2026-12-13]].
+- 2,669 rules ran on ten markets through the gauntlet from videos 1, 2 and 4, and none cleared the luck bar.
+- Simple trend filters with stops held up best.
+- Video 3's rule failed on coins and gold.
+
 ## 1. A 98.9% win rate that still wipes out the account
 - A gold bot buys every drop and doubles its size each time, with no stop loss. It closed 98.9% of its cycles in profit over seven years.
 - But one slide in September 2023 cost $820,000 in a single cycle, and the account was wiped out 14 times in those seven years.

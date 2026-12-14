@@ -16,7 +16,9 @@ From [[Research Findings]] ("What works"):
 From the videos:
 - **Trend gauge:** the 200-day average coloured by its slope, with an "above and rising" status (video 3).
 - **Stops:** a stop drawn with every signal, and the risk per trade. No averaging down, ever (video 1).
-- **Survivors:** rules that pass the Survivor Search gauntlet, drawn as entry, stop and exit marks.
+- **Survivors:** rules from the Survivor Search, drawn as entry, stop and exit marks.
+  - None cleared the luck bar on Dec 13 ([[output/Survivor Search 2026-12-13]]).
+  - The best that held up are simple trend filters with stops. They show as "held up, not proven" until new data confirms them.
 
 ## Side panel: the honest scorecard
 - Win rate shown next to worst loss, max drawdown and number of trades (video 1).
@@ -27,7 +29,7 @@ From the videos:
 - **Agent strip:** a verdict chip from the technical, news/sentiment and Macro agents (fundamentals for stocks), each with its own record (video 3). Uses the existing agents and [[Agent Memory]].
 
 ## Build order (test after each step)
-1. Run the Survivor Search (`tools/survivor_search.py`) and ship its survivors as data the app reads.
+1. Ship the Survivor Search results (run Dec 13, `tools/survivor_search.py`) as data the app reads.
 2. Add the Ultra mode toggle and the chart layers.
 3. Add the scorecard and the funnel.
 4. Add the replay on the chart.
