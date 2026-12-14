@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 23:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,669
-- Crowd sentiment (LunarCrush): 67% (bearish)
+- BTC: $45,716
+- Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00229
-- Open interest: $261.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00043
+- Open interest: $262.4B
 
 ## Does the crowd lead price?
 Next-hour BTC moved the way above/below-median sentiment pointed 48% of 82 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- GRAM (GRAM) Market Update: Binance Trading Range and Token-Unlock Dates (coinmarketcap.com)
-- Bitcoin’s Post-Quantum Upgrade Faces Debate Over Signature Safety (coinmarketcap.com)
-- Trezor’s Shipping Partner Breach Reveals Years of Unpurged Customer Data (news.bitcoin.com)
-- Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed (decrypt.co)
-- Strike CEO Jack Mallers rejects freezing Satoshi's Bitcoin in quantum upgrade debate (www.tradingview.com)
-- Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’ (www.tradingview.com)
-- Bitcoin demand turns positive for the first time since October, Maartunn says (www.tradingview.com)
+- Reports Describe Bitcoin Exchange Migrations to SegWit Addresses (coinmarketcap.com)
+- Bitcoin Falls to $45,000 as Evening Selloff Erases Weekly Gain (tokenpost.com)
+- Gold fund heir says he misjudged Bitcoin's bottom (finance.yahoo.com)
+- Bitcoin Long Liquidations Reach $40.87 Million in One Hour (tokenpost.com)
+- Bitcoin Falls Below $46,000: How Close Are We to the Bear Market Bottom? (coinmarketcap.com)
+- Bitcoin Options Keep Downside Premium Ahead of $9.8B Dec. 25 Expiry (tokenpost.com)
+- Bitcoin Traders Keep Paying Up for Downside Protection Ahead of $9.8B Christmas Expiry (cryptopotato.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 23:47 | 45,716 | 68% | -0.00043 |
 | 12-14 18:47 | 46,669 | 67% | 0.00229 |
 | 12-14 17:48 | 46,754 | 67% | 0.00116 |
 | 12-14 16:48 | 46,645 | 67% | 0.00040 |
@@ -52,4 +53,3 @@ None listed.
 | 12-13 22:47 | 47,778 | 69% | 0.00172 |
 | 12-13 21:48 | 47,810 | 69% | 0.00191 |
 | 12-13 20:48 | 47,943 | 69% | 0.00230 |
-| 12-13 19:48 | 47,920 | 69% | 0.00220 |
