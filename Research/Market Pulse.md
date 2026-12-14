@@ -3,24 +3,23 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,719
-- Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00011
-- Open interest: $260.7B
+- BTC: $47,462
+- Crowd sentiment (LunarCrush): 68% (neutral)
+- Galaxy score: 57
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00016
+- Open interest: $264.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 64 hours (-0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 46% of 65 hours (-0.6 SE from a coin flip).
 
 ## Headlines
+- The History of Bitcoin: From Its Origins to a Global Digital Currency (coinmarketcap.com)
+- David Chaum Proposes Bitcoin Quantum-Resistant ‘Shadow Key’ Scheme (tokenpost.com)
+- David Chaum proposes quantum-resistant shadow key scheme for Bitcoin (www.tradingview.com)
+- Bitcoin’s Million-Block Countdown Begins With the 2028 Halving in Sight (news.bitcoin.com)
 - Bitcoin ends 9-week losing streak with nearly 3% gain (cryptobriefing.com)
-- Bitcoin Ends Nine-Week Losing Streak After 46% Slide (cointelegraph.com)
-- Bitcoin snaps 9-week losing streak with nearly 3% gain (www.tradingview.com)
-- Alt Season Playbook: Why This Crypto Cycle Never Got an Altcoin Rally (coinmarketcap.com)
-- Bitcoin developers urge urgent fork for post-quantum signatures, P-521 curve (cryptobriefing.com)
-- Vitalik ‘Not Selling,’ OG Bitcoin Devs Back Urgent Fork And P-521: Hodler’s Digest (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +27,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 01:47 | 47,462 | 68% | -0.00016 |
 | 12-14 00:48 | 47,719 | 69% | -0.00011 |
 | 12-13 23:47 | 47,636 | 69% | 0.00072 |
 | 12-13 22:47 | 47,778 | 69% | 0.00172 |
@@ -51,4 +51,3 @@ None listed.
 | 12-12 22:48 | 48,052 | 68% | 0.00264 |
 | 12-12 21:48 | 48,039 | 68% | 0.00349 |
 | 12-12 20:48 | 47,783 | 68% | 0.00396 |
-| 12-12 19:47 | 47,758 | 69% | 0.00370 |
