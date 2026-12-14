@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,326
-- Crowd sentiment (LunarCrush): 68% (neutral)
-- Galaxy score: 39
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00327
-- Open interest: $266.4B
+- BTC: $47,494
+- Crowd sentiment (LunarCrush): 67% (bearish)
+- Galaxy score: 54
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00324
+- Open interest: $267.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 46% of 69 hours (-0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 46% of 70 hours (-0.7 SE from a coin flip).
 
 ## Headlines
-- The Defiant Reports Crypto.com Exchange to Delist WBTC Dec. 17 (coinmarketcap.com)
-- Bitcoin’s Quantum-Exposed Supply Drops 910,000 BTC in Nine Days (tokenpost.com)
-- 26 of 29 Sealed Bitcoin Collectibles Were Opened in Two Hours (coinmarketcap.com)
-- Ali Martinez Warns Whales Dumped $2B in Bitcoin, Leaving XRP's Bounce on Thin Ice (coinmarketcap.com)
-- Bitcoin block 980,072 logs 11,423 transactions, second-highest ever (www.tradingview.com)
-- Crypto Exchange Puts a $36K to $40K Downside Target on Bitcoin Despite Bottom Signals (coinmarketcap.com)
-- Bitcoin wallet dormant for over six years moves $186 million in BTC (www.tradingview.com)
-- Bitcoin OG Wallet Moves $186 Million in BTC After Six Years of Dormancy Binance News on Binance Square (www.binance.com)
+- Glassnode: Small Bitcoin Holders Bought 17,400 BTC Since $41K Drop (coinmarketcap.com)
+- Scaramucci Sees $20 Trillion Bitcoin on 1–3% Allocations (coinmarketcap.com)
+- BitGo CEO calls for larger Bitcoin blocks to address quantum security risks (coinmarketcap.com)
+- Bitcoin spot ETFs pull in $571M while Ether, Solana and XRP funds see outflows (www.tradingview.com)
+- Why is Bitcoin price down today, and can BTC reclaim $50K? (coinmarketcap.com)
+- Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024 (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 06:48 | 47,494 | 67% | 0.00324 |
 | 12-14 05:48 | 47,326 | 68% | 0.00327 |
 | 12-14 04:48 | 47,206 | 68% | 0.00282 |
 | 12-14 03:48 | 47,443 | 68% | 0.00164 |
@@ -53,4 +52,3 @@ None listed.
 | 12-13 09:48 | 48,219 | 68% | 0.00234 |
 | 12-13 08:48 | 48,387 | 68% | 0.00071 |
 | 12-13 07:49 | 48,604 | 68% | 0.00118 |
-| 12-13 03:48 | 47,996 | 68% | 0.00109 |
