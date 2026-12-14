@@ -3,35 +3,33 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,295
+- BTC: $46,912
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00254
-- Open interest: $266.9B
+- Galaxy score: 39
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00294
+- Open interest: $269.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 46% of 71 hours (-0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 72 hours (-0.5 SE from a coin flip).
 
 ## Headlines
-- Anthropic CEO Admits 'Our Codes Were Never as Secure as We Thought' (news.bitcoin.com)
-- Etherscan confirms server breach linked to Microsoft vulnerabilities (crypto.news)
-- South Korean experts urge swift passage of digital asset law as 20% crypto exchange ownership cap stalls debate (crypto.news)
-- Bitcoin Faces Another Big Week: 5 Events That Could Move Crypto Markets (Dec 14-18) (cryptopotato.com)
-- Why This Week Matters for the Dollar's Seven-Week Winning Streak (finance.yahoo.com)
-- Is Bitcoin's 17% recovery a bull trap before another brutal crash? (www.tradingview.com)
+- Crypto Price Update – Bitcoin Slips Below $48K as Taiko and Sapien Lead Market Gains (coinmarketcap.com)
+- Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake (www.tradingview.com)
+- Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment? (www.tradingview.com)
+- Bitcoin Holds Near $47,500 Ahead of Expected Central Bank Rate Hikes (cointelegraph.com)
+- Worst December in 13 years? Three things to know in Bitcoin this week (coinmarketcap.com)
+- Bitcoin struggles near $47,300 despite $570 million in ETF inflows (coinjournal.net)
+- Bitcoin ETFs End Six-Week Outflow Streak With $571M Inflows (bitcoinist.com)
 
 ## Upcoming events
-- South Korea to start taxing virtual asset income (1 January 2027)
-- GENIUS Act comes into effect (18 January 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 08:48 | 46,912 | 67% | 0.00294 |
 | 12-14 07:48 | 47,295 | 67% | 0.00254 |
 | 12-14 06:48 | 47,494 | 67% | 0.00324 |
 | 12-14 05:48 | 47,326 | 68% | 0.00327 |
@@ -55,4 +53,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 46% of 71 hours
 | 12-13 11:48 | 47,602 | 68% | 0.00339 |
 | 12-13 10:48 | 47,691 | 68% | 0.00313 |
 | 12-13 09:48 | 48,219 | 68% | 0.00234 |
-| 12-13 08:48 | 48,387 | 68% | 0.00071 |
