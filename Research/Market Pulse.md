@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,443
+- BTC: $47,206
 - Crowd sentiment (LunarCrush): 68% (neutral)
-- Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00164
-- Open interest: $267.4B
+- Galaxy score: 39
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00282
+- Open interest: $266.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 46% of 67 hours (-0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 68 hours (-0.5 SE from a coin flip).
 
 ## Headlines
-- No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly' (finance.yahoo.com)
-- Bitcoin Mining Difficulty Falls 7.18% as Token Unlocks Approach (tokenpost.com)
-- Crypto Exchanges Logged 832,000 Liquidations in Two Days (coinmarketcap.com)
-- Bitcoin Creator Satoshi May Be Ripple's Schwartz, Cardano's Hoskinson Says (news.bitcoin.com)
-- HODL or Homework? Jim Cramer's Rule Challenges a Crypto Habit (finance.yahoo.com)
-- Bitcoin Holders Move $30B Out of Quantum-Vulnerable Addresses (cointelegraph.com)
-- Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (www.tradingview.com)
+- $672M in 'Lost' Bitcoin Moves in 3 Days, Chainalysis Data Shows (news.bitcoin.com)
+- Bitcoin SOPR Near Bear-Market Levels as Older Coins Move at Implied 25% Loss (tokenpost.com)
+- Remixpoint Adds 4.01929261 BTC for ¥30 Million at a Lower Average Price Binance News on Binance Square (www.binance.com)
+- Bitcoin Holds Rebound as Ether and XRP Stay Below Resistance (tokenpost.com)
+- Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades (finance.yahoo.com)
+- Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation (www.tradingview.com)
+- Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17 (thedefiant.io)
+- Bitcoin Price Ends 9-Week Losing Streak After a 46% Crash (bitcoinist.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 04:48 | 47,206 | 68% | 0.00282 |
 | 12-14 03:48 | 47,443 | 68% | 0.00164 |
 | 12-14 02:48 | 47,726 | 68% | 0.00041 |
 | 12-14 01:47 | 47,462 | 68% | -0.00016 |
@@ -52,4 +54,3 @@ None listed.
 | 12-13 07:49 | 48,604 | 68% | 0.00118 |
 | 12-13 03:48 | 47,996 | 68% | 0.00109 |
 | 12-13 02:48 | 47,902 | 68% | 0.00077 |
-| 12-12 22:48 | 48,052 | 68% | 0.00264 |
