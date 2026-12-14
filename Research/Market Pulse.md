@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,112
+- BTC: $46,645
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 38
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00177
-- Open interest: $260.6B
+- Galaxy score: 59
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00040
+- Open interest: $259.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 79 hours (-0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 48% of 80 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- Crypto exchange Kraken launches onchain USDC loans backed by bitcoin (www.tradingview.com)
-- Ethereum price stalls below $1,500 as analyst eyes $5,000 (crypto.news)
-- Bitcoin falls below $47,000 as traders price in more Fed rate hikes (finance.yahoo.com)
-- Dormant Bitcoin Whale Moves $32.76 Million in BTC After 13 Years of Inactivity (coinmarketcap.com)
-- Why Is Hyperliquid (HYPE) Price Flat While ETF Money Returns? (finance.yahoo.com)
-- XRP vs. Bitcoin Mining: Who Pays to Keep Each Network Secure? (coinmarketcap.com)
-- Bitwise Plans to List 10 Crypto ETPs for Retail Investors on Italy’s Borsa Italiana (coinmarketcap.com)
-- Strategy Buys 500 Bitcoin, Repurchases $307M in STRC (coinmarketcap.com)
+- Hyperliquid ETFs Attract Inflows as XRP, Ethereum and Solana Funds Lose $68 Million (coinmarketcap.com)
+- Decade-Old Bitcoin Fortune Goes Up for Grabs After Bizarre Software Error (news.bitcoin.com)
+- BiT Global Moves 115,000 Bitcoin for WBTC Reserve Security (tokenpost.com)
+- Akira ransomware crackdown: Police seize €3M (crypto.news)
+- Maxim Orlovsky Publishes Proposed Code for Quantum-Resistant Bitcoin Upgrade (tokenpost.com)
+- Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up (decrypt.co)
+- David Chaum Releases Open-Source Q-Proof to Protect Bitcoin From Quantum Threats (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 16:48 | 46,645 | 67% | 0.00040 |
 | 12-14 15:48 | 47,112 | 67% | 0.00177 |
 | 12-14 14:47 | 46,688 | 67% | 0.00222 |
 | 12-14 13:48 | 46,933 | 67% | 0.00312 |
@@ -53,4 +53,3 @@ None listed.
 | 12-13 19:48 | 47,920 | 69% | 0.00220 |
 | 12-13 18:48 | 48,064 | 69% | 0.00194 |
 | 12-13 17:47 | 47,884 | 69% | 0.00266 |
-| 12-13 16:48 | 47,542 | 69% | 0.00176 |
