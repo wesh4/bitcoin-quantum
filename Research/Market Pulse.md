@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,206
+- BTC: $47,326
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 39
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00282
-- Open interest: $266.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00327
+- Open interest: $266.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 68 hours (-0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 46% of 69 hours (-0.6 SE from a coin flip).
 
 ## Headlines
-- $672M in 'Lost' Bitcoin Moves in 3 Days, Chainalysis Data Shows (news.bitcoin.com)
-- Bitcoin SOPR Near Bear-Market Levels as Older Coins Move at Implied 25% Loss (tokenpost.com)
-- Remixpoint Adds 4.01929261 BTC for ¥30 Million at a Lower Average Price Binance News on Binance Square (www.binance.com)
-- Bitcoin Holds Rebound as Ether and XRP Stay Below Resistance (tokenpost.com)
-- Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades (finance.yahoo.com)
-- Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation (www.tradingview.com)
-- Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17 (thedefiant.io)
-- Bitcoin Price Ends 9-Week Losing Streak After a 46% Crash (bitcoinist.com)
+- The Defiant Reports Crypto.com Exchange to Delist WBTC Dec. 17 (coinmarketcap.com)
+- Bitcoin’s Quantum-Exposed Supply Drops 910,000 BTC in Nine Days (tokenpost.com)
+- 26 of 29 Sealed Bitcoin Collectibles Were Opened in Two Hours (coinmarketcap.com)
+- Ali Martinez Warns Whales Dumped $2B in Bitcoin, Leaving XRP's Bounce on Thin Ice (coinmarketcap.com)
+- Bitcoin block 980,072 logs 11,423 transactions, second-highest ever (www.tradingview.com)
+- Crypto Exchange Puts a $36K to $40K Downside Target on Bitcoin Despite Bottom Signals (coinmarketcap.com)
+- Bitcoin wallet dormant for over six years moves $186 million in BTC (www.tradingview.com)
+- Bitcoin OG Wallet Moves $186 Million in BTC After Six Years of Dormancy Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 05:48 | 47,326 | 68% | 0.00327 |
 | 12-14 04:48 | 47,206 | 68% | 0.00282 |
 | 12-14 03:48 | 47,443 | 68% | 0.00164 |
 | 12-14 02:48 | 47,726 | 68% | 0.00041 |
@@ -53,4 +54,3 @@ None listed.
 | 12-13 08:48 | 48,387 | 68% | 0.00071 |
 | 12-13 07:49 | 48,604 | 68% | 0.00118 |
 | 12-13 03:48 | 47,996 | 68% | 0.00109 |
-| 12-13 02:48 | 47,902 | 68% | 0.00077 |
