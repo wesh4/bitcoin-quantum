@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,726
+- BTC: $47,443
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00041
-- Open interest: $266.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00164
+- Open interest: $267.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 45% of 66 hours (-0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 46% of 67 hours (-0.6 SE from a coin flip).
 
 ## Headlines
+- No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly' (finance.yahoo.com)
+- Bitcoin Mining Difficulty Falls 7.18% as Token Unlocks Approach (tokenpost.com)
+- Crypto Exchanges Logged 832,000 Liquidations in Two Days (coinmarketcap.com)
 - Bitcoin Creator Satoshi May Be Ripple's Schwartz, Cardano's Hoskinson Says (news.bitcoin.com)
-- Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (coinmarketcap.com)
-- U.S. Chip Curbs Drive China Toward Quantum Computing Focus (tokenpost.com)
-- Developer Inscribes Open-Source AI Model Across 65 Bitcoin Inscriptions (tokenpost.com)
-- Consensys Supports Optimizing P-521 Operations in Bitcoin Post-Quantum Proposal Binance News on Binance Square (www.binance.com)
-- Consensys Research Speeds P-521 Work in Bitcoin Quantum-Safe Design (tokenpost.com)
-- Bitcoin Posts Fourth-Largest Weekly Drop Since 2020 After 22.5% Slide (tokenpost.com)
-- Address Holds Hyperliquid’s Third-Largest Ether Position Through 30,000-ETH Short (tokenpost.com)
+- HODL or Homework? Jim Cramer's Rule Challenges a Crypto Habit (finance.yahoo.com)
+- Bitcoin Holders Move $30B Out of Quantum-Vulnerable Addresses (cointelegraph.com)
+- Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 03:48 | 47,443 | 68% | 0.00164 |
 | 12-14 02:48 | 47,726 | 68% | 0.00041 |
 | 12-14 01:47 | 47,462 | 68% | -0.00016 |
 | 12-14 00:48 | 47,719 | 69% | -0.00011 |
@@ -53,4 +53,3 @@ None listed.
 | 12-13 03:48 | 47,996 | 68% | 0.00109 |
 | 12-13 02:48 | 47,902 | 68% | 0.00077 |
 | 12-12 22:48 | 48,052 | 68% | 0.00264 |
-| 12-12 21:48 | 48,039 | 68% | 0.00349 |
