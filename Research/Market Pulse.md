@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,912
+- BTC: $46,820
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 39
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00294
-- Open interest: $269.9B
+- Galaxy score: 38
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00439
+- Open interest: $266.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 72 hours (-0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 48% of 73 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- Crypto Price Update – Bitcoin Slips Below $48K as Taiko and Sapien Lead Market Gains (coinmarketcap.com)
-- Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake (www.tradingview.com)
-- Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment? (www.tradingview.com)
-- Bitcoin Holds Near $47,500 Ahead of Expected Central Bank Rate Hikes (cointelegraph.com)
-- Worst December in 13 years? Three things to know in Bitcoin this week (coinmarketcap.com)
-- Bitcoin struggles near $47,300 despite $570 million in ETF inflows (coinjournal.net)
-- Bitcoin ETFs End Six-Week Outflow Streak With $571M Inflows (bitcoinist.com)
+- Bitcoin ETF Inflows Hit $571M, but BTC Still Faces Key Resistance (coinmarketcap.com)
+- Quantum Security Debate Revives Bitcoin's Blocksize Debate (news.bitcoin.com)
+- CRO and PI Defy Latest Altcoin Slumber, BTC Slips to $47K: Market Watch (cryptopotato.com)
+- Australian Crypto App Bamboo Halts Withdrawals as $18.4 Million in Customer Funds Face Uncertainty (coinmarketcap.com)
+- Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery (coinmarketcap.com)
+- Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 09:48 | 46,820 | 67% | 0.00439 |
 | 12-14 08:48 | 46,912 | 67% | 0.00294 |
 | 12-14 07:48 | 47,295 | 67% | 0.00254 |
 | 12-14 06:48 | 47,494 | 67% | 0.00324 |
@@ -52,4 +52,3 @@ None listed.
 | 12-13 12:48 | 47,698 | 68% | 0.00316 |
 | 12-13 11:48 | 47,602 | 68% | 0.00339 |
 | 12-13 10:48 | 47,691 | 68% | 0.00313 |
-| 12-13 09:48 | 48,219 | 68% | 0.00234 |
