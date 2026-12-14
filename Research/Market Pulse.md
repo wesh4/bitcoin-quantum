@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-14 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,933
+- BTC: $46,688
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 38
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00312
-- Open interest: $256.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00222
+- Open interest: $258.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 47% of 77 hours (-0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 47% of 78 hours (-0.5 SE from a coin flip).
 
 ## Headlines
-- Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings (decrypt.co)
-- Strategy Buys 500 Bitcoin, Raises Preferred Buyback Cap to $5B (cointelegraph.com)
-- Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B (coinmarketcap.com)
-- Mt. Gox-Era Bitcoin Investor Moves 700 BTC After 13 Years as Value Surges 380x (u.today)
-- Strategy Buys 500 More Bitcoin Despite $24.44 Billion Paper Loss (news.bitcoin.com)
-- Datavault AI takes Biconomy to court to recover $50M–$60M in BTC (www.tradingview.com)
-- Strategy and Strive Ignore the FUD and Buy More Bitcoin (BTC) (coinmarketcap.com)
+- Ledger Security Flaw Expands Beyond Bitcoin: Seven More Crypto Apps Affected (coinmarketcap.com)
+- Strategy Now Holds 853,500 Bitcoin: How Much Is Saylor's Investment Down? (coinmarketcap.com)
+- Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash (finance.yahoo.com)
+- Crypto App Bamboo Suspends Customer Withdrawals (finance.yahoo.com)
+- Nearly half of crypto swaps now involve a stablecoin: 7 years of data from Swapzone and SimpleSwap (crypto.news)
+- Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.5 Billion (www.tradingview.com)
+- Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash & Marketable Securi... (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-14 14:47 | 46,688 | 67% | 0.00222 |
 | 12-14 13:48 | 46,933 | 67% | 0.00312 |
 | 12-14 12:48 | 46,812 | 66% | 0.00398 |
 | 12-14 11:48 | 46,803 | 66% | 0.00423 |
@@ -52,4 +53,3 @@ None listed.
 | 12-13 17:47 | 47,884 | 69% | 0.00266 |
 | 12-13 16:48 | 47,542 | 69% | 0.00176 |
 | 12-13 15:48 | 47,858 | 69% | 0.00069 |
-| 12-13 14:48 | 47,899 | 68% | 0.00166 |
