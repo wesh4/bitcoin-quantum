@@ -29,7 +29,7 @@ From the videos:
 - **Agent strip:** a verdict chip from the technical, news/sentiment and Macro agents (fundamentals for stocks), each with its own record (video 3). Uses the existing agents and [[Agent Memory]].
 
 ## Build order (test after each step)
-1. Ship the Survivor Search results (run Dec 13, `tools/survivor_search.py`) as data the app reads.
+1. Done (Dec 13): `ultra.js` holds the Survivor Search results and a replay engine. On Bitcoin's daily candles it gives the same trades as the search for all five rules (`tests/ultra.test.js`). Not loaded by the app yet.
 2. Add the Ultra mode toggle and the chart layers.
 3. Add the scorecard and the funnel.
 4. Add the replay on the chart.
