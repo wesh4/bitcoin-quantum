@@ -2,6 +2,12 @@
 
 Newest first. One line per change.
 
+- 2026-12-14: Published the Ultra chart (version 1797233017-c40a) after these checks:
+  - `tests/ultracheck.js`;
+  - `tests/chartdata.js` (every Pro Chart showed its own asset);
+  - the full click-through (3,270 clicks, only the known test-only findings);
+  - a check in the real viewer (no console errors).
+- 2026-12-14: Ultra chart added to the Pro Chart, a third mode next to BLINKO and Classic. It replays the Survivor Search rules on the chart's candles with entries, exits and stops, shades the crash filter's risk-off stretches, and shows a scorecard (this chart, the ten-market test, trend gauge and desk, survival funnel). The BLINKO chart gained optional outside layers (`extMarks`, `extZones`, `hist`, `refresh`); with the Ultra chart off it is unchanged. See [[Pro Chart]].
 - 2026-12-13: Ultra Chart step 1: `ultra.js` (Survivor Search results plus a replay engine) and `tests/ultra.test.js`. On Bitcoin's daily candles it gives the same trades as the search for all five rules. Not loaded by the app yet; the rest of the build follows the owner's weekly reset.
 - 2026-12-13: Survivor Search (`tools/survivor_search.py`): 2,669 daily rules on ten markets (nine coins and gold) through the gauntlet from the videos, plus 1,000 random rules as a luck control. None cleared the luck bar. Simple trend filters with stops held up best (+21% a year on 2023–26, 9 of 10 markets, worst drop 19%); video 3's rule failed. See [[output/Survivor Search 2026-12-13]].
 - 2026-12-13: Processed four trading videos from the owner (a 98.9% win-rate bot that still blew up, a 2,642-strategy survival funnel, an AI agent desk, backtest overfitting) into [[Video Lessons]]. Ultra Chart plan written ([[output/Ultra Chart Plan 2026-12-13]]); build after the owner's weekly reset.
