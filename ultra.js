@@ -20,17 +20,23 @@ const roc = (c, n) => c.map((v, i) => i >= n ? v / c[i - n] - 1 : NaN);
 const both = e => [e, e.map(x => !x)];
 
 /* Test numbers are 2023–26 on all ten markets: perYear, sharpe, win, worst (trade, share of the account), markets
-   (of 10 where it made money); dd is the worst drop over all years. sig(closes) -> [enter, exit] at each close. */
+   (of 10 where it made money); dd is the worst drop over all years. sig(closes) -> [enter, exit] at each close.
+   when: the entry condition in words ({u}: day on daily candles, candle otherwise). */
 U.rules = [
   { id: 'sma50', name: 'Above the 50-day average', stop: 2, held: true, perYear: 0.211, sharpe: 1.24, dd: 0.188, win: 0.22, worst: -0.049, markets: 9,
+    when: 'price closes above its 50-{u} average',
     sig: c => { const s = sma(c, 50); return both(c.map((v, i) => v > s[i])); } },
   { id: 'sma20up', name: 'Above a rising 20-day average', stop: 4, held: true, perYear: 0.144, sharpe: 1.22, dd: 0.116, win: 0.30, worst: -0.078, markets: 9,
+    when: 'price closes above a rising 20-{u} average',
     sig: c => { const s = sma(c, 20); return both(c.map((v, i) => v > s[i] && s[i] - s[i - 10] > 0)); } },
   { id: 'x5_20', name: '5-day average above the 20-day', stop: 2, held: true, perYear: 0.176, sharpe: 1.21, dd: 0.208, win: 0.35, worst: -0.063, markets: 9,
+    when: 'the 5-{u} average closes above the 20-{u} average',
     sig: c => { const f = sma(c, 5), s = sma(c, 20); return both(c.map((v, i) => f[i] > s[i])); } },
   { id: 'mom14', name: '14-day return above zero', stop: 2, held: true, perYear: 0.185, sharpe: 1.21, dd: 0.248, win: 0.34, worst: -0.057, markets: 10,
+    when: 'the 14-{u} return turns positive',
     sig: c => both(roc(c, 14).map(x => x > 0)) },
   { id: 'v3', name: 'Video 3: rising 200-day average, rate of change reset', stop: 3, hold: 63, held: false, perYear: -0.004, sharpe: -0.04, dd: 0.177, win: 0.20, worst: -0.082, markets: 5,
+    when: 'price is above a rising 200-{u} average and the 63-{u} rate of change resets near zero after a 20% run',
     sig: c => { const s = sma(c, 200), r = roc(c, 63), e = [], x = [];
       for (let i = 0; i < c.length; i++) { const up = c[i] > s[i] && s[i] - s[i - 20] > 0; let w = -Infinity;
         if (i >= 60) for (let j = i - 60; j < i; j++) w = Math.max(w, isNaN(r[j]) ? -9 : r[j]);
@@ -75,4 +81,28 @@ U.replay = (B, id, opt = {}) => {
   return { rule: R, trades, curve, card: { trades: trades.length, win: trades.length ? rets.filter(x => x > 0).length / trades.length : 0,
     worst: trades.length ? Math.min(...rets) : 0, dd, total: eq - 1, perYear: yrs >= 1 ? Math.pow(eq, 1 / yrs) - 1 : null } };
 };
+
+/* Daily candles -> the trend gauge: price against its 50-day average, the 200-day average's direction over 20 days, and
+   the crash filter from Research Findings (risk-off while the 30-day return is negative or the 20-day average is under
+   the 50-day). */
+const offAt = (c, s20, s50, i) => (i >= 30 && c[i] < c[i - 30]) || s20[i] < s50[i];
+U.gauge = D => { const n = D.length; if (n < 51) return { n };
+  const c = D.map(b => b.c), s20 = sma(c, 20), s50 = sma(c, 50), s200 = sma(c, 200), i = n - 1;
+  return { n, above50: c[i] > s50[i], vs50: c[i] / s50[i] - 1, rising200: n >= 220 ? s200[i] > s200[i - 20] : null, off: offAt(c, s20, s50, i) }; };
+/* The crash filter's risk-off stretches, [{t0, t1}]: t0 the first risk-off candle, t1 the first candle back on (or a day
+   past the last candle while still risk-off). */
+U.offZones = D => { const c = D.map(b => b.c), s20 = sma(c, 20), s50 = sma(c, 50), Z = []; let z = null;
+  for (let i = 50; i < D.length; i++) { const off = offAt(c, s20, s50, i);
+    if (off && !z) z = { t0: D[i].t }; else if (!off && z) { z.t1 = D[i].t; Z.push(z); z = null; } }
+  if (z) { z.t1 = D[D.length - 1].t + 864e5; Z.push(z); }
+  return Z; };
+/* A replay as chart marks (Lightweight Charts markers, time in seconds): entries under the candle, exits over it, stops as
+   squares. lines: an open trade's entry and stop as price lines ({p, color, dash, title}: the Pro Chart's outside lines). */
+U.marks = (res, max = 40) => { const M = [];
+  for (const x of res.trades.slice(-max)) { M.push({ time: Math.floor(x.t0 / 1000), position: 'belowBar', color: '#ffd68c', shape: 'arrowUp', text: 'In' });
+    if (x.why !== 'open') M.push({ time: Math.floor(x.t1 / 1000), position: 'aboveBar', color: x.ret > 0 ? '#3ddc97' : '#ff5a5f',
+      shape: x.why === 'stop' ? 'square' : 'arrowDown', text: (x.why === 'stop' ? 'Stop ' : '') + (x.ret >= 0 ? '+' : '') + (x.ret * 100).toFixed(1) + '%' }); }
+  return M; };
+U.lines = res => { const x = res.trades[res.trades.length - 1]; if (!x || x.why !== 'open') return [];
+  return [{ p: x.p0, color: '#ffd68c', dash: true, title: 'Ultra entry' }, { p: x.stop, color: '#ff5a5f', title: 'Ultra stop' }]; };
 })();

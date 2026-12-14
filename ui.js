@@ -179,21 +179,83 @@ function paperBox(env) {
 const TV = BQ.TV;
 function tvRow(path, o, extra) { const n = TV.NAMES[path.split('.').pop()]; return `<label class="tvr"><input type="checkbox" data-tv="${path}.on" ${o.on ? 'checked' : ''}>${o.col ? `<i class="qdot" style="background:${esc(o.col)}"></i>` : ''}<span>${esc(n)}</span>${extra || ''}</label>`; }
 const tvNum = (path, v, lbl) => `<span class="tvn">${esc(lbl)}<input type="number" inputmode="decimal" min="1" step="any" data-tv="${path}" value="${esc(String(v))}"></span>`;
-/* Pro Chart: the BLINKO chart (default) or the classic canvas chart, picked per device */
-const chMode = () => { let v = null; try { v = localStorage.getItem('bq.chartMode'); } catch (e) {} if (BQ.Asset && !BQ.Asset.isBTC() && BQ.BChart) return 'blinko'; return v === 'classic' || !BQ.BChart ? 'classic' : 'blinko'; };
+/* Pro Chart: the BLINKO chart (default), the classic canvas chart (Bitcoin) or the Ultra chart, picked per device. The Ultra
+   chart (owner request, Dec 13) is the BLINKO chart plus the Survivor Search rules replayed on its candles (ultra.js): their
+   entries, exits and stops on the chart, the crash filter's risk-off stretches shaded, and a scorecard under the chart. */
+const chMode = () => { let v = null; try { v = localStorage.getItem('bq.chartMode'); } catch (e) {} if (v === 'ultra' && BQ.BChart && BQ.Ultra) return 'ultra'; if (BQ.Asset && !BQ.Asset.isBTC() && BQ.BChart) return 'blinko'; return v === 'classic' || !BQ.BChart ? 'classic' : 'blinko'; };
 function chMount(wrap) {
   if (!wrap) return; const m = chMode();
-  wrap.classList.toggle('ch-classic', m === 'classic'); wrap.classList.toggle('ch-blinko', m === 'blinko');
+  wrap.classList.toggle('ch-classic', m === 'classic'); wrap.classList.toggle('ch-blinko', m === 'blinko'); wrap.classList.toggle('ch-ultra', m === 'ultra');
   wrap.querySelectorAll('[data-act="chMode"]').forEach(b => b.classList.toggle('on', b.dataset.v === m));
-  if (m === 'blinko') { TV.unmount(); BQ.BChart.mount(wrap.querySelector('#bk-host')); }
+  ulHooks(m === 'ultra');
+  if (m !== 'classic') { TV.unmount(); BQ.BChart.mount(wrap.querySelector('#bk-host')); }
   else { if (BQ.BChart) BQ.BChart.unmount(); TV.mount(wrap.querySelector('#tv-stage')); }
 }
+const UL = { sel: (() => { try { return localStorage.getItem('bq.ultraRule') || 'sma50'; } catch (e) { return 'sma50'; } })(), memo: {} };
+const ulBars = k => ((BQ.Asset && !BQ.Asset.isBTC() ? BQ.Asset.bars(k) : BQ.S.bars(k)) || []);
+function ulRun() {   // the picked rule replayed on the candles the chart shows, plus the daily gauge and risk-off stretches; redone only when the candles change
+  const C = BQ.BChart && BQ.BChart.hist ? BQ.BChart.hist : () => null, k = (BQ.Asset && BQ.Asset.chartTf) || '1D', B = C(k) || ulBars(k);
+  const D0 = k === '1D' ? B : C('1D') || [], D1 = ulBars('1D'), D = D0.length >= D1.length ? D0 : D1, l = B[B.length - 1], d = D[D.length - 1];
+  const key = [BQ.Asset ? BQ.Asset.cur.sym : 'BTC', k, B.length, l && l.t, l && l.c, D.length, d && d.t, d && d.c, UL.sel].join('|');
+  if (UL.memo.key !== key) UL.memo = { key, k, res: BQ.Ultra.replay(B, UL.sel), gauge: BQ.Ultra.gauge(D), zones: BQ.Ultra.offZones(D) };
+  return UL.memo;
+}
+function ulHooks(on) {   // the Pro Chart's outside layers (bchart.js) while the Ultra chart is showing
+  if (!BQ.BChart) return;
+  BQ.BChart.extMarks = on ? () => { const r = ulRun().res; return r ? BQ.Ultra.marks(r) : []; } : null;
+  BQ.BChart.extLines = on ? () => { const r = ulRun().res; return r ? BQ.Ultra.lines(r) : []; } : null;
+  BQ.BChart.extZones = on ? () => ulRun().zones.map(z => ({ t0: z.t0, t1: z.t1, color: 'rgba(255,64,56,.09)' })) : null;
+}
+function ulCurve(cv) {   // account value through the replay, as a small line under the scorecard
+  if (!cv || cv.length < 3) return '';
+  const st = Math.max(1, Math.floor(cv.length / 240)), pts = cv.filter((_, i) => i % st === 0 || i === cv.length - 1), ys = pts.map(p => p.eq);
+  const lo = Math.min(1, ...ys), hi = Math.max(1, ...ys), sp = hi - lo || 1, Y = e => (64 - 58 * (e - lo) / sp).toFixed(1);
+  const xy = pts.map((p, i) => (4 + 312 * i / (pts.length - 1)).toFixed(1) + ',' + Y(p.eq)).join(' ');
+  return `<svg class="ul-eq" viewBox="0 0 320 68" preserveAspectRatio="none" role="img" aria-label="Account value following the rule on these candles"><line x1="4" x2="316" y1="${Y(1)}" y2="${Y(1)}" stroke="rgba(255,214,140,.35)" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/><polyline points="${xy}" fill="none" stroke="${ys[ys.length - 1] >= 1 ? '#3ddc97' : '#ff5a5f'}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg><p class="ul-cap">Account value following the rule on these candles; the dashed line is where it started.</p>`;
+}
+const ulRows = rows => `<div class="ul-rows">${rows.map(([k, v, c]) => `<div><span>${k}</span><b class="${c || ''}">${v}</b></div>`).join('')}</div>`;
+function ulDesk() {   // the desk's live calls and best agents (the same sources as the Bitcoin Desk hero)
+  if (BQ.Asset && !BQ.Asset.isBTC()) return '<p class="note">The forecasting desk and its learning agents follow Bitcoin. Pick Bitcoin to see their calls here.</p>';
+  const call = c => (c && !c.waiting ? c.call : null), c5 = call(E.E5 && E.E5.cur), c15 = call(E.E15 && E.E15.cur), cd = E.ED && E.ED.cur, sp = BQ.OF && BQ.OF.btcSpike ? BQ.OF.btcSpike() : null;
+  const sm = BQ.Brain ? BQ.Brain.summary('day') : { agents: [] }, best = (sm.agents || []).filter(a => a.n >= 10).sort((a, b) => b.rate - a.rate).slice(0, 3);
+  return ulRows([['Next 5 minutes', esc(c5 || '—'), callCls(c5)], ['Next 15 minutes', esc(c15 || '—'), callCls(c15)], ['Today', esc((cd && cd.assess) || '—')], ['Spike Guard', sp && sp.on ? 'Staying out' : 'Clear', sp && sp.on ? 'd' : '']])
+    + (best.length ? `<div class="ul-ag">${best.map(a => `<div><span>${esc(a.name)} <small>${esc(ENVN[a.env] ? ENVN[a.env].split(' ')[0] : a.env)}</small></span><b>${Math.round(a.rate * 100)}%</b><small>${a.hit} of ${a.n} right in the last 24 hours</small></div>`).join('')}</div>` : '<p class="note">No agent has 10 scored calls in the last 24 hours yet.</p>');
+}
+function ulPanel() {   // the scorecard under the Ultra chart
+  if (chMode() !== 'ultra' || !BQ.Ultra) return '';
+  const UX = BQ.Ultra, run = ulRun(), r = run.res, R = UX.rules.find(x => x.id === UL.sel) || UX.rules[0], g = run.gauge, daily = run.k === '1D', unit = daily ? 'day' : 'candle';
+  const P = x => (x >= 0 ? '+' : '−') + Math.abs(x * 100).toFixed(1) + '%', px = v => fmtPx(v, BQ.Asset ? BQ.Asset.dp() : 2), lbl = esc(BQ.Asset ? BQ.Asset.label() : 'BTC/USD');
+  const when = t => new Date(t).toLocaleString('en-US', daily ? { month: 'short', day: 'numeric', year: 'numeric' } : { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const kv = rows => `<div class="ul-kv">${rows.map(([k, v, c]) => `<div><span>${k}</span><b class="${c || ''}">${v}</b></div>`).join('')}</div>`;
+  const last = r && r.trades[r.trades.length - 1];
+  const now = !r ? '' : last && last.why === 'open' ? `In a trade since ${esc(when(last.t0))} at ${px(last.p0)}, stop ${px(last.stop)} (${P(last.stop / last.p0 - 1)}). Both are drawn on the chart.`
+    : `Out of the market. It buys when ${esc(R.when.replace(/\{u\}/g, unit))}.`;
+  const here = r ? kv([['Trades', String(r.card.trades)], ['Win rate', Math.round(r.card.win * 100) + '%'], ['Worst trade', P(r.card.worst), r.card.worst < 0 ? 'd' : 'u'], ['Worst drop', P(-r.card.dd), 'd'],
+    ['Total', P(r.card.total), r.card.total >= 0 ? 'u' : 'd'], ['A year', r.card.perYear == null ? '—' : P(r.card.perYear)]]) + ulCurve(r.curve) + `<p class="ul-now">${now}</p>`
+    : '<p class="note">Not enough candles on this chart yet: the replay needs 60.</p>';
+  const tested = kv([['A year', P(R.perYear), R.perYear >= 0 ? 'u' : 'd'], ['Sharpe ratio', R.sharpe.toFixed(2)], ['Worst drop', P(-R.dd), 'd'], ['Win rate', Math.round(R.win * 100) + '%'], ['Worst trade', P(R.worst), 'd'], ['Markets', R.markets + ' of 10']]);
+  const verdict = R.held ? `<b>Held up, not proven.</b> It beat holding on years it had not seen and worked on ${R.markets} of 10 markets. But with 2,669 rules tried, luck alone can reach a Sharpe ratio of ${UX.search.luckBar.toFixed(2)}: this rule reached ${R.sharpe.toFixed(2)}, and the best of 1,000 random rules reached ${UX.search.randomBest.toFixed(2)}.`
+    : `<b>Failed.</b> It made money in 2018–22, then ${P(R.perYear)} a year on 2023–26, and worked on only ${R.markets} of 10 markets.`;
+  const gauge = g.n < 51 ? `<p class="note">${g.n} daily candles loaded; the gauge needs 51.</p>`
+    : ulRows([['Price vs 50-day average', (g.above50 ? 'Above by ' : 'Below by ') + Math.abs(g.vs50 * 100).toFixed(1) + '%', g.above50 ? 'u' : 'd'], ['200-day average', g.rising200 == null ? 'Needs 220 days' : g.rising200 ? 'Rising' : 'Falling', g.rising200 == null ? '' : g.rising200 ? 'u' : 'd'], ['Crash filter', g.off ? 'Risk-off' : 'Risk-on', g.off ? 'd' : 'u']])
+      + '<p class="ul-cap">Risk-off while the 30-day return is negative or the 20-day average is under the 50-day. Those stretches are shaded red on the chart.</p>';
+  const F = UX.search.funnel, funnel = '<div class="ul-f ul-fh"><span></span><span class="a">Real rules</span><span class="b">Random rules</span></div>'
+    + F.map(([s, a, b]) => `<div class="ul-f"><span>${esc(s)}</span><span class="ul-b"><i style="width:${(a / F[0][1] * 100).toFixed(1)}%"></i></span><b>${a.toLocaleString('en-US')}</b><span class="ul-b x"><i style="width:${(b / F[0][2] * 100).toFixed(1)}%"></i></span><b>${b.toLocaleString('en-US')}</b></div>`).join('');
+  return `<div class="ul"><div class="ul-rules" role="group" aria-label="Backtested rule">${UX.rules.map(x => `<button type="button" data-act="ulRule" data-v="${x.id}" class="${x.id === R.id ? 'on' : ''}"><i class="${x.held ? 'ok' : 'bad'}"></i>${esc(x.name)}</button>`).join('')}</div>
+    <div class="ul-grid">
+      <section class="card ul-c"><h3>On this chart</h3><p class="ul-sub">${lbl} · ${daily ? 'daily candles, the same test as the Survivor Search' : esc(run.k) + ' candles: untested, the rules were tested on daily candles'}</p>${here}</section>
+      <section class="card ul-c"><h3>Tested on ten markets</h3><p class="ul-sub">Jan 2023 to Nov 2026, years the rule had not seen · nine coins and gold</p>${tested}<p class="ul-verdict${R.held ? '' : ' bad'}">${verdict}</p></section>
+      <section class="card ul-c"><h3>Right now</h3><p class="ul-sub">${lbl} · trend gauge on daily candles</p>${gauge}<h4 class="ul-h4">The desk</h4>${ulDesk()}</section>
+      <section class="card ul-c ul-wide"><h3>Survival funnel</h3><p class="ul-sub">Survivor Search, Dec 13 · the same checks for real and random rules</p>${funnel}<p class="ul-cap">Random rules passed the profit checks as often as real ones; only the luck bar told them apart.</p></section>
+    </div><p class="note">Paper research, not financial advice. The full report is “Survivor Search 2026-12-13” in the Obsidian brain.</p></div>`;
+}
 page({ id: 'chart', title: 'Pro Chart', cls: 'chart',
-  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>Pro Chart</h1><p class="lede">Live ${BQ.Asset ? esc(BQ.Asset.label()) : 'BTC/USD'} candles with the indicators you choose. Drag to scroll, pinch or scroll to zoom, tap or hover for the crosshair. The BLINKO chart is the same chart as in your BLINKO app, running on Lodestar’s data.</p></div></section>
-  <div class="chwrap ${chMode() === 'classic' ? 'ch-classic' : 'ch-blinko'}"><div class="chmode"><div class="seg" role="tablist" aria-label="Chart"><button type="button" data-act="chMode" data-v="blinko" class="${chMode() === 'blinko' ? 'on' : ''}">BLINKO chart</button><button type="button" data-act="chMode" data-v="classic" class="${chMode() === 'classic' ? 'on' : ''}">Classic chart</button></div></div>
-  <div class="bkhost" id="bk-host"></div>
+  html: () => `${assetBar()}<section class="hero"><div class="hd"><h1>Pro Chart</h1><p class="lede">Live ${BQ.Asset ? esc(BQ.Asset.label()) : 'BTC/USD'} candles with the indicators you choose. Drag to scroll, pinch or scroll to zoom, tap or hover for the crosshair. The BLINKO chart is the same chart as in your BLINKO app, running on Lodestar’s data. The Ultra chart adds the rules that held up in Lodestar’s backtests, with their stops and an honest scorecard.</p></div></section>
+  <div class="chwrap ch-${chMode()}"><div class="chmode"><div class="seg" role="tablist" aria-label="Chart"><button type="button" data-act="chMode" data-v="blinko" class="${chMode() === 'blinko' ? 'on' : ''}">BLINKO chart</button><button type="button" data-act="chMode" data-v="classic" class="${chMode() === 'classic' ? 'on' : ''}">Classic chart</button><button type="button" data-act="chMode" data-v="ultra" class="${chMode() === 'ultra' ? 'on' : ''}">Ultra chart</button></div></div>
+  <div class="bkhost" id="bk-host"></div><div class="ulhost">${K.slot('ultra')}</div>
   <div class="tvclassic">${K.slot('tv-bar')}${K.slot('tv-ind')}<div class="tv-stage" id="tv-stage"><canvas aria-label="BTC/USD candlestick chart with indicators"></canvas></div>${K.slot('tv-note')}</div></div>`,
   slots: {
+    'ultra': () => ulPanel(),
     'tv-bar': () => { const s = TV.st; return `<div class="tvbar"><div class="seg">${TV.TFS.map(t => `<button type="button" class="${s.tf === t ? 'on' : ''}" data-act="tvTf" data-v="${t}">${t}</button>`).join('')}</div>
       <div class="seg">${[['candles', 'Candles'], ['heikin', 'Heikin Ashi'], ['line', 'Line']].map(([k, l]) => `<button type="button" class="${s.type === k ? 'on' : ''}" data-act="tvType" data-v="${k}">${l}</button>`).join('')}</div>
       <div class="seg"><button type="button" class="${TV.open ? 'on' : ''}" data-act="tvInd">ƒx Indicators</button><button type="button" data-act="tvHome">Latest</button></div></div>`; },
@@ -206,9 +268,10 @@ page({ id: 'chart', title: 'Pro Chart', cls: 'chart',
         <div class="btns"><button class="btn" type="button" data-act="tvReset">Reset to defaults</button><button class="btn" type="button" data-act="tvInd">Done</button></div></div></div>`; },
     'tv-note': () => { const n = (S.bars(TV.st.tf) || []).length; return `<p class="note">${n} ${esc(TV.st.tf)} candles loaded. Crypto.com sends at most 50 candles per request; the 1-minute history grows while Lodestar is open, so longer indicators (like EMA 200) fill in over time on short timeframes. Settings are saved on this device.</p>`; },
   },
-  events: { chMode: (b, root) => { const v = b.dataset.v; try { localStorage.setItem('bq.chartMode', v); } catch (e) {} chMount(document.querySelector('.chwrap')); }, tvTf: b => { TV.set('tf', b.dataset.v); update(true); }, tvType: b => { TV.set('type', b.dataset.v); update(true); }, tvInd: () => { TV.open = !TV.open; update(true); }, tvHome: () => TV.home(), tvReset: () => { TV.reset(); update(true); } },
+  events: { chMode: (b, root) => { const v = b.dataset.v; try { localStorage.setItem('bq.chartMode', v); if (v === 'ultra') localStorage.setItem('bq.bk.tf', '"1D"'); } catch (e) {} chMount(document.querySelector('.chwrap')); update(true); },   // the Ultra chart opens on daily candles, the setup its rules were tested on
+    ulRule: b => { UL.sel = b.dataset.v; try { localStorage.setItem('bq.ultraRule', UL.sel); } catch (e) {} update(true); if (BQ.BChart && BQ.BChart.refresh) BQ.BChart.refresh(); }, tvTf: b => { TV.set('tf', b.dataset.v); update(true); }, tvType: b => { TV.set('type', b.dataset.v); update(true); }, tvInd: () => { TV.open = !TV.open; update(true); }, tvHome: () => TV.home(), tvReset: () => { TV.reset(); update(true); } },
   onMount: root => { chMount(root.querySelector('.chwrap')); root.addEventListener('change', e => { const el = e.target.closest('[data-tv]'); if (!el) return; TV.set(el.dataset.tv, el.type === 'checkbox' ? el.checked : el.value); update(true); }); },
-  onLeave: () => { TV.unmount(); if (BQ.BChart) BQ.BChart.unmount(); },
+  onLeave: () => { TV.unmount(); ulHooks(false); if (BQ.BChart) BQ.BChart.unmount(); },
 });
 
 /* Quant Desk — bento "execution deck" (design adapted from the AETHER.QUANT layout) on Bitcoin Quantum's real paper-trading data.

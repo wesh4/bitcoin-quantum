@@ -28,4 +28,25 @@ for (const r of U.rules) {
   assert.ok(X.card.win >= 0 && X.card.win <= 1 && X.card.dd >= 0 && X.card.dd < 1, r.id + ': card in range');
 }
 assert.ok(U.search.funnel.every((f, i, a) => !i || (f[1] <= a[i - 1][1] && f[2] <= a[i - 1][2])), 'funnel only shrinks');
+assert.ok(U.rules.every(r => r.when && r.when.includes('{u}')), 'every rule says when it buys');
+
+// Trend gauge and crash filter: risk-on while rising, risk-off once the 30-day return turns negative, one open stretch at the end.
+const Dd = []; let v = 100;
+for (let i = 0; i < 240; i++) { v *= i < 200 ? 1.01 : 0.97; Dd.push({ t: i * D, o: v, h: v, l: v, c: v }); }
+const G0 = U.gauge(Dd.slice(0, 200)), G1 = U.gauge(Dd);
+assert.ok(G0.above50 && G0.off === false && G0.rising200 === null, 'rising: above the 50-day, risk-on, 200-day needs 220 days');
+assert.ok(!G1.above50 && G1.off && G1.rising200 === true, 'after the drop: below the 50-day, risk-off, 200-day still rising');
+const Z = U.offZones(Dd);
+assert.strictEqual(Z.length, 1, 'one risk-off stretch');
+assert.ok(Z[0].t0 > 200 * D && Z[0].t0 <= 215 * D && Z[0].t1 === 240 * D, 'it starts after the turn and runs past the last candle');
+assert.strictEqual(U.gauge(Dd.slice(0, 20)).above50, undefined, 'too few candles: no gauge');
+
+// Marks and lines: one entry per trade, one exit per closed trade, lines only for an open trade.
+const X = U.replay(W, 'sma50'), mk = U.marks(X, 1000);
+assert.strictEqual(mk.filter(m => m.text === 'In').length, X.trades.length, 'an entry mark per trade');
+assert.strictEqual(mk.length - X.trades.length, X.trades.filter(x => x.why !== 'open').length, 'an exit mark per closed trade');
+assert.ok(mk.every(m => Number.isInteger(m.time)), 'marks use whole seconds');
+assert.strictEqual(U.lines(A).length, 0, 'no lines once stopped out');
+const open = U.replay(B.slice(0, 80), 'sma50');
+assert.ok(open.trades[0].why === 'open' && U.lines(open).length === 2 && U.lines(open)[1].p === open.trades[0].stop, 'an open trade shows its entry and stop');
 console.log('ultra tests passed');

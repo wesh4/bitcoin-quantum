@@ -12,6 +12,7 @@ through claude.ai connectors and history is saved in the artifact's database. Se
 | `news.js` | | Bitcoin headlines from CoinGecko, shown as published, never rated bullish or bearish. |
 | `fx.js` | `BQ.FX` | Cinematic background (light-beam canvas, 30 fps on the passcode screen, calmer once unlocked, paused in background tabs, still under reduce-motion) and the passcode gate (remembered per browser session; not real security). |
 | `crew.js` | `BQ.Crew` | Planet crews on the brain's solar system: little astronauts per planet, drawn from live data (see [[Look and Feel]]). |
+| `ultra.js` | `BQ.Ultra` | Ultra chart engine: the Survivor Search results, a replay of its rules on any candles (matches `tools/survivor_sim.c`), the trend gauge, risk-off stretches and chart marks (see [[Pro Chart]]). |
 | `solar.js` | `BQ.Solar` | The brain as a solar system on What Obsidian Is Learning: rendered planets per vault folder (`img/planets/`), agent moons, fly-in zoom, live panels counted from memory, findings, notes and the market journal. See [[Look and Feel]]. |
 | `ember.css` | | The ember theme (owner choice, Dec 8), loaded last; styling only. See [[Look and Feel]]. |
 | `orderflow.js` | `BQ.OF` | Order Flow + Spike Guard (owner spec v1): Pro Chart layers (bubbles, absorption, key levels with confluence, heatmap, delta strip, spike bands), Spike Guard → STAY OUT on Bitcoin 5m/15m and blocked paper trades/picks, absorption log and Obsidian notes. See [[output/Order Flow and Spike Guard 2026-12-08]]. |

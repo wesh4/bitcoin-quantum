@@ -29,11 +29,11 @@ From the videos:
 - **Agent strip:** a verdict chip from the technical, news/sentiment and Macro agents (fundamentals for stocks), each with its own record (video 3). Uses the existing agents and [[Agent Memory]].
 
 ## Build order (test after each step)
-1. Done (Dec 13): `ultra.js` holds the Survivor Search results and a replay engine. On Bitcoin's daily candles it gives the same trades as the search for all five rules (`tests/ultra.test.js`). Not loaded by the app yet.
-2. Add the Ultra mode toggle and the chart layers.
-3. Add the scorecard and the funnel.
-4. Add the replay on the chart.
-5. Add the agent strip.
+1. Done (Dec 13): `ultra.js` holds the Survivor Search results and a replay engine. On Bitcoin's daily candles it gives the same trades as the search for all five rules (`tests/ultra.test.js`). Loaded by the app since Dec 14.
+2. Done (Dec 14): the Ultra mode, with entries, exits, stops and risk-off stretches drawn on the chart. The BLINKO chart's own layers all still work in it.
+3. Done (Dec 14): the scorecard and the funnel.
+4. Done (Dec 14): the replay runs on the candles the chart shows, with the account-value line in the scorecard. Candle sizes other than daily are labelled untested.
+5. Done (Dec 14): the desk's live calls, Spike Guard and best agents, in the "Right now" card.
 6. Run `tests/chartdata.js` and `tests/clickall.js`, update the wiki, publish.
 
 Paper only, not financial advice.

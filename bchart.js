@@ -22,6 +22,11 @@ BQ.BChart = {
     if (!cssDone) { const st = document.createElement('style'); st.id = 'bk-css'; st.textContent = CSS; document.head.appendChild(st); cssDone = true; } live = start(root); return live; },
   unmount() { clearInterval(pend); pend = 0; if (pendRoot) delete pendRoot.dataset.lwWait; pendRoot = null; try { if (FSOFF) FSOFF(); } catch (e) {} if (live) live.destroy(); live = null; if (BQ.Asset) BQ.Asset.chartTf = null; },
   isMounted: () => !!live,
+  // outside layers, set by a page while it shows the chart: extLines (price lines), extMarks (markers), extZones (shaded time
+  // stretches); refresh() redraws the marks and zones at once
+  refresh: () => { if (live) live.ext(); },
+  // candles of size k: the ones on screen if k is showing, otherwise the Twelve Data history loaded for k (or null)
+  hist: k => (live ? (k === live.dbg.cur().k ? live.dbg.S.view : live.dbg.S.tdB[k] || null) : null),
   debug: () => live && live.dbg,
 };
 function start(root) {
@@ -662,7 +667,8 @@ async function oddsBackfill(){const B=S.oddsBack;if(!MCP||S.demo||S.oddsBusy||(B
     (h&&h.windows||[]).forEach(r=>{const k=r[0]*1000;(r[3]||[]).forEach((u,mi)=>{if(u!=null&&isFinite(u))pts.push([k+mi*60000,+u])})});
     S.oddsBack={len:W,ak:AK,at:Date.now(),pts};S.indSig=null;S.indShape=null;indRedraw()}catch(e){S.oddsBack={len:W,ak:AK,at:Date.now(),pts:[]}}finally{S.oddsBusy=false}}
 function applyMarkers(){if(!ser)return;const ut=S.utMk||[],gap=2*cur.bms/1000,sig=(S.sigMk||[]).filter(m=>!ut.some(u=>Math.abs(u.time-m.time)<=gap&&u.position===m.position));
-  const mk=[...sig,...ut].sort((a,b)=>a.time-b.time),js=JSON.stringify(mk);if(js!==S.mkSig){S.mkSig=js;try{ser.setMarkers(mk)}catch(e){}}}
+  let xm=[];if(BQ.BChart.extMarks){try{const vt=new Set((S.view||[]).map(c=>Math.floor(c.t/1000)));xm=(BQ.BChart.extMarks()||[]).filter(m=>vt.has(m.time))}catch(e){}}   // Ultra chart marks (ui.js), only on candles the chart shows
+  const mk=[...sig,...ut,...xm].sort((a,b)=>a.time-b.time),js=JSON.stringify(mk);if(js!==S.mkSig){S.mkSig=js;try{ser.setMarkers(mk)}catch(e){}}}
 // called from drawZones (same overlay canvas): equal highs/lows and fair value gaps
 function drawInd(g,right){
   if(!LW||!ser)return;const tsc=LW.timeScale(),X=t=>{const x=tsc.timeToCoordinate(Math.floor(t/1000));return x};
@@ -843,9 +849,13 @@ function drawZones0(){
   if(!w)return;
   if(zc.width!==Math.round(w*dpr)||zc.height!==Math.round(h*dpr)){zc.width=Math.round(w*dpr);zc.height=Math.round(h*dpr)}   // only reallocate when the size changes
   const g=zc.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);g.setLineDash([]);g.globalAlpha=1;
-  if(!LW||(!drawnZ.length&&!S.aiZones.length&&!EQ.length&&!FVG.length&&!S.gcd&&!S.ribd&&!paneOn()&&!MSB&&!IND.vp&&!(PEN.strokes.length||PEN.live)&&!(CT.win&&cur.bms<W)&&!(BQ.OF&&BQ.OF.anyOn())))return;
+  let XZ=[];try{XZ=(BQ.BChart.extZones&&BQ.BChart.extZones())||[]}catch(e){}   // Ultra chart: shaded stretches (ui.js)
+  if(!LW||(!drawnZ.length&&!S.aiZones.length&&!EQ.length&&!FVG.length&&!S.gcd&&!S.ribd&&!paneOn()&&!MSB&&!IND.vp&&!(PEN.strokes.length||PEN.live)&&!(CT.win&&cur.bms<W)&&!(BQ.OF&&BQ.OF.anyOn())&&!XZ.length))return;
   let psw=60;try{psw=LW.priceScale('right').width()}catch(e){}
   const right=w-psw,tsc=LW.timeScale();
+  if(XZ.length&&S.view&&S.view.length){let ph=h;try{ph=LW.paneSize().height}catch(e){}let hb=3;try{hb=tsc.options().barSpacing/2}catch(e){}   // drawn first, behind everything else
+    XZ.forEach(z=>{const l0=idxOfT(z.t0),l1=idxOfT(z.t1);if(l0==null||l1==null)return;let x0=tsc.logicalToCoordinate(l0),x1=tsc.logicalToCoordinate(l1);if(x0==null||x1==null)return;
+      x0=Math.max(0,x0-hb);x1=Math.min(right,x1-hb);if(x1>x0){g.fillStyle=z.color;g.fillRect(x0,0,x1-x0,ph)}})}
   g.font='bold '+(PHONE()?11:10)+'px -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif';
   try{drawWindow(g,right,tsc)}catch(e){}g.setLineDash([]);
   // Order Flow layers (orderflow.js), drawn first so the chart's own marks sit on top
@@ -957,6 +967,7 @@ initLW(); chartButtons(); drawUI(); buildView(); selTF(); watchView(); safeRende
 timer = setInterval(() => { if (!document.hidden) safeRender(); }, 1000);
 return {
   destroy() { alive = false; clearInterval(timer); try { if (OC) OC.remove(); } catch (e) {} try { if (LW) LW.remove(); } catch (e) {} root.innerHTML = ''; root.classList.remove('bk'); },
+  ext() { S.mkSig = null; applyMarkers(); drawZones(); },   // redraw the outside marks and zones now (the Ultra chart's rule changed)
   dbg: { LW: () => LW, OC: () => OC, ser: () => ser, IND: () => IND, cur: () => cur, S, applyPreset: k => applyPreset(k), setTF: k => setTF(k), PEN: () => PEN },
 };
 }
