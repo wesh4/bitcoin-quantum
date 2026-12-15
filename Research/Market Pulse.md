@@ -3,30 +3,38 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 06:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,764
+- BTC: $44,305
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00287
-- Open interest: $266.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00391
+- Open interest: $290.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 89 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 90 hours (+0.2 SE from a coin flip).
 
 ## Headlines
-- Indonesia's MUI Plans Stablecoin Fatwa Study for 2027 (coinmarketcap.com)
-- South Korea’s GOPAX to replace wallets for six crypto assets after hacking threat (coinmarketcap.com)
-- Bitcoin falls 20% from December peak as liquidations hit $145 million (coinmarketcap.com)
-- Crypto signature flaws expose $6.6M as researchers recover 410,566 private keys (coinmarketcap.com)
-- Bitcoin Price Tanks Toward $44K as Liquidations Top $660M (cryptopotato.com)
+- Binance Hack-Linked Wallets Move $19.1 Million in Ether (tokenpost.com)
+- Binance Attacker-Linked Wallets Move 14,077 Ether Into Bitcoin (tokenpost.com)
+- Oracle lifts S&P 500 futures by 0.7%, Bitcoin drops below $44,500 (coinmarketcap.com)
+- Ether Holds Near $1,364 as Glamsterdam Hoodi Test Approaches (tokenpost.com)
+- OKX becomes first global crypto firm with six Australian license categories (crypto.news)
+- Arthur Hayes Says Maelstrom Raised Crypto Risk Exposure, Favors Four Tokens (tokenpost.com)
+- RWA tokenization faces liquidity hurdles as only 10% of projects see trading (crypto.news)
+- Bitcoin Records 3.79% Four-Hour Drop to $43,759 on Dec. 15 (tokenpost.com)
 
 ## Upcoming events
-None listed.
+- South Korea to start taxing virtual asset income (1 January 2027)
+- GENIUS Act comes into effect (18 January 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 07:48 | 44,305 | 68% | 0.00391 |
 | 12-15 06:47 | 43,764 | 68% | 0.00287 |
 | 12-15 05:47 | 44,349 | 68% | 0.00099 |
 | 12-15 04:47 | 44,675 | 68% | -0.00143 |
@@ -50,4 +58,3 @@ None listed.
 | 12-14 06:48 | 47,494 | 67% | 0.00324 |
 | 12-14 05:48 | 47,326 | 68% | 0.00327 |
 | 12-14 04:48 | 47,206 | 68% | 0.00282 |
-| 12-14 03:48 | 47,443 | 68% | 0.00164 |
