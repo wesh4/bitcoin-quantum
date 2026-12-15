@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 22:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,244
-- Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 72
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00759
-- Open interest: $289.9B
+- BTC: $44,890
+- Crowd sentiment (LunarCrush): 66% (bearish)
+- Galaxy score: 40
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00761
+- Open interest: $288.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 104 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 105 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin (BTC) Gets BIP 363, a Quantum-Resistant Way to Sign Transactions (coinmarketcap.com)
-- Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem (finance.yahoo.com)
-- Crypto Hack Losses Hit Record $9.6 Billion in 2026, Led by Binance Heist: Certik (news.bitcoin.com)
+- Study Finds 410K Compromised Private Keys Controlling $6.5M in Crypto (cryptopotato.com)
+- Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar (finance.yahoo.com)
+- Dormant Bitcoin Transfers Surge Amid Cryptographic Security Concerns (cointelegraph.com)
+- Bitcoin dormant for 15 years moves at record pace: Galaxy (coinmarketcap.com)
 - Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets (finance.yahoo.com)
-- The 10-year US Treasury yield remains pressured near 5%, with three major macro events this week. Tuesday even (www.okx.com)
-- Core Lightning v26.12 Adds Security Fixes and Recovery Tool (tokenpost.com)
-- AI cyber threats put Bitcoin security in focus as Alden points to cash and gold (tokenpost.com)
+- Michael Saylor’s Strategy reveals a troubling financing problem (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 22:47 | 44,890 | 66% | 0.00761 |
 | 12-15 21:47 | 45,244 | 67% | 0.00759 |
 | 12-15 20:47 | 45,438 | 66% | 0.00742 |
 | 12-15 19:47 | 45,514 | 67% | 0.00671 |
@@ -52,4 +52,3 @@ None listed.
 | 12-15 01:48 | 45,570 | 68% | -0.00452 |
 | 12-15 00:48 | 45,667 | 68% | -0.00245 |
 | 12-14 23:47 | 45,716 | 68% | -0.00043 |
-| 12-14 18:47 | 46,669 | 67% | 0.00229 |
