@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,279
-- Crowd sentiment (LunarCrush): 68% (neutral)
+- BTC: $45,439
+- Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00304
-- Open interest: $292.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00248
+- Open interest: $291.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 93 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 94 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Reversal Signal Emerges as Open Interest Rises 10% Despite $498M Selling Pressure (coinmarketcap.com)
-- Gemini unveils post-quantum security plan, says Bitcoin cryptography remains intact (coinmarketcap.com)
-- Bitcoin Jumps 1.36% in One Hour to $45,192 as 24-Hour Losses Persist (tokenpost.com)
-- Bitcoin ETFs See $289M Outflows as BTC Falls Below $45K (coinmarketcap.com)
-- Bitcoin Falls Below $45,000 as Macro Headwinds Add to Pressure (finance.yahoo.com)
-- Bitcoin Whales Lose Millions as Price Slips Below $45,000 Ahead of ECB and BoJ (coinmarketcap.com)
-- Why is Ethereum price down today, December 15? (coinmarketcap.com)
+- Ledger Says Bitcoin (BTC) Taproot Flaw Came From Broken Randomness (coinmarketcap.com)
+- Bitcoin Public-Key Exposure Falls 830,200 BTC in One Week (tokenpost.com)
+- Dogecoin Funding Reaches 7.8% Annualized in Dec. 15 Snapshot (tokenpost.com)
+- Russia’s State Duma to Consider USDT VAT Exemption Dec. 17 (tokenpost.com)
+- Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know. (finance.yahoo.com)
+- Bybit's WSOT 2026 Draws a Record 550,000 Participants as Stocks, Gold, and AI Join the Competition (15 Dec) (coinmarketcap.com)
+- US Bitcoin ETFs see $289 million withdrawn as BTC price slides below $45,000 (coinmarketcap.com)
+- $300 billion in Bitcoin at major risk from quantum attacks (finbold.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 11:47 | 45,439 | 67% | 0.00248 |
 | 12-15 10:47 | 45,279 | 68% | 0.00304 |
 | 12-15 09:48 | 44,753 | 68% | 0.00491 |
 | 12-15 08:47 | 44,409 | 68% | 0.00419 |
@@ -52,4 +54,3 @@ None listed.
 | 12-14 10:47 | 46,941 | 66% | 0.00430 |
 | 12-14 09:48 | 46,820 | 67% | 0.00439 |
 | 12-14 08:48 | 46,912 | 67% | 0.00294 |
-| 12-14 07:48 | 47,295 | 67% | 0.00254 |
