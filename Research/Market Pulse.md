@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,409
+- BTC: $44,753
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00419
-- Open interest: $288.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00491
+- Open interest: $289.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 91 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 92 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Nowhere to Hide (news.bitcoin.com)
-- Bitcoin price outlook for 2027, Where is BTC headed? (coinmarketcap.com)
-- McGlone Says Bitcoin’s Breakdown May Signal Wider Bear Market (tokenpost.com)
-- SlowMist Says Legacy Ledger Flaw Can Expose Private Keys After Updates (tokenpost.com)
-- Wallets Tied to Binance Attack Move 14,000 ETH and 160 BTC (tokenpost.com)
-- Ether Falls Below $1,400 as Rate Fears Drive Crypto Selloff (tokenpost.com)
+- Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000 (coinmarketcap.com)
+- Virtune Plans About $94.78 Million Bitcoin ETP Placement (tokenpost.com)
+- Trump Media Will Sell Unencumbered Bitcoin for Cash, CEO Says (coinmarketcap.com)
+- Prediction Markets Compete With Crypto for Young U.S. Speculators (tokenpost.com)
+- Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You. (finance.yahoo.com)
+- Gemini Plans New Bitcoin Change Addresses To Limit Quantum Exposure (tokenpost.com)
+- Bitcoin Open Interest Rises 10% as Negative CVD Raises Liquidation Risk (tokenpost.com)
+- Proof of Talk Unites Leaders Representing $32 Trillion in Abu Dhabi (15 Dec) (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 09:48 | 44,753 | 68% | 0.00491 |
 | 12-15 08:47 | 44,409 | 68% | 0.00419 |
 | 12-15 07:48 | 44,305 | 68% | 0.00391 |
 | 12-15 06:47 | 43,764 | 68% | 0.00287 |
@@ -51,4 +54,3 @@ None listed.
 | 12-14 08:48 | 46,912 | 67% | 0.00294 |
 | 12-14 07:48 | 47,295 | 67% | 0.00254 |
 | 12-14 06:48 | 47,494 | 67% | 0.00324 |
-| 12-14 05:48 | 47,326 | 68% | 0.00327 |
