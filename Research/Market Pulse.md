@@ -3,37 +3,32 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,305
+- BTC: $44,409
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00391
-- Open interest: $290.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00419
+- Open interest: $288.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 90 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 91 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Binance Hack-Linked Wallets Move $19.1 Million in Ether (tokenpost.com)
-- Binance Attacker-Linked Wallets Move 14,077 Ether Into Bitcoin (tokenpost.com)
-- Oracle lifts S&P 500 futures by 0.7%, Bitcoin drops below $44,500 (coinmarketcap.com)
-- Ether Holds Near $1,364 as Glamsterdam Hoodi Test Approaches (tokenpost.com)
-- OKX becomes first global crypto firm with six Australian license categories (crypto.news)
-- Arthur Hayes Says Maelstrom Raised Crypto Risk Exposure, Favors Four Tokens (tokenpost.com)
-- RWA tokenization faces liquidity hurdles as only 10% of projects see trading (crypto.news)
-- Bitcoin Records 3.79% Four-Hour Drop to $43,759 on Dec. 15 (tokenpost.com)
+- Nowhere to Hide (news.bitcoin.com)
+- Bitcoin price outlook for 2027, Where is BTC headed? (coinmarketcap.com)
+- McGlone Says Bitcoin’s Breakdown May Signal Wider Bear Market (tokenpost.com)
+- SlowMist Says Legacy Ledger Flaw Can Expose Private Keys After Updates (tokenpost.com)
+- Wallets Tied to Binance Attack Move 14,000 ETH and 160 BTC (tokenpost.com)
+- Ether Falls Below $1,400 as Rate Fears Drive Crypto Selloff (tokenpost.com)
 
 ## Upcoming events
-- South Korea to start taxing virtual asset income (1 January 2027)
-- GENIUS Act comes into effect (18 January 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 08:47 | 44,409 | 68% | 0.00419 |
 | 12-15 07:48 | 44,305 | 68% | 0.00391 |
 | 12-15 06:47 | 43,764 | 68% | 0.00287 |
 | 12-15 05:47 | 44,349 | 68% | 0.00099 |
@@ -57,4 +52,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 51% of 90 hours
 | 12-14 07:48 | 47,295 | 67% | 0.00254 |
 | 12-14 06:48 | 47,494 | 67% | 0.00324 |
 | 12-14 05:48 | 47,326 | 68% | 0.00327 |
-| 12-14 04:48 | 47,206 | 68% | 0.00282 |
