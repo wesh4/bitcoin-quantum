@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-14 23:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,716
+- BTC: $45,667
 - Crowd sentiment (LunarCrush): 68% (neutral)
-- Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00043
-- Open interest: $262.4B
+- Galaxy score: 65
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00245
+- Open interest: $263.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 48% of 82 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 48% of 83 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Reports Describe Bitcoin Exchange Migrations to SegWit Addresses (coinmarketcap.com)
-- Bitcoin Falls to $45,000 as Evening Selloff Erases Weekly Gain (tokenpost.com)
-- Gold fund heir says he misjudged Bitcoin's bottom (finance.yahoo.com)
-- Bitcoin Long Liquidations Reach $40.87 Million in One Hour (tokenpost.com)
-- Bitcoin Falls Below $46,000: How Close Are We to the Bear Market Bottom? (coinmarketcap.com)
-- Bitcoin Options Keep Downside Premium Ahead of $9.8B Dec. 25 Expiry (tokenpost.com)
-- Bitcoin Traders Keep Paying Up for Downside Protection Ahead of $9.8B Christmas Expiry (cryptopotato.com)
+- Why Is Ethereum (ETH) Price Down Today? Market Factors to Watch (coinmarketcap.com)
+- BitMine Nears 5% of ETH Supply: US Session Roundup (coinmarketcap.com)
+- Bitcoin Drops Below $47,000 as Crypto Selloff Triggers $145 Million in Liquidations (u.today)
+- Economist Sri-Kumar Says Fed’s 25-Basis-Point Hike Won’t Fix Inflation (tokenpost.com)
+- Bitcoin Developer Proposes Golditree Soft Fork With Quantum Upgrade (tokenpost.com)
+- Satoshi Index 24-Hour Top Crypto Traders' Ethereum (ETH) Positions on Hyperliquid, Lighter, dYdX and Pacifica Are 97% Short as ETH Price Falls 6% (tokenpost.com)
+- Arthur Hayes Says Dollar Liquidity May Support Bitcoin Through March 2027 (tokenpost.com)
+- Trezor Says Shipping Breach Affects Over 114,000 Customers (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 00:48 | 45,667 | 68% | -0.00245 |
 | 12-14 23:47 | 45,716 | 68% | -0.00043 |
 | 12-14 18:47 | 46,669 | 67% | 0.00229 |
 | 12-14 17:48 | 46,754 | 67% | 0.00116 |
@@ -52,4 +54,3 @@ None listed.
 | 12-13 23:47 | 47,636 | 69% | 0.00072 |
 | 12-13 22:47 | 47,778 | 69% | 0.00172 |
 | 12-13 21:48 | 47,810 | 69% | 0.00191 |
-| 12-13 20:48 | 47,943 | 69% | 0.00230 |
