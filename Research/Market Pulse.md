@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,438
-- Crowd sentiment (LunarCrush): 66% (bearish)
-- Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00742
-- Open interest: $291.6B
+- BTC: $45,244
+- Crowd sentiment (LunarCrush): 67% (bearish)
+- Galaxy score: 72
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00759
+- Open interest: $289.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 103 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 104 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Bitcoin falls 3.4% to $45,315 after 50% correction, Ali Charts signals possible rebound (coinmarketcap.com)
-- Bitcoin Three-Day Implied Volatility Drops 11.7 Points in One Week (tokenpost.com)
-- Gemini Could Sell Bitcoin to Repay Investors as Its Stock Crashes 97% (coinmarketcap.com)
-- Gemini Shares Fall Below $1 as Yield Notes May Require Bitcoin Sales (tokenpost.com)
-- Ledger Discloses Randomness Flaw Affecting Taproot Wallets (tokenpost.com)
-- Bitcoin Trades Below $51,558 as Weekly Buy Signal Awaits Confirmation (tokenpost.com)
-- Superplanet lines up $210M for Bitcoin, more than its own market value (coinmarketcap.com)
-- Superplanet secures $210M to expand its Bitcoin treasury (crypto.news)
+- Bitcoin (BTC) Gets BIP 363, a Quantum-Resistant Way to Sign Transactions (coinmarketcap.com)
+- Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem (finance.yahoo.com)
+- Crypto Hack Losses Hit Record $9.6 Billion in 2026, Led by Binance Heist: Certik (news.bitcoin.com)
+- Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets (finance.yahoo.com)
+- The 10-year US Treasury yield remains pressured near 5%, with three major macro events this week. Tuesday even (www.okx.com)
+- Core Lightning v26.12 Adds Security Fixes and Recovery Tool (tokenpost.com)
+- AI cyber threats put Bitcoin security in focus as Alden points to cash and gold (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 21:47 | 45,244 | 67% | 0.00759 |
 | 12-15 20:47 | 45,438 | 66% | 0.00742 |
 | 12-15 19:47 | 45,514 | 67% | 0.00671 |
 | 12-15 18:47 | 45,343 | 67% | 0.00629 |
@@ -53,4 +53,3 @@ None listed.
 | 12-15 00:48 | 45,667 | 68% | -0.00245 |
 | 12-14 23:47 | 45,716 | 68% | -0.00043 |
 | 12-14 18:47 | 46,669 | 67% | 0.00229 |
-| 12-14 17:48 | 46,754 | 67% | 0.00116 |
