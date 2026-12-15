@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,795
+- BTC: $45,775
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 72
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00116
-- Open interest: $291.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00076
+- Open interest: $293.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 48% of 95 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 96 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- DeFi Could Split Financial Institutions’ Functions Among Specialized Providers (tokenpost.com)
-- Altcoin season index rises to 72 as Bitcoin dominance edges up to 54.9% (tokenpost.com)
-- Ripple CEO says company did not issue XRP, credits early Bitcoin engineers in ledger’s creation (coinmarketcap.com)
-- Why Bitcoin Price Has Fallen Nearly 50% in a Year (bitcoinist.com)
-- Bitcoin Spot-Market Net Selling Exceeds $700 Million Since Dec. 9 High (tokenpost.com)
-- 300 Million USDC Transfer Leads $706.8 Million in Whale Moves (tokenpost.com)
-- Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done? (www.tradingview.com)
-- Futures trader pick: Ether dollar-margined long accounts rise 4.5 points as coin-margined positions fall (tokenpost.com)
+- Bitcoin leverage remains elevated despite 25% drop in dollar-denominated open interest (coinmarketcap.com)
+- AI listings could suck oxygen from crypto for 6 months: Bybit CEO (coinmarketcap.com)
+- Bitcoin Could Bottom Near $39,000 Before Staging 2027 Recovery, Bitfinex Says (news.bitcoin.com)
+- Kraken launches Bitcoin-backed USDC loans via Tydro at 6.5% rate (coinmarketcap.com)
+- Strive Raises SATA Dividend to 13.50% as Shares Fall 32% Below Par (tokenpost.com)
+- Wall Street liquidity radar: Bitcoin’s U.S. discount widens as institutional trading surges (tokenpost.com)
+- Deutsche Bank Says Bitcoin’s Quantum Risk Is Now a Tech Problem (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 13:47 | 45,775 | 67% | 0.00076 |
 | 12-15 12:47 | 45,795 | 67% | -0.00116 |
 | 12-15 11:47 | 45,439 | 67% | 0.00248 |
 | 12-15 10:47 | 45,279 | 68% | 0.00304 |
@@ -53,4 +53,3 @@ None listed.
 | 12-14 12:48 | 46,812 | 66% | 0.00398 |
 | 12-14 11:48 | 46,803 | 66% | 0.00423 |
 | 12-14 10:47 | 46,941 | 66% | 0.00430 |
-| 12-14 09:48 | 46,820 | 67% | 0.00439 |
