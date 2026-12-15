@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 04:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 05:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,675
+- BTC: $44,349
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00143
-- Open interest: $264.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00099
+- Open interest: $265.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 87 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 88 hours (+0.2 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Breakdown Triggers $527 Million in Crypto Liquidations (tokenpost.com)
-- Australian Crypto Platform Bamboo Freezes $18.3M in Administration (tokenpost.com)
-- KuCoin Leads Crypto Decliners With 17.50% Drop as 74 Assets Fall (tokenpost.com)
-- Nonce-Generation Flaws Put $6.6 Million in Crypto Assets at Risk (tokenpost.com)
-- Australian Crypto Platform Bamboo Halts Withdrawals, Leaving 10K Customers in Limbo (news.bitcoin.com)
-- Strive Bitcoin Lead Proposes SHA3-256 for Future Address Designs (tokenpost.com)
-- Billionaire Mark Cuban Says Crypto Has Failed to Deliver On Its Original Promise. Here's Why He's Right. (finance.yahoo.com)
+- Crypto Selloff Pushes Bitcoin Down to About $45,000 as Market Cap Falls (tokenpost.com)
+- Australia’s Crypto ATM Crackdown Wipes Out 70% of Operators (tradingview.com)
+- Benjamin Cowen Sees Bitcoin Testing $40,000 Before 2027 Recovery (tokenpost.com)
+- North Korea Stole $7.4 Billion in Crypto This Year: How Big Is That for Its Economy? (finance.yahoo.com)
+- Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone (finance.yahoo.com)
+- Bitcoin Falls Below $45K as Crypto Liquidations Hit $86M in One Hour (coinmarketcap.com)
+- Bitcoin Recovery in 2027? Benjamin Cowen Says a $40K Bottom May Have to Come First (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 05:47 | 44,349 | 68% | 0.00099 |
 | 12-15 04:47 | 44,675 | 68% | -0.00143 |
 | 12-15 03:47 | 45,159 | 68% | -0.00351 |
 | 12-15 02:47 | 45,395 | 68% | -0.00498 |
@@ -52,4 +53,3 @@ None listed.
 | 12-14 04:48 | 47,206 | 68% | 0.00282 |
 | 12-14 03:48 | 47,443 | 68% | 0.00164 |
 | 12-14 02:48 | 47,726 | 68% | 0.00041 |
-| 12-14 01:47 | 47,462 | 68% | -0.00016 |
