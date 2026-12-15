@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,870
+- BTC: $45,064
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 72
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00489
-- Open interest: $290.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00513
+- Open interest: $293.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 99 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 100 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Crypto hack losses hit $9.6B as Binance hacker dumps ETH (crypto.news)
-- Five Solana-Related Security Incidents Hit Projects and Accounts (tokenpost.com)
-- Ledger reveals random number bug behind Bitcoin Taproot flaw, urges urgent user action (coinmarketcap.com)
-- Strategy allocates $307 million to preferred buybacks, acquires 500 BTC for $23.8 million (coinmarketcap.com)
-- Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October (www.tradingview.com)
-- Ledger Explains Wallet Security Flaw, Urges Users to Move Funds (coinmarketcap.com)
-- Bitcoin Holders Move $38 Billion Out of Quantum-Exposed Addresses (tokenpost.com)
-- Ledger Tracks Affected Funds With Blockchain Investigators After Security Incident (tokenpost.com)
+- ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt (decrypt.co)
+- Wintermute calls for weekly Bitcoin close above $51,600, highlights ETF flow risks (coinmarketcap.com)
+- Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow (news.bitcoin.com)
+- Bitcoin Falls 64% From 2025 Peak as Support Zone Emerges (tokenpost.com)
+- Strategy Says It Over-Issued STRC as Buybacks Top $2.6B (coinmarketcap.com)
+- Bitcoin Is Now Down 64% From Its Peak: What Happens Next? (finance.yahoo.com)
+- BTC Sinks 5.8% Below $45,000 as Risk Appetite Fades (coinmarketcap.com)
+- Bitcoin (BTC) Is Finally Forming a Bottom: This Analyst Explains Why (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 17:47 | 45,064 | 67% | 0.00513 |
 | 12-15 16:47 | 44,870 | 67% | 0.00489 |
 | 12-15 15:47 | 44,958 | 66% | 0.00351 |
 | 12-15 14:47 | 45,036 | 67% | 0.00194 |
@@ -53,4 +54,3 @@ None listed.
 | 12-14 16:48 | 46,645 | 67% | 0.00040 |
 | 12-14 15:48 | 47,112 | 67% | 0.00177 |
 | 12-14 14:47 | 46,688 | 67% | 0.00222 |
-| 12-14 13:48 | 46,933 | 67% | 0.00312 |
