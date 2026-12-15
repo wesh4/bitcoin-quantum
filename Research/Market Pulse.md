@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,064
+- BTC: $45,343
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 72
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00513
-- Open interest: $293.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00629
+- Open interest: $292.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 100 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 101 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt (decrypt.co)
-- Wintermute calls for weekly Bitcoin close above $51,600, highlights ETF flow risks (coinmarketcap.com)
-- Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow (news.bitcoin.com)
-- Bitcoin Falls 64% From 2025 Peak as Support Zone Emerges (tokenpost.com)
-- Strategy Says It Over-Issued STRC as Buybacks Top $2.6B (coinmarketcap.com)
-- Bitcoin Is Now Down 64% From Its Peak: What Happens Next? (finance.yahoo.com)
-- BTC Sinks 5.8% Below $45,000 as Risk Appetite Fades (coinmarketcap.com)
-- Bitcoin (BTC) Is Finally Forming a Bottom: This Analyst Explains Why (coinmarketcap.com)
+- Anthropic leads perpetual futures trading as $37 billion unlock nears, Nvidia slides 8% (coinmarketcap.com)
+- Bitcoin Exchange Receiving Addresses More Than Double From July Low (tokenpost.com)
+- A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing (cryptoslate.com)
+- Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying (finance.yahoo.com)
+- Bitcoin Slides as U.S. Producer Prices Fall Less Than Expected (tokenpost.com)
+- Urgent: 410,000 crypto keys exposed, is your crypto safe? (finance.yahoo.com)
+- Bitcoin Drops Below $45K as US Inflation Raises Fed Rate Hike Concerns (cointelegraph.com)
+- US producer prices fall less than expected as Bitcoin slides to $44K (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 18:47 | 45,343 | 67% | 0.00629 |
 | 12-15 17:47 | 45,064 | 67% | 0.00513 |
 | 12-15 16:47 | 44,870 | 67% | 0.00489 |
 | 12-15 15:47 | 44,958 | 66% | 0.00351 |
@@ -53,4 +54,3 @@ None listed.
 | 12-14 17:48 | 46,754 | 67% | 0.00116 |
 | 12-14 16:48 | 46,645 | 67% | 0.00040 |
 | 12-14 15:48 | 47,112 | 67% | 0.00177 |
-| 12-14 14:47 | 46,688 | 67% | 0.00222 |
