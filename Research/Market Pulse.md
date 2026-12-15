@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,514
-- Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 72
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00671
-- Open interest: $294.1B
+- BTC: $45,438
+- Crowd sentiment (LunarCrush): 66% (bearish)
+- Galaxy score: 56
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00742
+- Open interest: $291.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 102 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 103 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Strategy Admits It Overissued STRC as Bitcoin Losses Reach $26.06B (tokenpost.com)
-- Anthony Scaramucci Reveals Key Strategy for Surviving Bitcoin Market Crashes (coinmarketcap.com)
-- Ben Fisch Says Bitcoin Users Can Add a Quantum-Safe Second Lock (tokenpost.com)
-- Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' (tradingview.com)
-- BTC Supply Held at a Loss Climbs to Its Highest Share in 11 Years (coinmarketcap.com)
-- Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion (news.bitcoin.com)
+- Bitcoin falls 3.4% to $45,315 after 50% correction, Ali Charts signals possible rebound (coinmarketcap.com)
+- Bitcoin Three-Day Implied Volatility Drops 11.7 Points in One Week (tokenpost.com)
+- Gemini Could Sell Bitcoin to Repay Investors as Its Stock Crashes 97% (coinmarketcap.com)
+- Gemini Shares Fall Below $1 as Yield Notes May Require Bitcoin Sales (tokenpost.com)
+- Ledger Discloses Randomness Flaw Affecting Taproot Wallets (tokenpost.com)
+- Bitcoin Trades Below $51,558 as Weekly Buy Signal Awaits Confirmation (tokenpost.com)
+- Superplanet lines up $210M for Bitcoin, more than its own market value (coinmarketcap.com)
+- Superplanet secures $210M to expand its Bitcoin treasury (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 20:47 | 45,438 | 66% | 0.00742 |
 | 12-15 19:47 | 45,514 | 67% | 0.00671 |
 | 12-15 18:47 | 45,343 | 67% | 0.00629 |
 | 12-15 17:47 | 45,064 | 67% | 0.00513 |
@@ -51,4 +54,3 @@ None listed.
 | 12-14 23:47 | 45,716 | 68% | -0.00043 |
 | 12-14 18:47 | 46,669 | 67% | 0.00229 |
 | 12-14 17:48 | 46,754 | 67% | 0.00116 |
-| 12-14 16:48 | 46,645 | 67% | 0.00040 |
