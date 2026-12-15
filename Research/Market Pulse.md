@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,570
+- BTC: $45,395
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00452
-- Open interest: $261.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00498
+- Open interest: $267.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 84 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 85 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- JAN3 Backs Two-Stage Bitcoin Signature Upgrade With P-521 (tokenpost.com)
+- Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says (news.bitcoin.com)
+- U.S. Market Close: Stocks Fall Over 1% on AI Fears; Oracle Cloud Revenue Jumps 80% Binance News on Binance Square (www.binance.com)
 - CoinShares Manager Says Fed Nears Peak Hawkishness as Bank Stress Mounts (tokenpost.com)
 - Bitcoin, Ethereum and Solana Advance Post-Quantum Migration Plans (tokenpost.com)
 - Large Investor Accumulates About 4,026 Ether After Bitcoin Conversion (tokenpost.com)
-- Solana DEX Volume More Than Doubles as Crypto Sell-Off Deepens (tokenpost.com)
-- Bitcoin Slips Toward $45,000 as Ether Drops 5.7% and Fear Deepens (tokenpost.com)
-- Hyperliquid Wallet Opens $96.9 Million Bitcoin Long Position (tokenpost.com)
-- Strategy Spent $2.02 Billion on STRC Buybacks Through Dec. 6 (tokenpost.com)
-- Strategy Spends $2 Billion on Buybacks, Over 5x Its Bitcoin Purchases (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 02:47 | 45,395 | 68% | -0.00498 |
 | 12-15 01:48 | 45,570 | 68% | -0.00452 |
 | 12-15 00:48 | 45,667 | 68% | -0.00245 |
 | 12-14 23:47 | 45,716 | 68% | -0.00043 |
@@ -53,4 +52,3 @@ None listed.
 | 12-14 01:47 | 47,462 | 68% | -0.00016 |
 | 12-14 00:48 | 47,719 | 69% | -0.00011 |
 | 12-13 23:47 | 47,636 | 69% | 0.00072 |
-| 12-13 22:47 | 47,778 | 69% | 0.00172 |
