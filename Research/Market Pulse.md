@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,343
+- BTC: $45,514
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 72
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00629
-- Open interest: $292.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00671
+- Open interest: $294.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 101 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 102 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Anthropic leads perpetual futures trading as $37 billion unlock nears, Nvidia slides 8% (coinmarketcap.com)
-- Bitcoin Exchange Receiving Addresses More Than Double From July Low (tokenpost.com)
-- A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing (cryptoslate.com)
-- Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying (finance.yahoo.com)
-- Bitcoin Slides as U.S. Producer Prices Fall Less Than Expected (tokenpost.com)
-- Urgent: 410,000 crypto keys exposed, is your crypto safe? (finance.yahoo.com)
-- Bitcoin Drops Below $45K as US Inflation Raises Fed Rate Hike Concerns (cointelegraph.com)
-- US producer prices fall less than expected as Bitcoin slides to $44K (coinmarketcap.com)
+- Strategy Admits It Overissued STRC as Bitcoin Losses Reach $26.06B (tokenpost.com)
+- Anthony Scaramucci Reveals Key Strategy for Surviving Bitcoin Market Crashes (coinmarketcap.com)
+- Ben Fisch Says Bitcoin Users Can Add a Quantum-Safe Second Lock (tokenpost.com)
+- Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' (tradingview.com)
+- BTC Supply Held at a Loss Climbs to Its Highest Share in 11 Years (coinmarketcap.com)
+- Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 19:47 | 45,514 | 67% | 0.00671 |
 | 12-15 18:47 | 45,343 | 67% | 0.00629 |
 | 12-15 17:47 | 45,064 | 67% | 0.00513 |
 | 12-15 16:47 | 44,870 | 67% | 0.00489 |
@@ -53,4 +52,3 @@ None listed.
 | 12-14 18:47 | 46,669 | 67% | 0.00229 |
 | 12-14 17:48 | 46,754 | 67% | 0.00116 |
 | 12-14 16:48 | 46,645 | 67% | 0.00040 |
-| 12-14 15:48 | 47,112 | 67% | 0.00177 |
