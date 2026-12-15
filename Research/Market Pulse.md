@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,753
+- BTC: $45,279
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00491
-- Open interest: $289.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00304
+- Open interest: $292.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 92 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 93 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000 (coinmarketcap.com)
-- Virtune Plans About $94.78 Million Bitcoin ETP Placement (tokenpost.com)
-- Trump Media Will Sell Unencumbered Bitcoin for Cash, CEO Says (coinmarketcap.com)
-- Prediction Markets Compete With Crypto for Young U.S. Speculators (tokenpost.com)
-- Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You. (finance.yahoo.com)
-- Gemini Plans New Bitcoin Change Addresses To Limit Quantum Exposure (tokenpost.com)
-- Bitcoin Open Interest Rises 10% as Negative CVD Raises Liquidation Risk (tokenpost.com)
-- Proof of Talk Unites Leaders Representing $32 Trillion in Abu Dhabi (15 Dec) (coinmarketcap.com)
+- Bitcoin Reversal Signal Emerges as Open Interest Rises 10% Despite $498M Selling Pressure (coinmarketcap.com)
+- Gemini unveils post-quantum security plan, says Bitcoin cryptography remains intact (coinmarketcap.com)
+- Bitcoin Jumps 1.36% in One Hour to $45,192 as 24-Hour Losses Persist (tokenpost.com)
+- Bitcoin ETFs See $289M Outflows as BTC Falls Below $45K (coinmarketcap.com)
+- Bitcoin Falls Below $45,000 as Macro Headwinds Add to Pressure (finance.yahoo.com)
+- Bitcoin Whales Lose Millions as Price Slips Below $45,000 Ahead of ECB and BoJ (coinmarketcap.com)
+- Why is Ethereum price down today, December 15? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 10:47 | 45,279 | 68% | 0.00304 |
 | 12-15 09:48 | 44,753 | 68% | 0.00491 |
 | 12-15 08:47 | 44,409 | 68% | 0.00419 |
 | 12-15 07:48 | 44,305 | 68% | 0.00391 |
@@ -53,4 +53,3 @@ None listed.
 | 12-14 09:48 | 46,820 | 67% | 0.00439 |
 | 12-14 08:48 | 46,912 | 67% | 0.00294 |
 | 12-14 07:48 | 47,295 | 67% | 0.00254 |
-| 12-14 06:48 | 47,494 | 67% | 0.00324 |
