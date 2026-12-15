@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-15 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,439
+- BTC: $45,795
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00248
-- Open interest: $291.4B
+- Galaxy score: 72
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00116
+- Open interest: $291.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 94 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 48% of 95 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Ledger Says Bitcoin (BTC) Taproot Flaw Came From Broken Randomness (coinmarketcap.com)
-- Bitcoin Public-Key Exposure Falls 830,200 BTC in One Week (tokenpost.com)
-- Dogecoin Funding Reaches 7.8% Annualized in Dec. 15 Snapshot (tokenpost.com)
-- Russia’s State Duma to Consider USDT VAT Exemption Dec. 17 (tokenpost.com)
-- Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know. (finance.yahoo.com)
-- Bybit's WSOT 2026 Draws a Record 550,000 Participants as Stocks, Gold, and AI Join the Competition (15 Dec) (coinmarketcap.com)
-- US Bitcoin ETFs see $289 million withdrawn as BTC price slides below $45,000 (coinmarketcap.com)
-- $300 billion in Bitcoin at major risk from quantum attacks (finbold.com)
+- DeFi Could Split Financial Institutions’ Functions Among Specialized Providers (tokenpost.com)
+- Altcoin season index rises to 72 as Bitcoin dominance edges up to 54.9% (tokenpost.com)
+- Ripple CEO says company did not issue XRP, credits early Bitcoin engineers in ledger’s creation (coinmarketcap.com)
+- Why Bitcoin Price Has Fallen Nearly 50% in a Year (bitcoinist.com)
+- Bitcoin Spot-Market Net Selling Exceeds $700 Million Since Dec. 9 High (tokenpost.com)
+- 300 Million USDC Transfer Leads $706.8 Million in Whale Moves (tokenpost.com)
+- Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done? (www.tradingview.com)
+- Futures trader pick: Ether dollar-margined long accounts rise 4.5 points as coin-margined positions fall (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-15 12:47 | 45,795 | 67% | -0.00116 |
 | 12-15 11:47 | 45,439 | 67% | 0.00248 |
 | 12-15 10:47 | 45,279 | 68% | 0.00304 |
 | 12-15 09:48 | 44,753 | 68% | 0.00491 |
@@ -53,4 +54,3 @@ None listed.
 | 12-14 11:48 | 46,803 | 66% | 0.00423 |
 | 12-14 10:47 | 46,941 | 66% | 0.00430 |
 | 12-14 09:48 | 46,820 | 67% | 0.00439 |
-| 12-14 08:48 | 46,912 | 67% | 0.00294 |
