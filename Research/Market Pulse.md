@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $42,823
+- BTC: $42,646
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 53
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00387
-- Open interest: $273.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00422
+- Open interest: $276.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 119 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 120 hours (+0.5 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Exchange Outflows Hit $2.1B as BTC Drops 6.5% in a Week (coinmarketcap.com)
-- Bitcoin falls below realized price, and CryptoQuant data shows past bear lows sat 24% to 42% lower (cryptobriefing.com)
-- Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand (www.tradingview.com)
-- Netherlands to tax Bitcoin paper gains at up to 38.5% from 2029 (cryptobriefing.com)
-- Bitcoin Price Prediction 2027: Is the Worst of the Selloff Still Ahead? (coinmarketcap.com)
-- ETH Slips to Third as Tether's USDT Tops Ethereum by $5B in Market Value (coinmarketcap.com)
-- RBC, SanDisk, and Bank of America list XRP in U.S. patents as Bitcoin falls 3.5% (coinmarketcap.com)
-- Strategy BTC Floor Falls to $16,152 After STRC Over-Issuance (coinmarketcap.com)
+- Bitcoin's $40,000 Crash Odds Have Increased Eightfold Since September (coinmarketcap.com)
+- Strategy's Bitcoin Losses Could Reach $39 Billion if BTC Falls to $30,000 (coinmarketcap.com)
+- HYPE hits Bitcoin record as Hayes leads $100K Solana bet (crypto.news)
+- Bitcoin Falls Below $43K as 2026 Losses Exceed 50% (cointelegraph.com)
+- Bitcoin sinks below $43K as investors pull $780M from ETFs (coinmarketcap.com)
+- Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market (finance.yahoo.com)
+- Strategy Inc. retreats 9% to a new 52-week low (seekingalpha.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 16:47 | 42,646 | 67% | 0.00422 |
 | 12-16 15:47 | 42,823 | 67% | 0.00387 |
 | 12-16 14:47 | 43,483 | 67% | 0.00439 |
 | 12-16 13:47 | 43,788 | 67% | 0.00372 |
@@ -53,4 +53,3 @@ None listed.
 | 12-15 17:47 | 45,064 | 67% | 0.00513 |
 | 12-15 16:47 | 44,870 | 67% | 0.00489 |
 | 12-15 15:47 | 44,958 | 66% | 0.00351 |
-| 12-15 14:47 | 45,036 | 67% | 0.00194 |
