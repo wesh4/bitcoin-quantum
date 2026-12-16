@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 22:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 23:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,026
-- Crowd sentiment (LunarCrush): 67% (neutral)
+- BTC: $43,942
+- Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00560
-- Open interest: $285.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00564
+- Open interest: $286.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 126 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 127 hours (+0.1 SE from a coin flip).
 
 ## Headlines
+- Arcus launches onchain options for crypto and US stocks in private alpha (cryptobriefing.com)
+- Peter Schiff warns Bitcoin could crash to $25,000 (finance.yahoo.com)
+- XRP trades near $0.73 as oversold signals emerge, targets $0.869 resistance (coinmarketcap.com)
+- Ethereum whale swaps $23 million in BTC for ETH as stablecoin cap adds $1.6B (coinmarketcap.com)
+- BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound (cryptoslate.com)
+- Oracle stock jumps nearly 4% as AI cloud demand accelerates (cryptobriefing.com)
 - Ripple CEO Brad Garlinghouse says Ripple did not issue XRP, credits early Bitcoin engineers (coinmarketcap.com)
 - Peter Schiff says Bitcoin is over 20% below its 2017 peak when priced in gold (tokenpost.com)
-- Willem Middelkoop Sees Bitcoin Bottom Near $35,000 Before Hard-Asset Surge (tokenpost.com)
-- Scaramucci sees no security risk to Bitcoin, maintains $300,000 outlook (coinmarketcap.com)
-- Radiohead, the Beatles, and Nirvana meet in an analyst's playlist (finance.yahoo.com)
-- SEC staff no-action letter for WisdomTree tokenized ETF (cryptonews.com)
-- Strategy moves $1.18 billion in Bitcoin, stirs quantum security speculation (coinmarketcap.com)
-- XRP Army Reacts As Ripple CEO Admits Something Very Damning (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 23:47 | 43,942 | 66% | 0.00564 |
 | 12-16 22:47 | 44,026 | 67% | 0.00560 |
 | 12-16 21:47 | 43,986 | 67% | 0.00496 |
 | 12-16 20:47 | 43,767 | 67% | 0.00525 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 00:47 | 44,506 | 66% | 0.00749 |
 | 12-15 23:47 | 44,327 | 66% | 0.00670 |
 | 12-15 22:47 | 44,890 | 66% | 0.00761 |
-| 12-15 21:47 | 45,244 | 67% | 0.00759 |
