@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,042
+- BTC: $43,620
 - Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 53
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00476
-- Open interest: $280.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00499
+- Open interest: $283.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 122 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 123 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- Ukraine sells €7.2M in seized crypto to fund defense (crypto.news)
-- Strategy Shifts $1.18B in Bitcoin as $23.47B Moves Across 100 Blocks (news.bitcoin.com)
-- Netherlands to Tax Unrealized Crypto Gains in 2029 (cointelegraph.com)
-- Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (coinmarketcap.com)
-- Bitcoin supply exposed to quantum risk drops by 919,000 BTC: CryptoQuant (cryptobriefing.com)
-- Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant (www.tradingview.com)
-- Jim Cramer warns of Bitcoin security risks, holds only 2% BTC in portfolio (coinmarketcap.com)
+- Strategy says $4.5B can fund dividends for over three years amid STRC buybacks (coinmarketcap.com)
+- 46,000 BTC Scooped Up by Whales: Is Retail Next? (coinmarketcap.com)
+- Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows (decrypt.co)
+- Bitcoin adds 333,700 new addresses while price slips toward $42,800, Santiment data shows (www.tradingview.com)
+- Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It (finance.yahoo.com)
+- Sherrod Brown’s Senate return puts crypto bill in focus (crypto.news)
+- BTC Hits a Wall of Doubt as a 50% Rout in 2026 Undercuts Its Hedge Credentials (coinmarketcap.com)
+- Gemini Could Sell Bitcoin to Meet Note Redemptions (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 19:47 | 43,620 | 67% | 0.00499 |
 | 12-16 18:47 | 43,042 | 67% | 0.00476 |
 | 12-16 17:47 | 42,959 | 67% | 0.00338 |
 | 12-16 16:47 | 42,646 | 67% | 0.00422 |
@@ -52,4 +54,3 @@ None listed.
 | 12-15 20:47 | 45,438 | 66% | 0.00742 |
 | 12-15 19:47 | 45,514 | 67% | 0.00671 |
 | 12-15 18:47 | 45,343 | 67% | 0.00629 |
-| 12-15 17:47 | 45,064 | 67% | 0.00513 |
