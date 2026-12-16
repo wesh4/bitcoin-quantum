@@ -3,22 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,838
+- BTC: $43,598
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00373
-- Open interest: $279.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00367
+- Open interest: $279.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 113 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 114 hours (+0.4 SE from a coin flip).
 
 ## Headlines
-- US spot Bitcoin ETFs see $250.8 million in outflows as BTC wavers near $44,000 (coinmarketcap.com)
-- TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch (cryptopotato.com)
-- Japan’s Remixpoint buys more Bitcoin as holdings climb to 1,667 BTC (crypto.news)
-- How four sessions erased 96% of Bitcoin’s $809M in ETF inflows (coinmarketcap.com)
+- Bitcoin Analyst Reveals Roadmap to $500K, Warns of Potential Crash to $32K (coinmarketcap.com)
+- Bitcoin Faces Mixed Signals as Inflation Eases (coinmarketcap.com)
+- Chainflip Launches $8.5 Million Recovery Fund After Exploit (tokenpost.com)
+- UE Crypto launches GreenMine 2.0, redefining the global green cloud mining experience (crypto.news)
+- Fed Resumes Treasury-Bill Purchases After Four-Month Pause (tokenpost.com)
+- Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -26,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 10:47 | 43,598 | 67% | 0.00367 |
 | 12-16 09:48 | 43,838 | 67% | 0.00373 |
 | 12-16 08:47 | 44,372 | 67% | 0.00321 |
 | 12-16 07:47 | 44,458 | 67% | 0.00415 |
@@ -49,4 +52,3 @@ None listed.
 | 12-15 11:47 | 45,439 | 67% | 0.00248 |
 | 12-15 10:47 | 45,279 | 68% | 0.00304 |
 | 12-15 09:48 | 44,753 | 68% | 0.00491 |
-| 12-15 08:47 | 44,409 | 68% | 0.00419 |
