@@ -8,7 +8,7 @@ Every directional agent's last 14 days (calls are readings of 0.10 or more on fo
 ## Lodestar itself
 | Market | Calls | Right |
 |---|---|---|
-| 5-minute | 531 | 58% |
+| 5-minute | 532 | 58% |
 | 15-minute | 216 | 60% |
 | day-trading | 345 | 39% |
 

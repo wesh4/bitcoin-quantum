@@ -14,22 +14,22 @@ Each pattern formed on earlier days (40+ calls, 3+ standard errors from a coin f
 ## Testing (20)
 | Who | Market | Condition | Lean | When found | Since then | Formed |
 |---|---|---|---|---|---|---|
-| Lodestar itself (combined call) | 5-minute | Late calls (window already running) | stronger | 88% of 52 | 82% of 17 | 20261208 |
+| Lodestar itself (combined call) | 5-minute | Late calls (window already running) | stronger | 88% of 52 | 83% of 18 | 20261208 |
 | Lodestar itself (combined call) | 15-minute | Late calls (window already running) | stronger | 84% of 45 | 88% of 25 | 20261207 |
 | Lodestar itself (combined call) | day-trading | Calls at the window start | weaker | 39% of 283 | 42% of 62 | 20261208 |
 | Lodestar itself (combined call) | day-trading | Mean-reverting · Low vol | weaker | 30% of 84 | 49% of 37 | 20261208 |
 | Agent A · Intraday Trend | day-trading | Weekends | weaker | 35% of 133 | 0% of 1 | 20261206 |
 | Lodestar itself (combined call) | day-trading | Middle volatility third | weaker | 33% of 100 | 41% of 17 | 20261208 |
-| Lodestar itself (combined call) | 5-minute | Asia session | stronger | 63% of 168 | 58% of 86 | 20261208 |
+| Lodestar itself (combined call) | 5-minute | Asia session | stronger | 63% of 168 | 59% of 87 | 20261208 |
 | Agent I · Multi-Timeframe Confirmation | day-trading | Weekends | weaker | 35% of 126 | 0% of 1 | 20261206 |
 | Agent E · Support & Resistance | day-trading | Calls at the window start | stronger | 64% of 143 | 54% of 104 | 20261207 |
 | Agent B · Momentum | day-trading | Calls at the window start | weaker | 34% of 103 | 47% of 175 | 20261206 |
 | Lodestar itself (combined call) | day-trading | Late US session | weaker | 29% of 56 | 17% of 12 | 20261207 |
 | Agent B · Momentum | day-trading | Weekends | weaker | 34% of 102 | 0% of 1 | 20261206 |
 | Agent A · Intraday Trend | day-trading | Middle volatility third | weaker | 34% of 102 | 20% of 5 | 20261210 |
-| Lodestar itself (combined call) | 5-minute | Agents split (2 or fewer agree) | stronger | 59% of 333 | 56% of 32 | 20261209 |
+| Lodestar itself (combined call) | 5-minute | Agents split (2 or fewer agree) | stronger | 59% of 333 | 58% of 33 | 20261209 |
 | Agent B · Momentum | day-trading | Middle volatility third | weaker | 31% of 70 | 27% of 15 | 20261208 |
-| Lodestar itself (combined call) | 5-minute | Weekdays | stronger | 59% of 288 | 54% of 39 | 20261209 |
+| Lodestar itself (combined call) | 5-minute | Weekdays | stronger | 59% of 288 | 55% of 40 | 20261209 |
 | Lodestar itself (combined call) | day-trading | Asia session | weaker | 29% of 52 | 45% of 125 | 20261206 |
 | Lodestar itself (combined call) | day-trading | Weekends | weaker | 37% of 133 | 0% of 1 | 20261206 |
 | Agent H · Macro Intelligence | day-trading | Busy market (highest volatility third) | weaker | 27% of 44 | 50% of 4 | 20261207 |

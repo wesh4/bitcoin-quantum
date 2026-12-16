@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 03:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,506
+- BTC: $44,728
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00749
-- Open interest: $287.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00391
+- Open interest: $288.4B
 
 ## Does the crowd lead price?
 Next-hour BTC moved the way above/below-median sentiment pointed 50% of 107 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Stock Market Holidays 2027: Full NYSE and Nasdaq Trading Calendar (coinmarketcap.com)
-- Crypto Liquidations Total $268.5 Million as Longs Lead Losses (tokenpost.com)
-- Bitcoin Loans: Kraken Launches Onchain Borrowing Against BTC Holdings (coinmarketcap.com)
-- Trump Media Transfers 900 Bitcoin to Binance Deposit Address in December (tokenpost.com)
-- Yale Cryptographers Introduce User-Side Path to Quantum-Resistant Bitcoin (tokenpost.com)
-- Vitalik Buterin: Glamsterdam Upgrade to Lift Ethereum Gas Limit About 3x, Reserve Space for Post-Quantum Signatures Binance News on Binance Square (www.binance.com)
-- Dormant Bitcoin Address Moves 1,000 BTC Worth About $45.8 Million (tokenpost.com)
-- Bitcoin quantum security debate: Lyn Alden opposes freezing old coins (tokenpost.com)
+- Five Crypto Transfers Total $713 Million Through Dec. 15 at 10:09 p.m. ET (tokenpost.com)
+- Metaplanet-linked wallets transfer 8,410 BTC to Coinbase Prime, total hits 21,900 BTC (coinmarketcap.com)
+- A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses (www.tradingview.com)
+- Peter Schiff warns Bitcoin could fall 76% from 2025 peak, outlines $30,000 support (coinmarketcap.com)
+- Which Blockchains Are Quantum-Ready: Grayscale Shows What's Live (news.bitcoin.com)
+- Bitcoin's Quantum-Resistant SHRINCS Framework Receives BIP-363 Number Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 03:47 | 44,728 | 66% | 0.00391 |
 | 12-16 00:47 | 44,506 | 66% | 0.00749 |
 | 12-15 23:47 | 44,327 | 66% | 0.00670 |
 | 12-15 22:47 | 44,890 | 66% | 0.00761 |
@@ -53,4 +52,3 @@ None listed.
 | 12-15 04:47 | 44,675 | 68% | -0.00143 |
 | 12-15 03:47 | 45,159 | 68% | -0.00351 |
 | 12-15 02:47 | 45,395 | 68% | -0.00498 |
-| 12-15 01:48 | 45,570 | 68% | -0.00452 |
