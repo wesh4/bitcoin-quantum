@@ -3,31 +3,35 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 06:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 07:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,377
-- Crowd sentiment (LunarCrush): 66% (bearish)
+- BTC: $44,458
+- Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00398
-- Open interest: $285.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00415
+- Open interest: $283.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 110 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 111 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin private keys would take 279 trillion years to crack, Dunamu says (coinmarketcap.com)
-- Ether Tests $1,408 Recovery Trigger as Daily Trend Remains Bearish (tokenpost.com)
-- Bitcoin price nears $45,000 as weekly buy signal raises hopes of a recovery (coinmarketcap.com)
-- Nasdaq plans tokenized shares; SocGen, HK back crypto (coingeek.com)
-- Bitcoin falls below realized price as Metaplanet and Trump Media transfer $414 million (coinmarketcap.com)
-- Kraken Reports Deposit and Withdrawal Delays, Says Fix Is Implemented (coinmarketcap.com)
+- Crypto Price Update – Bitcoin Holds Above $44K as Hyperliquid Gains and XRP Slips (coinmarketcap.com)
+- Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns (coinmarketcap.com)
+- Malaysian police dispose of 1,855 Bitcoin mining machines in Perak (crypto.news)
+- Bitcoin falls 7% as ETF outflows and strong dollar dampen recovery (coinmarketcap.com)
+- Nasdaq clears listing path for GraniteShares 3x Bitcoin, Ether ETPs (crypto.news)
 
 ## Upcoming events
-None listed.
+- South Korea to start taxing virtual asset income (1 January 2027)
+- GENIUS Act comes into effect (18 January 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 07:47 | 44,458 | 67% | 0.00415 |
 | 12-16 06:47 | 44,377 | 66% | 0.00398 |
 | 12-16 05:47 | 44,851 | 66% | 0.00421 |
 | 12-16 04:47 | 44,885 | 66% | 0.00395 |
@@ -51,4 +55,3 @@ None listed.
 | 12-15 08:47 | 44,409 | 68% | 0.00419 |
 | 12-15 07:48 | 44,305 | 68% | 0.00391 |
 | 12-15 06:47 | 43,764 | 68% | 0.00287 |
-| 12-15 05:47 | 44,349 | 68% | 0.00099 |

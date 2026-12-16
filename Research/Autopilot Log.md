@@ -5,6 +5,7 @@ tags: [research, log]
 
 Every pattern, bench and setting change, newest first. The app's Research Lab and the hourly research run both write here.
 
+- 2026-12-16 07:47 — Autopilot changed Fade · Range 60m (15m): look-back 45 min, cut-off 0.3286 (Daily strategy test: right 56% of 438 out-of-sample vs 53% of 622 for the tested setting).
 - 2026-12-14 18:16 — Pattern back to testing — Lodestar itself (the combined call) (day) · Mean-reverting · Low vol: weak, right 30% of 84; later forecasts: right 49% of 37.
 - 2026-12-12 07:49 — Autopilot returned Fade · Range 60m (15m) to its tested setting (the change stopped winning out-of-sample).
 - 2026-12-12 03:48 — Pattern confirmed: Agent I · Multi-Timeframe Confirmation (day-trading) on calls at the window start: right 40% of 248 when found, 33% of 48 since.
