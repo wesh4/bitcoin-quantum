@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 03:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 04:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,728
+- BTC: $44,885
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00391
-- Open interest: $288.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00395
+- Open interest: $290.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 107 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 108 hours (+0.0 SE from a coin flip).
 
 ## Headlines
+- Bitcoin trades 5.7% below long term holder cost basis, ETF investors face 42% losses (coinmarketcap.com)
+- Paybis Retail Crypto Purchases Hit Three-Month High as Bitcoin Fell 22.6% (www.tradingview.com)
+- Crypto News Dec 16: Big Money Is on the Move, But Who Is Selling? (coinmarketcap.com)
+- Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue (news.bitcoin.com)
 - Five Crypto Transfers Total $713 Million Through Dec. 15 at 10:09 p.m. ET (tokenpost.com)
 - Metaplanet-linked wallets transfer 8,410 BTC to Coinbase Prime, total hits 21,900 BTC (coinmarketcap.com)
 - A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses (www.tradingview.com)
-- Peter Schiff warns Bitcoin could fall 76% from 2025 peak, outlines $30,000 support (coinmarketcap.com)
-- Which Blockchains Are Quantum-Ready: Grayscale Shows What's Live (news.bitcoin.com)
-- Bitcoin's Quantum-Resistant SHRINCS Framework Receives BIP-363 Number Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 04:47 | 44,885 | 66% | 0.00395 |
 | 12-16 03:47 | 44,728 | 66% | 0.00391 |
 | 12-16 00:47 | 44,506 | 66% | 0.00749 |
 | 12-15 23:47 | 44,327 | 66% | 0.00670 |
@@ -51,4 +53,3 @@ None listed.
 | 12-15 05:47 | 44,349 | 68% | 0.00099 |
 | 12-15 04:47 | 44,675 | 68% | -0.00143 |
 | 12-15 03:47 | 45,159 | 68% | -0.00351 |
-| 12-15 02:47 | 45,395 | 68% | -0.00498 |
