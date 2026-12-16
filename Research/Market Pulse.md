@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 05:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 06:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,851
+- BTC: $44,377
 - Crowd sentiment (LunarCrush): 66% (bearish)
-- Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00421
-- Open interest: $288.4B
+- Galaxy score: 58
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00398
+- Open interest: $285.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 109 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 110 hours (+0.2 SE from a coin flip).
 
 ## Headlines
-- arXiv Paper Reports 410K Compromised Private Keys Control $6.5M (coinmarketcap.com)
-- Bitcoin Price Could Hit $25,000 by Year End, Schiff Warns (bitcoinist.com)
-- Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows (www.tradingview.com)
-- Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough (finance.yahoo.com)
-- JAN3 Urges Two-Stage Bitcoin Signature Upgrade for Quantum Risk (tokenpost.com)
-- Bitcoin Hovers Around $45,000 as Liquidations Top $800 Million and ETF Outflows Persist Binance News on Binance Square (www.binance.com)
-- Bitcoin Security Scare Calls for Two-Step Upgrade, Samson Mow Says (news.bitcoin.com)
+- Bitcoin private keys would take 279 trillion years to crack, Dunamu says (coinmarketcap.com)
+- Ether Tests $1,408 Recovery Trigger as Daily Trend Remains Bearish (tokenpost.com)
+- Bitcoin price nears $45,000 as weekly buy signal raises hopes of a recovery (coinmarketcap.com)
+- Nasdaq plans tokenized shares; SocGen, HK back crypto (coingeek.com)
+- Bitcoin falls below realized price as Metaplanet and Trump Media transfer $414 million (coinmarketcap.com)
+- Kraken Reports Deposit and Withdrawal Delays, Says Fix Is Implemented (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 06:47 | 44,377 | 66% | 0.00398 |
 | 12-16 05:47 | 44,851 | 66% | 0.00421 |
 | 12-16 04:47 | 44,885 | 66% | 0.00395 |
 | 12-16 03:47 | 44,728 | 66% | 0.00391 |
@@ -52,4 +52,3 @@ None listed.
 | 12-15 07:48 | 44,305 | 68% | 0.00391 |
 | 12-15 06:47 | 43,764 | 68% | 0.00287 |
 | 12-15 05:47 | 44,349 | 68% | 0.00099 |
-| 12-15 04:47 | 44,675 | 68% | -0.00143 |
