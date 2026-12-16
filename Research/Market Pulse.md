@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,767
+- BTC: $43,986
 - Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00525
-- Open interest: $285.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00496
+- Open interest: $284.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 124 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 125 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- US GDP Growth Hits 4.3% in Q3: Why Are Stocks and Crypto Still Falling? (coinmarketcap.com)
-- Ducat goes live on Bitcoin, unlocking stablecoin loans without wrapped BTC (coinmarketcap.com)
-- Ducat mainnet brings native stablecoin loans to Bitcoin (crypto.news)
-- Drift Confirms Recovery Plan after Velocity Shutdown (cointelegraph.com)
-- Drift Foundation says recovery efforts will continue despite Velocity closure (coinmarketcap.com)
-- Why Michael Saylor's Strategy Just Moved More Than $1 Billion in Bitcoin (coinmarketcap.com)
-- Strategy’s Unrealized Bitcoin Loss Exceeds Its Market Value (tokenpost.com)
-- The Trump Trade Got Crushed This Year. Here's the Scorecard. (www.businessinsider.com)
+- BiT Global Moves More Than 115,000 BTC to New Addresses (tokenpost.com)
+- Commodity markets split on 24/7 trading as crypto platforms gain ground (coinmarketcap.com)
+- Strive Chairman Matt Cole Says Bitcoin Upgrade Could Drive Demand (tokenpost.com)
+- Nearly 50% odds that bitcoin hits $25,000 before $100,000, per Kalshi (www.cnbc.com)
+- BitGo’s Quantum Risk Tools Power Over 115,000 BTC Migration of WBTC Reserves by BiT Global (www.tradingview.com)
+- Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember (finance.yahoo.com)
+- SEC Division Describes Permissionless Onchain Lending Pools (tokenpost.com)
+- Taipei 12-15 16:00｜Both coins are weak BTC 44,137.20 USDT, weak bias. Reclaiming 46,240.29 would ease the bear (www.okx.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 21:47 | 43,986 | 67% | 0.00496 |
 | 12-16 20:47 | 43,767 | 67% | 0.00525 |
 | 12-16 19:47 | 43,620 | 67% | 0.00499 |
 | 12-16 18:47 | 43,042 | 67% | 0.00476 |
@@ -53,4 +54,3 @@ None listed.
 | 12-15 22:47 | 44,890 | 66% | 0.00761 |
 | 12-15 21:47 | 45,244 | 67% | 0.00759 |
 | 12-15 20:47 | 45,438 | 66% | 0.00742 |
-| 12-15 19:47 | 45,514 | 67% | 0.00671 |
