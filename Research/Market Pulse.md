@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,598
+- BTC: $43,894
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00367
-- Open interest: $279.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00393
+- Open interest: $281.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 114 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 115 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Analyst Reveals Roadmap to $500K, Warns of Potential Crash to $32K (coinmarketcap.com)
-- Bitcoin Faces Mixed Signals as Inflation Eases (coinmarketcap.com)
-- Chainflip Launches $8.5 Million Recovery Fund After Exploit (tokenpost.com)
-- UE Crypto launches GreenMine 2.0, redefining the global green cloud mining experience (crypto.news)
-- Fed Resumes Treasury-Bill Purchases After Four-Month Pause (tokenpost.com)
-- Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ (finance.yahoo.com)
+- Ripple CTO David Schwartz highlights XRPL’s early innovations over Bitcoin (coinmarketcap.com)
+- Pump.fun’s PUMP Stays Bearish After $0.002313 Daily Pivot Break (tokenpost.com)
+- Strategy Spends $307 Million on Preferred Buybacks, Just $24 Million on Bitcoin (coinmarketcap.com)
+- These Comments From David Schwartz Show That the XRP Army Was Right (coinmarketcap.com)
+- Trump family’s crypto holdings lose nearly $4 billion in 2026 (www.cnbc.com)
+- $2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year (www.tradingview.com)
+- Bitcoin falls from $86,000 to $44,393, analysts see $40,000 as key support (coinmarketcap.com)
+- Institutions Cut Bitcoin Targets as 2027 Outlook Turns More Defensive (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 11:47 | 43,894 | 67% | 0.00393 |
 | 12-16 10:47 | 43,598 | 67% | 0.00367 |
 | 12-16 09:48 | 43,838 | 67% | 0.00373 |
 | 12-16 08:47 | 44,372 | 67% | 0.00321 |
@@ -51,4 +54,3 @@ None listed.
 | 12-15 12:47 | 45,795 | 67% | -0.00116 |
 | 12-15 11:47 | 45,439 | 67% | 0.00248 |
 | 12-15 10:47 | 45,279 | 68% | 0.00304 |
-| 12-15 09:48 | 44,753 | 68% | 0.00491 |
