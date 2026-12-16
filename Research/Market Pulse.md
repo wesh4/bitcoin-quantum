@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,196
+- BTC: $43,788
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00424
-- Open interest: $290.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00372
+- Open interest: $277.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 116 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 117 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- RollerCoin Wins Game of the Year and Best Mobile Game at PlayToEarn Awards 2026 (16 Dec) (coinmarketcap.com)
-- Grayscale says 5 blockchains support post-quantum wallets, Bitcoin still at proposal stage (coinmarketcap.com)
-- Binance Rejects Claim That Trump Media Group Sent 600 BTC (tokenpost.com)
-- Spot Bitcoin ETFs shed 86,000 BTC in 30 days, CryptoQuant data shows (www.tradingview.com)
-- Coinbase Says Bitcoin Could Get a Quantum Security Upgrade as Early as March (coinmarketcap.com)
-- Australia’s Central Bank Just Made My Case For Bitcoin (finance.yahoo.com)
-- Grayscale Reveals XRP, Bitcoin and Other Chain’s Quantum Readiness (coinmarketcap.com)
-- Key facts: Bitcoin Ledger flaw may expose keys; ETFs shed $1.1B; Strategy bought 500 BTC (www.tradingview.com)
+- Nasdaq Clears Path for GraniteShares 3x Bitcoin and Ether ETPs (coinmarketcap.com)
+- Bitcoin Demand Turns Positive With 61% of Supply in Loss (bitcoinist.com)
+- Tether overtakes Ethereum as USDT becomes second-largest cryptocurrency (crypto.news)
+- Dollar cash-outs reach $222.33 million as euro inflows total $29.89 million (tokenpost.com)
+- Binance's European wind-down may have triggered $1–2B in crypto sales, analyst Matthew Sigel estimates (www.tradingview.com)
+- How Are Major Blockchains Planning to Migrate to Quantum-Resistant Cryptography? (u.today)
+- Dutch Senate Approves 38.5% Tax on Self-Custodied Bitcoin Gains (tokenpost.com)
+- AI Paper Claims Cryptographic Advance, No Immediate Bitcoin Threat (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 13:47 | 43,788 | 67% | 0.00372 |
 | 12-16 12:47 | 44,196 | 67% | 0.00424 |
 | 12-16 11:47 | 43,894 | 67% | 0.00393 |
 | 12-16 10:47 | 43,598 | 67% | 0.00367 |
@@ -53,4 +54,3 @@ None listed.
 | 12-15 14:47 | 45,036 | 67% | 0.00194 |
 | 12-15 13:47 | 45,775 | 67% | 0.00076 |
 | 12-15 12:47 | 45,795 | 67% | -0.00116 |
-| 12-15 11:47 | 45,439 | 67% | 0.00248 |
