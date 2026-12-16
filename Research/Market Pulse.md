@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,483
+- BTC: $42,823
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 52
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00439
-- Open interest: $279.2B
+- Galaxy score: 53
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00387
+- Open interest: $273.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 118 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 119 hours (+0.5 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Sees Record 46,601 BTC Exchange Outflows as Open Interest Hits One-Year Low (coinmarketcap.com)
-- Tether Overtakes Ethereum To Become Second Biggest Crypto (finance.yahoo.com)
-- Dutch Senate approves up to 38.5% tax on unrealized Bitcoin gains (coinmarketcap.com)
-- Gemini Warns It May Sell Bitcoin To Meet Redemption Request (finance.yahoo.com)
-- Binance Market Update Bitcoin Slips Below $44K as Stocks Rebound, ETFs Shed $363M, USDT Overtakes ETH, US Retail Sales and Services Data Improve Binance News on Binance Square (www.binance.com)
-- Coinbase Starts Moving Bitcoin (BTC) to One-Time Wallets by January 19 (coinmarketcap.com)
-- Strategy's BTC Floor Drops to $16,152 as IR Head Admits STRC Was Over-Issued (cryptopotato.com)
+- Bitcoin Exchange Outflows Hit $2.1B as BTC Drops 6.5% in a Week (coinmarketcap.com)
+- Bitcoin falls below realized price, and CryptoQuant data shows past bear lows sat 24% to 42% lower (cryptobriefing.com)
+- Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand (www.tradingview.com)
+- Netherlands to tax Bitcoin paper gains at up to 38.5% from 2029 (cryptobriefing.com)
+- Bitcoin Price Prediction 2027: Is the Worst of the Selloff Still Ahead? (coinmarketcap.com)
+- ETH Slips to Third as Tether's USDT Tops Ethereum by $5B in Market Value (coinmarketcap.com)
+- RBC, SanDisk, and Bank of America list XRP in U.S. patents as Bitcoin falls 3.5% (coinmarketcap.com)
+- Strategy BTC Floor Falls to $16,152 After STRC Over-Issuance (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 15:47 | 42,823 | 67% | 0.00387 |
 | 12-16 14:47 | 43,483 | 67% | 0.00439 |
 | 12-16 13:47 | 43,788 | 67% | 0.00372 |
 | 12-16 12:47 | 44,196 | 67% | 0.00424 |
@@ -52,4 +54,3 @@ None listed.
 | 12-15 16:47 | 44,870 | 67% | 0.00489 |
 | 12-15 15:47 | 44,958 | 66% | 0.00351 |
 | 12-15 14:47 | 45,036 | 67% | 0.00194 |
-| 12-15 13:47 | 45,775 | 67% | 0.00076 |
