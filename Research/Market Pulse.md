@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $42,959
-- Crowd sentiment (LunarCrush): 67% (bearish)
+- BTC: $43,042
+- Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 53
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00338
-- Open interest: $279.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00476
+- Open interest: $280.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 121 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 122 hours (+0.4 SE from a coin flip).
 
 ## Headlines
-- Strategy faces $39 billion unrealized Bitcoin loss if BTC falls to $30,000 (coinmarketcap.com)
-- Anthony Pompliano Says BTC Won't Recover Until the Fed Signals Aggressive Rate Cuts (coinmarketcap.com)
-- Crypto Fear and Greed Index Registers Extreme Low of 6, Signaling Deep Market Anxiety (dailyhodl.com)
-- AI-powered review of Bitcoin's SHRINCS proposal finds no critical flaws so far (www.tradingview.com)
-- Bitcoin falls 65% from 2025 peak, faces ETF outflows and new Fed pressure (coinmarketcap.com)
-- Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out (news.bitcoin.com)
-- Ethereum needs 185% rally from $1,405 to reclaim $4,000, historical data shows (coinmarketcap.com)
+- Ukraine sells €7.2M in seized crypto to fund defense (crypto.news)
+- Strategy Shifts $1.18B in Bitcoin as $23.47B Moves Across 100 Blocks (news.bitcoin.com)
+- Netherlands to Tax Unrealized Crypto Gains in 2029 (cointelegraph.com)
+- Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (coinmarketcap.com)
+- Bitcoin supply exposed to quantum risk drops by 919,000 BTC: CryptoQuant (cryptobriefing.com)
+- Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant (www.tradingview.com)
+- Jim Cramer warns of Bitcoin security risks, holds only 2% BTC in portfolio (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 18:47 | 43,042 | 67% | 0.00476 |
 | 12-16 17:47 | 42,959 | 67% | 0.00338 |
 | 12-16 16:47 | 42,646 | 67% | 0.00422 |
 | 12-16 15:47 | 42,823 | 67% | 0.00387 |
@@ -52,4 +53,3 @@ None listed.
 | 12-15 19:47 | 45,514 | 67% | 0.00671 |
 | 12-15 18:47 | 45,343 | 67% | 0.00629 |
 | 12-15 17:47 | 45,064 | 67% | 0.00513 |
-| 12-15 16:47 | 44,870 | 67% | 0.00489 |
