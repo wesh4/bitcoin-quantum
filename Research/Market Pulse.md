@@ -3,26 +3,22 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,372
+- BTC: $43,838
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00321
-- Open interest: $282.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00373
+- Open interest: $279.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 112 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 113 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- $10.75 billion in BTC, ETH options set to expire on Christmas, Coinbase reports (coinmarketcap.com)
-- The Crypto Fear and Greed Index Just Hit an All-Time Low. Here's the Contrarian Case for Adding Crypto to Your Portfolio Now. (finance.yahoo.com)
-- Upbit Reports 180,649 Bitcoin in Dec. 1 Digital-Asset Audit (tokenpost.com)
-- Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million (finance.yahoo.com)
-- Swissquote and Taurus execute first post-quantum bank transactions on Arc (crypto.news)
-- Justin Sun challenges World Liberty’s account of court ruling, cites judge’s remarks (crypto.news)
-- US crypto hopes, dreams turn to nightmares in 2026 (coingeek.com)
-- DWF Labs sees crypto liquidity crisis reshaping the market in 2027 (crypto.news)
+- US spot Bitcoin ETFs see $250.8 million in outflows as BTC wavers near $44,000 (coinmarketcap.com)
+- TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch (cryptopotato.com)
+- Japan’s Remixpoint buys more Bitcoin as holdings climb to 1,667 BTC (crypto.news)
+- How four sessions erased 96% of Bitcoin’s $809M in ETF inflows (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +26,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 09:48 | 43,838 | 67% | 0.00373 |
 | 12-16 08:47 | 44,372 | 67% | 0.00321 |
 | 12-16 07:47 | 44,458 | 67% | 0.00415 |
 | 12-16 06:47 | 44,377 | 66% | 0.00398 |
@@ -53,4 +50,3 @@ None listed.
 | 12-15 10:47 | 45,279 | 68% | 0.00304 |
 | 12-15 09:48 | 44,753 | 68% | 0.00491 |
 | 12-15 08:47 | 44,409 | 68% | 0.00419 |
-| 12-15 07:48 | 44,305 | 68% | 0.00391 |
