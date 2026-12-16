@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,788
+- BTC: $43,483
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00372
-- Open interest: $277.9B
+- Galaxy score: 52
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00439
+- Open interest: $279.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 117 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 118 hours (+0.4 SE from a coin flip).
 
 ## Headlines
-- Nasdaq Clears Path for GraniteShares 3x Bitcoin and Ether ETPs (coinmarketcap.com)
-- Bitcoin Demand Turns Positive With 61% of Supply in Loss (bitcoinist.com)
-- Tether overtakes Ethereum as USDT becomes second-largest cryptocurrency (crypto.news)
-- Dollar cash-outs reach $222.33 million as euro inflows total $29.89 million (tokenpost.com)
-- Binance's European wind-down may have triggered $1–2B in crypto sales, analyst Matthew Sigel estimates (www.tradingview.com)
-- How Are Major Blockchains Planning to Migrate to Quantum-Resistant Cryptography? (u.today)
-- Dutch Senate Approves 38.5% Tax on Self-Custodied Bitcoin Gains (tokenpost.com)
-- AI Paper Claims Cryptographic Advance, No Immediate Bitcoin Threat (cointelegraph.com)
+- Bitcoin Sees Record 46,601 BTC Exchange Outflows as Open Interest Hits One-Year Low (coinmarketcap.com)
+- Tether Overtakes Ethereum To Become Second Biggest Crypto (finance.yahoo.com)
+- Dutch Senate approves up to 38.5% tax on unrealized Bitcoin gains (coinmarketcap.com)
+- Gemini Warns It May Sell Bitcoin To Meet Redemption Request (finance.yahoo.com)
+- Binance Market Update Bitcoin Slips Below $44K as Stocks Rebound, ETFs Shed $363M, USDT Overtakes ETH, US Retail Sales and Services Data Improve Binance News on Binance Square (www.binance.com)
+- Coinbase Starts Moving Bitcoin (BTC) to One-Time Wallets by January 19 (coinmarketcap.com)
+- Strategy's BTC Floor Drops to $16,152 as IR Head Admits STRC Was Over-Issued (cryptopotato.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 14:47 | 43,483 | 67% | 0.00439 |
 | 12-16 13:47 | 43,788 | 67% | 0.00372 |
 | 12-16 12:47 | 44,196 | 67% | 0.00424 |
 | 12-16 11:47 | 43,894 | 67% | 0.00393 |
@@ -53,4 +53,3 @@ None listed.
 | 12-15 15:47 | 44,958 | 66% | 0.00351 |
 | 12-15 14:47 | 45,036 | 67% | 0.00194 |
 | 12-15 13:47 | 45,775 | 67% | 0.00076 |
-| 12-15 12:47 | 45,795 | 67% | -0.00116 |
