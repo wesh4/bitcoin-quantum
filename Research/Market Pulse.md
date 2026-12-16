@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-15 23:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,327
+- BTC: $44,506
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00670
-- Open interest: $286.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00749
+- Open interest: $287.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 106 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 107 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Strategy's Reported Unrealized Bitcoin Loss Hits $25.4B, Tops Market Cap (coinmarketcap.com)
-- Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism (finance.yahoo.com)
-- Cøbra warns Bitcoin price may fall below $20,000 without cryptographic upgrades (coinmarketcap.com)
-- UAE Bank Mashreq Now Lets Customers Trade Bitcoin (BTC) From Just $1 (coinmarketcap.com)
-- Study Finds 410K Compromised Private Keys Controlling $6.5M in Crypto (cryptopotato.com)
-- Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar (finance.yahoo.com)
-- Dormant Bitcoin Transfers Surge Amid Cryptographic Security Concerns (cointelegraph.com)
+- Stock Market Holidays 2027: Full NYSE and Nasdaq Trading Calendar (coinmarketcap.com)
+- Crypto Liquidations Total $268.5 Million as Longs Lead Losses (tokenpost.com)
+- Bitcoin Loans: Kraken Launches Onchain Borrowing Against BTC Holdings (coinmarketcap.com)
+- Trump Media Transfers 900 Bitcoin to Binance Deposit Address in December (tokenpost.com)
+- Yale Cryptographers Introduce User-Side Path to Quantum-Resistant Bitcoin (tokenpost.com)
+- Vitalik Buterin: Glamsterdam Upgrade to Lift Ethereum Gas Limit About 3x, Reserve Space for Post-Quantum Signatures Binance News on Binance Square (www.binance.com)
+- Dormant Bitcoin Address Moves 1,000 BTC Worth About $45.8 Million (tokenpost.com)
+- Bitcoin quantum security debate: Lyn Alden opposes freezing old coins (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 00:47 | 44,506 | 66% | 0.00749 |
 | 12-15 23:47 | 44,327 | 66% | 0.00670 |
 | 12-15 22:47 | 44,890 | 66% | 0.00761 |
 | 12-15 21:47 | 45,244 | 67% | 0.00759 |
@@ -52,4 +54,3 @@ None listed.
 | 12-15 03:47 | 45,159 | 68% | -0.00351 |
 | 12-15 02:47 | 45,395 | 68% | -0.00498 |
 | 12-15 01:48 | 45,570 | 68% | -0.00452 |
-| 12-15 00:48 | 45,667 | 68% | -0.00245 |
