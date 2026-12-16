@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-16 22:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,986
+- BTC: $44,026
 - Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00496
-- Open interest: $284.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00560
+- Open interest: $285.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 125 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 126 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- BiT Global Moves More Than 115,000 BTC to New Addresses (tokenpost.com)
-- Commodity markets split on 24/7 trading as crypto platforms gain ground (coinmarketcap.com)
-- Strive Chairman Matt Cole Says Bitcoin Upgrade Could Drive Demand (tokenpost.com)
-- Nearly 50% odds that bitcoin hits $25,000 before $100,000, per Kalshi (www.cnbc.com)
-- BitGo’s Quantum Risk Tools Power Over 115,000 BTC Migration of WBTC Reserves by BiT Global (www.tradingview.com)
-- Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember (finance.yahoo.com)
-- SEC Division Describes Permissionless Onchain Lending Pools (tokenpost.com)
-- Taipei 12-15 16:00｜Both coins are weak BTC 44,137.20 USDT, weak bias. Reclaiming 46,240.29 would ease the bear (www.okx.com)
+- Ripple CEO Brad Garlinghouse says Ripple did not issue XRP, credits early Bitcoin engineers (coinmarketcap.com)
+- Peter Schiff says Bitcoin is over 20% below its 2017 peak when priced in gold (tokenpost.com)
+- Willem Middelkoop Sees Bitcoin Bottom Near $35,000 Before Hard-Asset Surge (tokenpost.com)
+- Scaramucci sees no security risk to Bitcoin, maintains $300,000 outlook (coinmarketcap.com)
+- Radiohead, the Beatles, and Nirvana meet in an analyst's playlist (finance.yahoo.com)
+- SEC staff no-action letter for WisdomTree tokenized ETF (cryptonews.com)
+- Strategy moves $1.18 billion in Bitcoin, stirs quantum security speculation (coinmarketcap.com)
+- XRP Army Reacts As Ripple CEO Admits Something Very Damning (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-16 22:47 | 44,026 | 67% | 0.00560 |
 | 12-16 21:47 | 43,986 | 67% | 0.00496 |
 | 12-16 20:47 | 43,767 | 67% | 0.00525 |
 | 12-16 19:47 | 43,620 | 67% | 0.00499 |
@@ -53,4 +54,3 @@ None listed.
 | 12-15 23:47 | 44,327 | 66% | 0.00670 |
 | 12-15 22:47 | 44,890 | 66% | 0.00761 |
 | 12-15 21:47 | 45,244 | 67% | 0.00759 |
-| 12-15 20:47 | 45,438 | 66% | 0.00742 |
