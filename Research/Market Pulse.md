@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-16 23:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $43,942
+- BTC: $44,430
 - Crowd sentiment (LunarCrush): 66% (bearish)
-- Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00564
-- Open interest: $286.0B
+- Galaxy score: 60
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00538
+- Open interest: $286.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 127 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 128 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Arcus launches onchain options for crypto and US stocks in private alpha (cryptobriefing.com)
-- Peter Schiff warns Bitcoin could crash to $25,000 (finance.yahoo.com)
-- XRP trades near $0.73 as oversold signals emerge, targets $0.869 resistance (coinmarketcap.com)
-- Ethereum whale swaps $23 million in BTC for ETH as stablecoin cap adds $1.6B (coinmarketcap.com)
-- BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound (cryptoslate.com)
-- Oracle stock jumps nearly 4% as AI cloud demand accelerates (cryptobriefing.com)
-- Ripple CEO Brad Garlinghouse says Ripple did not issue XRP, credits early Bitcoin engineers (coinmarketcap.com)
-- Peter Schiff says Bitcoin is over 20% below its 2017 peak when priced in gold (tokenpost.com)
+- Bitcoin Holders Move 919,000 BTC Away From Quantum-Vulnerable Addresses (coinmarketcap.com)
+- Crypto Liquidations Reach $249.7 Million as Longs Bear Most Losses (tokenpost.com)
+- Ki Young Ju Says Bitcoin Mining Costs Could Reach $124,000 (tokenpost.com)
+- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Hold Bitcoin (BTC) 88% Short, Up From 63% Last Evening (tokenpost.com)
+- Bitcoin Is Falling Faster Than Altcoins for the First Time in Three Years: Why? (coinmarketcap.com)
+- Volume Surges Lead Upbit Alerts as 25 Coins Get Flagged (tokenpost.com)
+- XRP Whale Outflows From Binance Slow as Crypto Market Searches for Bottom (u.today)
+- Why Bitcoin’s Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 00:47 | 44,430 | 66% | 0.00538 |
 | 12-16 23:47 | 43,942 | 66% | 0.00564 |
 | 12-16 22:47 | 44,026 | 67% | 0.00560 |
 | 12-16 21:47 | 43,986 | 67% | 0.00496 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 03:47 | 44,728 | 66% | 0.00391 |
 | 12-16 00:47 | 44,506 | 66% | 0.00749 |
 | 12-15 23:47 | 44,327 | 66% | 0.00670 |
-| 12-15 22:47 | 44,890 | 66% | 0.00761 |
