@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,672
-- Crowd sentiment (LunarCrush): 66% (bearish)
+- BTC: $45,651
+- Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00827
-- Open interest: $290.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00753
+- Open interest: $291.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 139 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 140 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Bitcoin (BTC) Price Slips 3.8% as ETF Investors Pull $778 Million in Four Days (coinmarketcap.com)
-- Bitcoin falls 43% in 2026 as US dollar index reaches 21-month high (coinmarketcap.com)
-- Crypto crash punishes Trump-backed firms over aggressive bitcoin bets (finance.yahoo.com)
-- Crypto market catches a break as Bitcoin price retakes $45K and altcoins rally (coinmarketcap.com)
-- Unconfirmed Reports Link Binance Wallet Migration After October Hack (coinmarketcap.com)
-- US spot Bitcoin and Ethereum ETFs report $293.6 million in outflows (coinmarketcap.com)
-- Zcash Beats Bitcoin to Quantum Defense With NU8 as Price Barely Moves (coinmarketcap.com)
+- Coinbase Launches Tokens Tracking 11 BlackRock iShares ETFs, Including Its Bitcoin Fund (coinmarketcap.com)
+- Five 2027 Scenarios Put Bitcoin and Brokers to the Test (tokenpost.com)
+- Traditional asset perpetual futures trading hits $1.1 trillion in November (tokenpost.com)
+- Bitcoin options open interest reaches $30.86 billion as $47,000 call leads volume (tokenpost.com)
+- Bitcoin Risks $10K Capitulation as Analyst Flags Major Shift in Historical Market Cycles (coinmarketcap.com)
+- Bitcoin dollar-margined long accounts fall 3.81 percentage points as Solana positions rise (tokenpost.com)
+- DEX report: Daily volume at $6.8 billion as Brok tops trending pairs (tokenpost.com)
+- Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 12:47 | 45,651 | 67% | 0.00753 |
 | 12-17 11:47 | 45,672 | 66% | 0.00827 |
 | 12-17 10:47 | 45,402 | 66% | 0.00784 |
 | 12-17 09:47 | 44,948 | 66% | 0.00757 |
@@ -52,4 +54,3 @@ None listed.
 | 12-16 15:47 | 42,823 | 67% | 0.00387 |
 | 12-16 14:47 | 43,483 | 67% | 0.00439 |
 | 12-16 13:47 | 43,788 | 67% | 0.00372 |
-| 12-16 12:47 | 44,196 | 67% | 0.00424 |
