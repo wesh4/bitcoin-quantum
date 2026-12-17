@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 05:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,965
+- BTC: $45,131
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00749
-- Open interest: $286.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00745
+- Open interest: $287.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 133 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 134 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Vitalik: Satoshi’s Early Bitcoin May Not Be Recoverable With a Seed Phrase Binance News on Binance Square (www.binance.com)
-- Crypto Market Capitalization Falls 2.98% to $1.69 Trillion (tokenpost.com)
-- Ki Young Ju’s Analysis Places Bitcoin’s Bear-Market Bottom Near $40,000 (tokenpost.com)
-- Bitcoin Could Slide to $40K on Realized Price Math, CryptoQuant CEO Says (coinmarketcap.com)
-- CryptoQuant Founder Says 2 Million Bitcoin Could Be Lost in Quantum Attack (tokenpost.com)
-- Vitalik Buterin says Satoshi's early Bitcoin may not be recoverable with seed phrases (www.tradingview.com)
-- Crypto News Dec 17: Big Wallet Moves, Court Rulings and a Market Twist (coinmarketcap.com)
-- Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test (finance.yahoo.com)
+- Robert Kiyosaki Warns Crash and Depression Could Wipe Out the Unprepared (news.bitcoin.com)
+- Bitcoin spot ETFs hold $50.47 billion in net assets after $281.63 million daily outflow (tokenpost.com)
+- Binance targets Ukraine expansion ahead of July 2027 crypto law (coinmarketcap.com)
+- Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? (coinmarketcap.com)
+- BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin (finance.yahoo.com)
+- BTC Rebounds Towards $45K: Strategy CEO Says ‘No Proof’ Quantum Computing Threatens Bitcoin – ‘Buy What Fear Has Put on Sale’ (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 06:48 | 45,131 | 66% | 0.00745 |
 | 12-17 05:47 | 44,965 | 66% | 0.00749 |
 | 12-17 04:47 | 45,044 | 66% | 0.00737 |
 | 12-17 03:47 | 45,030 | 66% | 0.00587 |
@@ -53,4 +52,3 @@ None listed.
 | 12-16 09:48 | 43,838 | 67% | 0.00373 |
 | 12-16 08:47 | 44,372 | 67% | 0.00321 |
 | 12-16 07:47 | 44,458 | 67% | 0.00415 |
-| 12-16 06:47 | 44,377 | 66% | 0.00398 |
