@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,402
+- BTC: $45,672
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00784
-- Open interest: $288.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00827
+- Open interest: $290.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 138 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 139 hours (-0.3 SE from a coin flip).
 
 ## Headlines
+- Bitcoin (BTC) Price Slips 3.8% as ETF Investors Pull $778 Million in Four Days (coinmarketcap.com)
+- Bitcoin falls 43% in 2026 as US dollar index reaches 21-month high (coinmarketcap.com)
+- Crypto crash punishes Trump-backed firms over aggressive bitcoin bets (finance.yahoo.com)
+- Crypto market catches a break as Bitcoin price retakes $45K and altcoins rally (coinmarketcap.com)
+- Unconfirmed Reports Link Binance Wallet Migration After October Hack (coinmarketcap.com)
+- US spot Bitcoin and Ethereum ETFs report $293.6 million in outflows (coinmarketcap.com)
 - Zcash Beats Bitcoin to Quantum Defense With NU8 as Price Barely Moves (coinmarketcap.com)
-- Trump family lost $4 billion in 2026 betting on crypto (finbold.com)
-- Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027? (finance.yahoo.com)
-- Report: Coinbase Adds BlackRock ETF-Linked Tokens for Eligible Non-U.S. Investors (coinmarketcap.com)
-- ZEC and LINK Rebound 8%, BTC Eyes $45K: Market Watch (coinmarketcap.com)
-- Bitcoin ETF outflows hit $1 billion in December as whales buy 45,931 BTC (coinmarketcap.com)
-- Tether overtakes ETH in market cap but bad news never far away (coingeek.com)
-- Reputed Analyst Claims Bitcoin Bear Market Bottom Price Cannot Fall Below $40,000 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 11:47 | 45,672 | 66% | 0.00827 |
 | 12-17 10:47 | 45,402 | 66% | 0.00784 |
 | 12-17 09:47 | 44,948 | 66% | 0.00757 |
 | 12-17 08:47 | 45,188 | 66% | 0.00770 |
@@ -53,4 +53,3 @@ None listed.
 | 12-16 14:47 | 43,483 | 67% | 0.00439 |
 | 12-16 13:47 | 43,788 | 67% | 0.00372 |
 | 12-16 12:47 | 44,196 | 67% | 0.00424 |
-| 12-16 11:47 | 43,894 | 67% | 0.00393 |
