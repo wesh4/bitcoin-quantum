@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 22:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,893
+- BTC: $45,712
 - Crowd sentiment (LunarCrush): 69% (bullish)
-- Galaxy score: 68
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00647
-- Open interest: $285.7B
+- Galaxy score: 57
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00689
+- Open interest: $282.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 149 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 150 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- 3 Reasons Behind Today's Crypto Rally as Bitcoin Jumps 8% Binance News on Binance Square (www.binance.com)
-- How Binance Plans to Protect Billions in Crypto From Quantum Threats (news.bitcoin.com)
-- Bitcoin Transfer to Paxos Leads $1.61 Billion in Whale Moves (tokenpost.com)
-- 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% (finance.yahoo.com)
-- $BTC 2026-12-04 BTC On-Chain & Market News Summary On-chain data: Continued abnormal activity from ancient add (www.okx.com)
-- $ETH szczyt 1453, cofnięcie do 1430, wszystkie długie pozycje zostały zamknięte. Cofnięto się z prognozy wzros (www.okx.com)
-- Tesla sold 75% of its $BTC holdings at the bottom of the last bear market. Four years later, the accounting re (www.okx.com)
+- Bitcoin Mining in 2027: Is Solo Mining a Viable Alternative to Mining Pools? (coinmarketcap.com)
+- Nic Carter: Cryptography’s Golden Age Is Ending (coinmarketcap.com)
+- North Korean Hackers’ Record $8B Haul, AI IPOs Could Hit Crypto: Asia Express (cointelegraph.com)
+- What Is Eric Trump's Net Worth in 2026? How He Lost Nearly $1 Billion in Crypto Wealth (www.weex.com)
+- Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets (finance.yahoo.com)
+- The Ethereum Foundation reportedly discovers ‘devastating attack’ on elliptic curve cryptography (cryptobriefing.com)
+- Mercado Bitcoin resumes withdrawals for 188 cryptocurrencies after $49 million hack (coinmarketcap.com)
+- XRP Crushes Ethereum in South Korea, Official Data Shows (u.today)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 22:47 | 45,712 | 69% | 0.00689 |
 | 12-17 21:47 | 45,893 | 69% | 0.00647 |
 | 12-17 20:47 | 46,110 | 69% | 0.00699 |
 | 12-17 19:47 | 45,929 | 68% | 0.00686 |
@@ -52,4 +54,3 @@ None listed.
 | 12-17 01:47 | 45,086 | 66% | 0.00509 |
 | 12-17 00:47 | 44,430 | 66% | 0.00538 |
 | 12-16 23:47 | 43,942 | 66% | 0.00564 |
-| 12-16 22:47 | 44,026 | 67% | 0.00560 |
