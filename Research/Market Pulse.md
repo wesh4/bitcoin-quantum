@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,430
+- BTC: $45,086
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00538
-- Open interest: $286.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00509
+- Open interest: $287.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 128 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 129 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Ledger CTO Says New Algorithm Is Not a Practical Threat to Bitcoin (tokenpost.com)
+- U.S. Spot Bitcoin ETFs Post $22.9M Outflow as GBTC Leads (tokenpost.com)
+- Jim Cramer blames a 'double whammy' for crypto stocks' slide (finance.yahoo.com)
+- Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? (finance.yahoo.com)
 - Bitcoin Holders Move 919,000 BTC Away From Quantum-Vulnerable Addresses (coinmarketcap.com)
 - Crypto Liquidations Reach $249.7 Million as Longs Bear Most Losses (tokenpost.com)
 - Ki Young Ju Says Bitcoin Mining Costs Could Reach $124,000 (tokenpost.com)
 - Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Hold Bitcoin (BTC) 88% Short, Up From 63% Last Evening (tokenpost.com)
-- Bitcoin Is Falling Faster Than Altcoins for the First Time in Three Years: Why? (coinmarketcap.com)
-- Volume Surges Lead Upbit Alerts as 25 Coins Get Flagged (tokenpost.com)
-- XRP Whale Outflows From Binance Slow as Crypto Market Searches for Bottom (u.today)
-- Why Bitcoin’s Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 01:47 | 45,086 | 66% | 0.00509 |
 | 12-17 00:47 | 44,430 | 66% | 0.00538 |
 | 12-16 23:47 | 43,942 | 66% | 0.00564 |
 | 12-16 22:47 | 44,026 | 67% | 0.00560 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 04:47 | 44,885 | 66% | 0.00395 |
 | 12-16 03:47 | 44,728 | 66% | 0.00391 |
 | 12-16 00:47 | 44,506 | 66% | 0.00749 |
-| 12-15 23:47 | 44,327 | 66% | 0.00670 |
