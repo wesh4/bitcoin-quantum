@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,651
+- BTC: $45,445
 - Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00753
-- Open interest: $291.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00777
+- Open interest: $290.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 140 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 141 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Coinbase Launches Tokens Tracking 11 BlackRock iShares ETFs, Including Its Bitcoin Fund (coinmarketcap.com)
-- Five 2027 Scenarios Put Bitcoin and Brokers to the Test (tokenpost.com)
-- Traditional asset perpetual futures trading hits $1.1 trillion in November (tokenpost.com)
-- Bitcoin options open interest reaches $30.86 billion as $47,000 call leads volume (tokenpost.com)
-- Bitcoin Risks $10K Capitulation as Analyst Flags Major Shift in Historical Market Cycles (coinmarketcap.com)
-- Bitcoin dollar-margined long accounts fall 3.81 percentage points as Solana positions rise (tokenpost.com)
-- DEX report: Daily volume at $6.8 billion as Brok tops trending pairs (tokenpost.com)
-- Coinbase Just Put BlackRock’s Bitcoin ETF on a Blockchain (finance.yahoo.com)
+- Bitcoin News Bitcoin's Fear Gauge Hit a Record 146% — Past Spikes Above 90% Came Near Market Bottoms Binance News on Binance Square (www.binance.com)
+- Global liquidity radar: Exchanges see 16,339 BTC net outflow as Asian and U.S. trading volumes fall (tokenpost.com)
+- Bitcoin rises above $45,000 as volume increases and extreme fear persists (tokenpost.com)
+- CleanSpark Wins ERCOT Base Load Recognition for 585 MW in Texas (tokenpost.com)
+- Bitcoin rebounds 6.6% to $45,300 as $503 million in liquidations hit market (coinmarketcap.com)
+- Bitcoin Holders Move $30 Billion Out of Quantum-Vulnerable Wallets (coinmarketcap.com)
+- Bitcoin, Ether ETFs Face 2027 Recovery Test (cointelegraph.com)
+- Crypto ETFs face uncertain 2027 recovery after billions in US outflows (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 13:47 | 45,445 | 67% | 0.00777 |
 | 12-17 12:47 | 45,651 | 67% | 0.00753 |
 | 12-17 11:47 | 45,672 | 66% | 0.00827 |
 | 12-17 10:47 | 45,402 | 66% | 0.00784 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 16:47 | 42,646 | 67% | 0.00422 |
 | 12-16 15:47 | 42,823 | 67% | 0.00387 |
 | 12-16 14:47 | 43,483 | 67% | 0.00439 |
-| 12-16 13:47 | 43,788 | 67% | 0.00372 |
