@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,502
+- BTC: $45,603
 - Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00712
-- Open interest: $290.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00645
+- Open interest: $290.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 143 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 144 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Price Analysis: Is BTC Out of the Woods After Surging Past $45K? (coinmarketcap.com)
-- Morning Minute: AI Takes Aim at Bitcoin’s Cryptography (decrypt.co)
-- Bitcoin reclaims $46,000 and Ethereum $1,475 as $100 million in shorts liquidated (www.tradingview.com)
-- Bitcoin Loss-Linked Deposits Total 14,600 BTC on Binance as 29,077 BTC Leave Exchanges (coinmarketcap.com)
-- Kaiyi Zhang releases AI-assisted elliptic curve attack he says is slower than existing methods (www.tradingview.com)
-- Ethereum Foundation Reveals New Bitcoin and Ethereum Security Threat (coinmarketcap.com)
-- Fortitude CEO Ties Zcash Interest to Privacy and Quantum Concerns (tokenpost.com)
-- Bitcoin Price Prediction: BTC Reclaims $45,000, but Is the Bottom Really In? (coinmarketcap.com)
+- Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography (decrypt.co)
+- Bitcoin Needs a Break Above $51,000 to Confirm a Double Bottom (tokenpost.com)
+- Crypto Theft Hits Record $10B in 2026 as 350 Attacks Shake Industry (finance.yahoo.com)
+- Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million (www.tradingview.com)
+- Bitcoin Proposal Adds Post-Quantum Spending Paths (tokenpost.com)
+- Binance’s $2 Billion USD1 Deal Draws Fresh Bitcoin Conversion Claims (coinmarketcap.com)
+- Before the bell: Bitcoin bounces, but fund money keeps heading out (finance.yahoo.com)
+- CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 16:47 | 45,603 | 67% | 0.00645 |
 | 12-17 15:47 | 45,502 | 67% | 0.00712 |
 | 12-17 14:47 | 45,276 | 67% | 0.00666 |
 | 12-17 13:47 | 45,445 | 67% | 0.00777 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 19:47 | 43,620 | 67% | 0.00499 |
 | 12-16 18:47 | 43,042 | 67% | 0.00476 |
 | 12-16 17:47 | 42,959 | 67% | 0.00338 |
-| 12-16 16:47 | 42,646 | 67% | 0.00422 |
