@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,110
+- BTC: $45,893
 - Crowd sentiment (LunarCrush): 69% (bullish)
-- Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00699
-- Open interest: $286.1B
+- Galaxy score: 68
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00647
+- Open interest: $285.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 148 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 149 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Russia and Brazil advance crypto tax and custody bills (crypto.news)
-- Crypto bills in Russia and Brazil target 22% tax and investor funds (coinmarketcap.com)
-- Bitcoin slips 12 places on the Roundtable 100 (finance.yahoo.com)
-- JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears (www.tradingview.com)
-- CZ Says He Bought Bitcoin Almost Daily for Nearly a Month (tokenpost.com)
-- Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack (decrypt.co)
-- Bitcoin sell-off deepens on cryptography fears as Corva sees market near bottom (tokenpost.com)
+- 3 Reasons Behind Today's Crypto Rally as Bitcoin Jumps 8% Binance News on Binance Square (www.binance.com)
+- How Binance Plans to Protect Billions in Crypto From Quantum Threats (news.bitcoin.com)
+- Bitcoin Transfer to Paxos Leads $1.61 Billion in Whale Moves (tokenpost.com)
+- 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% (finance.yahoo.com)
+- $BTC 2026-12-04 BTC On-Chain & Market News Summary On-chain data: Continued abnormal activity from ancient add (www.okx.com)
+- $ETH szczyt 1453, cofnięcie do 1430, wszystkie długie pozycje zostały zamknięte. Cofnięto się z prognozy wzros (www.okx.com)
+- Tesla sold 75% of its $BTC holdings at the bottom of the last bear market. Four years later, the accounting re (www.okx.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 21:47 | 45,893 | 69% | 0.00647 |
 | 12-17 20:47 | 46,110 | 69% | 0.00699 |
 | 12-17 19:47 | 45,929 | 68% | 0.00686 |
 | 12-17 18:48 | 46,090 | 68% | 0.00631 |
@@ -52,4 +53,3 @@ None listed.
 | 12-17 00:47 | 44,430 | 66% | 0.00538 |
 | 12-16 23:47 | 43,942 | 66% | 0.00564 |
 | 12-16 22:47 | 44,026 | 67% | 0.00560 |
-| 12-16 21:47 | 43,986 | 67% | 0.00496 |
