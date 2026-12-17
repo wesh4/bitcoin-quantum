@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,276
+- BTC: $45,502
 - Crowd sentiment (LunarCrush): 67% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00666
-- Open interest: $291.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00712
+- Open interest: $290.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 142 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 143 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge (www.financemagnates.com)
-- Tracked Exchange Wallets Show 29,077 BTC in Net Withdrawals (tokenpost.com)
-- Rome Connects Rubicon to Polygon Agglayer Mainnet for Asset Transfers (tokenpost.com)
-- Notcoin leads global trending as one of two Korean picks makes global top 10 (tokenpost.com)
-- Bitcoin’s Fear Gauge Hits All-Time High (finance.yahoo.com)
-- TradFi News Treasury Bills Now Pay More Than the Bitcoin Carry Trade as 10-Year Yield Nears 5% Binance News on Binance Square (www.binance.com)
-- Bitcoin Networks Can Run During Outages, but Users Need Connectivity (tokenpost.com)
-- Strong Dollar and 10-Year Treasury Yield Weigh on Bitcoin’s Appeal (tokenpost.com)
+- Bitcoin Price Analysis: Is BTC Out of the Woods After Surging Past $45K? (coinmarketcap.com)
+- Morning Minute: AI Takes Aim at Bitcoin’s Cryptography (decrypt.co)
+- Bitcoin reclaims $46,000 and Ethereum $1,475 as $100 million in shorts liquidated (www.tradingview.com)
+- Bitcoin Loss-Linked Deposits Total 14,600 BTC on Binance as 29,077 BTC Leave Exchanges (coinmarketcap.com)
+- Kaiyi Zhang releases AI-assisted elliptic curve attack he says is slower than existing methods (www.tradingview.com)
+- Ethereum Foundation Reveals New Bitcoin and Ethereum Security Threat (coinmarketcap.com)
+- Fortitude CEO Ties Zcash Interest to Privacy and Quantum Concerns (tokenpost.com)
+- Bitcoin Price Prediction: BTC Reclaims $45,000, but Is the Bottom Really In? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 15:47 | 45,502 | 67% | 0.00712 |
 | 12-17 14:47 | 45,276 | 67% | 0.00666 |
 | 12-17 13:47 | 45,445 | 67% | 0.00777 |
 | 12-17 12:47 | 45,651 | 67% | 0.00753 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 18:47 | 43,042 | 67% | 0.00476 |
 | 12-16 17:47 | 42,959 | 67% | 0.00338 |
 | 12-16 16:47 | 42,646 | 67% | 0.00422 |
-| 12-16 15:47 | 42,823 | 67% | 0.00387 |
