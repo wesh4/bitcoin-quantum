@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 03:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,787
+- BTC: $45,030
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00575
-- Open interest: $291.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00587
+- Open interest: $289.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 130 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 131 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test (finance.yahoo.com)
+- Matt Corallo Says Bitcoin Theft Could Have a Limited Economic Target (tokenpost.com)
+- Valour Launches DVIO Certificate Covering Up to 50 Crypto Assets (tokenpost.com)
+- Robinhood Trust Bank Filed to Hold Your Bitcoin (BTC), Joining 14 in Line (coinmarketcap.com)
 - SEC Staff Statement Addresses DeFi Lending Without a Controlling Party (coinmarketcap.com)
+- Strategy CEO Says Fear Has Discounted Bitcoin and Cites Four-Year Cycle Binance News on Binance Square (www.binance.com)
+- Bitcoin’s 2024 Cycle Had the Smallest Day-969 Drawdown in Four Cycles (tokenpost.com)
 - Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of 'Real Risk' (news.bitcoin.com)
-- GBTC drives $22.9 million outflow from US spot Bitcoin ETFs on December 16 (coinmarketcap.com)
-- Tether (USD₮) Surpasses Ethereum to Become the World’s Second-Largest Digital Asset (tokenpost.com)
-- Kalshi Traders Price 46% Chance Bitcoin Hits $25,000 Before $100,000 (tokenpost.com)
-- SEC Waives Delay for Nasdaq Rule Change Covering Proposed GraniteShares 3x Crypto ETPs (coinmarketcap.com)
-- Drift Foundation keeps chasing hack funds after Velocity shutdown leaves $295M plan dead (coinmarketcap.com)
-- U.S. Stocks Rebound on Semiconductor Optimism; Stronger Dollar Weighs on Gold and Bitcoin Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 03:47 | 45,030 | 66% | 0.00587 |
 | 12-17 02:47 | 44,787 | 66% | 0.00575 |
 | 12-17 01:47 | 45,086 | 66% | 0.00509 |
 | 12-17 00:47 | 44,430 | 66% | 0.00538 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 06:47 | 44,377 | 66% | 0.00398 |
 | 12-16 05:47 | 44,851 | 66% | 0.00421 |
 | 12-16 04:47 | 44,885 | 66% | 0.00395 |
-| 12-16 03:47 | 44,728 | 66% | 0.00391 |
