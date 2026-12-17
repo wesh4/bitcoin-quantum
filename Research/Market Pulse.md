@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,186
+- BTC: $46,090
 - Crowd sentiment (LunarCrush): 68% (neutral)
-- Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00642
-- Open interest: $289.8B
+- Galaxy score: 75
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00631
+- Open interest: $290.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 145 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 146 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- FASB targets crypto lending and wrapped token reporting (crypto.news)
-- Glassnode data shows roughly 30% of Bitcoin supply sits in quantum-exposed addresses (www.tradingview.com)
-- Crypto advocacy groups shift toward education and bipartisan outreach after US midterms (www.tradingview.com)
-- US spot Bitcoin ETF net withdrawals surpass $1 billion in five days (coinmarketcap.com)
-- Bitcoin rises 7.4% as tech stocks rally and dollar slips (www.tradingview.com)
-- What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now? (finance.yahoo.com)
-- Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off (news.bitcoin.com)
+- Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low (news.bitcoin.com)
+- Bitcoin’s 7.1M exposed BTC: Tangem explains $16B attack cost (crypto.news)
+- Bitcoin’s 7.1 million exposed BTC: Why breaking one key could cost billions (coinmarketcap.com)
+- Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide (coinmarketcap.com)
+- Bitcoin posts near-8% bounce while fear index stays at extreme lows (www.tradingview.com)
+- Bitcoin rises 4.9% as traders close short positions, analyst says (www.tradingview.com)
+- Bitcoin's Quantum-Exposed Supply Falls 1.07 Million BTC in 30 Days (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 18:48 | 46,090 | 68% | 0.00631 |
 | 12-17 17:47 | 46,186 | 68% | 0.00642 |
 | 12-17 16:47 | 45,603 | 67% | 0.00645 |
 | 12-17 15:47 | 45,502 | 67% | 0.00712 |
@@ -52,4 +53,3 @@ None listed.
 | 12-16 21:47 | 43,986 | 67% | 0.00496 |
 | 12-16 20:47 | 43,767 | 67% | 0.00525 |
 | 12-16 19:47 | 43,620 | 67% | 0.00499 |
-| 12-16 18:47 | 43,042 | 67% | 0.00476 |
