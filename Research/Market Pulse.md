@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,086
+- BTC: $44,787
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00509
-- Open interest: $287.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00575
+- Open interest: $291.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 129 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 130 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Ledger CTO Says New Algorithm Is Not a Practical Threat to Bitcoin (tokenpost.com)
-- U.S. Spot Bitcoin ETFs Post $22.9M Outflow as GBTC Leads (tokenpost.com)
-- Jim Cramer blames a 'double whammy' for crypto stocks' slide (finance.yahoo.com)
-- Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? (finance.yahoo.com)
-- Bitcoin Holders Move 919,000 BTC Away From Quantum-Vulnerable Addresses (coinmarketcap.com)
-- Crypto Liquidations Reach $249.7 Million as Longs Bear Most Losses (tokenpost.com)
-- Ki Young Ju Says Bitcoin Mining Costs Could Reach $124,000 (tokenpost.com)
-- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Hold Bitcoin (BTC) 88% Short, Up From 63% Last Evening (tokenpost.com)
+- SEC Staff Statement Addresses DeFi Lending Without a Controlling Party (coinmarketcap.com)
+- Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of 'Real Risk' (news.bitcoin.com)
+- GBTC drives $22.9 million outflow from US spot Bitcoin ETFs on December 16 (coinmarketcap.com)
+- Tether (USD₮) Surpasses Ethereum to Become the World’s Second-Largest Digital Asset (tokenpost.com)
+- Kalshi Traders Price 46% Chance Bitcoin Hits $25,000 Before $100,000 (tokenpost.com)
+- SEC Waives Delay for Nasdaq Rule Change Covering Proposed GraniteShares 3x Crypto ETPs (coinmarketcap.com)
+- Drift Foundation keeps chasing hack funds after Velocity shutdown leaves $295M plan dead (coinmarketcap.com)
+- U.S. Stocks Rebound on Semiconductor Optimism; Stronger Dollar Weighs on Gold and Bitcoin Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 02:47 | 44,787 | 66% | 0.00575 |
 | 12-17 01:47 | 45,086 | 66% | 0.00509 |
 | 12-17 00:47 | 44,430 | 66% | 0.00538 |
 | 12-16 23:47 | 43,942 | 66% | 0.00564 |
@@ -53,4 +54,3 @@ None listed.
 | 12-16 05:47 | 44,851 | 66% | 0.00421 |
 | 12-16 04:47 | 44,885 | 66% | 0.00395 |
 | 12-16 03:47 | 44,728 | 66% | 0.00391 |
-| 12-16 00:47 | 44,506 | 66% | 0.00749 |
