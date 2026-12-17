@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 22:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,712
+- BTC: $44,674
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00689
-- Open interest: $282.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00687
+- Open interest: $280.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 150 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 48% of 151 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Mining in 2027: Is Solo Mining a Viable Alternative to Mining Pools? (coinmarketcap.com)
-- Nic Carter: Cryptography’s Golden Age Is Ending (coinmarketcap.com)
-- North Korean Hackers’ Record $8B Haul, AI IPOs Could Hit Crypto: Asia Express (cointelegraph.com)
-- What Is Eric Trump's Net Worth in 2026? How He Lost Nearly $1 Billion in Crypto Wealth (www.weex.com)
-- Blockhouse, Falcon join hands to offer Bitcoin-denominated strategies in tokenized markets (finance.yahoo.com)
-- The Ethereum Foundation reportedly discovers ‘devastating attack’ on elliptic curve cryptography (cryptobriefing.com)
-- Mercado Bitcoin resumes withdrawals for 188 cryptocurrencies after $49 million hack (coinmarketcap.com)
-- XRP Crushes Ethereum in South Korea, Official Data Shows (u.today)
+- Pantera Warns AI Math Advances Could Pressure Blockchain Cryptography (tokenpost.com)
+- AI and quantum advances shorten cryptography response window, with Bitcoin less exposed to some risks (tokenpost.com)
+- BitHedge Founder Says Real Estate Stress May Shift Capital to Bitcoin (tokenpost.com)
+- DOJ Hits Jack Dorsey's Block With $964 Million Criminal Resolution (news.bitcoin.com)
+- Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development (finance.yahoo.com)
+- Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor (decrypt.co)
+- Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 23:48 | 44,674 | 69% | 0.00687 |
 | 12-17 22:47 | 45,712 | 69% | 0.00689 |
 | 12-17 21:47 | 45,893 | 69% | 0.00647 |
 | 12-17 20:47 | 46,110 | 69% | 0.00699 |
@@ -53,4 +53,3 @@ None listed.
 | 12-17 02:47 | 44,787 | 66% | 0.00575 |
 | 12-17 01:47 | 45,086 | 66% | 0.00509 |
 | 12-17 00:47 | 44,430 | 66% | 0.00538 |
-| 12-16 23:47 | 43,942 | 66% | 0.00564 |
