@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,929
-- Crowd sentiment (LunarCrush): 68% (neutral)
+- BTC: $46,110
+- Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00686
-- Open interest: $285.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00699
+- Open interest: $286.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 147 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 148 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Binance News Binance Sets Post-Quantum Roadmap: System Upgrades by January 31, Cold Wallets by End of March 2027 Binance News on Binance Square (www.binance.com)
-- Bitcoin Trades at $46,162 as ETF Outflows Reverse (tokenpost.com)
-- Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding (www.tradingview.com)
-- Bitcoin's computing power is turning into a market of its own (finance.yahoo.com)
-- Bulls See Reasons for BTC Optimism Into 2027 as Bitcoin Reclaims $46,000 (coinmarketcap.com)
-- Russia Advances Stablecoin VAT Exemption as Brazil Passes Asset Safeguards (tokenpost.com)
-- Ethereum crowd optimism climbs to highest level since July, Santiment data shows (www.tradingview.com)
-- The SEC Just Blessed DeFi Lending—Without Writing a Rule (decrypt.co)
+- Russia and Brazil advance crypto tax and custody bills (crypto.news)
+- Crypto bills in Russia and Brazil target 22% tax and investor funds (coinmarketcap.com)
+- Bitcoin slips 12 places on the Roundtable 100 (finance.yahoo.com)
+- JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears (www.tradingview.com)
+- CZ Says He Bought Bitcoin Almost Daily for Nearly a Month (tokenpost.com)
+- Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack (decrypt.co)
+- Bitcoin sell-off deepens on cryptography fears as Corva sees market near bottom (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 20:47 | 46,110 | 69% | 0.00699 |
 | 12-17 19:47 | 45,929 | 68% | 0.00686 |
 | 12-17 18:48 | 46,090 | 68% | 0.00631 |
 | 12-17 17:47 | 46,186 | 68% | 0.00642 |
@@ -53,4 +53,3 @@ None listed.
 | 12-16 23:47 | 43,942 | 66% | 0.00564 |
 | 12-16 22:47 | 44,026 | 67% | 0.00560 |
 | 12-16 21:47 | 43,986 | 67% | 0.00496 |
-| 12-16 20:47 | 43,767 | 67% | 0.00525 |
