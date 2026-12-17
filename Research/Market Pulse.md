@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,090
+- BTC: $45,929
 - Crowd sentiment (LunarCrush): 68% (neutral)
-- Galaxy score: 75
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00631
-- Open interest: $290.4B
+- Galaxy score: 63
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00686
+- Open interest: $285.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 146 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 147 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low (news.bitcoin.com)
-- Bitcoin’s 7.1M exposed BTC: Tangem explains $16B attack cost (crypto.news)
-- Bitcoin’s 7.1 million exposed BTC: Why breaking one key could cost billions (coinmarketcap.com)
-- Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide (coinmarketcap.com)
-- Bitcoin posts near-8% bounce while fear index stays at extreme lows (www.tradingview.com)
-- Bitcoin rises 4.9% as traders close short positions, analyst says (www.tradingview.com)
-- Bitcoin's Quantum-Exposed Supply Falls 1.07 Million BTC in 30 Days (tokenpost.com)
+- Binance News Binance Sets Post-Quantum Roadmap: System Upgrades by January 31, Cold Wallets by End of March 2027 Binance News on Binance Square (www.binance.com)
+- Bitcoin Trades at $46,162 as ETF Outflows Reverse (tokenpost.com)
+- Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding (www.tradingview.com)
+- Bitcoin's computing power is turning into a market of its own (finance.yahoo.com)
+- Bulls See Reasons for BTC Optimism Into 2027 as Bitcoin Reclaims $46,000 (coinmarketcap.com)
+- Russia Advances Stablecoin VAT Exemption as Brazil Passes Asset Safeguards (tokenpost.com)
+- Ethereum crowd optimism climbs to highest level since July, Santiment data shows (www.tradingview.com)
+- The SEC Just Blessed DeFi Lending—Without Writing a Rule (decrypt.co)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 19:47 | 45,929 | 68% | 0.00686 |
 | 12-17 18:48 | 46,090 | 68% | 0.00631 |
 | 12-17 17:47 | 46,186 | 68% | 0.00642 |
 | 12-17 16:47 | 45,603 | 67% | 0.00645 |
@@ -52,4 +54,3 @@ None listed.
 | 12-16 22:47 | 44,026 | 67% | 0.00560 |
 | 12-16 21:47 | 43,986 | 67% | 0.00496 |
 | 12-16 20:47 | 43,767 | 67% | 0.00525 |
-| 12-16 19:47 | 43,620 | 67% | 0.00499 |
