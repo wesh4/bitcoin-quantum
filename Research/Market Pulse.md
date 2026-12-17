@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,603
-- Crowd sentiment (LunarCrush): 67% (neutral)
+- BTC: $46,186
+- Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00645
-- Open interest: $290.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00642
+- Open interest: $289.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 144 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 145 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography (decrypt.co)
-- Bitcoin Needs a Break Above $51,000 to Confirm a Double Bottom (tokenpost.com)
-- Crypto Theft Hits Record $10B in 2026 as 350 Attacks Shake Industry (finance.yahoo.com)
-- Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million (www.tradingview.com)
-- Bitcoin Proposal Adds Post-Quantum Spending Paths (tokenpost.com)
-- Binance’s $2 Billion USD1 Deal Draws Fresh Bitcoin Conversion Claims (coinmarketcap.com)
-- Before the bell: Bitcoin bounces, but fund money keeps heading out (finance.yahoo.com)
-- CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT (www.tradingview.com)
+- FASB targets crypto lending and wrapped token reporting (crypto.news)
+- Glassnode data shows roughly 30% of Bitcoin supply sits in quantum-exposed addresses (www.tradingview.com)
+- Crypto advocacy groups shift toward education and bipartisan outreach after US midterms (www.tradingview.com)
+- US spot Bitcoin ETF net withdrawals surpass $1 billion in five days (coinmarketcap.com)
+- Bitcoin rises 7.4% as tech stocks rally and dollar slips (www.tradingview.com)
+- What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now? (finance.yahoo.com)
+- Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 17:47 | 46,186 | 68% | 0.00642 |
 | 12-17 16:47 | 45,603 | 67% | 0.00645 |
 | 12-17 15:47 | 45,502 | 67% | 0.00712 |
 | 12-17 14:47 | 45,276 | 67% | 0.00666 |
@@ -53,4 +53,3 @@ None listed.
 | 12-16 20:47 | 43,767 | 67% | 0.00525 |
 | 12-16 19:47 | 43,620 | 67% | 0.00499 |
 | 12-16 18:47 | 43,042 | 67% | 0.00476 |
-| 12-16 17:47 | 42,959 | 67% | 0.00338 |
