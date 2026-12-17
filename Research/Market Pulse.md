@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-17 09:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,188
+- BTC: $44,948
 - Crowd sentiment (LunarCrush): 66% (bearish)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00770
-- Open interest: $287.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00757
+- Open interest: $284.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 136 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 137 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Ethereum ETF outflows reach $12 million, Grayscale leads redemptions (coinmarketcap.com)
-- Bitcoin Reclaims $45K on US-China Chip Export Optimism (cointelegraph.com)
-- Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (www.tradingview.com)
-- Bitcoin Rebounded 5.7% as Short Covering Helped Drive Move (tokenpost.com)
-- Hacked off: 2026 a year in crypto crime like none before it (coingeek.com)
-- Société Générale adopts EURCV stablecoin for internal treasury operations (coinmarketcap.com)
+- Bitcoin rebounds above $45,000 as tech stocks surge and US-China chip talks progress (coinmarketcap.com)
+- Bitcoin’s 32-Bit Timestamp Format Reaches Its Limit in 2106 (tokenpost.com)
+- Is this the end of Bitcoin? What the latest selloff is telling us (coinmarketcap.com)
+- Bitcoin (BTC) ETF Outflows Hit a Record $7.83 Billion Since November (coinmarketcap.com)
+- Cardano-Bitcoin Trading Volume on Binance Reaches 21-Month High (tokenpost.com)
+- Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? (coinmarketcap.com)
+- BTC Bettors Cut $25K Odds to 46% From 60%, but Still Doubt a $100K Run (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-17 09:47 | 44,948 | 66% | 0.00757 |
 | 12-17 08:47 | 45,188 | 66% | 0.00770 |
 | 12-17 07:48 | 45,206 | 66% | 0.00778 |
 | 12-17 06:48 | 45,131 | 66% | 0.00745 |
@@ -51,4 +53,3 @@ None listed.
 | 12-16 12:47 | 44,196 | 67% | 0.00424 |
 | 12-16 11:47 | 43,894 | 67% | 0.00393 |
 | 12-16 10:47 | 43,598 | 67% | 0.00367 |
-| 12-16 09:48 | 43,838 | 67% | 0.00373 |
