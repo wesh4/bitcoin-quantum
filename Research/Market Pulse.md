@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,179
+- BTC: $45,318
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00675
-- Open interest: $280.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00644
+- Open interest: $279.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 152 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 153 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14% Binance News on Binance Square (www.binance.com)
-- Bitcoin fund pairs commercial property collateral with downside protection (tokenpost.com)
-- Pieter Wuille Proposes Waystone Bitcoin Signature Upgrade (tokenpost.com)
-- Block Agrees to $964M Settlement Over Cash App AML Failures (cointelegraph.com)
-- Block agrees to $964M penalty over Cash App anti-money laundering failures (coinmarketcap.com)
-- Riot, IREN and Core Scientific: Could Bitcoin Miners Eventually Abandon AI? (coinmarketcap.com)
-- Bitcoin Developer Pieter Wuille Proposes Waystone Upgrade With Post-Quantum and Hybrid Signatures Binance News on Binance Square (www.binance.com)
-- Why Arizona's Bitcoin reserve push feels like déjà vu (finance.yahoo.com)
+- Riot and IREN pivot to AI, but Bitcoin mining profitability could rebound after 2028 (coinmarketcap.com)
+- Bitcoin could fall further before Fed cuts rates, Joe Consorti says (tokenpost.com)
+- Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients (finance.yahoo.com)
+- Trezor Commits to Critical Security Updates for All Devices Through 2036 (tokenpost.com)
+- Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack (finance.yahoo.com)
+- BitHedge’s Daniel Holbrook says real estate distress may fuel Bitcoin inflows (coinmarketcap.com)
+- SEC Staff: Bitcoin (BTC), Ether DEFI Lending Pools Aren't Securities (coinmarketcap.com)
+- Bitcoin Reaches $46,296 as Short Liquidations Top $193 Million (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 01:47 | 45,318 | 70% | 0.00644 |
 | 12-18 00:48 | 45,179 | 70% | 0.00675 |
 | 12-17 23:48 | 44,674 | 69% | 0.00687 |
 | 12-17 22:47 | 45,712 | 69% | 0.00689 |
@@ -53,4 +54,3 @@ None listed.
 | 12-17 04:47 | 45,044 | 66% | 0.00737 |
 | 12-17 03:47 | 45,030 | 66% | 0.00587 |
 | 12-17 02:47 | 44,787 | 66% | 0.00575 |
-| 12-17 01:47 | 45,086 | 66% | 0.00509 |
