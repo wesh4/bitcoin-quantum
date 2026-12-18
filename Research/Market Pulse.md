@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,748
+- BTC: $44,817
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00521
-- Open interest: $276.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00386
+- Open interest: $277.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 157 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 158 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In (coinmarketcap.com)
-- Bitcoin ETFs Record $89.4 Million in Outflows as Ether Funds Gain (tokenpost.com)
-- Scallop Opens Public Beta for Perpetuals Trading With 20x Leverage (tokenpost.com)
-- Dormant Wallet Moves About 15,700 BTC After Nearly 8 Years, Some Possibly Sold Through Paxos-Linked Address Binance News on Binance Square (www.binance.com)
-- Glassnode Puts a $36K to $39K Target on Bitcoin for the Coming Weeks (coinmarketcap.com)
-- Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback (www.tradingview.com)
-- Coinbase Tightens Account Security as AI Makes Phishing Harder to Spot (news.bitcoin.com)
-- Anchorage Digital warns crypto holders to check post-quantum exposure before 2027 (coinmarketcap.com)
+- ECB and BOJ Raise Rates as Bank of England Holds, Signaling a More Fragmented Global Policy Outlook Binance News on Binance Square (www.binance.com)
+- Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks (www.tradingview.com)
+- Bitcoin price loses $45K again: Has the market bottomed yet? (crypto.news)
+- Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them (www.tradingview.com)
+- Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors (finance.yahoo.com)
+- Crypto Theft Hits $10 Billion in 2026: Key Causes and User Risks (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 06:48 | 44,817 | 70% | 0.00386 |
 | 12-18 05:48 | 44,748 | 70% | 0.00521 |
 | 12-18 04:48 | 44,571 | 70% | 0.00583 |
 | 12-18 03:47 | 44,598 | 70% | 0.00680 |
@@ -53,4 +52,3 @@ None listed.
 | 12-17 09:47 | 44,948 | 66% | 0.00757 |
 | 12-17 08:47 | 45,188 | 66% | 0.00770 |
 | 12-17 07:48 | 45,206 | 66% | 0.00778 |
-| 12-17 06:48 | 45,131 | 66% | 0.00745 |
