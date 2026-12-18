@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,847
+- BTC: $45,650
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00565
-- Open interest: $287.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00680
+- Open interest: $288.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 170 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 171 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Bitcoin whale moves $23M in BTC after 15 years (crypto.news)
+- Bitcoin whale wakes after 15 years to move $23M, but is it selling? (coinmarketcap.com)
+- Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion (cryptoslate.com)
+- Fed Officials Signal More 2027 Rate Hikes to Fight Inflation (news.bitcoin.com)
 - VanEck Identifies Bitcoin's Next Major Catalyst for January 2027 (coinmarketcap.com)
+- Dormant Bitcoin address holding 3,140 BTC moves after 10.8 years (www.tradingview.com)
 - Bitcoin price rebounds after 12.7% selloff: can BTC reclaim $50K? (coinmarketcap.com)
-- Bitcoin price rebounds: can BTC reclaim $50K? (crypto.news)
-- Scaramucci predicts Bitcoin may hit $75,000 by 2027, outlines key price levels (coinmarketcap.com)
-- Anchorage Digital says it moved real Bitcoin through a quantum-resistant vault (www.tradingview.com)
-- Expert to XRP Holders: Did You Miss It? Explains What Comes Next (coinmarketcap.com)
-- Your broker could hold Bitcoin, but not protect it like stocks (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 19:48 | 45,650 | 69% | 0.00680 |
 | 12-18 18:48 | 45,847 | 69% | 0.00565 |
 | 12-18 17:48 | 45,668 | 69% | 0.00572 |
 | 12-18 16:48 | 45,652 | 69% | 0.00453 |
@@ -52,4 +53,3 @@ None listed.
 | 12-17 22:47 | 45,712 | 69% | 0.00689 |
 | 12-17 21:47 | 45,893 | 69% | 0.00647 |
 | 12-17 20:47 | 46,110 | 69% | 0.00699 |
-| 12-17 19:47 | 45,929 | 68% | 0.00686 |
