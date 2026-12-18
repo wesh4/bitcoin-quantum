@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,602
+- BTC: $44,493
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00291
-- Open interest: $276.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00346
+- Open interest: $278.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 160 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 161 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Jack Dorsey’s Block to Pay $964 Million Over Cash App Money Laundering Failures (coinmarketcap.com)
-- Bitcoin Bulls Torch $399M in Shorts as Kalshi Bets $100K Beats $25K (news.bitcoin.com)
-- Tracked Exchange Stablecoin Reserves Fall 22.4% From October 2025 (tokenpost.com)
-- Ether reclaims second spot by market value as Bitcoin falls below $45,000 (coinmarketcap.com)
-- Crypto Price Update – Bitcoin Slips Below $45K as Ethereum and XRP Post Gains (coinmarketcap.com)
-- Scallop opens Sui perps beta with Nvidia, SpaceX and gold markets (coinmarketcap.com)
+- US spot Bitcoin ETFs see $89.4 million net outflow as institutional demand weakens (coinmarketcap.com)
+- Kevin O’Leary Warns Bitcoin Could Fall Further as Two Major Risks Threaten Institutional Demand (coinmarketcap.com)
+- Block Signs Three-Year DOJ Deal Over Cash App AML Charge (tokenpost.com)
+- Bitcoin Trades at $44,629 as Treasury Yields Approach 5% (tokenpost.com)
+- This rebound after the CPI release can easily create a visual illusion; this rise is most likely a fund-induce (www.okx.com)
+- $WLFI WLFI Evening Briefing (2026-12-16 20:00) Summary: The core focus today is the Senate Banking Committee's (www.okx.com)
+- Bitcoin ETFs Bleed $89 Million as BTC Price Faces Fresh Pressure (coinmarketcap.com)
+- Kevin O’Leary warns: Quantum computing and US regulations weigh on Bitcoin demand (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 09:48 | 44,493 | 69% | 0.00346 |
 | 12-18 08:48 | 44,602 | 69% | 0.00291 |
 | 12-18 07:48 | 44,837 | 70% | 0.00332 |
 | 12-18 06:48 | 44,817 | 70% | 0.00386 |
@@ -51,4 +54,3 @@ None listed.
 | 12-17 12:47 | 45,651 | 67% | 0.00753 |
 | 12-17 11:47 | 45,672 | 66% | 0.00827 |
 | 12-17 10:47 | 45,402 | 66% | 0.00784 |
-| 12-17 09:47 | 44,948 | 66% | 0.00757 |
