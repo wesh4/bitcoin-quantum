@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-17 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,674
-- Crowd sentiment (LunarCrush): 69% (bullish)
+- BTC: $45,179
+- Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00687
-- Open interest: $280.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00675
+- Open interest: $280.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 48% of 151 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 152 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Pantera Warns AI Math Advances Could Pressure Blockchain Cryptography (tokenpost.com)
-- AI and quantum advances shorten cryptography response window, with Bitcoin less exposed to some risks (tokenpost.com)
-- BitHedge Founder Says Real Estate Stress May Shift Capital to Bitcoin (tokenpost.com)
-- DOJ Hits Jack Dorsey's Block With $964 Million Criminal Resolution (news.bitcoin.com)
-- Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development (finance.yahoo.com)
-- Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor (decrypt.co)
-- Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures (finance.yahoo.com)
+- Wall Street Surges as AI Optimism Fuels Tech Rally; Nasdaq Jumps 4.14% Binance News on Binance Square (www.binance.com)
+- Bitcoin fund pairs commercial property collateral with downside protection (tokenpost.com)
+- Pieter Wuille Proposes Waystone Bitcoin Signature Upgrade (tokenpost.com)
+- Block Agrees to $964M Settlement Over Cash App AML Failures (cointelegraph.com)
+- Block agrees to $964M penalty over Cash App anti-money laundering failures (coinmarketcap.com)
+- Riot, IREN and Core Scientific: Could Bitcoin Miners Eventually Abandon AI? (coinmarketcap.com)
+- Bitcoin Developer Pieter Wuille Proposes Waystone Upgrade With Post-Quantum and Hybrid Signatures Binance News on Binance Square (www.binance.com)
+- Why Arizona's Bitcoin reserve push feels like déjà vu (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 00:48 | 45,179 | 70% | 0.00675 |
 | 12-17 23:48 | 44,674 | 69% | 0.00687 |
 | 12-17 22:47 | 45,712 | 69% | 0.00689 |
 | 12-17 21:47 | 45,893 | 69% | 0.00647 |
@@ -52,4 +54,3 @@ None listed.
 | 12-17 03:47 | 45,030 | 66% | 0.00587 |
 | 12-17 02:47 | 44,787 | 66% | 0.00575 |
 | 12-17 01:47 | 45,086 | 66% | 0.00509 |
-| 12-17 00:47 | 44,430 | 66% | 0.00538 |
