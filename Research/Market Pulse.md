@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,493
+- BTC: $44,626
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00346
-- Open interest: $278.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00402
+- Open interest: $276.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 161 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 162 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- US spot Bitcoin ETFs see $89.4 million net outflow as institutional demand weakens (coinmarketcap.com)
-- Kevin O’Leary Warns Bitcoin Could Fall Further as Two Major Risks Threaten Institutional Demand (coinmarketcap.com)
-- Block Signs Three-Year DOJ Deal Over Cash App AML Charge (tokenpost.com)
-- Bitcoin Trades at $44,629 as Treasury Yields Approach 5% (tokenpost.com)
-- This rebound after the CPI release can easily create a visual illusion; this rise is most likely a fund-induce (www.okx.com)
-- $WLFI WLFI Evening Briefing (2026-12-16 20:00) Summary: The core focus today is the Senate Banking Committee's (www.okx.com)
-- Bitcoin ETFs Bleed $89 Million as BTC Price Faces Fresh Pressure (coinmarketcap.com)
-- Kevin O’Leary warns: Quantum computing and US regulations weigh on Bitcoin demand (coinmarketcap.com)
+- Saylor's Strategy Jumps 9.6% and Outtrades Robinhood Despite $26B Loss (news.bitcoin.com)
+- Bitcoin Long-Term Holders Reported to Post Worst Loss Pace Since FTX in First 16 Days of December (coinmarketcap.com)
+- Can Buying XRP Make You a Millionaire One Day? (finance.yahoo.com)
+- FBI exposes North Korean fake crypto job scam as thefts near $8 billion (crypto.news)
+- Bank of Japan Raises Rates to 1.5% as Yen Carry Trade Risks Put Crypto on Alert (coinmarketcap.com)
+- Elon Musk is now worth more than all Bitcoin in the world (finbold.com)
+- Bitcoin Developers Unveil ‘Waystone’ to Counter Quantum Threats (cointelegraph.com)
+- Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 10:48 | 44,626 | 69% | 0.00402 |
 | 12-18 09:48 | 44,493 | 69% | 0.00346 |
 | 12-18 08:48 | 44,602 | 69% | 0.00291 |
 | 12-18 07:48 | 44,837 | 70% | 0.00332 |
@@ -53,4 +54,3 @@ None listed.
 | 12-17 13:47 | 45,445 | 67% | 0.00777 |
 | 12-17 12:47 | 45,651 | 67% | 0.00753 |
 | 12-17 11:47 | 45,672 | 66% | 0.00827 |
-| 12-17 10:47 | 45,402 | 66% | 0.00784 |
