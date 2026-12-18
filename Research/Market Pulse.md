@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,931
+- BTC: $45,652
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00503
-- Open interest: $278.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00453
+- Open interest: $285.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 167 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 168 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Bitcoin ETFs Lose $1.15B in Six Days as Ethereum Draws Capital (coinmarketcap.com)
-- Hyperliquid's Bitcoin whales have held net short positions for 86 days, CryptoQuant says (www.tradingview.com)
-- Banking giant sets Bitcoin price target for 2027 (finbold.com)
-- Bitcoin 30-day realized losses surge to 1.49 million BTC, highest since 2011 (coinmarketcap.com)
-- Ali Martinez Cites Four Bitcoin Metrics as Possible Cycle-Bottom Signals (tokenpost.com)
-- USDT Transfer to Bitfinex Leads $685.2 Million in Crypto Moves (tokenpost.com)
-- 4 Reasons Why Bitcoin (BTC) Has Already Bottomed: Analyst (coinmarketcap.com)
-- Ethereum Foundation Goes Into 'War Mode' on Quantum as ETH Holds Above $1,400 (coinmarketcap.com)
+- Bitcoin Continues to Struggle at $45K, Altcoins Outperform, BOJ and ECB Hike Rates: Weekly Recap (coinmarketcap.com)
+- Ethereum(ETH) Surpasses 1,500 USDT with a 2.30% Increase in 24 Hours Binance News on Binance Square (www.binance.com)
+- ETH/BTC Ratio Reaches Nearly Three-Month High at 0.03287 (tokenpost.com)
+- Tokenization does not create liquidity, former DTCC digital assets chief says (tokenpost.com)
+- Bitcoin Migrations Put 789,000 BTC in Short-Term Holder Metrics (tokenpost.com)
+- Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low (finance.yahoo.com)
+- FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 16:48 | 45,652 | 69% | 0.00453 |
 | 12-18 15:48 | 44,931 | 69% | 0.00503 |
 | 12-18 14:48 | 45,122 | 69% | 0.00497 |
 | 12-18 13:48 | 44,050 | 69% | 0.00502 |
@@ -53,4 +53,3 @@ None listed.
 | 12-17 19:47 | 45,929 | 68% | 0.00686 |
 | 12-17 18:48 | 46,090 | 68% | 0.00631 |
 | 12-17 17:47 | 46,186 | 68% | 0.00642 |
-| 12-17 16:47 | 45,603 | 67% | 0.00645 |
