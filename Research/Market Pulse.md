@@ -3,35 +3,32 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,837
-- Crowd sentiment (LunarCrush): 70% (bullish)
+- BTC: $44,602
+- Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00332
-- Open interest: $277.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00291
+- Open interest: $276.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 159 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 160 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Fatwa DSN-MUI Jadi Referensi Kerangka Kripto Syariah OJK (coinmarketcap.com)
-- Ether Reclaims No. 2 Market-Cap Rank From USDT as Bitcoin Falls Below $45K Binance News on Binance Square (www.binance.com)
-- Ether Reclaims No. 2 Spot From USDT as Sentiment Improves (cointelegraph.com)
-- Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (coinmarketcap.com)
-- Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 (crypto.news)
-- Coinbase brings crypto, stock and gold futures to Australian traders (crypto.news)
-- Kevin O’Leary Names Bitcoin’s Two Biggest Problems (u.today)
+- Jack Dorsey’s Block to Pay $964 Million Over Cash App Money Laundering Failures (coinmarketcap.com)
+- Bitcoin Bulls Torch $399M in Shorts as Kalshi Bets $100K Beats $25K (news.bitcoin.com)
+- Tracked Exchange Stablecoin Reserves Fall 22.4% From October 2025 (tokenpost.com)
+- Ether reclaims second spot by market value as Bitcoin falls below $45,000 (coinmarketcap.com)
+- Crypto Price Update – Bitcoin Slips Below $45K as Ethereum and XRP Post Gains (coinmarketcap.com)
+- Scallop opens Sui perps beta with Nvidia, SpaceX and gold markets (coinmarketcap.com)
 
 ## Upcoming events
-- GENIUS Act Effective Date (18 January 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 08:48 | 44,602 | 69% | 0.00291 |
 | 12-18 07:48 | 44,837 | 70% | 0.00332 |
 | 12-18 06:48 | 44,817 | 70% | 0.00386 |
 | 12-18 05:48 | 44,748 | 70% | 0.00521 |
@@ -55,4 +52,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 50% of 159 hour
 | 12-17 11:47 | 45,672 | 66% | 0.00827 |
 | 12-17 10:47 | 45,402 | 66% | 0.00784 |
 | 12-17 09:47 | 44,948 | 66% | 0.00757 |
-| 12-17 08:47 | 45,188 | 66% | 0.00770 |
