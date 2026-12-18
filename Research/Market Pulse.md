@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 03:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,344
+- BTC: $44,598
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 46
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00696
-- Open interest: $276.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00680
+- Open interest: $276.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 154 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 155 hours (-0.2 SE from a coin flip).
 
 ## Headlines
+- XRP Overtakes Ethereum to Become South Korea’s Second-Largest Crypto Holding (coinmarketcap.com)
+- MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks (finance.yahoo.com)
+- Binance Adds Fiat Conversions as CZ Values BNB Holdings Above BTC (tokenpost.com)
 - BitGo CEO Outlines Three-Algorithm Wallet Proposal for AI and Quantum Risks (coinmarketcap.com)
+- Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone” (finance.yahoo.com)
 - Coinbase Launches Futures Trading for Australian Retail Investors (cointelegraph.com)
-- Coinbase joins OKX in offering retail perpetual futures in Australia (coinmarketcap.com)
-- Riot and IREN pivot to AI, but Bitcoin mining profitability could rebound after 2028 (coinmarketcap.com)
-- Bitcoin could fall further before Fed cuts rates, Joe Consorti says (tokenpost.com)
-- Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients (finance.yahoo.com)
-- Trezor Commits to Critical Security Updates for All Devices Through 2036 (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 03:47 | 44,598 | 70% | 0.00680 |
 | 12-18 02:48 | 44,344 | 70% | 0.00696 |
 | 12-18 01:47 | 45,318 | 70% | 0.00644 |
 | 12-18 00:48 | 45,179 | 70% | 0.00675 |
@@ -52,4 +52,3 @@ None listed.
 | 12-17 06:48 | 45,131 | 66% | 0.00745 |
 | 12-17 05:47 | 44,965 | 66% | 0.00749 |
 | 12-17 04:47 | 45,044 | 66% | 0.00737 |
-| 12-17 03:47 | 45,030 | 66% | 0.00587 |
