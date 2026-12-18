@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,650
-- Crowd sentiment (LunarCrush): 69% (bullish)
+- BTC: $45,499
+- Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00680
-- Open interest: $288.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00727
+- Open interest: $285.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 171 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 172 hours (-0.2 SE from a coin flip).
 
 ## Headlines
+- Lightning Labs urges urgent LND upgrade as AI speeds up security threats (coinmarketcap.com)
+- Cash App Begins Rolling Out Bitcoin Bill-Payment Feature Binance News on Binance Square (www.binance.com)
+- Hive CEO says efficient machines keep mining margin near 18% (finance.yahoo.com)
+- Kevin O'Leary goes from a $250,000 call to a $25,000 warning (finance.yahoo.com)
+- 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing? (finance.yahoo.com)
+- U.S. government pushes back against FTX founder's Supreme Court petition (finance.yahoo.com)
 - Bitcoin whale moves $23M in BTC after 15 years (crypto.news)
-- Bitcoin whale wakes after 15 years to move $23M, but is it selling? (coinmarketcap.com)
-- Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion (cryptoslate.com)
-- Fed Officials Signal More 2027 Rate Hikes to Fight Inflation (news.bitcoin.com)
-- VanEck Identifies Bitcoin's Next Major Catalyst for January 2027 (coinmarketcap.com)
-- Dormant Bitcoin address holding 3,140 BTC moves after 10.8 years (www.tradingview.com)
-- Bitcoin price rebounds after 12.7% selloff: can BTC reclaim $50K? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 20:48 | 45,499 | 70% | 0.00727 |
 | 12-18 19:48 | 45,650 | 69% | 0.00680 |
 | 12-18 18:48 | 45,847 | 69% | 0.00565 |
 | 12-18 17:48 | 45,668 | 69% | 0.00572 |
@@ -52,4 +53,3 @@ None listed.
 | 12-17 23:48 | 44,674 | 69% | 0.00687 |
 | 12-17 22:47 | 45,712 | 69% | 0.00689 |
 | 12-17 21:47 | 45,893 | 69% | 0.00647 |
-| 12-17 20:47 | 46,110 | 69% | 0.00699 |
