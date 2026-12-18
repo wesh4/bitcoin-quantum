@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,318
+- BTC: $44,344
 - Crowd sentiment (LunarCrush): 70% (bullish)
-- Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00644
-- Open interest: $279.8B
+- Galaxy score: 46
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00696
+- Open interest: $276.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 153 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 154 hours (-0.3 SE from a coin flip).
 
 ## Headlines
+- BitGo CEO Outlines Three-Algorithm Wallet Proposal for AI and Quantum Risks (coinmarketcap.com)
+- Coinbase Launches Futures Trading for Australian Retail Investors (cointelegraph.com)
+- Coinbase joins OKX in offering retail perpetual futures in Australia (coinmarketcap.com)
 - Riot and IREN pivot to AI, but Bitcoin mining profitability could rebound after 2028 (coinmarketcap.com)
 - Bitcoin could fall further before Fed cuts rates, Joe Consorti says (tokenpost.com)
 - Coinbase Stock In Focus After Crypto Loan Limits Expanded For Bigger Clients (finance.yahoo.com)
 - Trezor Commits to Critical Security Updates for All Devices Through 2036 (tokenpost.com)
-- Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack (finance.yahoo.com)
-- BitHedge’s Daniel Holbrook says real estate distress may fuel Bitcoin inflows (coinmarketcap.com)
-- SEC Staff: Bitcoin (BTC), Ether DEFI Lending Pools Aren't Securities (coinmarketcap.com)
-- Bitcoin Reaches $46,296 as Short Liquidations Top $193 Million (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 02:48 | 44,344 | 70% | 0.00696 |
 | 12-18 01:47 | 45,318 | 70% | 0.00644 |
 | 12-18 00:48 | 45,179 | 70% | 0.00675 |
 | 12-17 23:48 | 44,674 | 69% | 0.00687 |
@@ -53,4 +53,3 @@ None listed.
 | 12-17 05:47 | 44,965 | 66% | 0.00749 |
 | 12-17 04:47 | 45,044 | 66% | 0.00737 |
 | 12-17 03:47 | 45,030 | 66% | 0.00587 |
-| 12-17 02:47 | 44,787 | 66% | 0.00575 |
