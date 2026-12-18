@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,122
+- BTC: $44,931
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00497
-- Open interest: $278.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00503
+- Open interest: $278.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 166 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 167 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Monaco adopts crypto law letting approved banks advise clients on digital assets (www.tradingview.com)
-- Block Faces $964M Penalty Over Cash App Money Laundering Failures (coinmarketcap.com)
-- Bank of Japan Raises Interest Rate to 31-Year High of 1.5% (coinmarketcap.com)
-- Bitcoin Developers Drop Tripwire but Keep secp256k1 in Waystone Proposal (tokenpost.com)
-- Citi projects no net crypto ETF inflows in 2027, sets Bitcoin target at $72,597 (coinmarketcap.com)
-- JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’ (finance.yahoo.com)
-- Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes (www.tradingview.com)
-- Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows (www.tradingview.com)
+- Bitcoin ETFs Lose $1.15B in Six Days as Ethereum Draws Capital (coinmarketcap.com)
+- Hyperliquid's Bitcoin whales have held net short positions for 86 days, CryptoQuant says (www.tradingview.com)
+- Banking giant sets Bitcoin price target for 2027 (finbold.com)
+- Bitcoin 30-day realized losses surge to 1.49 million BTC, highest since 2011 (coinmarketcap.com)
+- Ali Martinez Cites Four Bitcoin Metrics as Possible Cycle-Bottom Signals (tokenpost.com)
+- USDT Transfer to Bitfinex Leads $685.2 Million in Crypto Moves (tokenpost.com)
+- 4 Reasons Why Bitcoin (BTC) Has Already Bottomed: Analyst (coinmarketcap.com)
+- Ethereum Foundation Goes Into 'War Mode' on Quantum as ETH Holds Above $1,400 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 15:48 | 44,931 | 69% | 0.00503 |
 | 12-18 14:48 | 45,122 | 69% | 0.00497 |
 | 12-18 13:48 | 44,050 | 69% | 0.00502 |
 | 12-18 12:48 | 44,431 | 69% | 0.00491 |
@@ -53,4 +54,3 @@ None listed.
 | 12-17 18:48 | 46,090 | 68% | 0.00631 |
 | 12-17 17:47 | 46,186 | 68% | 0.00642 |
 | 12-17 16:47 | 45,603 | 67% | 0.00645 |
-| 12-17 15:47 | 45,502 | 67% | 0.00712 |
