@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,668
+- BTC: $45,847
 - Crowd sentiment (LunarCrush): 69% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00572
-- Open interest: $287.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00565
+- Open interest: $287.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 169 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 170 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Bitcoin whale reportedly moves $23 million in BTC after 15 years of dormancy (www.tradingview.com)
-- Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million (news.bitcoin.com)
-- Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy (finance.yahoo.com)
-- JPMorgan Analysts Flag Record Short Interest in Bitcoin ETFs (tokenpost.com)
-- Coinbase drops AU10TIX after customer data breach (crypto.news)
-- Why Is Initia (INIT) Price Up This Week? Look at the Futures Market (finance.yahoo.com)
+- VanEck Identifies Bitcoin's Next Major Catalyst for January 2027 (coinmarketcap.com)
+- Bitcoin price rebounds after 12.7% selloff: can BTC reclaim $50K? (coinmarketcap.com)
+- Bitcoin price rebounds: can BTC reclaim $50K? (crypto.news)
+- Scaramucci predicts Bitcoin may hit $75,000 by 2027, outlines key price levels (coinmarketcap.com)
+- Anchorage Digital says it moved real Bitcoin through a quantum-resistant vault (www.tradingview.com)
+- Expert to XRP Holders: Did You Miss It? Explains What Comes Next (coinmarketcap.com)
+- Your broker could hold Bitcoin, but not protect it like stocks (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 18:48 | 45,847 | 69% | 0.00565 |
 | 12-18 17:48 | 45,668 | 69% | 0.00572 |
 | 12-18 16:48 | 45,652 | 69% | 0.00453 |
 | 12-18 15:48 | 44,931 | 69% | 0.00503 |
@@ -51,4 +53,3 @@ None listed.
 | 12-17 21:47 | 45,893 | 69% | 0.00647 |
 | 12-17 20:47 | 46,110 | 69% | 0.00699 |
 | 12-17 19:47 | 45,929 | 68% | 0.00686 |
-| 12-17 18:48 | 46,090 | 68% | 0.00631 |
