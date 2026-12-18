@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,804
+- BTC: $45,850
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00783
-- Open interest: $287.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00857
+- Open interest: $289.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 173 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 174 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Exposed Bitcoin supply drops by 1 million as exchanges act on cryptography risk (coinmarketcap.com)
-- Texas PUC Sets 15-Year Minimum Monthly Transmission Fees for Grid Projects (tokenpost.com)
-- Marty Bent Says AI and Quantum Fears Could Lead to Tighter Control (tokenpost.com)
-- 1 BTC to BRL: Live Exchange Rate WEEX (www.weex.com)
-- Saylor's Bitcoin Bet: From Predicting BTC's Death to Spending $64 Billion (coinmarketcap.com)
-- Texas Rejects Trump-Backed American Bitcoin’s Grid Fee Proposal (cointelegraph.com)
-- Texas adopts new power grid fees for Bitcoin miners, AI data centers (www.tradingview.com)
+- US Opens 401(k) Retirement Plans to Crypto: How Much Money Could Flow Into Bitcoin? (coinmarketcap.com)
+- Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring (coinmarketcap.com)
+- Binance Blocks KuCoin Transfers Under EU Russia Sanctions (cointelegraph.com)
+- Bitcoin Rises 8% After Trump Offers China More Chip Exports (tokenpost.com)
+- UTXO Management CIO says institutional inflows depend on Bitcoin quantum upgrade (coinmarketcap.com)
+- Crypto Liquidations Reach $32.91 Million in One Hour, 97% Shorts (tokenpost.com)
+- Bullish Plans Real-Time Stock Tokenization Bridge Following SEC No-Action Letter (news.bitcoin.com)
+- Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It (decrypt.co)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 22:48 | 45,850 | 70% | 0.00857 |
 | 12-18 21:47 | 45,804 | 70% | 0.00783 |
 | 12-18 20:48 | 45,499 | 70% | 0.00727 |
 | 12-18 19:48 | 45,650 | 69% | 0.00680 |
@@ -52,4 +54,3 @@ None listed.
 | 12-18 01:47 | 45,318 | 70% | 0.00644 |
 | 12-18 00:48 | 45,179 | 70% | 0.00675 |
 | 12-17 23:48 | 44,674 | 69% | 0.00687 |
-| 12-17 22:47 | 45,712 | 69% | 0.00689 |
