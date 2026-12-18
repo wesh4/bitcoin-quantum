@@ -3,31 +3,36 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-18 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-18 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,817
+- BTC: $44,837
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00386
-- Open interest: $277.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00332
+- Open interest: $277.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 158 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 159 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- ECB and BOJ Raise Rates as Bank of England Holds, Signaling a More Fragmented Global Policy Outlook Binance News on Binance Square (www.binance.com)
-- Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks (www.tradingview.com)
-- Bitcoin price loses $45K again: Has the market bottomed yet? (crypto.news)
-- Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them (www.tradingview.com)
-- Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors (finance.yahoo.com)
-- Crypto Theft Hits $10 Billion in 2026: Key Causes and User Risks (coinmarketcap.com)
+- Fatwa DSN-MUI Jadi Referensi Kerangka Kripto Syariah OJK (coinmarketcap.com)
+- Ether Reclaims No. 2 Market-Cap Rank From USDT as Bitcoin Falls Below $45K Binance News on Binance Square (www.binance.com)
+- Ether Reclaims No. 2 Spot From USDT as Sentiment Improves (cointelegraph.com)
+- Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (coinmarketcap.com)
+- Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 (crypto.news)
+- Coinbase brings crypto, stock and gold futures to Australian traders (crypto.news)
+- Kevin O’Leary Names Bitcoin’s Two Biggest Problems (u.today)
 
 ## Upcoming events
-None listed.
+- GENIUS Act Effective Date (18 January 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-18 07:48 | 44,837 | 70% | 0.00332 |
 | 12-18 06:48 | 44,817 | 70% | 0.00386 |
 | 12-18 05:48 | 44,748 | 70% | 0.00521 |
 | 12-18 04:48 | 44,571 | 70% | 0.00583 |
@@ -51,4 +56,3 @@ None listed.
 | 12-17 10:47 | 45,402 | 66% | 0.00784 |
 | 12-17 09:47 | 44,948 | 66% | 0.00757 |
 | 12-17 08:47 | 45,188 | 66% | 0.00770 |
-| 12-17 07:48 | 45,206 | 66% | 0.00778 |
