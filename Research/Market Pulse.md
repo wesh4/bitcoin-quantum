@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,183
+- BTC: $46,782
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00689
-- Open interest: $260.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00704
+- Open interest: $259.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 192 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 193 hours (+0.2 SE from a coin flip).
 
 ## Headlines
-- Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In (coinmarketcap.com)
-- Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills (cryptoslate.com)
-- Bitcoin Price Prediction: Could BTC Fall to $30,000 Before Recovering in 2027? (coinmarketcap.com)
-- Bitcoin Exchange Flows Reverse to a 5,258 BTC Net Outflow (tokenpost.com)
-- Could Marco Rubio Be a Better Crypto President Than Trump in 2029? (finance.yahoo.com)
-- Spot Bitcoin ETFs log $7.55 billion in net outflows in 2026 (cryptobriefing.com)
-- Morgan Stanley Buys Bitcoin (BTC) Amid Crypto Market Downturn (u.today)
-- Cobra Sparks Debate Over Fate of Satoshi's 1.1M Bitcoin (news.bitcoin.com)
+- SEC Plan Would Leave Bitcoin at U.S. Brokers Outside Investor Protection Law (www.financemagnates.com)
+- Jordy Visser sees 6- to 12-week rebound after market selloff as AI agents reshape outlook (tokenpost.com)
+- An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? (finance.yahoo.com)
+- Waystone Removes Tripwire From Bitcoin Quantum Upgrade Proposal (tokenpost.com)
+- BTC ETF Buyers Fade Again as Cumulative Inflows Drop From $53.5B to $49.1B (coinmarketcap.com)
+- What Is Hashcover? Inside Bitcoin's Competing Quantum Defense Proposal (news.bitcoin.com)
+- Solana President Refutes 'Blockchain Dying', Says Tech Is Evolving (u.today)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 17:48 | 46,782 | 71% | 0.00704 |
 | 12-19 16:48 | 47,183 | 71% | 0.00689 |
 | 12-19 15:47 | 47,344 | 71% | 0.00701 |
 | 12-19 14:48 | 47,308 | 71% | 0.00750 |
@@ -53,4 +53,3 @@ None listed.
 | 12-18 20:48 | 45,499 | 70% | 0.00727 |
 | 12-18 19:48 | 45,650 | 69% | 0.00680 |
 | 12-18 18:48 | 45,847 | 69% | 0.00565 |
-| 12-18 17:48 | 45,668 | 69% | 0.00572 |
