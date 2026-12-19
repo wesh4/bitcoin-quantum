@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,272
+- BTC: $47,157
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00801
-- Open interest: $257.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00807
+- Open interest: $257.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 197 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 198 hours (+0.4 SE from a coin flip).
 
 ## Headlines
+- Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027 (news.bitcoin.com)
+- XRP vs. Bitcoin: Which Has More Growth Potential in 2027? (coinmarketcap.com)
+- What Would XRP Be Worth at Bitcoin's Market Cap? (coinmarketcap.com)
+- Bitcoin Developers Release Revised Post-Quantum Plan (coinmarketcap.com)
+- US Recession Risk in 2027: Why Goldman Sachs Is Growing More Cautious (coinmarketcap.com)
 - Bitcoin Bear Market: Why BTC May Not Have Reached Its Bottom Yet (coinmarketcap.com)
 - Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? (finance.yahoo.com)
 - XRP ETFs Record Their Worst Month. Will Price Drop Lower? (finance.yahoo.com)
-- Bitcoin Bottom In? BTC Rebounds From $40,832 as SOPR Hits 8-Year Low (coinmarketcap.com)
-- James O’Beirne’s Hashstone proposal would keep secp256k1 keys in P2MR outputs (cryptobriefing.com)
-- Google’s Gemini Titanium cybersecurity model tops key benchmarks (cryptobriefing.com)
-- Japan Bitcoin ETFs May Still Be Excluded From NISA Growth Allowance (coinmarketcap.com)
-- Hyperliquid traders keep long Bitcoin bets despite losses, analyst data shows (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 22:48 | 47,157 | 70% | 0.00807 |
 | 12-19 21:47 | 47,272 | 70% | 0.00801 |
 | 12-19 20:48 | 47,001 | 70% | 0.00820 |
 | 12-19 19:47 | 46,980 | 71% | 0.00823 |
@@ -53,4 +54,3 @@ None listed.
 | 12-19 01:47 | 47,000 | 70% | 0.00721 |
 | 12-19 00:47 | 46,134 | 69% | 0.00759 |
 | 12-18 23:51 | 45,774 | 70% | 0.00835 |
-| 12-18 22:48 | 45,850 | 70% | 0.00857 |
