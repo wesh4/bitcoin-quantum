@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,344
+- BTC: $47,183
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00701
-- Open interest: $265.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00689
+- Open interest: $260.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 191 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 192 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- Developing: Six Dormant Bitcoin Wallets Reportedly Emptied; Analysts Tagged Them to 2016 Lawsuit (coinmarketcap.com)
-- CryptoQuant Founder Expects Bitcoin Quantum Security Progress in 2027 (tokenpost.com)
-- Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High (coinmarketcap.com)
-- Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027 (decrypt.co)
-- Pending Patent Outlines Solar-Powered Bitcoin Mining Satellites (tokenpost.com)
-- Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied (coinmarketcap.com)
-- Texas Bitcoin Miners Face Costlier Grid Power After PUCT Vote (coinmarketcap.com)
-- Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling? (finance.yahoo.com)
+- Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In (coinmarketcap.com)
+- Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills (cryptoslate.com)
+- Bitcoin Price Prediction: Could BTC Fall to $30,000 Before Recovering in 2027? (coinmarketcap.com)
+- Bitcoin Exchange Flows Reverse to a 5,258 BTC Net Outflow (tokenpost.com)
+- Could Marco Rubio Be a Better Crypto President Than Trump in 2029? (finance.yahoo.com)
+- Spot Bitcoin ETFs log $7.55 billion in net outflows in 2026 (cryptobriefing.com)
+- Morgan Stanley Buys Bitcoin (BTC) Amid Crypto Market Downturn (u.today)
+- Cobra Sparks Debate Over Fate of Satoshi's 1.1M Bitcoin (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 16:48 | 47,183 | 71% | 0.00689 |
 | 12-19 15:47 | 47,344 | 71% | 0.00701 |
 | 12-19 14:48 | 47,308 | 71% | 0.00750 |
 | 12-19 13:48 | 47,203 | 71% | 0.00818 |
@@ -53,4 +54,3 @@ None listed.
 | 12-18 19:48 | 45,650 | 69% | 0.00680 |
 | 12-18 18:48 | 45,847 | 69% | 0.00565 |
 | 12-18 17:48 | 45,668 | 69% | 0.00572 |
-| 12-18 16:48 | 45,652 | 69% | 0.00453 |
