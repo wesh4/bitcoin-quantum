@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 09:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,096
+- BTC: $46,940
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00767
-- Open interest: $272.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00814
+- Open interest: $293.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 184 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 185 hours (+0.1 SE from a coin flip).
 
 ## Headlines
+- Bitcoin ETFs see $12.55 million in inflows as BTC eyes $50,000 (coinmarketcap.com)
+- Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? (finance.yahoo.com)
+- Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live (coinmarketcap.com)
+- BTC Traders Price Up to 81% Odds of a Sub-$50K Christmas, Derive Data Shows (coinmarketcap.com)
 - Panoptic V2 suspends markets after suspected attack involving Tornado Cash (coinmarketcap.com)
 - Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000 (coinmarketcap.com)
 - Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback (coinmarketcap.com)
 - Bitcoin miners face new 15-year grid fees in Texas (crypto.news)
-- Bitdeer sells all 257 BTC mined this week as rivals cash out billions (coinmarketcap.com)
-- Bitdeer sells 257 BTC as rival miners cash out billions (crypto.news)
-- Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 09:47 | 46,940 | 71% | 0.00814 |
 | 12-19 08:47 | 47,096 | 71% | 0.00767 |
 | 12-19 07:48 | 47,071 | 71% | 0.00832 |
 | 12-19 06:47 | 47,014 | 71% | 0.00885 |
@@ -52,4 +54,3 @@ None listed.
 | 12-18 12:48 | 44,431 | 69% | 0.00491 |
 | 12-18 11:48 | 44,421 | 69% | 0.00420 |
 | 12-18 10:48 | 44,626 | 69% | 0.00402 |
-| 12-18 09:48 | 44,493 | 69% | 0.00346 |
