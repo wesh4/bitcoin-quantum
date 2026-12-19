@@ -3,33 +3,36 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 06:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,014
+- BTC: $47,071
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00885
-- Open interest: $291.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00832
+- Open interest: $291.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 182 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 183 hours (+0.1 SE from a coin flip).
 
 ## Headlines
+- Bitcoin price rebounds 10.6%: Can BTC reach $50K? (crypto.news)
+- Bitcoin price rebounds 10.6% from weekly lows: Can BTC reach $50K by Christmas? (coinmarketcap.com)
+- IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule (www.tradingview.com)
+- Crypto ETFs lose $842.6M as Bitcoin outflows resume (crypto.news)
+- Crypto ETFs shed $842.6M as Bitcoin fund outflows wipe out weekly gains (coinmarketcap.com)
+- NFT Sales Fall 23.57% to $24.03 Million as Ethereum Leads (tokenpost.com)
 - NFT sales fall 23.57% to $24.03M as Ethereum overtakes Bitcoin (coinmarketcap.com)
-- Crypto VC funding: Coinflow raises $42M, Copper targets up to $20M (coinmarketcap.com)
-- Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal Weekly recap (coinmarketcap.com)
-- Bitcoin rebounds, SEC clarifies DeFi rules Weekly recap (crypto.news)
-- Coinbase Unveils AI Agent Plan for Nearly Every App Function (news.bitcoin.com)
-- Aave DAO Proposal Seeks Up to 39,639 ETH to Close the rsETH Deficit (coinmarketcap.com)
-- Report: Dormant Bitcoin Wallet With 1,200 BTC Wakes After Nearly 11 Years (coinmarketcap.com)
-- Bitcoin Addresses and Transfer Data Reveal Two Contrasting Usage Patterns (tokenpost.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act Effective Date (18 January 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 07:48 | 47,071 | 71% | 0.00832 |
 | 12-19 06:47 | 47,014 | 71% | 0.00885 |
 | 12-19 05:47 | 47,081 | 70% | 0.00908 |
 | 12-19 04:48 | 46,920 | 70% | 0.00949 |
@@ -53,4 +56,3 @@ None listed.
 | 12-18 10:48 | 44,626 | 69% | 0.00402 |
 | 12-18 09:48 | 44,493 | 69% | 0.00346 |
 | 12-18 08:48 | 44,602 | 69% | 0.00291 |
-| 12-18 07:48 | 44,837 | 70% | 0.00332 |
