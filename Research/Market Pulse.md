@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,894
+- BTC: $46,980
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00767
-- Open interest: $256.4B
+- Galaxy score: 69
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00823
+- Open interest: $258.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 194 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 195 hours (+0.4 SE from a coin flip).
 
 ## Headlines
+- McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 (news.bitcoin.com)
 - Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market? (coinmarketcap.com)
+- BTC ETF Investors Return With $12.6M After a $915M Four-Day Exit (coinmarketcap.com)
+- Bitcoin options expire 16 hours apart this Christmas. When does your hedge end? (cryptoslate.com)
+- Incoming House Intelligence chair Jim Himes says AI that could break encryption worries him most (cryptobriefing.com)
+- Bitcoin realized cap posts record $64.4 billion 30-day drop, analyst says (cryptobriefing.com)
 - Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now? (finance.yahoo.com)
-- SEC Plan Would Leave Bitcoin at U.S. Brokers Outside Investor Protection Law (www.financemagnates.com)
-- Jordy Visser sees 6- to 12-week rebound after market selloff as AI agents reshape outlook (tokenpost.com)
-- An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? (finance.yahoo.com)
-- Federal Reserve Reform Act Would Open Regional Fed Banks to FOIA (coinmarketcap.com)
-- Waystone Removes Tripwire From Bitcoin Quantum Upgrade Proposal (tokenpost.com)
-- BTC ETF Buyers Fade Again as Cumulative Inflows Drop From $53.5B to $49.1B (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 19:47 | 46,980 | 71% | 0.00823 |
 | 12-19 18:48 | 46,894 | 71% | 0.00767 |
 | 12-19 17:48 | 46,782 | 71% | 0.00704 |
 | 12-19 16:48 | 47,183 | 71% | 0.00689 |
@@ -53,4 +53,3 @@ None listed.
 | 12-18 22:48 | 45,850 | 70% | 0.00857 |
 | 12-18 21:47 | 45,804 | 70% | 0.00783 |
 | 12-18 20:48 | 45,499 | 70% | 0.00727 |
-| 12-18 19:48 | 45,650 | 69% | 0.00680 |
