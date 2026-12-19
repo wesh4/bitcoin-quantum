@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,203
+- BTC: $47,308
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00818
-- Open interest: $268.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00750
+- Open interest: $286.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 189 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 190 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Short-Term Holder SOPR Average Hits Lowest Level Since 2018 (tokenpost.com)
-- Crypto market rallies, $538 million liquidated as Dogecoin surges 10% (coinmarketcap.com)
-- Crypto Market Value Rises 2.19% to $1.78 Trillion as Bitcoin Gains 6.78% (tokenpost.com)
-- BTC Needs an 89% Gain in 2027 Just to Undo Its 2026 Loss (coinmarketcap.com)
-- Goldman Sachs Lifts US Recession Odds to 20% as Bitcoin Tops $47K (coinmarketcap.com)
-- Will Bitcoin Crash in 2027? What the Data Says. (finance.yahoo.com)
-- Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch (coinmarketcap.com)
-- Waystone Quantum Plan: Bitcoin Asia Session Roundup (coinmarketcap.com)
+- Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure (news.bitcoin.com)
+- Santa Rally Incoming? 5 Cryptos That Could Benefit From the Fed’s $4.2 Billion Treasury Purchases (coinmarketcap.com)
+- Binance Market Update Bitcoin Jumps 6% Past $47K as Stocks Post Best 3-Day Rally Since April 2025 Binance News on Binance Square (www.binance.com)
+- How Does Tether Make Money? Understanding the USDT Business Model (coinmarketcap.com)
+- Bitcoin News Ahr999 Indicator Stays Below 0.3 for 31st Straight Day, Now at 0.16 Binance News on Binance Square (www.binance.com)
+- Binance overtakes CME in Bitcoin open interest after $23B leverage flush (cryptobriefing.com)
+- Bitcoin News Bitcoin Tops $47,000 in 6% Jump as Rally Wipes Out $313 Million in BTC and ETH Shorts Binance News on Binance Square (www.binance.com)
+- 5 Key Predictions In My 2027 Market Outlook (SP500) Seeking Alpha (seekingalpha.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 14:48 | 47,308 | 71% | 0.00750 |
 | 12-19 13:48 | 47,203 | 71% | 0.00818 |
 | 12-19 12:48 | 47,160 | 72% | 0.00848 |
 | 12-19 11:48 | 47,165 | 71% | 0.00929 |
@@ -53,4 +54,3 @@ None listed.
 | 12-18 17:48 | 45,668 | 69% | 0.00572 |
 | 12-18 16:48 | 45,652 | 69% | 0.00453 |
 | 12-18 15:48 | 44,931 | 69% | 0.00503 |
-| 12-18 14:48 | 45,122 | 69% | 0.00497 |
