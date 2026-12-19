@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,846
+- BTC: $46,794
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00872
-- Open interest: $289.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00967
+- Open interest: $289.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 178 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 179 hours (-0.1 SE from a coin flip).
 
 ## Headlines
 - Trump-Backed American Bitcoin Faces Equipment Removal Agreement (coinmarketcap.com)
+- Why Is Bitcoin (BTC) Price Up Today? (coinmarketcap.com)
+- Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain Binance News on Binance Square (www.binance.com)
 - Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours (news.bitcoin.com)
 - Bitcoin holds $44,000, Dogecoin and Solana lag as altcoin rebound stalls (coinmarketcap.com)
 - Ethereum Enters Post-Quantum 'Wartime Mode' as Crypto Winter Deepens and AI Reshapes Industry Binance News on Binance Square (www.binance.com)
 - Bitcoin holds $44,000 support as Dogecoin and Solana struggle for recovery (coinmarketcap.com)
-- Crypto Liquidations Reach $240.6 Million as Shorts Account for 67% (tokenpost.com)
-- Satoshi Index 7-Day Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 70% Long, Up From 54%, With Ethereum (ETH) at 87% (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 03:48 | 46,794 | 70% | 0.00967 |
 | 12-19 02:47 | 46,846 | 70% | 0.00872 |
 | 12-19 01:47 | 47,000 | 70% | 0.00721 |
 | 12-19 00:47 | 46,134 | 69% | 0.00759 |
@@ -52,4 +53,3 @@ None listed.
 | 12-18 06:48 | 44,817 | 70% | 0.00386 |
 | 12-18 05:48 | 44,748 | 70% | 0.00521 |
 | 12-18 04:48 | 44,571 | 70% | 0.00583 |
-| 12-18 03:47 | 44,598 | 70% | 0.00680 |
