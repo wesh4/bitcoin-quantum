@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,308
+- BTC: $47,344
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00750
-- Open interest: $286.8B
+- Galaxy score: 57
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00701
+- Open interest: $265.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 190 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 191 hours (+0.4 SE from a coin flip).
 
 ## Headlines
-- Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure (news.bitcoin.com)
-- Santa Rally Incoming? 5 Cryptos That Could Benefit From the Fed’s $4.2 Billion Treasury Purchases (coinmarketcap.com)
-- Binance Market Update Bitcoin Jumps 6% Past $47K as Stocks Post Best 3-Day Rally Since April 2025 Binance News on Binance Square (www.binance.com)
-- How Does Tether Make Money? Understanding the USDT Business Model (coinmarketcap.com)
-- Bitcoin News Ahr999 Indicator Stays Below 0.3 for 31st Straight Day, Now at 0.16 Binance News on Binance Square (www.binance.com)
-- Binance overtakes CME in Bitcoin open interest after $23B leverage flush (cryptobriefing.com)
-- Bitcoin News Bitcoin Tops $47,000 in 6% Jump as Rally Wipes Out $313 Million in BTC and ETH Shorts Binance News on Binance Square (www.binance.com)
-- 5 Key Predictions In My 2027 Market Outlook (SP500) Seeking Alpha (seekingalpha.com)
+- Developing: Six Dormant Bitcoin Wallets Reportedly Emptied; Analysts Tagged Them to 2016 Lawsuit (coinmarketcap.com)
+- CryptoQuant Founder Expects Bitcoin Quantum Security Progress in 2027 (tokenpost.com)
+- Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High (coinmarketcap.com)
+- Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027 (decrypt.co)
+- Pending Patent Outlines Solar-Powered Bitcoin Mining Satellites (tokenpost.com)
+- Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied (coinmarketcap.com)
+- Texas Bitcoin Miners Face Costlier Grid Power After PUCT Vote (coinmarketcap.com)
+- Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling? (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 15:47 | 47,344 | 71% | 0.00701 |
 | 12-19 14:48 | 47,308 | 71% | 0.00750 |
 | 12-19 13:48 | 47,203 | 71% | 0.00818 |
 | 12-19 12:48 | 47,160 | 72% | 0.00848 |
@@ -53,4 +54,3 @@ None listed.
 | 12-18 18:48 | 45,847 | 69% | 0.00565 |
 | 12-18 17:48 | 45,668 | 69% | 0.00572 |
 | 12-18 16:48 | 45,652 | 69% | 0.00453 |
-| 12-18 15:48 | 44,931 | 69% | 0.00503 |
