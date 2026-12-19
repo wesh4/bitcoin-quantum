@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,027
+- BTC: $47,165
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00934
-- Open interest: $290.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00929
+- Open interest: $270.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 186 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 187 hours (+0.2 SE from a coin flip).
 
 ## Headlines
+- Citi forecasts zero crypto ETF inflows in 2027, warns on quantum security risks (coinmarketcap.com)
+- Ethereum jumps 8.68% to above $1,560 as crypto rebounds from selloff (cryptobriefing.com)
+- Bitcoin Miner Revenue Drops to $20M Amid Capitulation Fears (coinmarketcap.com)
 - Block Admits AML Violations in $964M DOJ Deal (coinmarketcap.com)
+- Tom Lee and Saylor Face Crypto Losses: Will Santa Rally Bring Relief? (coinmarketcap.com)
+- Crypto Wallet Theft in 2026: How to Stay Safe in 2027 (coinmarketcap.com)
 - Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss (finance.yahoo.com)
 - Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist (coinmarketcap.com)
-- Bitcoin faces potential crypto attack warning amid extreme fear: Forbes (cryptobriefing.com)
-- Cardano Upgrade Momentum Grows as ADA’S 10-Week Losing Streak Extends (coinmarketcap.com)
-- Scallop opens Sui perps beta with Nvidia, SpaceX, gold (coinmarketcap.com)
-- Bitcoin Holders Log $17.7B in December Losses, Worst Since FTX (coinmarketcap.com)
-- Citi’s $72,597 Bitcoin Target Assumes Zero ETF Inflows in 2027 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 11:48 | 47,165 | 71% | 0.00929 |
 | 12-19 10:47 | 47,027 | 71% | 0.00934 |
 | 12-19 09:47 | 46,940 | 71% | 0.00814 |
 | 12-19 08:47 | 47,096 | 71% | 0.00767 |
@@ -53,4 +54,3 @@ None listed.
 | 12-18 14:48 | 45,122 | 69% | 0.00497 |
 | 12-18 13:48 | 44,050 | 69% | 0.00502 |
 | 12-18 12:48 | 44,431 | 69% | 0.00491 |
-| 12-18 11:48 | 44,421 | 69% | 0.00420 |
