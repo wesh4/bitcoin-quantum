@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,000
+- BTC: $46,846
 - Crowd sentiment (LunarCrush): 70% (bullish)
-- Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00721
-- Open interest: $290.1B
+- Galaxy score: 57
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00872
+- Open interest: $289.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 177 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 178 hours (+0.0 SE from a coin flip).
 
 ## Headlines
+- Trump-Backed American Bitcoin Faces Equipment Removal Agreement (coinmarketcap.com)
+- Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours (news.bitcoin.com)
+- Bitcoin holds $44,000, Dogecoin and Solana lag as altcoin rebound stalls (coinmarketcap.com)
+- Ethereum Enters Post-Quantum 'Wartime Mode' as Crypto Winter Deepens and AI Reshapes Industry Binance News on Binance Square (www.binance.com)
 - Bitcoin holds $44,000 support as Dogecoin and Solana struggle for recovery (coinmarketcap.com)
 - Crypto Liquidations Reach $240.6 Million as Shorts Account for 67% (tokenpost.com)
 - Satoshi Index 7-Day Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 70% Long, Up From 54%, With Ethereum (ETH) at 87% (tokenpost.com)
-- Weekly Wrap: Bitcoin Posts Another Losing Week (finance.yahoo.com)
-- Bitcoin (BTC) 3x ETF From GraniteShares Cleared for Nasdaq Listing (coinmarketcap.com)
-- Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss? (finance.yahoo.com)
-- US allows crypto investment in 401(k) plans, affecting 90 million Americans (coinmarketcap.com)
-- Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 02:47 | 46,846 | 70% | 0.00872 |
 | 12-19 01:47 | 47,000 | 70% | 0.00721 |
 | 12-19 00:47 | 46,134 | 69% | 0.00759 |
 | 12-18 23:51 | 45,774 | 70% | 0.00835 |
@@ -53,4 +53,3 @@ None listed.
 | 12-18 05:48 | 44,748 | 70% | 0.00521 |
 | 12-18 04:48 | 44,571 | 70% | 0.00583 |
 | 12-18 03:47 | 44,598 | 70% | 0.00680 |
-| 12-18 02:48 | 44,344 | 70% | 0.00696 |
