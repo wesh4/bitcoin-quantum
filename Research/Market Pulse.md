@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,980
-- Crowd sentiment (LunarCrush): 71% (bullish)
+- BTC: $47,001
+- Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00823
-- Open interest: $258.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00820
+- Open interest: $257.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 195 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 196 hours (+0.4 SE from a coin flip).
 
 ## Headlines
+- Japan Bitcoin ETFs May Still Be Excluded From NISA Growth Allowance (coinmarketcap.com)
 - McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 (news.bitcoin.com)
 - Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market? (coinmarketcap.com)
 - BTC ETF Investors Return With $12.6M After a $915M Four-Day Exit (coinmarketcap.com)
 - Bitcoin options expire 16 hours apart this Christmas. When does your hedge end? (cryptoslate.com)
 - Incoming House Intelligence chair Jim Himes says AI that could break encryption worries him most (cryptobriefing.com)
 - Bitcoin realized cap posts record $64.4 billion 30-day drop, analyst says (cryptobriefing.com)
-- Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now? (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 20:48 | 47,001 | 70% | 0.00820 |
 | 12-19 19:47 | 46,980 | 71% | 0.00823 |
 | 12-19 18:48 | 46,894 | 71% | 0.00767 |
 | 12-19 17:48 | 46,782 | 71% | 0.00704 |
@@ -52,4 +53,3 @@ None listed.
 | 12-18 23:51 | 45,774 | 70% | 0.00835 |
 | 12-18 22:48 | 45,850 | 70% | 0.00857 |
 | 12-18 21:47 | 45,804 | 70% | 0.00783 |
-| 12-18 20:48 | 45,499 | 70% | 0.00727 |
