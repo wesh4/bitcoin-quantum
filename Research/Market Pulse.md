@@ -3,35 +3,33 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,071
+- BTC: $47,096
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00832
-- Open interest: $291.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00767
+- Open interest: $272.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 183 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 184 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin price rebounds 10.6%: Can BTC reach $50K? (crypto.news)
-- Bitcoin price rebounds 10.6% from weekly lows: Can BTC reach $50K by Christmas? (coinmarketcap.com)
-- IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule (www.tradingview.com)
-- Crypto ETFs lose $842.6M as Bitcoin outflows resume (crypto.news)
-- Crypto ETFs shed $842.6M as Bitcoin fund outflows wipe out weekly gains (coinmarketcap.com)
-- NFT Sales Fall 23.57% to $24.03 Million as Ethereum Leads (tokenpost.com)
-- NFT sales fall 23.57% to $24.03M as Ethereum overtakes Bitcoin (coinmarketcap.com)
+- Panoptic V2 suspends markets after suspected attack involving Tornado Cash (coinmarketcap.com)
+- Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000 (coinmarketcap.com)
+- Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback (coinmarketcap.com)
+- Bitcoin miners face new 15-year grid fees in Texas (crypto.news)
+- Bitdeer sells all 257 BTC mined this week as rivals cash out billions (coinmarketcap.com)
+- Bitdeer sells 257 BTC as rival miners cash out billions (crypto.news)
+- Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends (news.bitcoin.com)
 
 ## Upcoming events
-- GENIUS Act Effective Date (18 January 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 08:47 | 47,096 | 71% | 0.00767 |
 | 12-19 07:48 | 47,071 | 71% | 0.00832 |
 | 12-19 06:47 | 47,014 | 71% | 0.00885 |
 | 12-19 05:47 | 47,081 | 70% | 0.00908 |
@@ -55,4 +53,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 50% of 183 hour
 | 12-18 11:48 | 44,421 | 69% | 0.00420 |
 | 12-18 10:48 | 44,626 | 69% | 0.00402 |
 | 12-18 09:48 | 44,493 | 69% | 0.00346 |
-| 12-18 08:48 | 44,602 | 69% | 0.00291 |
