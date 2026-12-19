@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,157
+- BTC: $47,090
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00807
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00799
 - Open interest: $257.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 198 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 199 hours (+0.4 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Fear and Greed Index Hits a 10-Year Low as Investors Capitulate (coinmarketcap.com)
+- Bitcoin Options Market Reveals the Odds of a $100,000 Recovery in 2027 (coinmarketcap.com)
+- Is Bitcoin a Good Investment in 2027 After the Market Crash? (coinmarketcap.com)
+- Bitcoin (BTC) Hit a Discount Seen on Under 1% of Days, Strategy Says (coinmarketcap.com)
+- Bitcoin Mining Stocks Face New Electricity Cost Risks in Texas (coinmarketcap.com)
+- France Drops Controversial Crypto Tax Plans From Its 2027 Budget (finance.yahoo.com)
 - Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027 (news.bitcoin.com)
-- XRP vs. Bitcoin: Which Has More Growth Potential in 2027? (coinmarketcap.com)
-- What Would XRP Be Worth at Bitcoin's Market Cap? (coinmarketcap.com)
-- Bitcoin Developers Release Revised Post-Quantum Plan (coinmarketcap.com)
-- US Recession Risk in 2027: Why Goldman Sachs Is Growing More Cautious (coinmarketcap.com)
-- Bitcoin Bear Market: Why BTC May Not Have Reached Its Bottom Yet (coinmarketcap.com)
-- Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? (finance.yahoo.com)
-- XRP ETFs Record Their Worst Month. Will Price Drop Lower? (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 23:48 | 47,090 | 70% | 0.00799 |
 | 12-19 22:48 | 47,157 | 70% | 0.00807 |
 | 12-19 21:47 | 47,272 | 70% | 0.00801 |
 | 12-19 20:48 | 47,001 | 70% | 0.00820 |
@@ -53,4 +53,3 @@ None listed.
 | 12-19 02:47 | 46,846 | 70% | 0.00872 |
 | 12-19 01:47 | 47,000 | 70% | 0.00721 |
 | 12-19 00:47 | 46,134 | 69% | 0.00759 |
-| 12-18 23:51 | 45,774 | 70% | 0.00835 |
