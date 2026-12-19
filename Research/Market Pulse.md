@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-19 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,794
+- BTC: $46,920
 - Crowd sentiment (LunarCrush): 70% (bullish)
-- Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00967
-- Open interest: $289.0B
+- Galaxy score: 61
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00949
+- Open interest: $289.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 179 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 180 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Trump-Backed American Bitcoin Faces Equipment Removal Agreement (coinmarketcap.com)
-- Why Is Bitcoin (BTC) Price Up Today? (coinmarketcap.com)
-- Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain Binance News on Binance Square (www.binance.com)
-- Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours (news.bitcoin.com)
-- Bitcoin holds $44,000, Dogecoin and Solana lag as altcoin rebound stalls (coinmarketcap.com)
-- Ethereum Enters Post-Quantum 'Wartime Mode' as Crypto Winter Deepens and AI Reshapes Industry Binance News on Binance Square (www.binance.com)
-- Bitcoin holds $44,000 support as Dogecoin and Solana struggle for recovery (coinmarketcap.com)
+- Report: Dormant Bitcoin Wallet With 1,200 BTC Wakes After Nearly 11 Years (coinmarketcap.com)
+- Bitcoin Drops Roughly 26% in December as Buterin Flags Satoshi Wallet Risk (tokenpost.com)
+- What XRP’s Four-Year Cycle Signals for a Potential Santa Rally After 59% Drop (u.today)
+- Adam Back Says Public Research Has Not Shown AI Can Forge Bitcoin Signatures (tokenpost.com)
+- Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook (finance.yahoo.com)
+- The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. (finance.yahoo.com)
+- US finalizes rule allowing crypto investments in retirement plans (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-19 04:48 | 46,920 | 70% | 0.00949 |
 | 12-19 03:48 | 46,794 | 70% | 0.00967 |
 | 12-19 02:47 | 46,846 | 70% | 0.00872 |
 | 12-19 01:47 | 47,000 | 70% | 0.00721 |
@@ -52,4 +53,3 @@ None listed.
 | 12-18 07:48 | 44,837 | 70% | 0.00332 |
 | 12-18 06:48 | 44,817 | 70% | 0.00386 |
 | 12-18 05:48 | 44,748 | 70% | 0.00521 |
-| 12-18 04:48 | 44,571 | 70% | 0.00583 |
