@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,508
+- BTC: $46,762
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00248
-- Open interest: $255.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00236
+- Open interest: $272.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 216 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 217 hours (+0.3 SE from a coin flip).
 
 ## Headlines
+- Bitcoin ETF Outflows Hit $902M: 4 Altcoins Worth Watching as Investors Rethink Their Next Move (coinmarketcap.com)
+- Sam Altman's 896-Page AI Research Reignites Bitcoin Security Debate (coinmarketcap.com)
+- BTC Holders Realize $15 Billion in Losses in Three Days, Double the Record (coinmarketcap.com)
+- Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists (news.bitcoin.com)
 - TokenPost Reports Bitcoin ETF Outflows as Ethereum Funds End 11-Week Slump (coinmarketcap.com)
+- XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? (finance.yahoo.com)
 - What Is Fidelity Wise Origin Bitcoin Fund (FBTC) and How Does It Work? (coinmarketcap.com)
-- Dexsport New Player Guide for 2027: First Deposit, First Bet and First Withdrawal (coinmarketcap.com)
-- Bitway Drops 57.48% as 71 of 89 Large Cryptocurrencies Fall (tokenpost.com)
-- Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts? (finance.yahoo.com)
-- Bitcoin ETFs Post $902.33 Million in Weekly Outflows as Ether Funds Rebound (tokenpost.com)
-- How Long Would It Take to Hack Bitcoin? Michael Saylor Reveals His Estimate (coinmarketcap.com)
-- Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 17:48 | 46,762 | 70% | 0.00236 |
 | 12-20 16:48 | 46,508 | 70% | 0.00248 |
 | 12-20 15:48 | 46,338 | 70% | 0.00462 |
 | 12-20 14:47 | 46,288 | 70% | 0.00545 |
@@ -53,4 +53,3 @@ None listed.
 | 12-19 20:48 | 47,001 | 70% | 0.00820 |
 | 12-19 19:47 | 46,980 | 71% | 0.00823 |
 | 12-19 18:48 | 46,894 | 71% | 0.00767 |
-| 12-19 17:48 | 46,782 | 71% | 0.00704 |
