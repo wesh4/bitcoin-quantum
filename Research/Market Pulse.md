@@ -3,24 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,858
+- BTC: $46,721
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00362
-- Open interest: $272.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00401
+- Open interest: $273.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 219 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 220 hours (+0.3 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income? (coinmarketcap.com)
 - Stablecoin Inflows Turn Positive After 2 Months: Is Bitcoin Next to Rally? (coinmarketcap.com)
+- Arizona Senator Wendy Rogers Prefiles Third Bitcoin Public Funds Bill (tokenpost.com)
 - Jake Paul Says He Sold All His BTC at $82,000, Citing Hacking Fears (coinmarketcap.com)
 - Hodler’s Digest 2026: AI Apocalypse, Bitcoin Cycle Vindicated, Trump Trumps Everything (cointelegraph.com)
 - The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 (news.bitcoin.com)
-- Crypto Taxes in 2027: What Bitcoin, XRP and Ethereum Holders Need to Know (coinmarketcap.com)
-- Twenty One Capital outlines plan to evolve from Bitcoin holder into operating company (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 20:47 | 46,721 | 70% | 0.00401 |
 | 12-20 19:48 | 46,858 | 70% | 0.00362 |
 | 12-20 18:47 | 46,931 | 70% | 0.00324 |
 | 12-20 17:48 | 46,762 | 70% | 0.00236 |
@@ -51,4 +52,3 @@ None listed.
 | 12-19 23:48 | 47,090 | 70% | 0.00799 |
 | 12-19 22:48 | 47,157 | 70% | 0.00807 |
 | 12-19 21:47 | 47,272 | 70% | 0.00801 |
-| 12-19 20:48 | 47,001 | 70% | 0.00820 |
