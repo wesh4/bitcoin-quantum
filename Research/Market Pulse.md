@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,173
+- BTC: $46,288
 - Crowd sentiment (LunarCrush): 70% (bullish)
-- Galaxy score: 47
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00571
-- Open interest: $254.6B
+- Galaxy score: 40
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00545
+- Open interest: $253.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 213 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 214 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin(BTC) Surpasses 47,000 USDT with a Narrowed 0.44% Decrease in 24 Hours Binance News on Binance Square (www.binance.com)
-- BTC Slips Below $47,000 After an OpenAI Math Paper Revives Security Fears (coinmarketcap.com)
-- Wall Street liquidity radar: U.S. spot discount narrows as institutional volume drops 50.5% (tokenpost.com)
-- Lightning Labs Ends Patches for Old LND Versions in Security Release (coinmarketcap.com)
-- Gemini Advances Quantum Security With Zcash Upgrade as Bitcoin Concerns Grow (coinmarketcap.com)
-- Binance Market Update U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday Binance News on Binance Square (www.binance.com)
-- Global liquidity radar: Exchanges see 3,251 BTC net outflow as Asian trading volume doubles (tokenpost.com)
-- Bitcoin now: Price near $46,000 as volume drops sharply and extreme fear persists (tokenpost.com)
+- Bitcoin Price Odds for $50,000 by Year End Under Scrutiny (bitcoinist.com)
+- When Will Bitcoin Price Recover? Four Previous Bear Markets Offer Clues (coinmarketcap.com)
+- We Asked ChatGPT If OpenAI’s Latest Math Breakthrough Could Break Bitcoin: The Answer Was Bullish (coinmarketcap.com)
+- Metaplanet postpones ¥55.6B capital vote: What shareholders need to know (coinmarketcap.com)
+- Crypto Liquidations Reach $67.46 Million in One Hour, Longs Near Half (tokenpost.com)
+- BlackRock Evaluates Potential XRP and Solana Crypto Products (tokenpost.com)
+- How the fight against financial crime is helping criminals (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 14:47 | 46,288 | 70% | 0.00545 |
 | 12-20 13:47 | 47,173 | 70% | 0.00571 |
 | 12-20 12:48 | 46,470 | 69% | 0.00555 |
 | 12-20 11:47 | 46,496 | 70% | 0.00660 |
@@ -53,4 +53,3 @@ None listed.
 | 12-19 17:48 | 46,782 | 71% | 0.00704 |
 | 12-19 16:48 | 47,183 | 71% | 0.00689 |
 | 12-19 15:47 | 47,344 | 71% | 0.00701 |
-| 12-19 14:48 | 47,308 | 71% | 0.00750 |
