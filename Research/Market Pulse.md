@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 09:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,537
+- BTC: $46,500
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 47
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00682
-- Open interest: $270.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00698
+- Open interest: $270.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 208 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 209 hours (+0.2 SE from a coin flip).
 
 ## Headlines
+- Selling Bitcoin on Coinbase in 2027? Here’s what the new tax rules mean (coinmarketcap.com)
+- Don't Buy Dogecoin Without Understanding Its 5-Billion-Coins-a-Year Problem (finance.yahoo.com)
+- Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 (www.tradingview.com)
+- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Fall to 24% Long From 75%, With Bitcoin (BTC) 94% Short (tokenpost.com)
+- Jupiter (JUP) Falls 3.34% in 24 Hours: What the Data Shows (coinmarketcap.com)
 - Quantum computing fears threaten confidence among South Korea’s older Bitcoin investors (coinmarketcap.com)
-- Texas Miners Face 15-Year Grid Fee Floor Under New Rule (coinmarketcap.com)
-- Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit (www.tradingview.com)
-- Is Strategy Holding Bitcoin Back? Critics Attack MSTR’s 2022 Comeback Pitch (coinmarketcap.com)
-- Korean investors feel quantum anxiety as retirement nears (cointelegraph.com)
-- Korean crypto investors feeling quantum anxiety as they near retirement: Report (coinmarketcap.com)
-- To Freeze or Not to Freeze? (news.bitcoin.com)
+- Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss (cryptoslate.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 09:47 | 46,500 | 70% | 0.00698 |
 | 12-20 08:47 | 46,537 | 70% | 0.00682 |
 | 12-20 07:48 | 46,498 | 70% | 0.00693 |
 | 12-20 06:48 | 46,596 | 70% | 0.00799 |
@@ -52,4 +53,3 @@ None listed.
 | 12-19 12:48 | 47,160 | 72% | 0.00848 |
 | 12-19 11:48 | 47,165 | 71% | 0.00929 |
 | 12-19 10:47 | 47,027 | 71% | 0.00934 |
-| 12-19 09:47 | 46,940 | 71% | 0.00814 |
