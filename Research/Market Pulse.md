@@ -3,35 +3,33 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,498
+- BTC: $46,537
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 47
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00693
-- Open interest: $273.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00682
+- Open interest: $270.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 207 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 208 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Pharaoh’s wife given 30 days to surrender crypto keys for release (coinmarketcap.com)
-- BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019 (www.tradingview.com)
-- Bitcoin and XRP Better Than the Banks? Finance Coach Explains (coinmarketcap.com)
-- OpenAI Claims to Solve a Decades-Old Math Problem: Is Bitcoin’s Cryptography in Danger? (coinmarketcap.com)
-- Can Bitcoin price hit $50K before the end of 2026? (crypto.news)
-- Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally (www.tradingview.com)
+- Quantum computing fears threaten confidence among South Korea’s older Bitcoin investors (coinmarketcap.com)
+- Texas Miners Face 15-Year Grid Fee Floor Under New Rule (coinmarketcap.com)
+- Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit (www.tradingview.com)
+- Is Strategy Holding Bitcoin Back? Critics Attack MSTR’s 2022 Comeback Pitch (coinmarketcap.com)
+- Korean investors feel quantum anxiety as retirement nears (cointelegraph.com)
+- Korean crypto investors feeling quantum anxiety as they near retirement: Report (coinmarketcap.com)
+- To Freeze or Not to Freeze? (news.bitcoin.com)
 
 ## Upcoming events
-- GENIUS Act comes into effect (18 January 2027)
-- South Korea’s tokenized securities framework takes effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 08:47 | 46,537 | 70% | 0.00682 |
 | 12-20 07:48 | 46,498 | 70% | 0.00693 |
 | 12-20 06:48 | 46,596 | 70% | 0.00799 |
 | 12-20 05:48 | 46,372 | 70% | 0.00850 |
@@ -55,4 +53,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 51% of 207 hour
 | 12-19 11:48 | 47,165 | 71% | 0.00929 |
 | 12-19 10:47 | 47,027 | 71% | 0.00934 |
 | 12-19 09:47 | 46,940 | 71% | 0.00814 |
-| 12-19 08:47 | 47,096 | 71% | 0.00767 |
