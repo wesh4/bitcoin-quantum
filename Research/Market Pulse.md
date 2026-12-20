@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,338
+- BTC: $46,508
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00462
-- Open interest: $255.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00248
+- Open interest: $255.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 215 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 216 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning (news.bitcoin.com)
-- Ether ETFs Post $2.847 Billion in Net Outflows Over 90 Days (tokenpost.com)
-- Why Anthony Scaramucci held Bitcoin as it fell into the $40,000s (tokenpost.com)
-- Michael Saylor Says Bitcoin’s Quantum Upgrade Should Not Be Rushed (tokenpost.com)
-- Binance Says It Covered Balances After Hack, Ended Withdrawal Freeze (coinmarketcap.com)
-- North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months (decrypt.co)
-- Bitcoin Developers Eye Quantum Security Upgrade With Hashstone Proposal (coinmarketcap.com)
-- Strategy’s Bitcoin Holdings Reach 853,500 BTC After Latest Purchase (tokenpost.com)
+- TokenPost Reports Bitcoin ETF Outflows as Ethereum Funds End 11-Week Slump (coinmarketcap.com)
+- What Is Fidelity Wise Origin Bitcoin Fund (FBTC) and How Does It Work? (coinmarketcap.com)
+- Dexsport New Player Guide for 2027: First Deposit, First Bet and First Withdrawal (coinmarketcap.com)
+- Bitway Drops 57.48% as 71 of 89 Large Cryptocurrencies Fall (tokenpost.com)
+- Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts? (finance.yahoo.com)
+- Bitcoin ETFs Post $902.33 Million in Weekly Outflows as Ether Funds Rebound (tokenpost.com)
+- How Long Would It Take to Hack Bitcoin? Michael Saylor Reveals His Estimate (coinmarketcap.com)
+- Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 16:48 | 46,508 | 70% | 0.00248 |
 | 12-20 15:48 | 46,338 | 70% | 0.00462 |
 | 12-20 14:47 | 46,288 | 70% | 0.00545 |
 | 12-20 13:47 | 47,173 | 70% | 0.00571 |
@@ -53,4 +54,3 @@ None listed.
 | 12-19 19:47 | 46,980 | 71% | 0.00823 |
 | 12-19 18:48 | 46,894 | 71% | 0.00767 |
 | 12-19 17:48 | 46,782 | 71% | 0.00704 |
-| 12-19 16:48 | 47,183 | 71% | 0.00689 |
