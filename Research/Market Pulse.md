@@ -3,18 +3,19 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-19 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,090
+- BTC: $46,985
 - Crowd sentiment (LunarCrush): 70% (bullish)
-- Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00799
-- Open interest: $257.0B
+- Galaxy score: 55
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00822
+- Open interest: $254.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 199 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 200 hours (+0.3 SE from a coin flip).
 
 ## Headlines
+- Canton Network Allocates 15.25 Million CC to Quantum Security (coinmarketcap.com)
 - Bitcoin Fear and Greed Index Hits a 10-Year Low as Investors Capitulate (coinmarketcap.com)
 - Bitcoin Options Market Reveals the Odds of a $100,000 Recovery in 2027 (coinmarketcap.com)
 - Is Bitcoin a Good Investment in 2027 After the Market Crash? (coinmarketcap.com)
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 00:47 | 46,985 | 70% | 0.00822 |
 | 12-19 23:48 | 47,090 | 70% | 0.00799 |
 | 12-19 22:48 | 47,157 | 70% | 0.00807 |
 | 12-19 21:47 | 47,272 | 70% | 0.00801 |
@@ -52,4 +54,3 @@ None listed.
 | 12-19 03:48 | 46,794 | 70% | 0.00967 |
 | 12-19 02:47 | 46,846 | 70% | 0.00872 |
 | 12-19 01:47 | 47,000 | 70% | 0.00721 |
-| 12-19 00:47 | 46,134 | 69% | 0.00759 |
