@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,496
-- Crowd sentiment (LunarCrush): 70% (bullish)
+- BTC: $46,470
+- Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 47
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00660
-- Open interest: $273.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00555
+- Open interest: $251.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 211 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 212 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom (news.bitcoin.com)
-- Bitcoin Model Places $160,000 Cycle Peak Near December 2029 (tokenpost.com)
-- Adam Back Discusses Hypothetical Precomputation Risk for Elliptic Curves (tokenpost.com)
-- Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch (crypto.news)
-- Bitcoin to hit $160,000 on this date, according to expert (finbold.com)
-- Bitcoin Shorts Face $643 Million Liquidation Intensity Above $48,000 (tokenpost.com)
-- Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. (finance.yahoo.com)
+- Gemini Advances Quantum Security With Zcash Upgrade as Bitcoin Concerns Grow (coinmarketcap.com)
+- Global liquidity radar: Exchanges see 3,251 BTC net outflow as Asian trading volume doubles (tokenpost.com)
+- Bitcoin now: Price near $46,000 as volume drops sharply and extreme fear persists (tokenpost.com)
+- Is Bitcoin Safe? NSA Warning and AI Findings Spark a 31% Price Drop (coinmarketcap.com)
+- Bitcoin Miners' Week In AI: IREN, CLSK, GLXY Lock In Texas Power While Rivals Sell BTC And Borrow Billions (www.tradingview.com)
+- Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions (finance.yahoo.com)
+- Key facts: Bitcoin ETFs drew $12.6M; weekly outflows hit $902M; Morgan Stanley added 57 BTC (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 12:48 | 46,470 | 69% | 0.00555 |
 | 12-20 11:47 | 46,496 | 70% | 0.00660 |
 | 12-20 10:47 | 46,383 | 70% | 0.00712 |
 | 12-20 09:47 | 46,500 | 70% | 0.00698 |
@@ -52,4 +53,3 @@ None listed.
 | 12-19 15:47 | 47,344 | 71% | 0.00701 |
 | 12-19 14:48 | 47,308 | 71% | 0.00750 |
 | 12-19 13:48 | 47,203 | 71% | 0.00818 |
-| 12-19 12:48 | 47,160 | 72% | 0.00848 |
