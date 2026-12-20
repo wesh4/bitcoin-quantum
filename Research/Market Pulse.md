@@ -3,16 +3,16 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,358
+- BTC: $46,366
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00864
-- Open interest: $251.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00853
+- Open interest: $250.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 203 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 204 hours (+0.1 SE from a coin flip).
 
 ## Headlines
 - Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets (www.tradingview.com)
@@ -21,7 +21,6 @@ Next-hour BTC moved the way above/below-median sentiment pointed 50% of 203 hour
 - AI Tokens Break From the Pack as Quantum Security Takes Center Stage (news.bitcoin.com)
 - Corallo Questions Hashstone Proposal’s Reliance on Private Public Keys (tokenpost.com)
 - Bitcoin Core Developer Matt Corallo Questions Hashstone Proposal’s Security Model Binance News on Binance Square (www.binance.com)
-- Bitcoin Rebounds to $47K: US Session Roundup (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 04:48 | 46,366 | 70% | 0.00853 |
 | 12-20 03:48 | 46,358 | 70% | 0.00864 |
 | 12-20 02:47 | 46,672 | 70% | 0.00834 |
 | 12-20 01:47 | 46,957 | 70% | 0.00808 |
@@ -52,4 +52,3 @@ None listed.
 | 12-19 07:48 | 47,071 | 71% | 0.00832 |
 | 12-19 06:47 | 47,014 | 71% | 0.00885 |
 | 12-19 05:47 | 47,081 | 70% | 0.00908 |
-| 12-19 04:48 | 46,920 | 70% | 0.00949 |
