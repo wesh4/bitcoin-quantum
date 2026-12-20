@@ -3,32 +3,36 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,596
+- BTC: $46,498
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 47
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00799
-- Open interest: $271.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00693
+- Open interest: $273.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 206 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 207 hours (+0.2 SE from a coin flip).
 
 ## Headlines
-- Chainalysis Reports Record Crypto Theft, Says North Korea-Linked Actors Are Suspected in $8 Billion (coinmarketcap.com)
-- An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim? (news.bitcoin.com)
-- Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started (www.tradingview.com)
-- Bitcoin (BTC) Quantum Exodus: $30B Fled Vulnerable Addresses in a Week (coinmarketcap.com)
-- CoinTelegraph Reports France's 2027 Budget Omits Proposed Crypto-to-Stablecoin Swap Tax and Wallet Rules (coinmarketcap.com)
-- Bitcoin (BTC) Holders Just Realized $67B in Losses, Most in 6 Years (coinmarketcap.com)
-- Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets (www.tradingview.com)
+- Bitcoin Pharaoh’s wife given 30 days to surrender crypto keys for release (coinmarketcap.com)
+- BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019 (www.tradingview.com)
+- Bitcoin and XRP Better Than the Banks? Finance Coach Explains (coinmarketcap.com)
+- OpenAI Claims to Solve a Decades-Old Math Problem: Is Bitcoin’s Cryptography in Danger? (coinmarketcap.com)
+- Can Bitcoin price hit $50K before the end of 2026? (crypto.news)
+- Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally (www.tradingview.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act comes into effect (18 January 2027)
+- South Korea’s tokenized securities framework takes effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 07:48 | 46,498 | 70% | 0.00693 |
 | 12-20 06:48 | 46,596 | 70% | 0.00799 |
 | 12-20 05:48 | 46,372 | 70% | 0.00850 |
 | 12-20 04:48 | 46,366 | 70% | 0.00853 |
@@ -52,4 +56,3 @@ None listed.
 | 12-19 10:47 | 47,027 | 71% | 0.00934 |
 | 12-19 09:47 | 46,940 | 71% | 0.00814 |
 | 12-19 08:47 | 47,096 | 71% | 0.00767 |
-| 12-19 07:48 | 47,071 | 71% | 0.00832 |
