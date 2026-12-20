@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,383
+- BTC: $46,496
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 47
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00712
-- Open interest: $270.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00660
+- Open interest: $273.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 210 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 211 hours (+0.2 SE from a coin flip).
 
 ## Headlines
+- Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom (news.bitcoin.com)
+- Bitcoin Model Places $160,000 Cycle Peak Near December 2029 (tokenpost.com)
+- Adam Back Discusses Hypothetical Precomputation Risk for Elliptic Curves (tokenpost.com)
+- Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch (crypto.news)
+- Bitcoin to hit $160,000 on this date, according to expert (finbold.com)
 - Bitcoin Shorts Face $643 Million Liquidation Intensity Above $48,000 (tokenpost.com)
-- Jack Dorsey's Block Agrees To Nearly $1B DOJ Settlement Over Cash App's Anti-Money Laundering Failures (finance.yahoo.com)
-- Dogecoin Cofounder Reacts as DOGE Surges 10% and Crypto Liquidations Hit $538 Million (coinmarketcap.com)
-- Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch (coinmarketcap.com)
-- Selling Bitcoin on Coinbase in 2027? Here’s what the new tax rules mean (coinmarketcap.com)
-- Don't Buy Dogecoin Without Understanding Its 5-Billion-Coins-a-Year Problem (finance.yahoo.com)
-- Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 (www.tradingview.com)
+- Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 11:47 | 46,496 | 70% | 0.00660 |
 | 12-20 10:47 | 46,383 | 70% | 0.00712 |
 | 12-20 09:47 | 46,500 | 70% | 0.00698 |
 | 12-20 08:47 | 46,537 | 70% | 0.00682 |
@@ -52,4 +53,3 @@ None listed.
 | 12-19 14:48 | 47,308 | 71% | 0.00750 |
 | 12-19 13:48 | 47,203 | 71% | 0.00818 |
 | 12-19 12:48 | 47,160 | 72% | 0.00848 |
-| 12-19 11:48 | 47,165 | 71% | 0.00929 |
