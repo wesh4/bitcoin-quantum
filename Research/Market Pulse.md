@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,985
+- BTC: $46,957
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00822
-- Open interest: $254.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00808
+- Open interest: $254.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 200 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 201 hours (+0.2 SE from a coin flip).
 
 ## Headlines
+- AI Tokens Break From the Pack as Quantum Security Takes Center Stage (news.bitcoin.com)
+- Corallo Questions Hashstone Proposal’s Reliance on Private Public Keys (tokenpost.com)
+- Bitcoin Core Developer Matt Corallo Questions Hashstone Proposal’s Security Model Binance News on Binance Square (binance.com)
+- Bitcoin Rebounds to $47K: US Session Roundup (coinmarketcap.com)
 - Canton Network Allocates 15.25 Million CC to Quantum Security (coinmarketcap.com)
 - Bitcoin Fear and Greed Index Hits a 10-Year Low as Investors Capitulate (coinmarketcap.com)
 - Bitcoin Options Market Reveals the Odds of a $100,000 Recovery in 2027 (coinmarketcap.com)
 - Is Bitcoin a Good Investment in 2027 After the Market Crash? (coinmarketcap.com)
-- Bitcoin (BTC) Hit a Discount Seen on Under 1% of Days, Strategy Says (coinmarketcap.com)
-- Bitcoin Mining Stocks Face New Electricity Cost Risks in Texas (coinmarketcap.com)
-- France Drops Controversial Crypto Tax Plans From Its 2027 Budget (finance.yahoo.com)
-- Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027 (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 01:47 | 46,957 | 70% | 0.00808 |
 | 12-20 00:47 | 46,985 | 70% | 0.00822 |
 | 12-19 23:48 | 47,090 | 70% | 0.00799 |
 | 12-19 22:48 | 47,157 | 70% | 0.00807 |
@@ -53,4 +54,3 @@ None listed.
 | 12-19 04:48 | 46,920 | 70% | 0.00949 |
 | 12-19 03:48 | 46,794 | 70% | 0.00967 |
 | 12-19 02:47 | 46,846 | 70% | 0.00872 |
-| 12-19 01:47 | 47,000 | 70% | 0.00721 |
