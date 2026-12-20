@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-20 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-20 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,288
+- BTC: $46,338
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00545
-- Open interest: $253.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00462
+- Open interest: $255.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 214 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 215 hours (+0.2 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Price Odds for $50,000 by Year End Under Scrutiny (bitcoinist.com)
-- When Will Bitcoin Price Recover? Four Previous Bear Markets Offer Clues (coinmarketcap.com)
-- We Asked ChatGPT If OpenAI’s Latest Math Breakthrough Could Break Bitcoin: The Answer Was Bullish (coinmarketcap.com)
-- Metaplanet postpones ¥55.6B capital vote: What shareholders need to know (coinmarketcap.com)
-- Crypto Liquidations Reach $67.46 Million in One Hour, Longs Near Half (tokenpost.com)
-- BlackRock Evaluates Potential XRP and Solana Crypto Products (tokenpost.com)
-- How the fight against financial crime is helping criminals (coinmarketcap.com)
+- Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning (news.bitcoin.com)
+- Ether ETFs Post $2.847 Billion in Net Outflows Over 90 Days (tokenpost.com)
+- Why Anthony Scaramucci held Bitcoin as it fell into the $40,000s (tokenpost.com)
+- Michael Saylor Says Bitcoin’s Quantum Upgrade Should Not Be Rushed (tokenpost.com)
+- Binance Says It Covered Balances After Hack, Ended Withdrawal Freeze (coinmarketcap.com)
+- North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months (decrypt.co)
+- Bitcoin Developers Eye Quantum Security Upgrade With Hashstone Proposal (coinmarketcap.com)
+- Strategy’s Bitcoin Holdings Reach 853,500 BTC After Latest Purchase (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-20 15:48 | 46,338 | 70% | 0.00462 |
 | 12-20 14:47 | 46,288 | 70% | 0.00545 |
 | 12-20 13:47 | 47,173 | 70% | 0.00571 |
 | 12-20 12:48 | 46,470 | 69% | 0.00555 |
@@ -52,4 +54,3 @@ None listed.
 | 12-19 18:48 | 46,894 | 71% | 0.00767 |
 | 12-19 17:48 | 46,782 | 71% | 0.00704 |
 | 12-19 16:48 | 47,183 | 71% | 0.00689 |
-| 12-19 15:47 | 47,344 | 71% | 0.00701 |
