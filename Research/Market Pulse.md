@@ -3,36 +3,32 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,950
+- BTC: $45,590
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00334
-- Open interest: $255.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00422
+- Open interest: $255.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 231 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 232 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- Bitcoin hashrate hits five-week low as miners add 86 BTC to reserves (coinmarketcap.com)
-- Elizabeth Warren's AI Data Center Tax Could Raise $441B Over a Decade (news.bitcoin.com)
-- Aptos Bulls Eye $0.47 as APT Builds a Fresh Breakout Setup (coinmarketcap.com)
-- Coinbase CEO says crypto’s speculative token era is over, names five applications that actually work (crypto.news)
-- North Korea Moves Stolen Crypto in 29 Minutes, Cash-Out Takes Months (coinmarketcap.com)
-- Bitcoin slips under $47,000 as PCE and $12.37B options expiry loom (coinmarketcap.com)
-- Adam Back believes Satoshi Nakamoto will move his 1.1 million Bitcoin (crypto.news)
+- Bitcoin Price Dodges Its Worst Weekly Close of 2026 by Just $14 (news.bitcoin.com)
+- FBI: North Korean front CITA Lab targeted crypto DevOps staff (cryptonews.com)
+- HYPE/BTC Hits a Record on Hyperliquid After a 14.55% Jump (bitcoinist.com)
+- Is Bitcoin’s Bottom Already Taking Shape? This Price Range Deserves Attention (coinmarketcap.com)
+- Tom Lee Says Ethereum Is The ‘Answer’ To The Missing Link In Crypto’s Next Financial System (www.tradingview.com)
+- Capital B expands Bitcoin holdings to 3,571 BTC as unrealized losses hit €161 million (crypto.news)
 
 ## Upcoming events
-- GENIUS Act comes into effect (18 January 2027)
-- South Korea’s tokenized securities framework takes effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 08:47 | 45,590 | 69% | 0.00422 |
 | 12-21 07:48 | 45,950 | 69% | 0.00334 |
 | 12-21 06:47 | 45,864 | 69% | 0.00289 |
 | 12-21 05:48 | 45,626 | 69% | 0.00282 |
@@ -56,4 +52,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 51% of 231 hour
 | 12-20 11:47 | 46,496 | 70% | 0.00660 |
 | 12-20 10:47 | 46,383 | 70% | 0.00712 |
 | 12-20 09:47 | 46,500 | 70% | 0.00698 |
-| 12-20 08:47 | 46,537 | 70% | 0.00682 |
