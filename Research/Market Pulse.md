@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,818
+- BTC: $45,075
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00372
-- Open interest: $276.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00337
+- Open interest: $277.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 245 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 246 hours (+0.0 SE from a coin flip).
 
 ## Headlines
+- MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: “The Crypto Ice Age” (finance.yahoo.com)
+- 42% of Bitcoin blocks are BIP-54 compatible, data shows (cryptobriefing.com)
 - XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? (coinmarketcap.com)
+- Anchorage Digital Tests Bitcoin Transactions, Plans Quantum Signatures in 2027 (tokenpost.com)
+- Anchorage Digital Tests Quantum-Resistant Bitcoin Transactions, Eyes 2027 Rollout (news.bitcoin.com)
 - Congress passes bill banning prediction market contracts on war, terrorism and death (cryptobriefing.com)
 - Casa warns Bitcoin holders of phishing risks after customer data breach (coinmarketcap.com)
-- Casa breach exposes Bitcoin holders’ emails and plan tiers (crypto.news)
-- Bitcoin dominance hits 29-month low: Is altseason here? (crypto.news)
-- Bitcoin dominance hits 29-month low, but is altseason really here? (coinmarketcap.com)
-- Chainlink Trades Above $8 Twice but Closes Below the Level (tokenpost.com)
-- Circle’s 2026 review spotlights Ledger as a Day 1 partner for Arc (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 22:48 | 45,075 | 71% | 0.00337 |
 | 12-21 21:47 | 44,818 | 71% | 0.00372 |
 | 12-21 20:48 | 44,658 | 70% | 0.00536 |
 | 12-21 19:47 | 44,808 | 70% | 0.00532 |
@@ -53,4 +53,3 @@ None listed.
 | 12-21 01:47 | 45,940 | 69% | 0.00193 |
 | 12-21 00:47 | 46,114 | 70% | 0.00364 |
 | 12-20 23:48 | 46,305 | 69% | 0.00423 |
-| 12-20 22:48 | 46,136 | 70% | 0.00420 |
