@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,359
+- BTC: $45,182
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00441
-- Open interest: $255.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00488
+- Open interest: $278.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 233 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 234 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Kai Finance Halts Operations After $448,000 Exploit Hits Five Sui Vaults (news.bitcoin.com)
-- Bitcoin price nears $45K after $5B in ETF outflows: has BTC bottomed? (crypto.news)
-- WEEX 储备证明：解读2026/12快照 (www.weex.com)
-- WEEX Trading Pair Suspended or Delisted? Your Orders and Assets (www.weex.com)
-- Kyrgyzstan’s crypto ambitions collide with Europe’s war on Russian sanctions evasion (cryptoslate.com)
-- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Hold Ethereum (ETH) 98.6% Short as 7-Day Zcash Long Share Falls to 47% From 65% (tokenpost.com)
-- Bitcoin falls below $46k as selling pressure returns; bears target $40k (coinjournal.net)
-- Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny (finance.yahoo.com)
+- Michael Saylor warns ‘panicked’ quantum upgrades could introduce new Bitcoin attacks (finbold.com)
+- Altcoin Expectations Grow Stronger Despite Promising Altcoins Remaining at Multi-Year Lows (coinmarketcap.com)
+- BlackRock dumps $433 million worth of Bitcoin (finbold.com)
+- Bitcoin Quantum Exposure Drops 1.56M BTC as Exchanges Move Coins (coinmarketcap.com)
+- The man Satoshi emailed in 2008 makes a bold prediction (finance.yahoo.com)
+- Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows (cointelegraph.com)
+- Bitcoin slips below $46k after $900M in weekly ETF outflows (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 10:47 | 45,182 | 69% | 0.00488 |
 | 12-21 09:48 | 45,359 | 69% | 0.00441 |
 | 12-21 08:47 | 45,590 | 69% | 0.00422 |
 | 12-21 07:48 | 45,950 | 69% | 0.00334 |
@@ -53,4 +53,3 @@ None listed.
 | 12-20 13:47 | 47,173 | 70% | 0.00571 |
 | 12-20 12:48 | 46,470 | 69% | 0.00555 |
 | 12-20 11:47 | 46,496 | 70% | 0.00660 |
-| 12-20 10:47 | 46,383 | 70% | 0.00712 |
