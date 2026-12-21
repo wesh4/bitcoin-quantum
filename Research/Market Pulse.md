@@ -3,23 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,617
+- BTC: $45,626
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00243
-- Open interest: $254.0B
+- Galaxy score: 56
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00282
+- Open interest: $273.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 228 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 229 hours (+0.1 SE from a coin flip).
 
 ## Headlines
+- ARK Trimmed ‘Lower-Conviction’ Crypto Stocks During Quantum Rout — Cathie Wood Says It Should Have Sold More (finance.yahoo.com)
+- Bitcoin Developers Split Over Plans to Counter Quantum Threat (coinmarketcap.com)
+- Real Estate Investor Eyes $300K Bitcoin but Would Sell if Quantum Breaks It (coinmarketcap.com)
+- Crypto News Dec 21: Is the Market Quietly Setting Up Its Next Move? (coinmarketcap.com)
+- A Suspected $4.97 Million Bridge Drain Just Sent TAC to Its Lowest Price Ever (finance.yahoo.com)
+- Bitcoin falls below $46,000 as ETF outflows, security fears weigh (investing.com)
 - Michael Saylor Opposes Forced Bitcoin Quantum Migration (cointelegraph.com)
 - Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate (coinmarketcap.com)
-- Coinbase CEO Declares Crypto Speculation ‘Over’—Names 5 Things That Work (news.bitcoin.com)
-- Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit (finance.yahoo.com)
-- Bitcoin Spot ETFs Post $902 Million in Weekly Net Outflows (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -27,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 05:48 | 45,626 | 69% | 0.00282 |
 | 12-21 04:48 | 45,617 | 69% | 0.00243 |
 | 12-21 03:47 | 45,537 | 69% | 0.00232 |
 | 12-21 02:47 | 45,803 | 69% | 0.00156 |
@@ -50,4 +54,3 @@ None listed.
 | 12-20 08:47 | 46,537 | 70% | 0.00682 |
 | 12-20 07:48 | 46,498 | 70% | 0.00693 |
 | 12-20 06:48 | 46,596 | 70% | 0.00799 |
-| 12-20 05:48 | 46,372 | 70% | 0.00850 |
