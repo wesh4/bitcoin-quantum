@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,287
-- Crowd sentiment (LunarCrush): 69% (neutral)
+- BTC: $44,982
+- Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 77
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00315
-- Open interest: $278.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00423
+- Open interest: $276.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 240 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 241 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Before the bell: Bitcoin could post its worst December in 13 years (finance.yahoo.com)
-- iPhone zero-click attacks target six major crypto wallets (crypto.news)
-- KuCoin bitcoin holdings fall 14% since EU transaction ban (cryptonews.com)
-- Coinbase says 92% of its Bitcoin now resists quantum attacks (cryptobriefing.com)
-- Bitget Secures Austrian MiCA License to Expand Crypto Services in Europe (coinmarketcap.com)
-- Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant (www.tradingview.com)
-- Has Bitcoin Bottomed and Is This a Good Time to Start Dollar-Cost Averaging? (finance.yahoo.com)
-- WhiteBIT eyes $3T in trading as users take crypto from stadiums to supercars (coinmarketcap.com)
+- Cash App linked 47% of peer-to-peer Bitcoin volume to flagged users, prosecutors say (cryptobriefing.com)
+- Bitcoin trades 31% below estimated mining cost, JPMorgan data shows (cryptobriefing.com)
+- Strategy Buys 1,500 More BTC as Bitcoin Heads for a Second Straight Yearly Loss (coinmarketcap.com)
+- Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose (decrypt.co)
+- Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks (news.bitcoin.com)
+- Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 17:47 | 44,982 | 70% | 0.00423 |
 | 12-21 16:47 | 45,287 | 69% | 0.00315 |
 | 12-21 15:47 | 45,102 | 69% | 0.00309 |
 | 12-21 14:47 | 44,719 | 69% | 0.00361 |
@@ -53,4 +52,3 @@ None listed.
 | 12-20 20:47 | 46,721 | 70% | 0.00401 |
 | 12-20 19:48 | 46,858 | 70% | 0.00362 |
 | 12-20 18:47 | 46,931 | 70% | 0.00324 |
-| 12-20 17:48 | 46,762 | 70% | 0.00236 |
