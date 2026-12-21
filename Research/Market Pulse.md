@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,075
+- BTC: $44,978
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00337
-- Open interest: $277.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00153
+- Open interest: $257.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 246 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 247 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Fails to Join the AI Stock Rally as Investors Return to Technology Shares (coinmarketcap.com)
+- Strategy Sells Nearly 11 Million MSTR Shares: Where Did the Money Go? (coinmarketcap.com)
+- Watching Bitcoin’s Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin (news.bitcoin.com)
 - MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: “The Crypto Ice Age” (finance.yahoo.com)
 - 42% of Bitcoin blocks are BIP-54 compatible, data shows (cryptobriefing.com)
 - XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? (coinmarketcap.com)
 - Anchorage Digital Tests Bitcoin Transactions, Plans Quantum Signatures in 2027 (tokenpost.com)
-- Anchorage Digital Tests Quantum-Resistant Bitcoin Transactions, Eyes 2027 Rollout (news.bitcoin.com)
-- Congress passes bill banning prediction market contracts on war, terrorism and death (cryptobriefing.com)
-- Casa warns Bitcoin holders of phishing risks after customer data breach (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 23:48 | 44,978 | 71% | 0.00153 |
 | 12-21 22:48 | 45,075 | 71% | 0.00337 |
 | 12-21 21:47 | 44,818 | 71% | 0.00372 |
 | 12-21 20:48 | 44,658 | 70% | 0.00536 |
@@ -52,4 +53,3 @@ None listed.
 | 12-21 02:47 | 45,803 | 69% | 0.00156 |
 | 12-21 01:47 | 45,940 | 69% | 0.00193 |
 | 12-21 00:47 | 46,114 | 70% | 0.00364 |
-| 12-20 23:48 | 46,305 | 69% | 0.00423 |
