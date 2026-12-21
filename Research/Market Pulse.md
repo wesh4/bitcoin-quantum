@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,658
-- Crowd sentiment (LunarCrush): 70% (bullish)
+- BTC: $44,818
+- Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00536
-- Open interest: $275.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00372
+- Open interest: $276.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 244 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 245 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? (coinmarketcap.com)
+- Congress passes bill banning prediction market contracts on war, terrorism and death (cryptobriefing.com)
+- Casa warns Bitcoin holders of phishing risks after customer data breach (coinmarketcap.com)
+- Casa breach exposes Bitcoin holders’ emails and plan tiers (crypto.news)
 - Bitcoin dominance hits 29-month low: Is altseason here? (crypto.news)
 - Bitcoin dominance hits 29-month low, but is altseason really here? (coinmarketcap.com)
 - Chainlink Trades Above $8 Twice but Closes Below the Level (tokenpost.com)
 - Circle’s 2026 review spotlights Ledger as a Day 1 partner for Arc (cryptobriefing.com)
-- Coinbase Vendor Breach Exposes ID Numbers and Selfie Links (bitcoinist.com)
-- Blackrock’s Bitcoin ETF Short Interest Hits Record High as Bears Pile In (news.bitcoin.com)
-- The shifts shaping the crypto space in 2027 (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 21:47 | 44,818 | 71% | 0.00372 |
 | 12-21 20:48 | 44,658 | 70% | 0.00536 |
 | 12-21 19:47 | 44,808 | 70% | 0.00532 |
 | 12-21 18:47 | 44,778 | 70% | 0.00459 |
@@ -52,4 +54,3 @@ None listed.
 | 12-21 00:47 | 46,114 | 70% | 0.00364 |
 | 12-20 23:48 | 46,305 | 69% | 0.00423 |
 | 12-20 22:48 | 46,136 | 70% | 0.00420 |
-| 12-20 21:47 | 46,329 | 70% | 0.00429 |
