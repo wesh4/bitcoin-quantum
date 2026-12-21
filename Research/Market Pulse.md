@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,102
+- BTC: $45,287
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00309
-- Open interest: $275.4B
+- Galaxy score: 77
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00315
+- Open interest: $278.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 239 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 240 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Coinbase Has Made 92% of Its Bitcoin (BTC) Quantum Resistant (coinmarketcap.com)
-- Nasdaq IPO count falls despite larger deals as market stability takes center stage (tokenpost.com)
-- Bitcoin’s quantum security transition has four steps, with specifications targeted for January (tokenpost.com)
-- XRP Ledger Privacy Proposal Reaches 22 Votes, Six Short of Threshold (tokenpost.com)
-- Strive adds 40 Bitcoin for about $1.82 million, lifting holdings to 44,350 BTC (cryptobriefing.com)
-- Bitcoin Slips Below $45,000 as Binance Futures Readings Diverge (tokenpost.com)
-- Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling? (bitcoinist.com)
-- Public Companies Bought $70.32 Million in Bitcoin Last Week (tokenpost.com)
+- Before the bell: Bitcoin could post its worst December in 13 years (finance.yahoo.com)
+- iPhone zero-click attacks target six major crypto wallets (crypto.news)
+- KuCoin bitcoin holdings fall 14% since EU transaction ban (cryptonews.com)
+- Coinbase says 92% of its Bitcoin now resists quantum attacks (cryptobriefing.com)
+- Bitget Secures Austrian MiCA License to Expand Crypto Services in Europe (coinmarketcap.com)
+- Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant (www.tradingview.com)
+- Has Bitcoin Bottomed and Is This a Good Time to Start Dollar-Cost Averaging? (finance.yahoo.com)
+- WhiteBIT eyes $3T in trading as users take crypto from stadiums to supercars (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 16:47 | 45,287 | 69% | 0.00315 |
 | 12-21 15:47 | 45,102 | 69% | 0.00309 |
 | 12-21 14:47 | 44,719 | 69% | 0.00361 |
 | 12-21 13:47 | 45,004 | 69% | 0.00488 |
@@ -53,4 +54,3 @@ None listed.
 | 12-20 19:48 | 46,858 | 70% | 0.00362 |
 | 12-20 18:47 | 46,931 | 70% | 0.00324 |
 | 12-20 17:48 | 46,762 | 70% | 0.00236 |
-| 12-20 16:48 | 46,508 | 70% | 0.00248 |
