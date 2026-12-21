@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,590
+- BTC: $45,359
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00422
-- Open interest: $255.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00441
+- Open interest: $255.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 232 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 233 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Price Dodges Its Worst Weekly Close of 2026 by Just $14 (news.bitcoin.com)
-- FBI: North Korean front CITA Lab targeted crypto DevOps staff (cryptonews.com)
-- HYPE/BTC Hits a Record on Hyperliquid After a 14.55% Jump (bitcoinist.com)
-- Is Bitcoin’s Bottom Already Taking Shape? This Price Range Deserves Attention (coinmarketcap.com)
-- Tom Lee Says Ethereum Is The ‘Answer’ To The Missing Link In Crypto’s Next Financial System (www.tradingview.com)
-- Capital B expands Bitcoin holdings to 3,571 BTC as unrealized losses hit €161 million (crypto.news)
+- Kai Finance Halts Operations After $448,000 Exploit Hits Five Sui Vaults (news.bitcoin.com)
+- Bitcoin price nears $45K after $5B in ETF outflows: has BTC bottomed? (crypto.news)
+- WEEX 储备证明：解读2026/12快照 (www.weex.com)
+- WEEX Trading Pair Suspended or Delisted? Your Orders and Assets (www.weex.com)
+- Kyrgyzstan’s crypto ambitions collide with Europe’s war on Russian sanctions evasion (cryptoslate.com)
+- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Hold Ethereum (ETH) 98.6% Short as 7-Day Zcash Long Share Falls to 47% From 65% (tokenpost.com)
+- Bitcoin falls below $46k as selling pressure returns; bears target $40k (coinjournal.net)
+- Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 09:48 | 45,359 | 69% | 0.00441 |
 | 12-21 08:47 | 45,590 | 69% | 0.00422 |
 | 12-21 07:48 | 45,950 | 69% | 0.00334 |
 | 12-21 06:47 | 45,864 | 69% | 0.00289 |
@@ -51,4 +54,3 @@ None listed.
 | 12-20 12:48 | 46,470 | 69% | 0.00555 |
 | 12-20 11:47 | 46,496 | 70% | 0.00660 |
 | 12-20 10:47 | 46,383 | 70% | 0.00712 |
-| 12-20 09:47 | 46,500 | 70% | 0.00698 |
