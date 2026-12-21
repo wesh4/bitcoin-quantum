@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 06:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,626
+- BTC: $45,864
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00282
-- Open interest: $273.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00289
+- Open interest: $255.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 229 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 230 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- ARK Trimmed ‘Lower-Conviction’ Crypto Stocks During Quantum Rout — Cathie Wood Says It Should Have Sold More (finance.yahoo.com)
-- Bitcoin Developers Split Over Plans to Counter Quantum Threat (coinmarketcap.com)
-- Real Estate Investor Eyes $300K Bitcoin but Would Sell if Quantum Breaks It (coinmarketcap.com)
-- Crypto News Dec 21: Is the Market Quietly Setting Up Its Next Move? (coinmarketcap.com)
-- A Suspected $4.97 Million Bridge Drain Just Sent TAC to Its Lowest Price Ever (finance.yahoo.com)
-- Bitcoin falls below $46,000 as ETF outflows, security fears weigh (investing.com)
-- Michael Saylor Opposes Forced Bitcoin Quantum Migration (cointelegraph.com)
-- Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate (coinmarketcap.com)
+- Why the Bitcoin bottom call failed, along with a once-reliable rally signal (tokenpost.com)
+- 3 major events that could move Bitcoin price this Christmas week (crypto.news)
+- Satoshi Nakamoto to Move His Bitcoin, Adam Back Predicts (u.today)
+- Here’s what happened in crypto today (coinmarketcap.com)
+- IBIT Short Interest Rises to a Record 4.2% of Shares in Circulation (tokenpost.com)
+- Is Bitcoin Forming a Bottom Before Christmas 2026? (coinmarketcap.com)
+- Bitcoin Price Prediction: Can BTC Hold the $43,967 Support Level? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 06:47 | 45,864 | 69% | 0.00289 |
 | 12-21 05:48 | 45,626 | 69% | 0.00282 |
 | 12-21 04:48 | 45,617 | 69% | 0.00243 |
 | 12-21 03:47 | 45,537 | 69% | 0.00232 |
@@ -53,4 +53,3 @@ None listed.
 | 12-20 09:47 | 46,500 | 70% | 0.00698 |
 | 12-20 08:47 | 46,537 | 70% | 0.00682 |
 | 12-20 07:48 | 46,498 | 70% | 0.00693 |
-| 12-20 06:48 | 46,596 | 70% | 0.00799 |
