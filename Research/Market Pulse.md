@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,719
+- BTC: $45,102
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00361
-- Open interest: $274.1B
+- Galaxy score: 60
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00309
+- Open interest: $275.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 238 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 239 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak (news.bitcoin.com)
-- Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase (decrypt.co)
-- ETH and OTHERS Have Broken Out of Their Multi-Year Downtrends on Their Monthly Charts (coinmarketcap.com)
-- Coinbase says 92% of its Bitcoin holdings are now quantum resistant (coinmarketcap.com)
-- Coinbase Upgrades 92% of Custodied Bitcoin Against Quantum Attacks (tokenpost.com)
-- Canton Network Mainnet adds quantum-resistant signatures for wallets, validators (cryptobriefing.com)
-- Bitcoin developers drop tripwire, quantum upgrade debate narrows to secp256k1 (cryptobriefing.com)
+- Coinbase Has Made 92% of Its Bitcoin (BTC) Quantum Resistant (coinmarketcap.com)
+- Nasdaq IPO count falls despite larger deals as market stability takes center stage (tokenpost.com)
+- Bitcoin’s quantum security transition has four steps, with specifications targeted for January (tokenpost.com)
+- XRP Ledger Privacy Proposal Reaches 22 Votes, Six Short of Threshold (tokenpost.com)
+- Strive adds 40 Bitcoin for about $1.82 million, lifting holdings to 44,350 BTC (cryptobriefing.com)
+- Bitcoin Slips Below $45,000 as Binance Futures Readings Diverge (tokenpost.com)
+- Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling? (bitcoinist.com)
+- Public Companies Bought $70.32 Million in Bitcoin Last Week (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 15:47 | 45,102 | 69% | 0.00309 |
 | 12-21 14:47 | 44,719 | 69% | 0.00361 |
 | 12-21 13:47 | 45,004 | 69% | 0.00488 |
 | 12-21 12:47 | 45,096 | 69% | 0.00639 |
@@ -52,4 +54,3 @@ None listed.
 | 12-20 18:47 | 46,931 | 70% | 0.00324 |
 | 12-20 17:48 | 46,762 | 70% | 0.00236 |
 | 12-20 16:48 | 46,508 | 70% | 0.00248 |
-| 12-20 15:48 | 46,338 | 70% | 0.00462 |
