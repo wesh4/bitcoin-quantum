@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 19:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,778
+- BTC: $44,808
 - Crowd sentiment (LunarCrush): 70% (bullish)
-- Galaxy score: 77
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00459
-- Open interest: $277.2B
+- Galaxy score: 72
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00532
+- Open interest: $276.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 242 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 243 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks (news.bitcoin.com)
-- Banks could be more vulnerable than Bitcoin to AI cryptographic threats, investment researcher warns (cryptobriefing.com)
-- Bitcoin price falls below $45K: is the Christmas rally a bull trap? (coinmarketcap.com)
-- Bitcoin price falls below $45K: is Christmas rally a trap? (crypto.news)
-- CryptoUB claims moving Satoshi’s coins could crash Bitcoin temporarily (cryptobriefing.com)
-- BitGo Targets 100% Bitcoin Custody Coverage With Unexposed Keys (tokenpost.com)
-- Bitcoin Falls as Iran Tensions, Fed Rate Hike Concerns Grow (cointelegraph.com)
-- Bitcoin falls toward $45K as Iran vows to break US naval blockade (coinmarketcap.com)
+- What It Would Take for BTC to Reclaim $124,740: a 177% Gain From Here (coinmarketcap.com)
+- CryptoAppsy Targets Real-Time Crypto Tracking Without Sign-Up (coinmarketcap.com)
+- Coinbase Moves 92% of Custodied Bitcoin to Quantum-Resistant Wallets (coinmarketcap.com)
+- Aptos Approves Post-Quantum Signatures for Mainnet Accounts (coinmarketcap.com)
+- Every $10,000 Drop in Bitcoin Wipes $8.55 Billion Off Strategy's Holdings (coinmarketcap.com)
+- Top 10 Best-Performing Crypto Assets of 2026 (finance.yahoo.com)
+- Bitcoin developers debate reserved bit in Waystone post-quantum proposal (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 19:47 | 44,808 | 70% | 0.00532 |
 | 12-21 18:47 | 44,778 | 70% | 0.00459 |
 | 12-21 17:47 | 44,982 | 70% | 0.00423 |
 | 12-21 16:47 | 45,287 | 69% | 0.00315 |
@@ -53,4 +53,3 @@ None listed.
 | 12-20 22:48 | 46,136 | 70% | 0.00420 |
 | 12-20 21:47 | 46,329 | 70% | 0.00429 |
 | 12-20 20:47 | 46,721 | 70% | 0.00401 |
-| 12-20 19:48 | 46,858 | 70% | 0.00362 |
