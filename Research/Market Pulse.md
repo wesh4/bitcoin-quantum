@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 17:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,982
+- BTC: $44,778
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 77
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00423
-- Open interest: $276.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00459
+- Open interest: $277.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 241 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 242 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Cash App linked 47% of peer-to-peer Bitcoin volume to flagged users, prosecutors say (cryptobriefing.com)
-- Bitcoin trades 31% below estimated mining cost, JPMorgan data shows (cryptobriefing.com)
-- Strategy Buys 1,500 More BTC as Bitcoin Heads for a Second Straight Yearly Loss (coinmarketcap.com)
-- Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose (decrypt.co)
-- Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks (news.bitcoin.com)
-- Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View (coinmarketcap.com)
+- Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks (news.bitcoin.com)
+- Banks could be more vulnerable than Bitcoin to AI cryptographic threats, investment researcher warns (cryptobriefing.com)
+- Bitcoin price falls below $45K: is the Christmas rally a bull trap? (coinmarketcap.com)
+- Bitcoin price falls below $45K: is Christmas rally a trap? (crypto.news)
+- CryptoUB claims moving Satoshi’s coins could crash Bitcoin temporarily (cryptobriefing.com)
+- BitGo Targets 100% Bitcoin Custody Coverage With Unexposed Keys (tokenpost.com)
+- Bitcoin Falls as Iran Tensions, Fed Rate Hike Concerns Grow (cointelegraph.com)
+- Bitcoin falls toward $45K as Iran vows to break US naval blockade (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 18:47 | 44,778 | 70% | 0.00459 |
 | 12-21 17:47 | 44,982 | 70% | 0.00423 |
 | 12-21 16:47 | 45,287 | 69% | 0.00315 |
 | 12-21 15:47 | 45,102 | 69% | 0.00309 |
@@ -51,4 +54,3 @@ None listed.
 | 12-20 21:47 | 46,329 | 70% | 0.00429 |
 | 12-20 20:47 | 46,721 | 70% | 0.00401 |
 | 12-20 19:48 | 46,858 | 70% | 0.00362 |
-| 12-20 18:47 | 46,931 | 70% | 0.00324 |
