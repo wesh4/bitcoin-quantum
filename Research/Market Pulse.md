@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,114
-- Crowd sentiment (LunarCrush): 70% (bullish)
+- BTC: $45,940
+- Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00364
-- Open interest: $272.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00193
+- Open interest: $272.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 224 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 225 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Brian Armstrong Says Crypto Has Moved Beyond Speculation (tokenpost.com)
-- Crypto Liquidations Reach $163.9 Million as Longs Make Up 63% (tokenpost.com)
-- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Stay 74% Short as 7-Day Bitcoin (BTC) Long Share Falls to 32% From 45% (tokenpost.com)
-- Hedge fund manager says Bitcoin's screaming buy zone just got louder (finance.yahoo.com)
-- Ledger Bug Could Expose Keys for Reused Taproot Addresses (coinmarketcap.com)
-- Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP? (finance.yahoo.com)
-- $9.8B in Bitcoin options expire on Deribit Friday, with 98% needing a rally (cryptobriefing.com)
-- Jack Dorsey's Block Agrees to $964 Million Penalty: What Happened to Cash App? (coinmarketcap.com)
+- Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It? (coinmarketcap.com)
+- Gold volatility and Bitcoin decline signal risk of deflation if U.S. stocks fall (tokenpost.com)
+- Delaware Court Confirms Kathleen Allman’s CEO Claim as ONDO Falls 14% (tokenpost.com)
+- Saylor Says Satoshi's $50B Bitcoin (BTC) Bounty Will Never Be Claimed (coinmarketcap.com)
+- Michael Saylor Says Satoshi’s Bitcoin Holdings Show Quantum Resilience Binance News on Binance Square (www.binance.com)
+- Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach (news.bitcoin.com)
+- Metaplanet Vote Delay: Bitcoin US Session Roundup (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 01:47 | 45,940 | 69% | 0.00193 |
 | 12-21 00:47 | 46,114 | 70% | 0.00364 |
 | 12-20 23:48 | 46,305 | 69% | 0.00423 |
 | 12-20 22:48 | 46,136 | 70% | 0.00420 |
@@ -53,4 +53,3 @@ None listed.
 | 12-20 04:48 | 46,366 | 70% | 0.00853 |
 | 12-20 03:48 | 46,358 | 70% | 0.00864 |
 | 12-20 02:47 | 46,672 | 70% | 0.00834 |
-| 12-20 01:47 | 46,957 | 70% | 0.00808 |
