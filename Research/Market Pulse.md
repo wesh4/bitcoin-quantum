@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,004
+- BTC: $44,719
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00488
-- Open interest: $277.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00361
+- Open interest: $274.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 237 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 238 hours (+0.0 SE from a coin flip).
 
 ## Headlines
-- Strategy Buys 1,500 Bitcoin as Stock Sales Raise $630M (cointelegraph.com)
-- Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (coinmarketcap.com)
-- 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase (decrypt.co)
-- Strategy buys another 1,500 Bitcoin, pushing holdings to 855,000 BTC (coinmarketcap.com)
-- Strategy and Strive Continue to Accumulate Bitcoin Despite Market Lull (coinmarketcap.com)
-- Strategy Buys 1,500 Bitcoin and Repurchases $328M in STRC Stock (coinmarketcap.com)
+- Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak (news.bitcoin.com)
+- Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase (decrypt.co)
+- ETH and OTHERS Have Broken Out of Their Multi-Year Downtrends on Their Monthly Charts (coinmarketcap.com)
+- Coinbase says 92% of its Bitcoin holdings are now quantum resistant (coinmarketcap.com)
+- Coinbase Upgrades 92% of Custodied Bitcoin Against Quantum Attacks (tokenpost.com)
+- Canton Network Mainnet adds quantum-resistant signatures for wallets, validators (cryptobriefing.com)
+- Bitcoin developers drop tripwire, quantum upgrade debate narrows to secp256k1 (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 14:47 | 44,719 | 69% | 0.00361 |
 | 12-21 13:47 | 45,004 | 69% | 0.00488 |
 | 12-21 12:47 | 45,096 | 69% | 0.00639 |
 | 12-21 11:48 | 45,115 | 69% | 0.00642 |
@@ -51,4 +53,3 @@ None listed.
 | 12-20 17:48 | 46,762 | 70% | 0.00236 |
 | 12-20 16:48 | 46,508 | 70% | 0.00248 |
 | 12-20 15:48 | 46,338 | 70% | 0.00462 |
-| 12-20 14:47 | 46,288 | 70% | 0.00545 |
