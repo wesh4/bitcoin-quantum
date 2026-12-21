@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 03:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,803
+- BTC: $45,537
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00156
-- Open interest: $272.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00232
+- Open interest: $272.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 226 hours (+0.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 227 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Spot ETFs Post $902 Million in Weekly Net Outflows (tokenpost.com)
+- Ether Spot ETFs End 11-Week Outflow Streak With $47.8305 Million in Weekly Inflows Binance News on Binance Square (www.binance.com)
+- Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune (finance.yahoo.com)
+- Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years (www.tradingview.com)
 - Coinbase Policy May Block or Withhold 24% on Bitcoin Sales at a Loss (coinmarketcap.com)
 - RWA Tokens Lead Crypto Sector Declines With 10.5% Drop (tokenpost.com)
 - Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It? (coinmarketcap.com)
 - Gold volatility and Bitcoin decline signal risk of deflation if U.S. stocks fall (tokenpost.com)
-- Delaware Court Confirms Kathleen Allman’s CEO Claim as ONDO Falls 14% (tokenpost.com)
-- Saylor Says Satoshi's $50B Bitcoin (BTC) Bounty Will Never Be Claimed (coinmarketcap.com)
-- Michael Saylor Says Satoshi’s Bitcoin Holdings Show Quantum Resilience Binance News on Binance Square (www.binance.com)
-- Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 03:47 | 45,537 | 69% | 0.00232 |
 | 12-21 02:47 | 45,803 | 69% | 0.00156 |
 | 12-21 01:47 | 45,940 | 69% | 0.00193 |
 | 12-21 00:47 | 46,114 | 70% | 0.00364 |
@@ -53,4 +54,3 @@ None listed.
 | 12-20 06:48 | 46,596 | 70% | 0.00799 |
 | 12-20 05:48 | 46,372 | 70% | 0.00850 |
 | 12-20 04:48 | 46,366 | 70% | 0.00853 |
-| 12-20 03:48 | 46,358 | 70% | 0.00864 |
