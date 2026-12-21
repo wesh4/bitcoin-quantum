@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-21 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,096
+- BTC: $45,004
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00639
-- Open interest: $276.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00488
+- Open interest: $277.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 236 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 237 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Quantum Plans Converge on Design, Differ on Existing Curve (tokenpost.com)
-- Expert Analysts Mark an Interesting Altcoin Rotation Setup Emerging in the Crypto Market (coinmarketcap.com)
-- Will Satoshi Nakamoto sell his Bitcoin? Galaxy research chief weighs in (crypto.news)
-- Ethereum long accounts rise 8.37 percentage points among Binance top traders (tokenpost.com)
-- DEX report: Trading volume hits $5.3 billion as WojakFork tops trending pairs (tokenpost.com)
-- Bitcoin’s Quantum Fight Is Exactly What We Need (finance.yahoo.com)
-- Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week (www.tradingview.com)
+- Strategy Buys 1,500 Bitcoin as Stock Sales Raise $630M (cointelegraph.com)
+- Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (coinmarketcap.com)
+- 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase (decrypt.co)
+- Strategy buys another 1,500 Bitcoin, pushing holdings to 855,000 BTC (coinmarketcap.com)
+- Strategy and Strive Continue to Accumulate Bitcoin Despite Market Lull (coinmarketcap.com)
+- Strategy Buys 1,500 Bitcoin and Repurchases $328M in STRC Stock (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-21 13:47 | 45,004 | 69% | 0.00488 |
 | 12-21 12:47 | 45,096 | 69% | 0.00639 |
 | 12-21 11:48 | 45,115 | 69% | 0.00642 |
 | 12-21 10:47 | 45,182 | 69% | 0.00488 |
@@ -52,4 +52,3 @@ None listed.
 | 12-20 16:48 | 46,508 | 70% | 0.00248 |
 | 12-20 15:48 | 46,338 | 70% | 0.00462 |
 | 12-20 14:47 | 46,288 | 70% | 0.00545 |
-| 12-20 13:47 | 47,173 | 70% | 0.00571 |
