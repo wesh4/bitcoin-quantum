@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,369
+- BTC: $45,092
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00500
-- Open interest: $279.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00359
+- Open interest: $276.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 264 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 265 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin’s Christmas deposit lull faces a December test (crypto.news)
-- Plasma integrates MoonPay to let users buy stablecoins with Apple Pay (cryptobriefing.com)
-- Bitcoin down 44% as stablecoin supply falls $20 billion to a 16-month low (cryptobriefing.com)
-- Before the bell: Did Bitcoin take a Christmas break? (finance.yahoo.com)
-- Starknet proposes Bitcoin merge-mined proof-of-work for its own L1 (cryptobriefing.com)
-- Bitcoin Rebound Meets One Test in Technical Model but Misses Another (tokenpost.com)
-- Bitmax Shares Surge 30% as Firm Plans to Sell All Its Bitcoin (news.bitcoin.com)
+- Greg Maxwell backs Hashstone soft fork proposal over Waystone (cryptobriefing.com)
+- Bitcoin Christmas Trading: What 5 Years of Data Tell Investors (coinmarketcap.com)
+- Cathie Wood says ARK should have halved its crypto bets (finance.yahoo.com)
+- Bitcoin Stagnates Near $45K as US-China Trade Concerns Return (cointelegraph.com)
+- Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (www.tradingview.com)
+- How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years? (finance.yahoo.com)
+- Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 17:48 | 45,092 | 70% | 0.00359 |
 | 12-22 16:48 | 45,369 | 70% | 0.00500 |
 | 12-22 15:49 | 45,514 | 70% | 0.00508 |
 | 12-22 14:47 | 45,360 | 70% | 0.00535 |
@@ -52,4 +53,3 @@ None listed.
 | 12-21 20:48 | 44,658 | 70% | 0.00536 |
 | 12-21 19:47 | 44,808 | 70% | 0.00532 |
 | 12-21 18:47 | 44,778 | 70% | 0.00459 |
-| 12-21 17:47 | 44,982 | 70% | 0.00423 |
