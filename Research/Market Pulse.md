@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-21 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,978
+- BTC: $44,955
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00153
-- Open interest: $257.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00281
+- Open interest: $259.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 247 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 248 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak (cointelegraph.com)
+- Bitcoin wallet provider Casa warns of phishing after customer data breach (coinmarketcap.com)
+- Bitcoin, Ethereum developers accelerate post-quantum security plans (cryptobriefing.com)
+- Vitalik Buterin Says AI Access Is a Centralization Concern (tokenpost.com)
+- Crypto tycoon’s sudden death at 32 sparks nasty family feud over $1.1B fortune (finance.yahoo.com)
+- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 77% Short as HYPE Long Share Falls to 29% From 63%, Bitcoin 91% Short (tokenpost.com)
+- Bitcoin Magazine Reports El Salvador Bitcoin Reserve Addition (coinmarketcap.com)
 - Bitcoin Fails to Join the AI Stock Rally as Investors Return to Technology Shares (coinmarketcap.com)
-- Strategy Sells Nearly 11 Million MSTR Shares: Where Did the Money Go? (coinmarketcap.com)
-- Watching Bitcoin’s Ghost Fortune: Why Everyone Would Know if Satoshi Moved Bitcoin (news.bitcoin.com)
-- MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: “The Crypto Ice Age” (finance.yahoo.com)
-- 42% of Bitcoin blocks are BIP-54 compatible, data shows (cryptobriefing.com)
-- XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? (coinmarketcap.com)
-- Anchorage Digital Tests Bitcoin Transactions, Plans Quantum Signatures in 2027 (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 00:47 | 44,955 | 71% | 0.00281 |
 | 12-21 23:48 | 44,978 | 71% | 0.00153 |
 | 12-21 22:48 | 45,075 | 71% | 0.00337 |
 | 12-21 21:47 | 44,818 | 71% | 0.00372 |
@@ -52,4 +54,3 @@ None listed.
 | 12-21 03:47 | 45,537 | 69% | 0.00232 |
 | 12-21 02:47 | 45,803 | 69% | 0.00156 |
 | 12-21 01:47 | 45,940 | 69% | 0.00193 |
-| 12-21 00:47 | 46,114 | 70% | 0.00364 |
