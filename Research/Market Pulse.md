@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 01:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,848
+- BTC: $45,470
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00326
-- Open interest: $257.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00432
+- Open interest: $258.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 249 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 250 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Casa Customer Data Breach: Bitcoin Holders Warned of Phishing (coinmarketcap.com)
+- Casa Warns Customers of Phishing After Data Breach (coinmarketcap.com)
+- Polymarket Bettors See 26% Odds of Satoshi Moving Bitcoin by 2027’s End (news.bitcoin.com)
+- Tokenization could open 24-hour markets and put retail investors’ assets to work (tokenpost.com)
+- El-Erian urges AI circuit breakers as investment grows and market volatility persists (tokenpost.com)
+- Bitcoin is not a buy yet as tight liquidity weighs on markets, Howell says (tokenpost.com)
+- Kakaopay Taps Coinbase for Won Stablecoin as Korea Races to Set Rules (news.bitcoin.com)
 - Michael Saylor just got $4.5 billion poorer (finance.yahoo.com)
-- BitGo Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin by Q1 2027 (coinmarketcap.com)
-- Bitcoin Near $45K: US Session Roundup (coinmarketcap.com)
-- Anthony Scaramucci Predicts $80K BTC Price Snapback on Fed Pivot (news.bitcoin.com)
-- Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak (cointelegraph.com)
-- Bitcoin wallet provider Casa warns of phishing after customer data breach (coinmarketcap.com)
-- Bitcoin, Ethereum developers accelerate post-quantum security plans (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 02:48 | 45,470 | 71% | 0.00432 |
 | 12-22 01:49 | 44,848 | 71% | 0.00326 |
 | 12-22 00:47 | 44,955 | 71% | 0.00281 |
 | 12-21 23:48 | 44,978 | 71% | 0.00153 |
@@ -52,4 +54,3 @@ None listed.
 | 12-21 05:48 | 45,626 | 69% | 0.00282 |
 | 12-21 04:48 | 45,617 | 69% | 0.00243 |
 | 12-21 03:47 | 45,537 | 69% | 0.00232 |
-| 12-21 02:47 | 45,803 | 69% | 0.00156 |
