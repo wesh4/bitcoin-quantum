@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 14:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 15:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,360
+- BTC: $45,514
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00535
-- Open interest: $282.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00508
+- Open interest: $280.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 262 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 263 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- KBW Downgrades Coinbase and Cuts Its Price Target to $104 (tokenpost.com)
-- NSA urges immediate post-quantum crypto shift; tech firms delay to 2027 (cryptobriefing.com)
-- Blockstream rolls out Bitcoin Lightning swaps for businesses (coinmarketcap.com)
-- Bitcoin (BTC) Christmas Sell-Off: How Much to Be Sold on the Market (u.today)
-- KBW downgrades Coinbase, flags cryptographic uncertainty and possible AI-accelerated risk (cryptobriefing.com)
-- XRP, Bitcoin, ETH & Solana: 8 Leveraged Crypto ETFs Delayed Until Jan 2027 (coinmarketcap.com)
-- Morpho launches Connect to let platforms offer yield and stablecoin loans via APIs (cryptobriefing.com)
+- Bitcoin holds near $45K as Glassnode says leverage keeps building (cryptobriefing.com)
+- 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K (decrypt.co)
+- Vietnam Taps CertiK and Tether to Strengthen RWA Tokenization Oversight (coinmarketcap.com)
+- Fireblocks Labs unveils Duet, a post-quantum MPC signing protocol (cryptobriefing.com)
+- Bitcoin ETF Holders Need a 67% Rally to Erase a 40% Loss (bitcoinist.com)
+- Worldcoin Rises 3% as Bitcoin Struggles: Can WLD Sustain Its Recovery? (coinmarketcap.com)
+- Reported IBIT-Associated Wallet Moves 2,378 BTC After Reported $102M Outflow (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 15:49 | 45,514 | 70% | 0.00508 |
 | 12-22 14:47 | 45,360 | 70% | 0.00535 |
 | 12-22 13:48 | 45,099 | 70% | 0.00561 |
 | 12-22 12:48 | 45,224 | 70% | 0.00550 |
@@ -52,4 +53,3 @@ None listed.
 | 12-21 18:47 | 44,778 | 70% | 0.00459 |
 | 12-21 17:47 | 44,982 | 70% | 0.00423 |
 | 12-21 16:47 | 45,287 | 69% | 0.00315 |
-| 12-21 15:47 | 45,102 | 69% | 0.00309 |
