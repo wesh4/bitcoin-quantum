@@ -3,37 +3,34 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,832
+- BTC: $45,453
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00382
-- Open interest: $278.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00271
+- Open interest: $275.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 255 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 256 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Crypto Market Update: Bitcoin Drops Below $45K as XRP and Ethereum Slide (coinmarketcap.com)
-- Bitcoin ETFs shed $216.6m as Ethereum inflows continue (crypto.news)
-- Bitcoin ETFs shed $216.6m as Ethereum funds see third day of inflows (coinmarketcap.com)
-- Darkfost Details Crypto Recovery Costs After February Losses (coinmarketcap.com)
-- Bitcoin Seller-Initiated Trades Lead by $84.66 Million a Day (tokenpost.com)
-- Coinbase Security Chief Says Bitcoin Needs Upgrade for Quantum Security (tokenpost.com)
-- Japan’s No. 2 brokerage Daiwa eyes crypto trading in 2027 ahead of ETF approval (coinmarketcap.com)
-- Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day (bitcoinist.com)
+- Strategy Adds Bitcoin as Price Stays Under Selling Pressure (coinmarketcap.com)
+- Novogratz's Galaxy Must Pay Bitgo $100M Over Dead $1.2B Crypto Deal (news.bitcoin.com)
+- Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier (bitcoinist.com)
+- South Korea’s Largest Bitcoin Treasury Firm Jumps 30% on Plans to Dump All BTC (coinmarketcap.com)
+- Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data (www.tradingview.com)
+- Bitcoin slips under $45,000, ether down 4.6% before PCE (cryptonews.com)
+- Bitcoin Fees Hit Lowest Dollar Level Since April 2020 (coinmarketcap.com)
+- JPMorgan flags record Bitcoin shorts on quantum fears as smart money eyes SNRG (crypto.news)
 
 ## Upcoming events
-- GENIUS Act comes into effect (18 January 2027)
-- South Korea’s Tokenized Securities Framework Takes Effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Bitcoin Halving Scheduled (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 08:48 | 45,453 | 71% | 0.00271 |
 | 12-22 07:48 | 44,832 | 71% | 0.00382 |
 | 12-22 06:48 | 44,697 | 71% | 0.00373 |
 | 12-22 05:48 | 44,831 | 71% | 0.00355 |
@@ -57,4 +54,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 49% of 255 hour
 | 12-21 11:48 | 45,115 | 69% | 0.00642 |
 | 12-21 10:47 | 45,182 | 69% | 0.00488 |
 | 12-21 09:48 | 45,359 | 69% | 0.00441 |
-| 12-21 08:47 | 45,590 | 69% | 0.00422 |
