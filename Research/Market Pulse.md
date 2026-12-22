@@ -3,23 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,831
+- BTC: $44,697
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00355
-- Open interest: $278.7B
+- Galaxy score: 54
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00373
+- Open interest: $280.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 253 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 254 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Anthony Scaramucci Says Bitcoin Waits on Two Fed Hikes Before a Run to $80K (coinmarketcap.com)
-- Did Robert Kiyosaki Sell Bitcoin at the Peak or Miss the Top? His Own Posts Don’t Match (news.bitcoin.com)
-- Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92% (www.tradingview.com)
-- Crypto News Dec 22: Is the Calm Market Hiding a Bigger Shift? (coinmarketcap.com)
-- Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks (news.bitcoin.com)
+- FP Markets Expands Trading Hours With 24/7 Crypto and 23/5 US Share CFD Trading (www.financemagnates.com)
+- Bitcoin spot ETFs post $216.71 million outflow as 3 of 12 funds lose money (tokenpost.com)
+- Ether Trades Near Daily Support as Crypto Fear Index Stands at 12 (tokenpost.com)
+- Bitcoin’s Quantum Threat Isn’t Scaring Wall Street, Says Bitwise CIO (finance.yahoo.com)
+- Bitcoin’s Quantum Threat Isn’t Scaring Wall Street, Says Bitwise CIO — Why Is Grayscale Warning Holders? (www.tradingview.com)
+- Bitcoin price risks first back-to-back annual losses as ETF outflows hit $7.67 billion (crypto.news)
+- Bitcoin Compression Deepens as SHIB Supply Overhang Weighs (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -27,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 06:48 | 44,697 | 71% | 0.00373 |
 | 12-22 05:48 | 44,831 | 71% | 0.00355 |
 | 12-22 04:48 | 45,646 | 72% | 0.00275 |
 | 12-22 03:49 | 45,654 | 72% | 0.00400 |
@@ -50,4 +53,3 @@ None listed.
 | 12-21 09:48 | 45,359 | 69% | 0.00441 |
 | 12-21 08:47 | 45,590 | 69% | 0.00422 |
 | 12-21 07:48 | 45,950 | 69% | 0.00334 |
-| 12-21 06:47 | 45,864 | 69% | 0.00289 |
