@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 09:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,453
+- BTC: $45,379
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00271
-- Open interest: $275.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00470
+- Open interest: $277.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 256 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 257 hours (-0.2 SE from a coin flip).
 
 ## Headlines
+- Top forex signals Telegram groups 2027: 8 groups to join and how to choose safely (crypto.news)
+- Ether ETFs Attract $119M as Bitcoin ETF Outflows Resume (cointelegraph.com)
+- Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume (coinmarketcap.com)
+- BTC, ETH, and XRP Whales Are Buying Big: Is a Rally on the Horizon? (coinmarketcap.com)
+- Bitcoin's Quantum Fix Takes 4 Steps, Grayscale Says. The Last May Be Hardest (finance.yahoo.com)
+- Bitcoin Price Hangs on Katie Stockton's $41,600 Long-Term Support Line (coinmarketcap.com)
 - Strategy Adds Bitcoin as Price Stays Under Selling Pressure (coinmarketcap.com)
-- Novogratz's Galaxy Must Pay Bitgo $100M Over Dead $1.2B Crypto Deal (news.bitcoin.com)
-- Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier (bitcoinist.com)
-- South Korea’s Largest Bitcoin Treasury Firm Jumps 30% on Plans to Dump All BTC (coinmarketcap.com)
-- Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data (www.tradingview.com)
-- Bitcoin slips under $45,000, ether down 4.6% before PCE (cryptonews.com)
-- Bitcoin Fees Hit Lowest Dollar Level Since April 2020 (coinmarketcap.com)
-- JPMorgan flags record Bitcoin shorts on quantum fears as smart money eyes SNRG (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 09:49 | 45,379 | 71% | 0.00470 |
 | 12-22 08:48 | 45,453 | 71% | 0.00271 |
 | 12-22 07:48 | 44,832 | 71% | 0.00382 |
 | 12-22 06:48 | 44,697 | 71% | 0.00373 |
@@ -53,4 +53,3 @@ None listed.
 | 12-21 12:47 | 45,096 | 69% | 0.00639 |
 | 12-21 11:48 | 45,115 | 69% | 0.00642 |
 | 12-21 10:47 | 45,182 | 69% | 0.00488 |
-| 12-21 09:48 | 45,359 | 69% | 0.00441 |
