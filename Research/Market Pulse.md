@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,744
-- Crowd sentiment (LunarCrush): 69% (neutral)
+- BTC: $48,443
+- Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00783
-- Open interest: $288.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00919
+- Open interest: $295.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 269 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 270 hours (-0.5 SE from a coin flip).
 
 ## Headlines
+- Bitcoin News Today: BTC Surges 7% After Anthropic Publishes Quantum Research (coinmarketcap.com)
+- Ethereum (ETH) Whale Grabs 127,232 ETH, Dumps 3,914 Bitcoin (coinmarketcap.com)
+- Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge (www.tradingview.com)
+- BlackRock Crypto Strategy 2026: 698K Bitcoin, BUIDL on 10 Chains (coinmarketcap.com)
+- Polymarket Prices 84% Odds of Bitcoin Signature Upgrade by 2028 (tokenpost.com)
+- Blockstream and LQWD Plan Bitcoin Lightning Atomic Swap Integration (tokenpost.com)
 - 2027 Fed Rate Hike Forecast: Markets See an 82% Chance of at Least Two Hikes (coinmarketcap.com)
-- South Korean Bitcoin Holder Bitmax Prepares Full BTC Exit (coinmarketcap.com)
-- Coinbase Sees Macro Conditions and Quantum Concerns Shaping Crypto Prices (tokenpost.com)
-- Coinbase is down 58% this year and it's not even the worst crypto stock (finance.yahoo.com)
-- Coinbase Accelerates Quantum Defense Plans for Bitcoin, Ethereum and Solana (u.today)
-- 2,285 Bitcoin (BTC) Leave BlackRock IBIT for Coinbase Prime (coinmarketcap.com)
-- Weekly ETF flows: Eight of 11 sectors record outflows; gold leads inflows (SPY) Seeking Alpha (seekingalpha.com)
-- Crypto Liquidations Reach $49.94 Million in One Hour Across Three Exchanges (tokenpost.com)
+- Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028 (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 22:48 | 48,443 | 68% | 0.00919 |
 | 12-22 21:48 | 47,744 | 69% | 0.00783 |
 | 12-22 20:48 | 46,605 | 69% | 0.00670 |
 | 12-22 19:48 | 45,258 | 69% | 0.00589 |
@@ -53,4 +54,3 @@ None listed.
 | 12-22 01:49 | 44,848 | 71% | 0.00326 |
 | 12-22 00:47 | 44,955 | 71% | 0.00281 |
 | 12-21 23:48 | 44,978 | 71% | 0.00153 |
-| 12-21 22:48 | 45,075 | 71% | 0.00337 |
