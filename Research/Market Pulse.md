@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,519
+- BTC: $45,396
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00582
-- Open interest: $278.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00577
+- Open interest: $279.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 258 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 259 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Saylor's Strategy Traget Cut to $149 but Cantor Still Sees 157% Upside (news.bitcoin.com)
-- SimpleSwap launches SimpleSwap Pay, crypto payment links with built-in conversion from 2,800+ assets (cryptobriefing.com)
-- New Filing Reveals $3 Billion in Binance Profit, Nearly Double Coinbase Earnings (www.tradingview.com)
-- Bitcoin Rebounds Above $45K as Asian Stocks Slide on US Chip Bill (cointelegraph.com)
-- Bitget launches industry-first omnibus custody with Copper, a step change for institutional-grade custody (cryptobriefing.com)
-- Bitcoin ETFs Suffer $216M Exodus, BlackRock and Fidelity Investors Pull Majority (coinmarketcap.com)
+- Bitmine's Tom Lee Says the Crypto Market Sell-Off Is "Largely Behind Us." Here's Why He's Right. (finance.yahoo.com)
+- Sam Altman wants to work with cryptographers after AI rattled Bitcoin investors (finance.yahoo.com)
+- Casa data breach: customer emails leaked, CEO warns of scam calls to come (www.tradingview.com)
+- IBIT Is Half Off. Bitcoin Usually Fell Further First (finance.yahoo.com)
+- Bitmax to Sell All 551.5 BTC as Shares Jump 30% (coinmarketcap.com)
+- What Litecoin and Bitcoin Cash Inherited From Bitcoin (coinmarketcap.com)
+- Bitcoin Leads Five Futures Markets With $5.26 Billion in Open Interest (tokenpost.com)
+- OKX Bitcoin, Ethereum and XRP Balances Surge Despite $3.95B Reserve Decline (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 11:48 | 45,396 | 71% | 0.00577 |
 | 12-22 10:48 | 45,519 | 71% | 0.00582 |
 | 12-22 09:49 | 45,379 | 71% | 0.00470 |
 | 12-22 08:48 | 45,453 | 71% | 0.00271 |
@@ -51,4 +54,3 @@ None listed.
 | 12-21 14:47 | 44,719 | 69% | 0.00361 |
 | 12-21 13:47 | 45,004 | 69% | 0.00488 |
 | 12-21 12:47 | 45,096 | 69% | 0.00639 |
-| 12-21 11:48 | 45,115 | 69% | 0.00642 |
