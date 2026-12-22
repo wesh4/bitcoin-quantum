@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,224
+- BTC: $45,099
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00550
-- Open interest: $281.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00561
+- Open interest: $282.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 260 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 261 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Holders Pull 1.56M BTC From Quantum-Exposed Wallets in 30 Days (news.bitcoin.com)
-- XRP price falls below $0.75 despite whale accumulation and Ripple’s Dubai regulatory boost (crypto.news)
-- Scaramucci Challenges Bitcoin Underperformance Claims Against Gold and S&P 500 (coinmarketcap.com)
-- 1inch Wallet launches perpetual futures trading on iOS, powered by Hyperliquid (cryptobriefing.com)
-- Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC? (www.tradingview.com)
-- Bitcoin options daily: Open interest at $28.91 billion as $45,000 put leads trading (tokenpost.com)
-- FXTM on What 2026 Has Taught Market Watchers That Could Toughen Them Up for 2027 (www.financemagnates.com)
-- Ethereum futures: Top traders’ long account share rises 5.15 percentage points (tokenpost.com)
+- Stacks moves up post-quantum upgrade target to Q1 2027 (coinmarketcap.com)
+- Bitcoin Price Rebounds From $40,800 as Cowen Flags $30K Risk (coinmarketcap.com)
+- Peter Schiff Proposes Strategy Buy Back Securities and Become Bitcoin ETF (tokenpost.com)
+- Whale Exchanges 3,914 Bitcoin for 127,232 Ether Over One Month (tokenpost.com)
+- Wall Street liquidity radar: U.S. Bitcoin discount widens as institutional trading jumps 79.2% (tokenpost.com)
+- Global liquidity radar: Exchanges see 11,699 BTC outflow as Asian volume rises 35% (tokenpost.com)
+- "The Economist" Just Proclaimed the Death of Bitcoin. Once Again, Reports of Bitcoin's Death Have Been Greatly Exaggerated. (finance.yahoo.com)
+- What Could Prevent XRP From Ever Reaching Another All-Time High? We Asked Claude AI (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 13:48 | 45,099 | 70% | 0.00561 |
 | 12-22 12:48 | 45,224 | 70% | 0.00550 |
 | 12-22 11:48 | 45,396 | 71% | 0.00577 |
 | 12-22 10:48 | 45,519 | 71% | 0.00582 |
@@ -53,4 +54,3 @@ None listed.
 | 12-21 16:47 | 45,287 | 69% | 0.00315 |
 | 12-21 15:47 | 45,102 | 69% | 0.00309 |
 | 12-21 14:47 | 44,719 | 69% | 0.00361 |
-| 12-21 13:47 | 45,004 | 69% | 0.00488 |
