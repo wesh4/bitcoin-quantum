@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,605
+- BTC: $47,744
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00670
-- Open interest: $282.3B
+- Galaxy score: 62
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00783
+- Open interest: $288.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 268 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 269 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- Claude’s research notes map post-quantum paths for Bitcoin and Zcash in new Anthropic repo (cryptobriefing.com)
-- Bitcoin Quantum Upgrade Faces Dispute Over Existing Keys (coinmarketcap.com)
-- Crypto stock surges 30% after Bitcoin sale plan (finance.yahoo.com)
-- CFTC Outlines New US Crypto Rules in 2026–2030 Strategic Plan (coinmarketcap.com)
-- Bitmax Plans to Sell Every Bitcoin It Owns. Why Is Its Stock Up 30%? (www.tradingview.com)
-- Ether Leads Altcoin Fund Inflows as Bitcoin Products See Withdrawals (tokenpost.com)
-- Mysterious trader moves $152 million after six years of silence (finance.yahoo.com)
-- Bitwise CIO Reveals Why Crypto Bull Market Could Return Faster in 2027 (coinmarketcap.com)
+- 2027 Fed Rate Hike Forecast: Markets See an 82% Chance of at Least Two Hikes (coinmarketcap.com)
+- South Korean Bitcoin Holder Bitmax Prepares Full BTC Exit (coinmarketcap.com)
+- Coinbase Sees Macro Conditions and Quantum Concerns Shaping Crypto Prices (tokenpost.com)
+- Coinbase is down 58% this year and it's not even the worst crypto stock (finance.yahoo.com)
+- Coinbase Accelerates Quantum Defense Plans for Bitcoin, Ethereum and Solana (u.today)
+- 2,285 Bitcoin (BTC) Leave BlackRock IBIT for Coinbase Prime (coinmarketcap.com)
+- Weekly ETF flows: Eight of 11 sectors record outflows; gold leads inflows (SPY) Seeking Alpha (seekingalpha.com)
+- Crypto Liquidations Reach $49.94 Million in One Hour Across Three Exchanges (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 21:48 | 47,744 | 69% | 0.00783 |
 | 12-22 20:48 | 46,605 | 69% | 0.00670 |
 | 12-22 19:48 | 45,258 | 69% | 0.00589 |
 | 12-22 18:48 | 45,227 | 69% | 0.00420 |
@@ -53,4 +54,3 @@ None listed.
 | 12-22 00:47 | 44,955 | 71% | 0.00281 |
 | 12-21 23:48 | 44,978 | 71% | 0.00153 |
 | 12-21 22:48 | 45,075 | 71% | 0.00337 |
-| 12-21 21:47 | 44,818 | 71% | 0.00372 |
