@@ -3,24 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 03:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,654
+- BTC: $45,646
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00400
-- Open interest: $260.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00275
+- Open interest: $257.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 251 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 252 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Did Robert Kiyosaki Sell Bitcoin at the Peak or Miss the Top? His Own Posts Don’t Match (news.bitcoin.com)
+- Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92% (www.tradingview.com)
+- Crypto News Dec 22: Is the Calm Market Hiding a Bigger Shift? (coinmarketcap.com)
 - Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks (news.bitcoin.com)
 - Bitdeer acquires Texas site planned for 620 MW of capacity (cryptobriefing.com)
 - Coinbase CEO Armstrong: Post-quantum migration well underway (cryptobriefing.com)
-- AI's Crypto Disruption Is Growing — And Elizabeth Warren Is Preparing A Regulatory Push, Says ‘We Need To Rein In AI’ (www.tradingview.com)
-- Bitcoin faces first consecutive annual losses as tech stock gap widens (tokenpost.com)
-- Bitmax shares hit daily limit after plan to sell all 551.5 BTC (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 04:48 | 45,646 | 72% | 0.00275 |
 | 12-22 03:49 | 45,654 | 72% | 0.00400 |
 | 12-22 02:48 | 45,470 | 71% | 0.00432 |
 | 12-22 01:49 | 44,848 | 71% | 0.00326 |
@@ -51,4 +52,3 @@ None listed.
 | 12-21 07:48 | 45,950 | 69% | 0.00334 |
 | 12-21 06:47 | 45,864 | 69% | 0.00289 |
 | 12-21 05:48 | 45,626 | 69% | 0.00282 |
-| 12-21 04:48 | 45,617 | 69% | 0.00243 |
