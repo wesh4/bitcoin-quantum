@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,227
+- BTC: $45,258
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00420
-- Open interest: $279.2B
+- Galaxy score: 49
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00589
+- Open interest: $277.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 266 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 267 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Bitmax Jumps as It Plans Sale of Entire Bitcoin Holdings (coinmarketcap.com)
-- CryptoAppsy Targets Traders With Real-Time Data and No Sign-Up (coinmarketcap.com)
-- Public companies hold a record 1.28 million Bitcoin despite 48% price drop, BitGo says (cryptobriefing.com)
-- Coinbase’s Bitcoin wallet overhaul reaches 92% after Code Red (coinmarketcap.com)
-- Coinbase moves Bitcoin cold wallets to single-use keys (crypto.news)
-- Institutions hold record share of US spot Bitcoin ETFs, and banks now outrank hedge funds, BitGo says (cryptobriefing.com)
-- Securitize says tokenized assets added a record $16.6 billion in 2026 (cryptobriefing.com)
-- Bitcoin returns to $45,000 after weekend rally as ETF outflows resume (coinmarketcap.com)
+- Bitwise CIO Reveals Why Crypto Bull Market Could Return Faster in 2027 (coinmarketcap.com)
+- CoinDesk Sale Talk Emerges 3 Years After Bullish Takeover (cointelegraph.com)
+- CoinDesk sale talk surfaces 3 years after Bullish takeover (coinmarketcap.com)
+- Coinbase Says Bitcoin Wallet Upgrade Has Reached 92%, According to Reports (coinmarketcap.com)
+- Robinhood Targets Quantum Resistance for Crypto Assets by End of 2027 (tokenpost.com)
+- Bitcoin Price Stays Under Pressure as KBW Flags AI Hacking Risk After 48% Fall (coinmarketcap.com)
+- Five of the Best-Performing Crypto Stocks of 2026 (decrypt.co)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 19:48 | 45,258 | 69% | 0.00589 |
 | 12-22 18:48 | 45,227 | 69% | 0.00420 |
 | 12-22 17:48 | 45,092 | 70% | 0.00359 |
 | 12-22 16:48 | 45,369 | 70% | 0.00500 |
@@ -53,4 +53,3 @@ None listed.
 | 12-21 22:48 | 45,075 | 71% | 0.00337 |
 | 12-21 21:47 | 44,818 | 71% | 0.00372 |
 | 12-21 20:48 | 44,658 | 70% | 0.00536 |
-| 12-21 19:47 | 44,808 | 70% | 0.00532 |
