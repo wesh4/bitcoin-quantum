@@ -3,32 +3,38 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $44,697
+- BTC: $44,832
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00373
-- Open interest: $280.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00382
+- Open interest: $278.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 254 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 255 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- FP Markets Expands Trading Hours With 24/7 Crypto and 23/5 US Share CFD Trading (www.financemagnates.com)
-- Bitcoin spot ETFs post $216.71 million outflow as 3 of 12 funds lose money (tokenpost.com)
-- Ether Trades Near Daily Support as Crypto Fear Index Stands at 12 (tokenpost.com)
-- Bitcoin’s Quantum Threat Isn’t Scaring Wall Street, Says Bitwise CIO (finance.yahoo.com)
-- Bitcoin’s Quantum Threat Isn’t Scaring Wall Street, Says Bitwise CIO — Why Is Grayscale Warning Holders? (www.tradingview.com)
-- Bitcoin price risks first back-to-back annual losses as ETF outflows hit $7.67 billion (crypto.news)
-- Bitcoin Compression Deepens as SHIB Supply Overhang Weighs (coinmarketcap.com)
+- Crypto Market Update: Bitcoin Drops Below $45K as XRP and Ethereum Slide (coinmarketcap.com)
+- Bitcoin ETFs shed $216.6m as Ethereum inflows continue (crypto.news)
+- Bitcoin ETFs shed $216.6m as Ethereum funds see third day of inflows (coinmarketcap.com)
+- Darkfost Details Crypto Recovery Costs After February Losses (coinmarketcap.com)
+- Bitcoin Seller-Initiated Trades Lead by $84.66 Million a Day (tokenpost.com)
+- Coinbase Security Chief Says Bitcoin Needs Upgrade for Quantum Security (tokenpost.com)
+- Japan’s No. 2 brokerage Daiwa eyes crypto trading in 2027 ahead of ETF approval (coinmarketcap.com)
+- Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day (bitcoinist.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act comes into effect (18 January 2027)
+- South Korea’s Tokenized Securities Framework Takes Effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Bitcoin Halving Scheduled (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 07:48 | 44,832 | 71% | 0.00382 |
 | 12-22 06:48 | 44,697 | 71% | 0.00373 |
 | 12-22 05:48 | 44,831 | 71% | 0.00355 |
 | 12-22 04:48 | 45,646 | 72% | 0.00275 |
@@ -52,4 +58,3 @@ None listed.
 | 12-21 10:47 | 45,182 | 69% | 0.00488 |
 | 12-21 09:48 | 45,359 | 69% | 0.00441 |
 | 12-21 08:47 | 45,590 | 69% | 0.00422 |
-| 12-21 07:48 | 45,950 | 69% | 0.00334 |
