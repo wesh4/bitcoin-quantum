@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,092
-- Crowd sentiment (LunarCrush): 70% (bullish)
+- BTC: $45,227
+- Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00359
-- Open interest: $276.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00420
+- Open interest: $279.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 265 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 266 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Greg Maxwell backs Hashstone soft fork proposal over Waystone (cryptobriefing.com)
-- Bitcoin Christmas Trading: What 5 Years of Data Tell Investors (coinmarketcap.com)
-- Cathie Wood says ARK should have halved its crypto bets (finance.yahoo.com)
-- Bitcoin Stagnates Near $45K as US-China Trade Concerns Return (cointelegraph.com)
-- Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (www.tradingview.com)
-- How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years? (finance.yahoo.com)
-- Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K (news.bitcoin.com)
+- Bitmax Jumps as It Plans Sale of Entire Bitcoin Holdings (coinmarketcap.com)
+- CryptoAppsy Targets Traders With Real-Time Data and No Sign-Up (coinmarketcap.com)
+- Public companies hold a record 1.28 million Bitcoin despite 48% price drop, BitGo says (cryptobriefing.com)
+- Coinbase’s Bitcoin wallet overhaul reaches 92% after Code Red (coinmarketcap.com)
+- Coinbase moves Bitcoin cold wallets to single-use keys (crypto.news)
+- Institutions hold record share of US spot Bitcoin ETFs, and banks now outrank hedge funds, BitGo says (cryptobriefing.com)
+- Securitize says tokenized assets added a record $16.6 billion in 2026 (cryptobriefing.com)
+- Bitcoin returns to $45,000 after weekend rally as ETF outflows resume (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 18:48 | 45,227 | 69% | 0.00420 |
 | 12-22 17:48 | 45,092 | 70% | 0.00359 |
 | 12-22 16:48 | 45,369 | 70% | 0.00500 |
 | 12-22 15:49 | 45,514 | 70% | 0.00508 |
@@ -52,4 +54,3 @@ None listed.
 | 12-21 21:47 | 44,818 | 71% | 0.00372 |
 | 12-21 20:48 | 44,658 | 70% | 0.00536 |
 | 12-21 19:47 | 44,808 | 70% | 0.00532 |
-| 12-21 18:47 | 44,778 | 70% | 0.00459 |
