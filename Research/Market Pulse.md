@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,443
+- BTC: $48,041
 - Crowd sentiment (LunarCrush): 68% (neutral)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00919
-- Open interest: $295.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00980
+- Open interest: $295.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 270 hours (-0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 271 hours (-0.4 SE from a coin flip).
 
 ## Headlines
+- Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research (finance.yahoo.com)
+- Bitcoin climbs 10%, Zcash surges nearly 20% on day Anthropic publishes crypto security research (cryptobriefing.com)
+- Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally (coinmarketcap.com)
+- Nomad Defendant Pleads Guilty to Laundering $2.89 Million (tokenpost.com)
+- Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research (news.bitcoin.com)
 - Bitcoin News Today: BTC Surges 7% After Anthropic Publishes Quantum Research (coinmarketcap.com)
 - Ethereum (ETH) Whale Grabs 127,232 ETH, Dumps 3,914 Bitcoin (coinmarketcap.com)
-- Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge (www.tradingview.com)
-- BlackRock Crypto Strategy 2026: 698K Bitcoin, BUIDL on 10 Chains (coinmarketcap.com)
-- Polymarket Prices 84% Odds of Bitcoin Signature Upgrade by 2028 (tokenpost.com)
-- Blockstream and LQWD Plan Bitcoin Lightning Atomic Swap Integration (tokenpost.com)
-- 2027 Fed Rate Hike Forecast: Markets See an 82% Chance of at Least Two Hikes (coinmarketcap.com)
-- Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028 (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 23:48 | 48,041 | 68% | 0.00980 |
 | 12-22 22:48 | 48,443 | 68% | 0.00919 |
 | 12-22 21:48 | 47,744 | 69% | 0.00783 |
 | 12-22 20:48 | 46,605 | 69% | 0.00670 |
@@ -53,4 +53,3 @@ None listed.
 | 12-22 02:48 | 45,470 | 71% | 0.00432 |
 | 12-22 01:49 | 44,848 | 71% | 0.00326 |
 | 12-22 00:47 | 44,955 | 71% | 0.00281 |
-| 12-21 23:48 | 44,978 | 71% | 0.00153 |
