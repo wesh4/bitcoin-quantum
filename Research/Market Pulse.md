@@ -3,24 +3,23 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,646
-- Crowd sentiment (LunarCrush): 72% (bullish)
+- BTC: $44,831
+- Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00275
-- Open interest: $257.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00355
+- Open interest: $278.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 252 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 253 hours (-0.2 SE from a coin flip).
 
 ## Headlines
+- Anthony Scaramucci Says Bitcoin Waits on Two Fed Hikes Before a Run to $80K (coinmarketcap.com)
 - Did Robert Kiyosaki Sell Bitcoin at the Peak or Miss the Top? His Own Posts Don’t Match (news.bitcoin.com)
 - Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92% (www.tradingview.com)
 - Crypto News Dec 22: Is the Calm Market Hiding a Bigger Shift? (coinmarketcap.com)
 - Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks (news.bitcoin.com)
-- Bitdeer acquires Texas site planned for 620 MW of capacity (cryptobriefing.com)
-- Coinbase CEO Armstrong: Post-quantum migration well underway (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +27,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 05:48 | 44,831 | 71% | 0.00355 |
 | 12-22 04:48 | 45,646 | 72% | 0.00275 |
 | 12-22 03:49 | 45,654 | 72% | 0.00400 |
 | 12-22 02:48 | 45,470 | 71% | 0.00432 |
@@ -51,4 +51,3 @@ None listed.
 | 12-21 08:47 | 45,590 | 69% | 0.00422 |
 | 12-21 07:48 | 45,950 | 69% | 0.00334 |
 | 12-21 06:47 | 45,864 | 69% | 0.00289 |
-| 12-21 05:48 | 45,626 | 69% | 0.00282 |
