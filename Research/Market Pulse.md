@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-22 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $45,258
+- BTC: $46,605
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00589
-- Open interest: $277.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00670
+- Open interest: $282.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 267 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 268 hours (-0.4 SE from a coin flip).
 
 ## Headlines
+- Claude’s research notes map post-quantum paths for Bitcoin and Zcash in new Anthropic repo (cryptobriefing.com)
+- Bitcoin Quantum Upgrade Faces Dispute Over Existing Keys (coinmarketcap.com)
+- Crypto stock surges 30% after Bitcoin sale plan (finance.yahoo.com)
+- CFTC Outlines New US Crypto Rules in 2026–2030 Strategic Plan (coinmarketcap.com)
+- Bitmax Plans to Sell Every Bitcoin It Owns. Why Is Its Stock Up 30%? (www.tradingview.com)
+- Ether Leads Altcoin Fund Inflows as Bitcoin Products See Withdrawals (tokenpost.com)
+- Mysterious trader moves $152 million after six years of silence (finance.yahoo.com)
 - Bitwise CIO Reveals Why Crypto Bull Market Could Return Faster in 2027 (coinmarketcap.com)
-- CoinDesk Sale Talk Emerges 3 Years After Bullish Takeover (cointelegraph.com)
-- CoinDesk sale talk surfaces 3 years after Bullish takeover (coinmarketcap.com)
-- Coinbase Says Bitcoin Wallet Upgrade Has Reached 92%, According to Reports (coinmarketcap.com)
-- Robinhood Targets Quantum Resistance for Crypto Assets by End of 2027 (tokenpost.com)
-- Bitcoin Price Stays Under Pressure as KBW Flags AI Hacking Risk After 48% Fall (coinmarketcap.com)
-- Five of the Best-Performing Crypto Stocks of 2026 (decrypt.co)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-22 20:48 | 46,605 | 69% | 0.00670 |
 | 12-22 19:48 | 45,258 | 69% | 0.00589 |
 | 12-22 18:48 | 45,227 | 69% | 0.00420 |
 | 12-22 17:48 | 45,092 | 70% | 0.00359 |
@@ -52,4 +54,3 @@ None listed.
 | 12-21 23:48 | 44,978 | 71% | 0.00153 |
 | 12-21 22:48 | 45,075 | 71% | 0.00337 |
 | 12-21 21:47 | 44,818 | 71% | 0.00372 |
-| 12-21 20:48 | 44,658 | 70% | 0.00536 |
