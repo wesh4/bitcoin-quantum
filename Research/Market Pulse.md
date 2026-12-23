@@ -3,32 +3,37 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 06:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,117
+- BTC: $47,315
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00710
-- Open interest: $290.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00583
+- Open interest: $291.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 278 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 279 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Reports: Ethereum Draws $101M While BlackRock Bitcoin ETF Sees $119M Outflow (coinmarketcap.com)
-- Bitcoin Whales Plan Full Exits Just Above $48,000 (bitcoinist.com)
-- Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning (www.tradingview.com)
-- Bitcoin Core Developer Prefers No Soft Fork if secp256k1 Faces No Cracking Risk Binance News on Binance Square (www.binance.com)
-- Anthropic Just Shifted Bitcoin’s Quantum Debate: Here’s How BTC’s Price Reacted (coinmarketcap.com)
-- Altcoins Sit 57.7% Below February Highs, CryptoQuant Finds (coinmarketcap.com)
-- Why is Bitcoin price up today, December 23? (coinmarketcap.com)
+- Binance Executive Pushes Back on Coinbase’s View of Crypto Cycles (coinmarketcap.com)
+- Quantum security firm warns 80% of top ERC-20 tokens have exposed admin keys (crypto.news)
+- Bitcoin Tops $48,000 as Leverage Demand Stays Muted (coinmarketcap.com)
+- Why is the crypto market up today? (coinmarketcap.com)
+- Bitcoin Holds Above $47,000 After $405 Million Short Squeeze (coinmarketcap.com)
+- XRP Could Beat Bitcoin by Up to 400% if a Triangle Breaks, Crypto Analyst Says (coinmarketcap.com)
+- Top Investor Says XRP Will Flip Bitcoin Before 2030. Here’s why (coinmarketcap.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act comes into effect (18 January 2027)
+- South Korea’s tokenized securities framework takes effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 07:48 | 47,315 | 69% | 0.00583 |
 | 12-23 06:49 | 47,117 | 69% | 0.00710 |
 | 12-23 05:48 | 47,062 | 69% | 0.00823 |
 | 12-23 04:47 | 47,302 | 69% | 0.00938 |
@@ -52,4 +57,3 @@ None listed.
 | 12-22 10:48 | 45,519 | 71% | 0.00582 |
 | 12-22 09:49 | 45,379 | 71% | 0.00470 |
 | 12-22 08:48 | 45,453 | 71% | 0.00271 |
-| 12-22 07:48 | 44,832 | 71% | 0.00382 |
