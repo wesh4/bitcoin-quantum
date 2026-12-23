@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 14:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,564
+- BTC: $46,330
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00822
-- Open interest: $294.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00775
+- Open interest: $298.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 286 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 287 hours (-0.3 SE from a coin flip).
 
 ## Headlines
-- Bitcoin News Bitcoin Slips Below $47,000 as PCE Inflation Tops Forecasts at 3.8% Binance News on Binance Square (www.binance.com)
-- U.S. Third-Quarter GDP Grew at a 4.3% Annualized Rate, Unrevised and in Line With Expectations Binance News on Binance Square (www.binance.com)
-- Trump signals dumping almost $25 million in Bitcoin (finbold.com)
-- Bitcoin pares quantum-driven gains after November inflation tops estimates (cryptobriefing.com)
-- 12 of 17 Jurisdictions Enforcing Against Bitcoin Miners Allow Mining (tokenpost.com)
-- Matt Corallo says quantum proposal adds modest Bitcoin transaction costs (cryptobriefing.com)
-- Most Countries Cracking Down on Bitcoin Miners Never Banned Mining, Study Finds (coinmarketcap.com)
-- BlackRock moves $86.7 million in Bitcoin and Ethereum, no sale confirmed (cryptobriefing.com)
+- Bitcoin Price Prediction: Could BTC Hit $58,000 as $12B in Options Expire? (coinmarketcap.com)
+- Bitcoin developers split over how fast to move coins to safer addresses (cryptobriefing.com)
+- Cielo to shut down wallet tracking app by end of 2026 (cryptobriefing.com)
+- Can Bitcoin price reclaim $50,000 as US core inflation hits a three-year high? (coinmarketcap.com)
+- Finance Coach Says It’s Odd to Root Against Bitcoin or XRP. Here’s why (coinmarketcap.com)
+- Bitcoin’s January futures premium was just $71 before borrowing costs (cryptoslate.com)
+- Bitcoin quantum exposure drops 22% in a month, but $261B remains exposed (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 15:47 | 46,330 | 71% | 0.00775 |
 | 12-23 14:49 | 46,564 | 71% | 0.00822 |
 | 12-23 13:48 | 46,835 | 71% | 0.00839 |
 | 12-23 12:47 | 47,335 | 70% | 0.00914 |
@@ -53,4 +53,3 @@ None listed.
 | 12-22 18:48 | 45,227 | 69% | 0.00420 |
 | 12-22 17:48 | 45,092 | 70% | 0.00359 |
 | 12-22 16:48 | 45,369 | 70% | 0.00500 |
-| 12-22 15:49 | 45,514 | 70% | 0.00508 |
