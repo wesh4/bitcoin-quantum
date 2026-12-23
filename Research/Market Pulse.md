@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,335
-- Crowd sentiment (LunarCrush): 70% (bullish)
-- Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00914
-- Open interest: $296.3B
+- BTC: $46,835
+- Crowd sentiment (LunarCrush): 71% (bullish)
+- Galaxy score: 69
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00839
+- Open interest: $295.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 284 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 285 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Deribit Faces $10.6 Billion Bitcoin, Ether Options Expiry (coinmarketcap.com)
-- China drafts wider crypto mining ban covering rigs and pools (cryptonews.com)
-- Bitway Falls 30.83% as Starknet Leads Crypto Market Gains (tokenpost.com)
-- Half of Bitcoin’s post-crash upside breakouts failed, raising prospect of prolonged range (tokenpost.com)
-- ETH Could Outshine BTC as Altseason Predictions Grow Stronger and Whale Swaps BTC for ETH (coinmarketcap.com)
-- Bitcoin Spot Sellers Lead After Rally Accompanied by Short Liquidations (tokenpost.com)
-- Reclaiming Distributed Networks: From Bitcoin to the AI Economy (cryptonews.com)
-- ETH/BTC Forecast: Why Ethereum Could Outperform Bitcoin After Another Dip (coinmarketcap.com)
+- Crypto Speculation Is Not Dead: Industry Executives Challenge Coinbase CEO Brian Armstrong’s Claims (news.bitcoin.com)
+- Trending now: DIA tops global list as six of Korea’s eight tokens sit outside global top 10 (tokenpost.com)
+- Bitcoin and ether draw $98.05 million and $40.08 million as won cash-outs reach $19.20 million (tokenpost.com)
+- Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever' (finance.yahoo.com)
+- Bitcoin Shorts Liquidated for $229 Million. Is $50,000 Next? (www.tradingview.com)
+- BlackRock ETF Addresses Transfer About $86.7 Million in BTC and ETH (tokenpost.com)
+- BlackRock Wallets Transfer $53.8 Million in Bitcoin (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 13:48 | 46,835 | 71% | 0.00839 |
 | 12-23 12:47 | 47,335 | 70% | 0.00914 |
 | 12-23 11:48 | 47,194 | 70% | 0.00926 |
 | 12-23 10:48 | 47,221 | 70% | 0.00902 |
@@ -53,4 +53,3 @@ None listed.
 | 12-22 16:48 | 45,369 | 70% | 0.00500 |
 | 12-22 15:49 | 45,514 | 70% | 0.00508 |
 | 12-22 14:47 | 45,360 | 70% | 0.00535 |
-| 12-22 13:48 | 45,099 | 70% | 0.00561 |
