@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-22 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,041
+- BTC: $47,520
 - Crowd sentiment (LunarCrush): 68% (neutral)
-- Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00980
-- Open interest: $295.6B
+- Galaxy score: 66
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00945
+- Open interest: $296.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 271 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 272 hours (-0.4 SE from a coin flip).
 
 ## Headlines
-- Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research (finance.yahoo.com)
-- Bitcoin climbs 10%, Zcash surges nearly 20% on day Anthropic publishes crypto security research (cryptobriefing.com)
-- Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally (coinmarketcap.com)
-- Nomad Defendant Pleads Guilty to Laundering $2.89 Million (tokenpost.com)
-- Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research (news.bitcoin.com)
-- Bitcoin News Today: BTC Surges 7% After Anthropic Publishes Quantum Research (coinmarketcap.com)
-- Ethereum (ETH) Whale Grabs 127,232 ETH, Dumps 3,914 Bitcoin (coinmarketcap.com)
+- Nomad Bridge Attacker Pleads Guilty to Three Money Laundering Charges (tokenpost.com)
+- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 90% Long Bitcoin, Up From 4%, as 30-Day Group Stays 70% Short (tokenpost.com)
+- Anthropic’s review of Bitcoin update code not an official security verification (cryptobriefing.com)
+- Bitcoin (BTC) Perps Came to the US in Selig's First CFTC Year (coinmarketcap.com)
+- Zcash Rises More Than 27% in 24 Hours as ZEC Reaches $779.30 (tokenpost.com)
+- House committee leaders urge financial institutions to move to post-quantum cryptography now (cryptobriefing.com)
+- Anthropic publishes Claude’s notes on Bitcoin’s security (finance.yahoo.com)
+- Robinhood Shields Bitcoin (BTC) From Quantum Attacks by Q1 2027 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 00:48 | 47,520 | 68% | 0.00945 |
 | 12-22 23:48 | 48,041 | 68% | 0.00980 |
 | 12-22 22:48 | 48,443 | 68% | 0.00919 |
 | 12-22 21:48 | 47,744 | 69% | 0.00783 |
@@ -52,4 +54,3 @@ None listed.
 | 12-22 03:49 | 45,654 | 72% | 0.00400 |
 | 12-22 02:48 | 45,470 | 71% | 0.00432 |
 | 12-22 01:49 | 44,848 | 71% | 0.00326 |
-| 12-22 00:47 | 44,955 | 71% | 0.00281 |
