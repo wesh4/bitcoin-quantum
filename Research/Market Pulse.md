@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,171
+- BTC: $47,163
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00939
-- Open interest: $297.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00936
+- Open interest: $296.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 273 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 274 hours (-0.2 SE from a coin flip).
 
 ## Headlines
+- Large Wallet Swaps Bitcoin and USDC for 3,228 Ether (tokenpost.com)
+- Artema Labs Develops 198-Byte Post-Quantum Bitcoin Signature Scheme (tokenpost.com)
+- Artema Labs Launches Winter Solstice Post-Quantum Bitcoin Signature Scheme With 198-Byte Signatures Binance News on Binance Square (www.binance.com)
+- Anthropic's Quiet Cryptography Notes Praise Zcash as ZEC Rallies 22% and Bitcoin Tops $49,000 Binance News on Binance Square (www.binance.com)
+- Tokyo Financial Exchange, N.Avenue, and Nippon Steel Solutions to Study Crypto Derivatives Market Binance News on Binance Square (www.binance.com)
 - Bitcoin Quantum Fork Risk: US Session Roundup (coinmarketcap.com)
 - Coinbase Moves Billions to New Wallets as It Prepares for Security Risks (tokenpost.com)
 - S Lawmakers Urge Crypto, Banks to Go Post-Quantum (cointelegraph.com)
-- US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’ (coinmarketcap.com)
-- Bitmine Alliance: Ethereum & Layer 2 US Session Roundup (coinmarketcap.com)
-- Nomad Bridge Attacker Pleads Guilty to Three Money Laundering Charges (tokenpost.com)
-- Robinhood Plans Post-Quantum Security Upgrade by 2027, Starting With BTC and ETH Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 02:47 | 47,163 | 69% | 0.00936 |
 | 12-23 01:48 | 47,171 | 69% | 0.00939 |
 | 12-23 00:48 | 47,520 | 68% | 0.00945 |
 | 12-22 23:48 | 48,041 | 68% | 0.00980 |
@@ -52,4 +54,3 @@ None listed.
 | 12-22 05:48 | 44,831 | 71% | 0.00355 |
 | 12-22 04:48 | 45,646 | 72% | 0.00275 |
 | 12-22 03:49 | 45,654 | 72% | 0.00400 |
-| 12-22 02:48 | 45,470 | 71% | 0.00432 |
