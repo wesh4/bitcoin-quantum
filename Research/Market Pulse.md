@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,740
+- BTC: $46,952
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00721
-- Open interest: $298.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00726
+- Open interest: $298.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 288 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 289 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- XRP Pattern Signals Fresh Test of 65-Cent Support (coinmarketcap.com)
-- Coach JV Urges Crypto Unity as Bitcoin, XRP Decline (coinmarketcap.com)
-- Bitcoin climbs near $47K as markets take mixed PCE data in stride (cryptobriefing.com)
-- Before the bell: It's been a hot minute since Bitcoin was this high (finance.yahoo.com)
-- About two-thirds of US crypto ETFs may earn under $300,000 in fees, Bloomberg reports (cryptobriefing.com)
-- Bitcoin Quantum Search Interest Climbs Nearly 6x as X Activity Explodes 58-Fold (news.bitcoin.com)
-- Bitcoin 2027 Options Carry $13.4 Billion in Open Interest (tokenpost.com)
+- China Proposes Extending Bitcoin Mining Ban Across Hardware Supply Chain Binance News on Binance Square (www.binance.com)
+- CryptoAppsy Targets Real-Time Crypto Tracking Without Account Sign-Up (coinmarketcap.com)
+- France offers Bitcoin holders lower tax penalties but wants their wallet histories (cryptoslate.com)
+- DDC Enterprise Limited (DDC) Stock: Surge 36% After Tender Offer at 84% Premium (coinmarketcap.com)
+- Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% (news.bitcoin.com)
+- How Stablecoins Are Changing Online Casino Payments (crypto.news)
+- How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 17:48 | 46,952 | 71% | 0.00726 |
 | 12-23 16:48 | 46,740 | 71% | 0.00721 |
 | 12-23 15:47 | 46,330 | 71% | 0.00775 |
 | 12-23 14:49 | 46,564 | 71% | 0.00822 |
@@ -52,4 +53,3 @@ None listed.
 | 12-22 20:48 | 46,605 | 69% | 0.00670 |
 | 12-22 19:48 | 45,258 | 69% | 0.00589 |
 | 12-22 18:48 | 45,227 | 69% | 0.00420 |
-| 12-22 17:48 | 45,092 | 70% | 0.00359 |
