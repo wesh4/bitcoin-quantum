@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,221
+- BTC: $47,194
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00902
-- Open interest: $296.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00926
+- Open interest: $293.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 282 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 283 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- What a quantum threat would ask of Bitcoin wallets and exchanges (coinmarketcap.com)
-- Strategy Buys Bitcoin for Eighth Straight Week as Michael Saylor Downplays Quantum Threat Binance News on Binance Square (www.binance.com)
-- Zcash Jumps 19% as Traders Pile Into Leveraged Bets and Bitcoin Trails (coinmarketcap.com)
-- Bitcoin Crowd Optimism Preceded 7% Corrections in 2026 (finance.yahoo.com)
-- Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat (finance.yahoo.com)
-- Bitcoin Briefly Tops $49K On Anthropic Quantum Review (cointelegraph.com)
-- Bitcoin pares gains after rallying to $49K on Anthropic quantum review (www.tradingview.com)
+- Secondary Reports: Sixth Exchange Transfer From Trump Media-Linked Wallet; Hut 8-Linked Wallet Moves 1,623 BTC (coinmarketcap.com)
+- Top 5 crypto exchanges for security and compliance in 2026 (coinmarketcap.com)
+- Saylor's Strategy Gains $3.5B Hours After CEO Says He's 'Pissed Off' (news.bitcoin.com)
+- Supreme Court Sets Private Conference on Bankman-Fried Appeal (tokenpost.com)
+- Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders (finance.yahoo.com)
+- AM Markets: China weighs chip curbs, Trump reviews bill, and more (www.tradingview.com)
+- Crypto Options Worth $10.6 Billion to Expire on Christmas Day (tokenpost.com)
+- Dogecoin Open Interest Rises 8.91% as Funding Stands Below Zero (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 11:48 | 47,194 | 70% | 0.00926 |
 | 12-23 10:48 | 47,221 | 70% | 0.00902 |
 | 12-23 09:48 | 47,125 | 70% | 0.00784 |
 | 12-23 08:48 | 47,168 | 69% | 0.00738 |
@@ -52,4 +54,3 @@ None listed.
 | 12-22 14:47 | 45,360 | 70% | 0.00535 |
 | 12-22 13:48 | 45,099 | 70% | 0.00561 |
 | 12-22 12:48 | 45,224 | 70% | 0.00550 |
-| 12-22 11:48 | 45,396 | 71% | 0.00577 |
