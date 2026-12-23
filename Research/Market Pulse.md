@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 04:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,302
+- BTC: $47,062
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00938
-- Open interest: $296.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00823
+- Open interest: $291.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 276 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 277 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Banks Overtake Hedge Funds in US Spot Bitcoin ETF Holdings (tokenpost.com)
-- Ecuador Assembly Reportedly Passes Stablecoin Remittance Bill (coinmarketcap.com)
-- BitGo Says 87% of Custodied Bitcoin Sits Behind Unexposed Keys (coinmarketcap.com)
-- Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's Right/Wrong . (finance.yahoo.com)
-- Why Is Bitcoin (BTC) Price Up Today? Market Analysis (coinmarketcap.com)
-- Michael Saylor opposes mandatory post-quantum migration for Bitcoin (cryptobriefing.com)
-- US Lawmakers Urge Banks to Switch to Quantum-Safe Security Immediately (news.bitcoin.com)
-- Large Wallet Swaps Bitcoin and USDC for 3,228 Ether (tokenpost.com)
+- Claude's Bitcoin Note Warns a Disabled Key Can Freeze Channel Funds (coinmarketcap.com)
+- Bitcoin ETFs Post $77.38 Million in Outflows on Dec. 22 (tokenpost.com)
+- Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch (coinmarketcap.com)
+- ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’ (www.tradingview.com)
+- Bitcoin Short Term Holders See 48 Days of Losses After 6.6% Rally (bitcoinist.com)
+- Some Canadian bank branches run short of cash after government urges emergency reserves (cryptobriefing.com)
+- Citi Expects Bitcoin to Rally to $73K Even if ETF Inflows Dry Up in 2027 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 05:48 | 47,062 | 69% | 0.00823 |
 | 12-23 04:47 | 47,302 | 69% | 0.00938 |
 | 12-23 03:48 | 47,049 | 69% | 0.00861 |
 | 12-23 02:47 | 47,163 | 69% | 0.00936 |
@@ -53,4 +53,3 @@ None listed.
 | 12-22 08:48 | 45,453 | 71% | 0.00271 |
 | 12-22 07:48 | 44,832 | 71% | 0.00382 |
 | 12-22 06:48 | 44,697 | 71% | 0.00373 |
-| 12-22 05:48 | 44,831 | 71% | 0.00355 |
