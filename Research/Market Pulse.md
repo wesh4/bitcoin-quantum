@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,854
+- BTC: $47,039
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00875
-- Open interest: $291.5B
+- Galaxy score: 49
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00863
+- Open interest: $291.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 293 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 294 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Strategy Stock: MSTR Surges 6% as Bitcoin Attempts a Recovery (coinmarketcap.com)
+- Peter Schiff warns Saylor’s company of bankruptcy (finance.yahoo.com)
+- Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? (finance.yahoo.com)
+- Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? (finance.yahoo.com)
 - Here’s what happened in crypto today (coinmarketcap.com)
 - Bitcoin Puell Multiple Revisits the Days of $16,600 BTC (bitcoinist.com)
 - WEEX Proof of Reserves: Reading the December 2026 Snapshot (www.weex.com)
 - The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats (decrypt.co)
-- Morgan Stanley names two rivals beating Bitcoin on one big threat (finance.yahoo.com)
-- XRP Outlook Hinges on Liquidity, With $7 in View (coinmarketcap.com)
-- Bitcoin developer proposes Waystone dual-signature backup in case cryptography breaks (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 22:48 | 47,039 | 71% | 0.00863 |
 | 12-23 21:48 | 46,854 | 71% | 0.00875 |
 | 12-23 20:48 | 47,273 | 71% | 0.00917 |
 | 12-23 19:47 | 47,060 | 71% | 0.00834 |
@@ -52,4 +54,3 @@ None listed.
 | 12-23 01:48 | 47,171 | 69% | 0.00939 |
 | 12-23 00:48 | 47,520 | 68% | 0.00945 |
 | 12-22 23:48 | 48,041 | 68% | 0.00980 |
-| 12-22 22:48 | 48,443 | 68% | 0.00919 |
