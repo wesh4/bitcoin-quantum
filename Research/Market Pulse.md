@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 14:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,835
+- BTC: $46,564
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00839
-- Open interest: $295.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00822
+- Open interest: $294.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 285 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 286 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Crypto Speculation Is Not Dead: Industry Executives Challenge Coinbase CEO Brian Armstrong’s Claims (news.bitcoin.com)
-- Trending now: DIA tops global list as six of Korea’s eight tokens sit outside global top 10 (tokenpost.com)
-- Bitcoin and ether draw $98.05 million and $40.08 million as won cash-outs reach $19.20 million (tokenpost.com)
-- Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever' (finance.yahoo.com)
-- Bitcoin Shorts Liquidated for $229 Million. Is $50,000 Next? (www.tradingview.com)
-- BlackRock ETF Addresses Transfer About $86.7 Million in BTC and ETH (tokenpost.com)
-- BlackRock Wallets Transfer $53.8 Million in Bitcoin (tokenpost.com)
+- Bitcoin News Bitcoin Slips Below $47,000 as PCE Inflation Tops Forecasts at 3.8% Binance News on Binance Square (www.binance.com)
+- U.S. Third-Quarter GDP Grew at a 4.3% Annualized Rate, Unrevised and in Line With Expectations Binance News on Binance Square (www.binance.com)
+- Trump signals dumping almost $25 million in Bitcoin (finbold.com)
+- Bitcoin pares quantum-driven gains after November inflation tops estimates (cryptobriefing.com)
+- 12 of 17 Jurisdictions Enforcing Against Bitcoin Miners Allow Mining (tokenpost.com)
+- Matt Corallo says quantum proposal adds modest Bitcoin transaction costs (cryptobriefing.com)
+- Most Countries Cracking Down on Bitcoin Miners Never Banned Mining, Study Finds (coinmarketcap.com)
+- BlackRock moves $86.7 million in Bitcoin and Ethereum, no sale confirmed (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 14:49 | 46,564 | 71% | 0.00822 |
 | 12-23 13:48 | 46,835 | 71% | 0.00839 |
 | 12-23 12:47 | 47,335 | 70% | 0.00914 |
 | 12-23 11:48 | 47,194 | 70% | 0.00926 |
@@ -52,4 +54,3 @@ None listed.
 | 12-22 17:48 | 45,092 | 70% | 0.00359 |
 | 12-22 16:48 | 45,369 | 70% | 0.00500 |
 | 12-22 15:49 | 45,514 | 70% | 0.00508 |
-| 12-22 14:47 | 45,360 | 70% | 0.00535 |
