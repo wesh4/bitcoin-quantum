@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,952
+- BTC: $46,926
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00726
-- Open interest: $298.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00816
+- Open interest: $302.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 289 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 290 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- China Proposes Extending Bitcoin Mining Ban Across Hardware Supply Chain Binance News on Binance Square (www.binance.com)
-- CryptoAppsy Targets Real-Time Crypto Tracking Without Account Sign-Up (coinmarketcap.com)
-- France offers Bitcoin holders lower tax penalties but wants their wallet histories (cryptoslate.com)
-- DDC Enterprise Limited (DDC) Stock: Surge 36% After Tender Offer at 84% Premium (coinmarketcap.com)
-- Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% (news.bitcoin.com)
-- How Stablecoins Are Changing Online Casino Payments (crypto.news)
-- How cryptocurrencies are being integrated into the online casino sector. An analysis by AutomatenspieleX (coinmarketcap.com)
+- Morgan Stanley flags Bitcoin quantum upgrade hurdle (crypto.news)
+- Morgan Stanley flags a hurdle in Bitcoin’s race to upgrade its security (coinmarketcap.com)
+- Binance Moved 506,400 Bitcoin to New Cold Wallet Addresses (tokenpost.com)
+- Tom Lee Links October Crypto Selloff to Cryptography Research (coinmarketcap.com)
+- Bitcoin gains 6.5% in a week as $50,000 rally fades (crypto.news)
+- Bitcoin gives back its run at $50,000 ahead of Christmas expiry (coinmarketcap.com)
+- Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits (coinmarketcap.com)
+- Coinbase faces a threat its customers can't ignore (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 18:48 | 46,926 | 71% | 0.00816 |
 | 12-23 17:48 | 46,952 | 71% | 0.00726 |
 | 12-23 16:48 | 46,740 | 71% | 0.00721 |
 | 12-23 15:47 | 46,330 | 71% | 0.00775 |
@@ -52,4 +54,3 @@ None listed.
 | 12-22 21:48 | 47,744 | 69% | 0.00783 |
 | 12-22 20:48 | 46,605 | 69% | 0.00670 |
 | 12-22 19:48 | 45,258 | 69% | 0.00589 |
-| 12-22 18:48 | 45,227 | 69% | 0.00420 |
