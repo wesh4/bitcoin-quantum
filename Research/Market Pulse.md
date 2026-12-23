@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,194
+- BTC: $47,335
 - Crowd sentiment (LunarCrush): 70% (bullish)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00926
-- Open interest: $293.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00914
+- Open interest: $296.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 283 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 284 hours (-0.1 SE from a coin flip).
 
 ## Headlines
-- Secondary Reports: Sixth Exchange Transfer From Trump Media-Linked Wallet; Hut 8-Linked Wallet Moves 1,623 BTC (coinmarketcap.com)
-- Top 5 crypto exchanges for security and compliance in 2026 (coinmarketcap.com)
-- Saylor's Strategy Gains $3.5B Hours After CEO Says He's 'Pissed Off' (news.bitcoin.com)
-- Supreme Court Sets Private Conference on Bankman-Fried Appeal (tokenpost.com)
-- Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders (finance.yahoo.com)
-- AM Markets: China weighs chip curbs, Trump reviews bill, and more (www.tradingview.com)
-- Crypto Options Worth $10.6 Billion to Expire on Christmas Day (tokenpost.com)
-- Dogecoin Open Interest Rises 8.91% as Funding Stands Below Zero (tokenpost.com)
+- Deribit Faces $10.6 Billion Bitcoin, Ether Options Expiry (coinmarketcap.com)
+- China drafts wider crypto mining ban covering rigs and pools (cryptonews.com)
+- Bitway Falls 30.83% as Starknet Leads Crypto Market Gains (tokenpost.com)
+- Half of Bitcoin’s post-crash upside breakouts failed, raising prospect of prolonged range (tokenpost.com)
+- ETH Could Outshine BTC as Altseason Predictions Grow Stronger and Whale Swaps BTC for ETH (coinmarketcap.com)
+- Bitcoin Spot Sellers Lead After Rally Accompanied by Short Liquidations (tokenpost.com)
+- Reclaiming Distributed Networks: From Bitcoin to the AI Economy (cryptonews.com)
+- ETH/BTC Forecast: Why Ethereum Could Outperform Bitcoin After Another Dip (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 12:47 | 47,335 | 70% | 0.00914 |
 | 12-23 11:48 | 47,194 | 70% | 0.00926 |
 | 12-23 10:48 | 47,221 | 70% | 0.00902 |
 | 12-23 09:48 | 47,125 | 70% | 0.00784 |
@@ -53,4 +54,3 @@ None listed.
 | 12-22 15:49 | 45,514 | 70% | 0.00508 |
 | 12-22 14:47 | 45,360 | 70% | 0.00535 |
 | 12-22 13:48 | 45,099 | 70% | 0.00561 |
-| 12-22 12:48 | 45,224 | 70% | 0.00550 |
