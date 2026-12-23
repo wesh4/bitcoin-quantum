@@ -3,36 +3,34 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,315
+- BTC: $47,168
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00583
-- Open interest: $291.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00738
+- Open interest: $291.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 279 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 280 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Binance Executive Pushes Back on Coinbase’s View of Crypto Cycles (coinmarketcap.com)
-- Quantum security firm warns 80% of top ERC-20 tokens have exposed admin keys (crypto.news)
-- Bitcoin Tops $48,000 as Leverage Demand Stays Muted (coinmarketcap.com)
-- Why is the crypto market up today? (coinmarketcap.com)
-- Bitcoin Holds Above $47,000 After $405 Million Short Squeeze (coinmarketcap.com)
-- XRP Could Beat Bitcoin by Up to 400% if a Triangle Breaks, Crypto Analyst Says (coinmarketcap.com)
-- Top Investor Says XRP Will Flip Bitcoin Before 2030. Here’s why (coinmarketcap.com)
+- Ethereum Gains as Bitcoin Dominance Slips Across Crypto Market (coinmarketcap.com)
+- Coinbase CEO sees no immediate quantum threat, accelerates security upgrades (coinmarketcap.com)
+- ZEC Skyrockets by 18% After Anthropic Research, BTC Taps 2-Week Peak: Market Update (coinmarketcap.com)
+- Report: 80 of Top 100 ERC-20 Tokens Face Exposed Admin Key Risk (coinmarketcap.com)
+- Institutions Hold Record Share of U.S. Spot Bitcoin ETFs (coinmarketcap.com)
+- Crypto Price Update – Bitcoin Reclaims $47K as Zcash Surges 18.5% (coinmarketcap.com)
+- U.S. Lawmakers Press Finance, Crypto Firms on Quantum Security (coinmarketcap.com)
+- Trump Media’s Sixth Exchange Deposit in Two Weeks Lands on Bybit as Hut 8 Moves 1,623 BTC (coinmarketcap.com)
 
 ## Upcoming events
-- GENIUS Act comes into effect (18 January 2027)
-- South Korea’s tokenized securities framework takes effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 08:48 | 47,168 | 69% | 0.00738 |
 | 12-23 07:48 | 47,315 | 69% | 0.00583 |
 | 12-23 06:49 | 47,117 | 69% | 0.00710 |
 | 12-23 05:48 | 47,062 | 69% | 0.00823 |
@@ -56,4 +54,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 49% of 279 hour
 | 12-22 11:48 | 45,396 | 71% | 0.00577 |
 | 12-22 10:48 | 45,519 | 71% | 0.00582 |
 | 12-22 09:49 | 45,379 | 71% | 0.00470 |
-| 12-22 08:48 | 45,453 | 71% | 0.00271 |
