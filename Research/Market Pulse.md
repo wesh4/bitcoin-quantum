@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,330
+- BTC: $46,740
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00775
-- Open interest: $298.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00721
+- Open interest: $298.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 287 hours (-0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 288 hours (-0.2 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Price Prediction: Could BTC Hit $58,000 as $12B in Options Expire? (coinmarketcap.com)
-- Bitcoin developers split over how fast to move coins to safer addresses (cryptobriefing.com)
-- Cielo to shut down wallet tracking app by end of 2026 (cryptobriefing.com)
-- Can Bitcoin price reclaim $50,000 as US core inflation hits a three-year high? (coinmarketcap.com)
-- Finance Coach Says It’s Odd to Root Against Bitcoin or XRP. Here’s why (coinmarketcap.com)
-- Bitcoin’s January futures premium was just $71 before borrowing costs (cryptoslate.com)
-- Bitcoin quantum exposure drops 22% in a month, but $261B remains exposed (coinmarketcap.com)
+- XRP Pattern Signals Fresh Test of 65-Cent Support (coinmarketcap.com)
+- Coach JV Urges Crypto Unity as Bitcoin, XRP Decline (coinmarketcap.com)
+- Bitcoin climbs near $47K as markets take mixed PCE data in stride (cryptobriefing.com)
+- Before the bell: It's been a hot minute since Bitcoin was this high (finance.yahoo.com)
+- About two-thirds of US crypto ETFs may earn under $300,000 in fees, Bloomberg reports (cryptobriefing.com)
+- Bitcoin Quantum Search Interest Climbs Nearly 6x as X Activity Explodes 58-Fold (news.bitcoin.com)
+- Bitcoin 2027 Options Carry $13.4 Billion in Open Interest (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 16:48 | 46,740 | 71% | 0.00721 |
 | 12-23 15:47 | 46,330 | 71% | 0.00775 |
 | 12-23 14:49 | 46,564 | 71% | 0.00822 |
 | 12-23 13:48 | 46,835 | 71% | 0.00839 |
@@ -52,4 +53,3 @@ None listed.
 | 12-22 19:48 | 45,258 | 69% | 0.00589 |
 | 12-22 18:48 | 45,227 | 69% | 0.00420 |
 | 12-22 17:48 | 45,092 | 70% | 0.00359 |
-| 12-22 16:48 | 45,369 | 70% | 0.00500 |
