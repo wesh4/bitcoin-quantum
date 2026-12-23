@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,163
+- BTC: $47,049
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00936
-- Open interest: $296.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00861
+- Open interest: $294.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 274 hours (-0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 275 hours (-0.2 SE from a coin flip).
 
 ## Headlines
+- Banks Overtake Hedge Funds in US Spot Bitcoin ETF Holdings (tokenpost.com)
+- Ecuador Assembly Reportedly Passes Stablecoin Remittance Bill (coinmarketcap.com)
+- BitGo Says 87% of Custodied Bitcoin Sits Behind Unexposed Keys (coinmarketcap.com)
+- Why Is Bitcoin (BTC) Price Up Today? Market Analysis (coinmarketcap.com)
+- Michael Saylor opposes mandatory post-quantum migration for Bitcoin (cryptobriefing.com)
+- US Lawmakers Urge Banks to Switch to Quantum-Safe Security Immediately (news.bitcoin.com)
 - Large Wallet Swaps Bitcoin and USDC for 3,228 Ether (tokenpost.com)
 - Artema Labs Develops 198-Byte Post-Quantum Bitcoin Signature Scheme (tokenpost.com)
-- Artema Labs Launches Winter Solstice Post-Quantum Bitcoin Signature Scheme With 198-Byte Signatures Binance News on Binance Square (www.binance.com)
-- Anthropic's Quiet Cryptography Notes Praise Zcash as ZEC Rallies 22% and Bitcoin Tops $49,000 Binance News on Binance Square (www.binance.com)
-- Tokyo Financial Exchange, N.Avenue, and Nippon Steel Solutions to Study Crypto Derivatives Market Binance News on Binance Square (www.binance.com)
-- Bitcoin Quantum Fork Risk: US Session Roundup (coinmarketcap.com)
-- Coinbase Moves Billions to New Wallets as It Prepares for Security Risks (tokenpost.com)
-- S Lawmakers Urge Crypto, Banks to Go Post-Quantum (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 03:48 | 47,049 | 69% | 0.00861 |
 | 12-23 02:47 | 47,163 | 69% | 0.00936 |
 | 12-23 01:48 | 47,171 | 69% | 0.00939 |
 | 12-23 00:48 | 47,520 | 68% | 0.00945 |
@@ -53,4 +54,3 @@ None listed.
 | 12-22 06:48 | 44,697 | 71% | 0.00373 |
 | 12-22 05:48 | 44,831 | 71% | 0.00355 |
 | 12-22 04:48 | 45,646 | 72% | 0.00275 |
-| 12-22 03:49 | 45,654 | 72% | 0.00400 |
