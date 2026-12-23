@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,520
-- Crowd sentiment (LunarCrush): 68% (neutral)
+- BTC: $47,171
+- Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00945
-- Open interest: $296.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00939
+- Open interest: $297.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 49% of 272 hours (-0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 273 hours (-0.3 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Quantum Fork Risk: US Session Roundup (coinmarketcap.com)
+- Coinbase Moves Billions to New Wallets as It Prepares for Security Risks (tokenpost.com)
+- S Lawmakers Urge Crypto, Banks to Go Post-Quantum (cointelegraph.com)
+- US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’ (coinmarketcap.com)
+- Bitmine Alliance: Ethereum & Layer 2 US Session Roundup (coinmarketcap.com)
 - Nomad Bridge Attacker Pleads Guilty to Three Money Laundering Charges (tokenpost.com)
-- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 90% Long Bitcoin, Up From 4%, as 30-Day Group Stays 70% Short (tokenpost.com)
-- Anthropic’s review of Bitcoin update code not an official security verification (cryptobriefing.com)
-- Bitcoin (BTC) Perps Came to the US in Selig's First CFTC Year (coinmarketcap.com)
-- Zcash Rises More Than 27% in 24 Hours as ZEC Reaches $779.30 (tokenpost.com)
-- House committee leaders urge financial institutions to move to post-quantum cryptography now (cryptobriefing.com)
-- Anthropic publishes Claude’s notes on Bitcoin’s security (finance.yahoo.com)
-- Robinhood Shields Bitcoin (BTC) From Quantum Attacks by Q1 2027 (coinmarketcap.com)
+- Robinhood Plans Post-Quantum Security Upgrade by 2027, Starting With BTC and ETH Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 01:48 | 47,171 | 69% | 0.00939 |
 | 12-23 00:48 | 47,520 | 68% | 0.00945 |
 | 12-22 23:48 | 48,041 | 68% | 0.00980 |
 | 12-22 22:48 | 48,443 | 68% | 0.00919 |
@@ -53,4 +53,3 @@ None listed.
 | 12-22 04:48 | 45,646 | 72% | 0.00275 |
 | 12-22 03:49 | 45,654 | 72% | 0.00400 |
 | 12-22 02:48 | 45,470 | 71% | 0.00432 |
-| 12-22 01:49 | 44,848 | 71% | 0.00326 |
