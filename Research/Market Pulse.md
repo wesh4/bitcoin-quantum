@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-23 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-23 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,273
+- BTC: $46,854
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00917
-- Open interest: $297.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00875
+- Open interest: $291.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 292 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 49% of 293 hours (-0.2 SE from a coin flip).
 
 ## Headlines
+- Here’s what happened in crypto today (coinmarketcap.com)
+- Bitcoin Puell Multiple Revisits the Days of $16,600 BTC (bitcoinist.com)
+- WEEX Proof of Reserves: Reading the December 2026 Snapshot (www.weex.com)
+- The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats (decrypt.co)
+- Morgan Stanley names two rivals beating Bitcoin on one big threat (finance.yahoo.com)
 - XRP Outlook Hinges on Liquidity, With $7 in View (coinmarketcap.com)
 - Bitcoin developer proposes Waystone dual-signature backup in case cryptography breaks (cryptobriefing.com)
-- Bitcoin lost nearly half its value in 2026 as war, rate hikes and cryptography fears hit confidence, Decrypt reports (cryptobriefing.com)
-- 5 best crypto platforms to buy Bitcoin in 2026 (cryptobriefing.com)
-- Bitcoin wallets holding 10 to 10,000 BTC add over 80,000 BTC since December 17, Santiment says (cryptobriefing.com)
-- Bitcoin trades at $13 discount on Coinbase as US demand stays weak (cryptobriefing.com)
-- Bitcoin’s quantum-exposed supply share hits record low after 1.8M BTC moves to hidden-key addresses (cryptobriefing.com)
-- Anthropic Turns One of Bitcoin's Biggest Fears on Its Head (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-23 21:48 | 46,854 | 71% | 0.00875 |
 | 12-23 20:48 | 47,273 | 71% | 0.00917 |
 | 12-23 19:47 | 47,060 | 71% | 0.00834 |
 | 12-23 18:48 | 46,926 | 71% | 0.00816 |
@@ -53,4 +53,3 @@ None listed.
 | 12-23 00:48 | 47,520 | 68% | 0.00945 |
 | 12-22 23:48 | 48,041 | 68% | 0.00980 |
 | 12-22 22:48 | 48,443 | 68% | 0.00919 |
-| 12-22 21:48 | 47,744 | 69% | 0.00783 |
