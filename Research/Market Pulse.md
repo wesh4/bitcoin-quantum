@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,614
+- BTC: $48,349
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 74
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00703
-- Open interest: $297.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00661
+- Open interest: $296.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 314 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 315 hours (+0.4 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Nears $50,000 as Risk Appetite Returns, Volatility Looms (coinmarketcap.com)
-- CryptoAppsy Targets Traders With Real-Time Data and Alerts (coinmarketcap.com)
-- Coinbase, FICO Lead S&P 500’s Sharpest Annual Declines (coinmarketcap.com)
-- Strive Discusses Quantum-Exposed Bitcoin Keys in SEC Filing (coinmarketcap.com)
-- Bitcoin Transfer Leads $629.9 Million in Large Crypto Moves (tokenpost.com)
-- Bitcoin Price Prediction: Is the Christmas Rally the Beginning of a Recovery? (coinmarketcap.com)
-- Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? (coinmarketcap.com)
-- Crypto rally liquidates 63,643 traders in 24 hours (cryptobriefing.com)
+- Bitcoin Whales Resume Buying as Price Battles for $50,000, While ETF Demand Lags (finance.yahoo.com)
+- Bybit CEO warns AI stock listings could prolong crypto slump until mid-2027 (cryptobriefing.com)
+- Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? (finance.yahoo.com)
+- Kiyosaki's Sold BTC Now Worth $1.24M, Down $1M From His $2.25M Sale (coinmarketcap.com)
+- Person of the Year 2026: The Industry Leaders That Advanced Crypto Amid Turmoil (news.bitcoin.com)
+- Bitcoin Clears Four-Hour Moving Average, Analyst Says (tokenpost.com)
+- Robinhood Sets March 2027 Deadline for Bitcoin Quantum Security (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 19:48 | 48,349 | 72% | 0.00661 |
 | 12-24 18:48 | 48,614 | 72% | 0.00703 |
 | 12-24 17:48 | 49,742 | 72% | 0.00703 |
 | 12-24 16:48 | 49,848 | 72% | 0.00764 |
@@ -53,4 +53,3 @@ None listed.
 | 12-23 22:48 | 47,039 | 71% | 0.00863 |
 | 12-23 21:48 | 46,854 | 71% | 0.00875 |
 | 12-23 20:48 | 47,273 | 71% | 0.00917 |
-| 12-23 19:47 | 47,060 | 71% | 0.00834 |
