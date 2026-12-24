@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,202
-- Crowd sentiment (LunarCrush): 71% (bullish)
+- BTC: $49,848
+- Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 74
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00871
-- Open interest: $297.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00764
+- Open interest: $297.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 311 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 312 hours (+0.6 SE from a coin flip).
 
 ## Headlines
-- Anthony Scaramucci Debunks BlackRock and $1.23 Billion Bitcoin Whale Sell-Off Rumors (coinmarketcap.com)
-- December Bitcoin Miner Sales Hit Highest Level Since 2018, Data Shows (coinmarketcap.com)
-- Michael Saylor predicts Bitcoin’s future after 2140 (crypto.news)
-- Michael Saylor predicts what happens after Bitcoin’s last coin is mined (coinmarketcap.com)
-- Why High On-Chain Activity Does Not Make Tokenized Assets Liquid (coinmarketcap.com)
-- Crypto Liquidations Reach $99.88 Million in One Hour Across Three Exchanges (tokenpost.com)
-- A “Zombie” Crypto Fund Is Holding $200,000 of His 401(k) at 58. He Plans to Ride Out the Slump, but the Fund Has Its Own Expiration Date (finance.yahoo.com)
-- Citadel Securities sues SEC over scrapping stock market’s best price rule (cryptobriefing.com)
+- Scaramucci Rebuts BlackRock, Dormant Bitcoin Wallet Sale Claims (coinmarketcap.com)
+- Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (coinmarketcap.com)
+- Dogecoin Rebounds to $0.05 as Holiday Risk Appetite Improves (coinmarketcap.com)
+- Bitcoin Nears $50,000 as Whale Buying Counters ETF Outflows (coinmarketcap.com)
+- Russia’s Largest Bank Widens Access to Bitcoin and Ether Trading in Its Banking App (www.financemagnates.com)
+- Decrypt's Top 10 WTF Moments in Crypto and Tech 2026 (decrypt.co)
+- Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In (finance.yahoo.com)
+- Bitcoin ETF Inflows Rebound as BTC Faces $51K Resistance (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 16:48 | 49,848 | 72% | 0.00764 |
 | 12-24 15:48 | 49,202 | 71% | 0.00871 |
 | 12-24 14:48 | 48,634 | 71% | 0.00867 |
 | 12-24 13:47 | 48,625 | 71% | 0.00898 |
@@ -53,4 +54,3 @@ None listed.
 | 12-23 19:47 | 47,060 | 71% | 0.00834 |
 | 12-23 18:48 | 46,926 | 71% | 0.00816 |
 | 12-23 17:48 | 46,952 | 71% | 0.00726 |
-| 12-23 16:48 | 46,740 | 71% | 0.00721 |
