@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,634
+- BTC: $49,202
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 74
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00867
-- Open interest: $273.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00871
+- Open interest: $297.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 310 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 311 hours (+0.5 SE from a coin flip).
 
 ## Headlines
-- Tron (TRX) Took $739K in Fees, More Than ETH, SOL, BTC Combined (coinmarketcap.com)
-- US Bitcoin ETFs Record 1,419 BTC Inflow as Ether Funds Lose 9,002 ETH (tokenpost.com)
-- The State of Crypto Trading in 2026 (finance.yahoo.com)
-- Bitcoin price nears $50,000 before $10B Christmas expiry (crypto.news)
-- Bitcoin price rebounds to $48,650 as Christmas puts $50,000 back in play (coinmarketcap.com)
-- South Korea’s Bitcoin Premium Falls as Currency Conversion Alters US Gap (tokenpost.com)
-- Butter Network exploit spreads to Tron as losses near $3.2 million (crypto.news)
-- Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless (www.tradingview.com)
+- Anthony Scaramucci Debunks BlackRock and $1.23 Billion Bitcoin Whale Sell-Off Rumors (coinmarketcap.com)
+- December Bitcoin Miner Sales Hit Highest Level Since 2018, Data Shows (coinmarketcap.com)
+- Michael Saylor predicts Bitcoin’s future after 2140 (crypto.news)
+- Michael Saylor predicts what happens after Bitcoin’s last coin is mined (coinmarketcap.com)
+- Why High On-Chain Activity Does Not Make Tokenized Assets Liquid (coinmarketcap.com)
+- Crypto Liquidations Reach $99.88 Million in One Hour Across Three Exchanges (tokenpost.com)
+- A “Zombie” Crypto Fund Is Holding $200,000 of His 401(k) at 58. He Plans to Ride Out the Slump, but the Fund Has Its Own Expiration Date (finance.yahoo.com)
+- Citadel Securities sues SEC over scrapping stock market’s best price rule (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 15:48 | 49,202 | 71% | 0.00871 |
 | 12-24 14:48 | 48,634 | 71% | 0.00867 |
 | 12-24 13:47 | 48,625 | 71% | 0.00898 |
 | 12-24 12:48 | 48,389 | 71% | 0.00872 |
@@ -53,4 +54,3 @@ None listed.
 | 12-23 18:48 | 46,926 | 71% | 0.00816 |
 | 12-23 17:48 | 46,952 | 71% | 0.00726 |
 | 12-23 16:48 | 46,740 | 71% | 0.00721 |
-| 12-23 15:47 | 46,330 | 71% | 0.00775 |
