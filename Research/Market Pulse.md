@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,742
+- BTC: $48,614
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 74
 - Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00703
-- Open interest: $299.6B
+- Open interest: $297.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 313 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 314 hours (+0.5 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Nears $50,000 as Risk Appetite Returns, Volatility Looms (coinmarketcap.com)
+- CryptoAppsy Targets Traders With Real-Time Data and Alerts (coinmarketcap.com)
+- Coinbase, FICO Lead S&P 500’s Sharpest Annual Declines (coinmarketcap.com)
+- Strive Discusses Quantum-Exposed Bitcoin Keys in SEC Filing (coinmarketcap.com)
+- Bitcoin Transfer Leads $629.9 Million in Large Crypto Moves (tokenpost.com)
+- Bitcoin Price Prediction: Is the Christmas Rally the Beginning of a Recovery? (coinmarketcap.com)
 - Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? (coinmarketcap.com)
-- Tether and USDC supply on Ethereum and Tron falls $18 billion in 2026 (cryptobriefing.com)
-- Why Bitcoin’s $42,000 level matters heading into Christmas (crypto.news)
-- Why $42,000 could be Bitcoin’s breaking point this Christmas (coinmarketcap.com)
-- Developing: Bitcoin Nears $50,000 as $100M in Hourly Liquidations Hit (coinmarketcap.com)
-- Bitcoin Rises Above $49K as ETH Nears $1,600, Shorts Lose $100M (coinmarketcap.com)
-- Brian Armstrong Calls for Decentralized AI and Crypto to Protect Individual Freedom (coinmarketcap.com)
-- Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App (finance.yahoo.com)
+- Crypto rally liquidates 63,643 traders in 24 hours (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 18:48 | 48,614 | 72% | 0.00703 |
 | 12-24 17:48 | 49,742 | 72% | 0.00703 |
 | 12-24 16:48 | 49,848 | 72% | 0.00764 |
 | 12-24 15:48 | 49,202 | 71% | 0.00871 |
@@ -53,4 +54,3 @@ None listed.
 | 12-23 21:48 | 46,854 | 71% | 0.00875 |
 | 12-23 20:48 | 47,273 | 71% | 0.00917 |
 | 12-23 19:47 | 47,060 | 71% | 0.00834 |
-| 12-23 18:48 | 46,926 | 71% | 0.00816 |
