@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,000
+- BTC: $48,171
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00876
-- Open interest: $288.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00842
+- Open interest: $287.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 304 hours (+0.2 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 305 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- The 24-Hour Clock: What to Do When Your Crypto Gets Hacked (news.bitcoin.com)
-- Sberbank Opens Bitcoin and Ethereum Trading to All Bank Customers Binance News on Binance Square (www.binance.com)
-- What Happens When All 21 Million Bitcoins Are Mined? (coinmarketcap.com)
-- The Smarter Web Company buys 11.41 Bitcoin, lifting holdings to 2,120.72 BTC (cryptobriefing.com)
-- Best Performing Altcoin in 2026: Is a New Buying Opportunity Ahead? (coinmarketcap.com)
-- Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention (www.tradingview.com)
-- Sberbank launches Bitcoin and Ethereum trading in its app (cryptobriefing.com)
+- Bitcoin Potential Liquidations on Hyperliquid Rise 37% to $25.02 Million (tokenpost.com)
+- Bitcoin and Asian stocks rise after US-China extend trade truce (cryptobriefing.com)
+- ⚠️ EL APALANCAMIENTO EN ALTCOINS EMPIEZA A PARECER PESADO (www.okx.com)
+- Bitcoin, Asian Stocks Rise on Christmas Eve After US-China Trade Truce (cointelegraph.com)
+- Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (www.tradingview.com)
+- Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic (coinmarketcap.com)
+- VanEck's Matt Sigel Says Institutions Aren't Buying BTC's Bottom Right Now (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 09:48 | 48,171 | 71% | 0.00842 |
 | 12-24 08:47 | 48,000 | 71% | 0.00876 |
 | 12-24 07:48 | 47,753 | 71% | 0.00815 |
 | 12-24 06:48 | 47,634 | 71% | 0.00842 |
@@ -52,4 +53,3 @@ None listed.
 | 12-23 12:47 | 47,335 | 70% | 0.00914 |
 | 12-23 11:48 | 47,194 | 70% | 0.00926 |
 | 12-23 10:48 | 47,221 | 70% | 0.00902 |
-| 12-23 09:48 | 47,125 | 70% | 0.00784 |
