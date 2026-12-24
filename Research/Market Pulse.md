@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,070
+- BTC: $47,124
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00832
-- Open interest: $287.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00851
+- Open interest: $286.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 297 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 298 hours (+0.0 SE from a coin flip).
 
 ## Headlines
+- Coinbase CEO Sees ‘No Immediate Threat’ From Quantum—After Declaring Internal ‘Code Red’ (news.bitcoin.com)
+- How Rare Could Owning One Whole Bitcoin Eventually Become? (finance.yahoo.com)
+- Bitcoin (BTC) Quantum Exposure Hits Record Low as 1.8M Coins Move (coinmarketcap.com)
+- OranjeBTC shareholders approve Bitcoin-backed preferred stock classes (cryptobriefing.com)
 - Could Hyperliquid Benefit From America's New Perpetual Futures Regulations? (coinmarketcap.com)
 - BlackRock and Fidelity Account for Nearly 90% of Bitcoin ETF Gross Outflows (coinmarketcap.com)
 - Bitcoin Price Near $47,189: US Session Roundup (coinmarketcap.com)
-- Sam Altman Wants to Limit AI Intelligence: OpenAI's Own Data Reveals Why (coinmarketcap.com)
-- Crypto Liquidations Total $149.8 Million Across Three Exchanges (tokenpost.com)
-- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 21% Long Bitcoin, Down From 84% the Previous Day, With Ethereum at 15% Long (tokenpost.com)
-- Two-thirds of crypto ETFs earn less than it costs to run them (finance.yahoo.com)
-- XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 02:48 | 47,124 | 71% | 0.00851 |
 | 12-24 01:47 | 47,070 | 71% | 0.00832 |
 | 12-24 00:49 | 46,984 | 70% | 0.00840 |
 | 12-23 23:48 | 46,973 | 71% | 0.00818 |
@@ -53,4 +53,3 @@ None listed.
 | 12-23 05:48 | 47,062 | 69% | 0.00823 |
 | 12-23 04:47 | 47,302 | 69% | 0.00938 |
 | 12-23 03:48 | 47,049 | 69% | 0.00861 |
-| 12-23 02:47 | 47,163 | 69% | 0.00936 |
