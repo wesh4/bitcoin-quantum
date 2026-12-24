@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,282
-- Crowd sentiment (LunarCrush): 71% (bullish)
+- BTC: $48,213
+- Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00860
-- Open interest: $289.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00885
+- Open interest: $288.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 306 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 307 hours (+0.3 SE from a coin flip).
 
 ## Headlines
+- Reports: Sberbank Launches Bitcoin and Ethereum Trading in Banking App (coinmarketcap.com)
+- Whales Accumulate 80K BTC in Days as Bitcoin’s Largest Holders Change Course (coinmarketcap.com)
+- Coinbase, Circle, Robinhood And Strategy All Sank In 2026 (finance.yahoo.com)
+- The Year in Bitcoin 2026: From a $97K High to a $40K Quantum Crash (news.bitcoin.com)
+- XRP price prediction for Christmas as traders weigh a return to $1 (coinmarketcap.com)
+- ETH to USDT on TRON: How to Check the Network and Net Amount (crypto.news)
 - Sberbank Opens Crypto Trading to All Clients with Bitcoin and Ether (coinmarketcap.com)
-- PQSB Bitcoin Addresses Can Be Used Only Once, Espresso CEO Says (tokenpost.com)
-- Altcoins Have a New Rival Heading Into 2027, and It Comes From Wall Street (finance.yahoo.com)
-- BitGo scores $100M off Galaxy following failed merger plans (coingeek.com)
-- Bitcoin Quantum Threat Eases as Exposure Shrinks by 1.56 Million BTC (coinmarketcap.com)
-- Hylo hires ZeroShadow and files FBI complaint after 9.86 million hyUSD exploit (crypto.news)
-- Bitcoin Potential Liquidations on Hyperliquid Rise 37% to $25.02 Million (tokenpost.com)
-- Bitcoin and Asian stocks rise after US-China extend trade truce (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 11:47 | 48,213 | 72% | 0.00885 |
 | 12-24 10:48 | 48,282 | 71% | 0.00860 |
 | 12-24 09:48 | 48,171 | 71% | 0.00842 |
 | 12-24 08:47 | 48,000 | 71% | 0.00876 |
@@ -53,4 +53,3 @@ None listed.
 | 12-23 14:49 | 46,564 | 71% | 0.00822 |
 | 12-23 13:48 | 46,835 | 71% | 0.00839 |
 | 12-23 12:47 | 47,335 | 70% | 0.00914 |
-| 12-23 11:48 | 47,194 | 70% | 0.00926 |
