@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,171
+- BTC: $48,282
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00842
-- Open interest: $287.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00860
+- Open interest: $289.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 305 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 306 hours (+0.3 SE from a coin flip).
 
 ## Headlines
+- Sberbank Opens Crypto Trading to All Clients with Bitcoin and Ether (coinmarketcap.com)
+- PQSB Bitcoin Addresses Can Be Used Only Once, Espresso CEO Says (tokenpost.com)
+- Altcoins Have a New Rival Heading Into 2027, and It Comes From Wall Street (finance.yahoo.com)
+- BitGo scores $100M off Galaxy following failed merger plans (coingeek.com)
+- Bitcoin Quantum Threat Eases as Exposure Shrinks by 1.56 Million BTC (coinmarketcap.com)
+- Hylo hires ZeroShadow and files FBI complaint after 9.86 million hyUSD exploit (crypto.news)
 - Bitcoin Potential Liquidations on Hyperliquid Rise 37% to $25.02 Million (tokenpost.com)
 - Bitcoin and Asian stocks rise after US-China extend trade truce (cryptobriefing.com)
-- ⚠️ EL APALANCAMIENTO EN ALTCOINS EMPIEZA A PARECER PESADO (www.okx.com)
-- Bitcoin, Asian Stocks Rise on Christmas Eve After US-China Trade Truce (cointelegraph.com)
-- Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (www.tradingview.com)
-- Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic (coinmarketcap.com)
-- VanEck's Matt Sigel Says Institutions Aren't Buying BTC's Bottom Right Now (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 10:48 | 48,282 | 71% | 0.00860 |
 | 12-24 09:48 | 48,171 | 71% | 0.00842 |
 | 12-24 08:47 | 48,000 | 71% | 0.00876 |
 | 12-24 07:48 | 47,753 | 71% | 0.00815 |
@@ -52,4 +54,3 @@ None listed.
 | 12-23 13:48 | 46,835 | 71% | 0.00839 |
 | 12-23 12:47 | 47,335 | 70% | 0.00914 |
 | 12-23 11:48 | 47,194 | 70% | 0.00926 |
-| 12-23 10:48 | 47,221 | 70% | 0.00902 |
