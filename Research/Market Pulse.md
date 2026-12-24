@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 11:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,213
-- Crowd sentiment (LunarCrush): 72% (bullish)
-- Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00885
-- Open interest: $288.9B
+- BTC: $48,389
+- Crowd sentiment (LunarCrush): 71% (bullish)
+- Galaxy score: 71
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00872
+- Open interest: $289.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 307 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 308 hours (+0.3 SE from a coin flip).
 
 ## Headlines
-- Reports: Sberbank Launches Bitcoin and Ethereum Trading in Banking App (coinmarketcap.com)
-- Whales Accumulate 80K BTC in Days as Bitcoin’s Largest Holders Change Course (coinmarketcap.com)
-- Coinbase, Circle, Robinhood And Strategy All Sank In 2026 (finance.yahoo.com)
-- The Year in Bitcoin 2026: From a $97K High to a $40K Quantum Crash (news.bitcoin.com)
-- XRP price prediction for Christmas as traders weigh a return to $1 (coinmarketcap.com)
-- ETH to USDT on TRON: How to Check the Network and Net Amount (crypto.news)
-- Sberbank Opens Crypto Trading to All Clients with Bitcoin and Ether (coinmarketcap.com)
+- Sberbank Launches Bitcoin and Ethereum Trading in Russia (coinmarketcap.com)
+- Starknet Beats Bitcoin: Ethereum & Layer 2 Asia Session Roundup (coinmarketcap.com)
+- Russia’s Sberbank Launches Bitcoin and Ether Trading (cointelegraph.com)
+- Russia’s largest bank Sberbank rolls out crypto trading (www.tradingview.com)
+- Bitcoin treasury check: 79 of 89 companies below cost, Strategy down 37.5% (tokenpost.com)
+- Zcash sets aside 60% of transaction fees for mining reserve (tokenpost.com)
+- 21Shares, ProShares to close eight US crypto ETFs in January 2027 (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 12:48 | 48,389 | 71% | 0.00872 |
 | 12-24 11:47 | 48,213 | 72% | 0.00885 |
 | 12-24 10:48 | 48,282 | 71% | 0.00860 |
 | 12-24 09:48 | 48,171 | 71% | 0.00842 |
@@ -52,4 +53,3 @@ None listed.
 | 12-23 15:47 | 46,330 | 71% | 0.00775 |
 | 12-23 14:49 | 46,564 | 71% | 0.00822 |
 | 12-23 13:48 | 46,835 | 71% | 0.00839 |
-| 12-23 12:47 | 47,335 | 70% | 0.00914 |
