@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 00:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 01:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,984
-- Crowd sentiment (LunarCrush): 70% (neutral)
+- BTC: $47,070
+- Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00840
-- Open interest: $287.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00832
+- Open interest: $287.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 296 hours (-0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 297 hours (-0.1 SE from a coin flip).
 
 ## Headlines
+- Could Hyperliquid Benefit From America's New Perpetual Futures Regulations? (coinmarketcap.com)
+- BlackRock and Fidelity Account for Nearly 90% of Bitcoin ETF Gross Outflows (coinmarketcap.com)
+- Bitcoin Price Near $47,189: US Session Roundup (coinmarketcap.com)
 - Sam Altman Wants to Limit AI Intelligence: OpenAI's Own Data Reveals Why (coinmarketcap.com)
 - Crypto Liquidations Total $149.8 Million Across Three Exchanges (tokenpost.com)
 - Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 21% Long Bitcoin, Down From 84% the Previous Day, With Ethereum at 15% Long (tokenpost.com)
 - Two-thirds of crypto ETFs earn less than it costs to run them (finance.yahoo.com)
 - XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal (coinmarketcap.com)
-- Could XRP Become Quantum-Resistant Before Bitcoin and Ethereum? (coinmarketcap.com)
-- From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 (www.tradingview.com)
-- From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 The Block (www.theblock.co)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 01:47 | 47,070 | 71% | 0.00832 |
 | 12-24 00:49 | 46,984 | 70% | 0.00840 |
 | 12-23 23:48 | 46,973 | 71% | 0.00818 |
 | 12-23 22:48 | 47,039 | 71% | 0.00863 |
@@ -53,4 +54,3 @@ None listed.
 | 12-23 04:47 | 47,302 | 69% | 0.00938 |
 | 12-23 03:48 | 47,049 | 69% | 0.00861 |
 | 12-23 02:47 | 47,163 | 69% | 0.00936 |
-| 12-23 01:48 | 47,171 | 69% | 0.00939 |
