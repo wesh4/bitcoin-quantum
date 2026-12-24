@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,349
+- BTC: $48,385
 - Crowd sentiment (LunarCrush): 72% (bullish)
-- Galaxy score: 74
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00661
-- Open interest: $296.4B
+- Galaxy score: 66
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00574
+- Open interest: $278.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 315 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 316 hours (+0.5 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Whales Resume Buying as Price Battles for $50,000, While ETF Demand Lags (finance.yahoo.com)
-- Bybit CEO warns AI stock listings could prolong crypto slump until mid-2027 (cryptobriefing.com)
-- Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? (finance.yahoo.com)
-- Kiyosaki's Sold BTC Now Worth $1.24M, Down $1M From His $2.25M Sale (coinmarketcap.com)
-- Person of the Year 2026: The Industry Leaders That Advanced Crypto Amid Turmoil (news.bitcoin.com)
-- Bitcoin Clears Four-Hour Moving Average, Analyst Says (tokenpost.com)
-- Robinhood Sets March 2027 Deadline for Bitcoin Quantum Security (coinmarketcap.com)
+- Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees (coinmarketcap.com)
+- WalletConnect breach exposes Pay user and dashboard data (crypto.news)
+- Bitcoin users paid 1,036 BTC in fees in 2026, less than a single day in 2017 (cryptobriefing.com)
+- The year in data: 5 charts that show how crypto changed in 2026 (www.tradingview.com)
+- Bitcoin sell-off was ‘black swan territory,’ but bank adoption may continue, SALT CEO says (tokenpost.com)
+- Bitcoin Whale Moves 3,032 BTC as Price Remains Below $50K (coinmarketcap.com)
+- AI capex stocks make up 85% of Taiwan’s equity market (cryptobriefing.com)
+- Inside Russia’s $480 Million Dark Web Bitcoin Economy (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 20:48 | 48,385 | 72% | 0.00574 |
 | 12-24 19:48 | 48,349 | 72% | 0.00661 |
 | 12-24 18:48 | 48,614 | 72% | 0.00703 |
 | 12-24 17:48 | 49,742 | 72% | 0.00703 |
@@ -52,4 +54,3 @@ None listed.
 | 12-23 23:48 | 46,973 | 71% | 0.00818 |
 | 12-23 22:48 | 47,039 | 71% | 0.00863 |
 | 12-23 21:48 | 46,854 | 71% | 0.00875 |
-| 12-23 20:48 | 47,273 | 71% | 0.00917 |
