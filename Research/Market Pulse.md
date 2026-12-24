@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,489
+- BTC: $48,862
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00500
-- Open interest: $276.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00420
+- Open interest: $297.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 317 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 318 hours (+0.6 SE from a coin flip).
 
 ## Headlines
+- New US export curbs leave used Nvidia chips with fewer buyers, creating a resale glut (cryptobriefing.com)
+- Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets (cryptobriefing.com)
+- Would anyone pay 0.001 Bitcoin for Christmas dinner? (finance.yahoo.com)
+- Can XRP and Dogecoin Rally While Bitcoin’s Dominance Remains High? (finance.yahoo.com)
 - What Moved Bitcoin in 2026? Rates, Yields, ETF Flows, Leverage (www.weex.com)
 - Bitcoin News: BTC Rallies 5% Despite $7.7 Billion in Annual ETF Outflows (coinmarketcap.com)
 - Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 (finance.yahoo.com)
 - CZ: AI, quantum will kill a Bitcoin that never changes (finance.yahoo.com)
-- Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees (coinmarketcap.com)
-- WalletConnect breach exposes Pay user and dashboard data (crypto.news)
-- Bitcoin users paid 1,036 BTC in fees in 2026, less than a single day in 2017 (cryptobriefing.com)
-- The year in data: 5 charts that show how crypto changed in 2026 (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 22:48 | 48,862 | 72% | 0.00420 |
 | 12-24 21:48 | 48,489 | 72% | 0.00500 |
 | 12-24 20:48 | 48,385 | 72% | 0.00574 |
 | 12-24 19:48 | 48,349 | 72% | 0.00661 |
@@ -53,4 +54,3 @@ None listed.
 | 12-24 01:47 | 47,070 | 71% | 0.00832 |
 | 12-24 00:49 | 46,984 | 70% | 0.00840 |
 | 12-23 23:48 | 46,973 | 71% | 0.00818 |
-| 12-23 22:48 | 47,039 | 71% | 0.00863 |
