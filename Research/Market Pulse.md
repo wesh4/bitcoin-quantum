@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,389
+- BTC: $48,625
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 71
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00872
-- Open interest: $289.9B
+- Galaxy score: 74
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00898
+- Open interest: $292.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 308 hours (+0.3 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 309 hours (+0.4 SE from a coin flip).
 
 ## Headlines
-- Sberbank Launches Bitcoin and Ethereum Trading in Russia (coinmarketcap.com)
-- Starknet Beats Bitcoin: Ethereum & Layer 2 Asia Session Roundup (coinmarketcap.com)
-- Russia’s Sberbank Launches Bitcoin and Ether Trading (cointelegraph.com)
-- Russia’s largest bank Sberbank rolls out crypto trading (www.tradingview.com)
-- Bitcoin treasury check: 79 of 89 companies below cost, Strategy down 37.5% (tokenpost.com)
-- Zcash sets aside 60% of transaction fees for mining reserve (tokenpost.com)
-- 21Shares, ProShares to close eight US crypto ETFs in January 2027 (crypto.news)
+- StarkWare CEO unveils three bold Starknet predictions for 2027 as quantum concerns mount (crypto.news)
+- Hyperliquid Faces 48% Correction Despite Leading 2026 Gains (coinmarketcap.com)
+- Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve (cryptobriefing.com)
+- Wall Street liquidity radar: Bearish bets 2.2 times bullish positions as Bitcoin trades at a U.S. discount (tokenpost.com)
+- Best Ways to Swap Large Amounts of Crypto Without High Slippage (coinmarketcap.com)
+- Exchange bitcoin holdings rise 55,800 BTC as Asian trading volume jumps 88% (tokenpost.com)
+- Sberbank Opens BTC Trading to 110 Million Russians, Draws 40,000 Sign-Ups (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 13:47 | 48,625 | 71% | 0.00898 |
 | 12-24 12:48 | 48,389 | 71% | 0.00872 |
 | 12-24 11:47 | 48,213 | 72% | 0.00885 |
 | 12-24 10:48 | 48,282 | 71% | 0.00860 |
@@ -52,4 +53,3 @@ None listed.
 | 12-23 16:48 | 46,740 | 71% | 0.00721 |
 | 12-23 15:47 | 46,330 | 71% | 0.00775 |
 | 12-23 14:49 | 46,564 | 71% | 0.00822 |
-| 12-23 13:48 | 46,835 | 71% | 0.00839 |
