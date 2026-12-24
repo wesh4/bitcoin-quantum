@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 13:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,625
+- BTC: $48,634
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 74
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00898
-- Open interest: $292.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00867
+- Open interest: $273.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 309 hours (+0.4 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 310 hours (+0.5 SE from a coin flip).
 
 ## Headlines
-- StarkWare CEO unveils three bold Starknet predictions for 2027 as quantum concerns mount (crypto.news)
-- Hyperliquid Faces 48% Correction Despite Leading 2026 Gains (coinmarketcap.com)
-- Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve (cryptobriefing.com)
-- Wall Street liquidity radar: Bearish bets 2.2 times bullish positions as Bitcoin trades at a U.S. discount (tokenpost.com)
-- Best Ways to Swap Large Amounts of Crypto Without High Slippage (coinmarketcap.com)
-- Exchange bitcoin holdings rise 55,800 BTC as Asian trading volume jumps 88% (tokenpost.com)
-- Sberbank Opens BTC Trading to 110 Million Russians, Draws 40,000 Sign-Ups (coinmarketcap.com)
+- Tron (TRX) Took $739K in Fees, More Than ETH, SOL, BTC Combined (coinmarketcap.com)
+- US Bitcoin ETFs Record 1,419 BTC Inflow as Ether Funds Lose 9,002 ETH (tokenpost.com)
+- The State of Crypto Trading in 2026 (finance.yahoo.com)
+- Bitcoin price nears $50,000 before $10B Christmas expiry (crypto.news)
+- Bitcoin price rebounds to $48,650 as Christmas puts $50,000 back in play (coinmarketcap.com)
+- South Korea’s Bitcoin Premium Falls as Currency Conversion Alters US Gap (tokenpost.com)
+- Butter Network exploit spreads to Tron as losses near $3.2 million (crypto.news)
+- Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 14:48 | 48,634 | 71% | 0.00867 |
 | 12-24 13:47 | 48,625 | 71% | 0.00898 |
 | 12-24 12:48 | 48,389 | 71% | 0.00872 |
 | 12-24 11:47 | 48,213 | 72% | 0.00885 |
@@ -52,4 +54,3 @@ None listed.
 | 12-23 17:48 | 46,952 | 71% | 0.00726 |
 | 12-23 16:48 | 46,740 | 71% | 0.00721 |
 | 12-23 15:47 | 46,330 | 71% | 0.00775 |
-| 12-23 14:49 | 46,564 | 71% | 0.00822 |
