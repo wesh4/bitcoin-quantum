@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-24 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-24 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,482
+- BTC: $47,634
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 65
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00851
-- Open interest: $287.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00842
+- Open interest: $288.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 50% of 301 hours (+0.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 50% of 302 hours (+0.1 SE from a coin flip).
 
 ## Headlines
-- Utexo launches bridged USDT on Bitcoin mainnet using RGB protocol (cryptobriefing.com)
-- Bitcoin Rebounds as ETF Outflows Ease, Zhao Sees Cycle Low (coinmarketcap.com)
-- Gemini Says 99.87% of Its UTXO-Chain Assets Use Unexposed Public Keys (coinmarketcap.com)
-- Wall Street Underestimates Bitcoin's Quantum Options, Strategist Says (news.bitcoin.com)
-- Over 70% of surveyed Korean banks, brokers eye stablecoin deals (www.tradingview.com)
-- Crypto News Today: What Is the Calm Market Not Telling You Yet? (coinmarketcap.com)
-- Robinhood Targets Full Quantum Defense for Its Crypto by End of 2027 (news.bitcoin.com)
+- Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry (coinmarketcap.com)
+- BlackRock’s IBIT leads spot Bitcoin ETFs back to $19.8 million in net inflows (cryptobriefing.com)
+- SHRINCS Analysis Estimates $1.40 Fee for a $20 Bitcoin Output (tokenpost.com)
+- Bitcoin’s Santa Rally Faces A Hurdle – Coinbase Premium Turns Negative Again As Traders Dump At A Loss (www.tradingview.com)
+- BlackRock’s ETHA Drives Second Day of Ethereum ETF Outflows (coinmarketcap.com)
+- Here’s what happened in crypto today (coinmarketcap.com)
+- Could Bitcoin price rally to $56K or crash to $37K as Christmas nears? (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-24 06:48 | 47,634 | 71% | 0.00842 |
 | 12-24 05:48 | 47,482 | 71% | 0.00851 |
 | 12-24 04:48 | 47,116 | 71% | 0.00870 |
 | 12-24 03:48 | 47,048 | 71% | 0.00900 |
@@ -52,4 +53,3 @@ None listed.
 | 12-23 09:48 | 47,125 | 70% | 0.00784 |
 | 12-23 08:48 | 47,168 | 69% | 0.00738 |
 | 12-23 07:48 | 47,315 | 69% | 0.00583 |
-| 12-23 06:49 | 47,117 | 69% | 0.00710 |
