@@ -3,36 +3,33 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,576
+- BTC: $49,887
 - Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00416
-- Open interest: $297.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00360
+- Open interest: $300.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 327 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 328 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Has Never Done This Before. Could This Be the Biggest "Buy" Signal Ever? (finance.yahoo.com)
+- Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? (www.tradingview.com)
+- Bitcoin Christmas Rally: Why Is Bitcoin Up Today and Can It Hit $50K? (coinmarketcap.com)
 - China says no one benefits if Trump signs AI chip export bill (cryptobriefing.com)
+- Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It? (www.tradingview.com)
+- Bitcoin vs Solana: Key Differences for a Crypto Portfolio (coinmarketcap.com)
 - China reportedly plans to ban Bitcoin mining machines (cryptobriefing.com)
-- Binance warns crypto theft victims against fake asset recovery scams (crypto.news)
-- Bitcoin ETFs Draw $282 Million as Dormant Coins Stir (coinmarketcap.com)
-- Why is Bitcoin price up today? (coinmarketcap.com)
-- Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week (www.tradingview.com)
-- Trump Media Bitcoin (BTC) Wallet Ships 500 BTC to Bybit (coinmarketcap.com)
 
 ## Upcoming events
-- GENIUS Act comes into effect (18 January 2027)
-- South Korea’s tokenized securities framework takes effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 08:47 | 49,887 | 74% | 0.00360 |
 | 12-25 07:49 | 49,576 | 74% | 0.00416 |
 | 12-25 06:48 | 49,699 | 74% | 0.00463 |
 | 12-25 05:48 | 49,762 | 74% | 0.00496 |
@@ -56,4 +53,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 52% of 327 hour
 | 12-24 11:47 | 48,213 | 72% | 0.00885 |
 | 12-24 10:48 | 48,282 | 71% | 0.00860 |
 | 12-24 09:48 | 48,171 | 71% | 0.00842 |
-| 12-24 08:47 | 48,000 | 71% | 0.00876 |
