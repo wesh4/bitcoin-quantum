@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,254
+- BTC: $49,356
 - Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00718
-- Open interest: $276.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00506
+- Open interest: $275.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 335 hours (+0.5 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 336 hours (+0.5 SE from a coin flip).
 
 ## Headlines
+- Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap (coinmarketcap.com)
+- History Suggests That Bitcoin $40,800 Macro Lows Not Yet Safe (cointelegraph.com)
+- Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (www.tradingview.com)
+- Coinbase Hit by Reported $80M Exploit Weeks Before Bitcoin Security Upgrade (coinmarketcap.com)
+- Bitcoin posts back-to-back Christmas declines for first time since 2013 (cryptobriefing.com)
 - Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque (finance.yahoo.com)
 - Crypto DATs in 2026: A year of reckoning and changing business models (www.tradingview.com)
-- XRP-focused Coach Says These 3 Major Stories Just Hit Global Finance and Crypto (coinmarketcap.com)
-- App of the Year 2026: The 5 Platforms That Expanded Crypto's Reach (news.bitcoin.com)
-- Bitmax Plans to Sell All 551.5 Bitcoin in Year-End Exit (tokenpost.com)
-- Bitcoin ETFs Record $86.14 Million in Net Outflows Over Seven Days (tokenpost.com)
-- US Spot Bitcoin ETFs Record $108.77 Million Daily Net Inflow (tokenpost.com)
-- What Has Bitcoin Historically Done in the 30 Days After Christmas? (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 16:48 | 49,356 | 75% | 0.00506 |
 | 12-25 15:48 | 49,254 | 75% | 0.00718 |
 | 12-25 14:48 | 49,471 | 75% | 0.00736 |
 | 12-25 13:48 | 49,657 | 75% | 0.00648 |
@@ -53,4 +53,3 @@ None listed.
 | 12-24 19:48 | 48,349 | 72% | 0.00661 |
 | 12-24 18:48 | 48,614 | 72% | 0.00703 |
 | 12-24 17:48 | 49,742 | 72% | 0.00703 |
-| 12-24 16:48 | 49,848 | 72% | 0.00764 |
