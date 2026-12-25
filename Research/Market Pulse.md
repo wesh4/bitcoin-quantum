@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,459
+- BTC: $49,389
 - Crowd sentiment (LunarCrush): 73% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00531
-- Open interest: $279.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00502
+- Open interest: $280.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 321 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 322 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Closing crypto ETFs: your cash-out may differ from the last trading price (coinmarketcap.com)
+- U.S. Market Close｜Major Indexes Post Second Straight Weekly Gain as Big Tech Rallies, Chip Stocks Slide Late Binance News on Binance Square (www.binance.com)
+- 6 crypto security questions for 2027 after record hacks (cointelegraph.com)
+- 6 of the biggest crypto security questions this year (coinmarketcap.com)
+- 70,725 Dormant Bitcoin Worth $3.3B Move in 12 Months as December Steals the Show (news.bitcoin.com)
 - VanEck report flags hidden costs in digital asset treasuries (cryptobriefing.com)
 - Hedera (HBAR) Rises 4.95% in 24 Hours: What the Data Shows (coinmarketcap.com)
-- Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox (finance.yahoo.com)
-- Swan CEO Cory Klippsten says he won’t support using Satoshi’s lost Bitcoin (cryptobriefing.com)
-- Saylor says Strategy will stop issuing bonds and using margin loans (cryptobriefing.com)
-- Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 02:48 | 49,389 | 73% | 0.00502 |
 | 12-25 01:48 | 49,459 | 73% | 0.00531 |
 | 12-25 00:47 | 49,287 | 73% | 0.00535 |
 | 12-24 23:48 | 49,274 | 72% | 0.00451 |
@@ -51,4 +53,3 @@ None listed.
 | 12-24 05:48 | 47,482 | 71% | 0.00851 |
 | 12-24 04:48 | 47,116 | 71% | 0.00870 |
 | 12-24 03:48 | 47,048 | 71% | 0.00900 |
-| 12-24 02:48 | 47,124 | 71% | 0.00851 |
