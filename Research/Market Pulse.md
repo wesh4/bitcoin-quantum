@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 12:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,271
-- Crowd sentiment (LunarCrush): 74% (bullish)
-- Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00596
-- Open interest: $307.6B
+- BTC: $49,657
+- Crowd sentiment (LunarCrush): 75% (bullish)
+- Galaxy score: 58
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00648
+- Open interest: $287.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 332 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 333 hours (+0.6 SE from a coin flip).
 
 ## Headlines
-- China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage (crypto.news)
-- We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas (finance.yahoo.com)
-- Key facts: Bitcoin Strategy bought 1,500 BTC; Sberbank trades; Gemini moved 99.87% (www.tradingview.com)
-- Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap? (coinmarketcap.com)
-- Blockchain vs Cryptocurrency: What Is the Real Difference? (coinmarketcap.com)
-- Australian agencies pause online services over holidays, citing AI-driven cyber threats (cryptobriefing.com)
-- Could Zcash Become the Next Bitcoin? Here's What the Numbers Say (coinmarketcap.com)
+- Coinbase confirms exploit on Christmas, says user funds safe (coinmarketcap.com)
+- All I Want for Christmas Is a Bitcoin Bottom (news.bitcoin.com)
+- Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 (finance.yahoo.com)
+- Ray Dalio Predicts Debt Crisis, Urges Ditching Market Timing (news.bitcoin.com)
+- Bitcoin Price Prediction: BTC Gains 11% in a Week as Bulls Target $55,000 (coinmarketcap.com)
+- Why Is Monero Still Valuable After Major Exchange Delistings? (coinmarketcap.com)
+- Bitcoin Price Breaks $50,000 After Whales Add 80,000 BTC (bitcoinist.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 13:48 | 49,657 | 75% | 0.00648 |
 | 12-25 12:47 | 50,271 | 74% | 0.00596 |
 | 12-25 11:48 | 50,294 | 74% | 0.00637 |
 | 12-25 10:48 | 50,482 | 74% | 0.00552 |
@@ -52,4 +53,3 @@ None listed.
 | 12-24 16:48 | 49,848 | 72% | 0.00764 |
 | 12-24 15:48 | 49,202 | 71% | 0.00871 |
 | 12-24 14:48 | 48,634 | 71% | 0.00867 |
-| 12-24 13:47 | 48,625 | 71% | 0.00898 |
