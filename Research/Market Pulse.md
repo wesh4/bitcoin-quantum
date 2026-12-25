@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,293
+- BTC: $50,482
 - Crowd sentiment (LunarCrush): 74% (bullish)
-- Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00281
-- Open interest: $301.2B
+- Galaxy score: 66
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00552
+- Open interest: $305.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 329 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 330 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- 35,864 Dormant Bitcoin Moved. Only 2.3% Reached Exchanges (bitcoinist.com)
-- ChatGPT picks 5 cryptocurrencies to buy for start of 2027 (finbold.com)
-- Bitcoin Price Edges Closer to $50,000 as $119M in Short Bets Get Liquidated (coinmarketcap.com)
-- Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting (finance.yahoo.com)
-- Can Bitcoin price hold above $50,000 after an 11.6% Christmas rally? (crypto.news)
-- Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes (www.tradingview.com)
-- China Broadens Bitcoin Mining Ban to Equipment and Services (coinmarketcap.com)
+- Google DeepMind researchers find AI agents can vote out cheaters without punishing honest ones (cryptobriefing.com)
+- Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes (coinmarketcap.com)
+- Satoshi’s $51B Bitcoin Fortune Hasn’t Moved in 15 Years (finance.yahoo.com)
+- Adam Back Recommends Schnorr Support and P-521 for Bitcoin Post-Quantum Addresses Binance News on Binance Square (www.binance.com)
+- Bitcoin Price Hits $50,000 on Christmas Day as Buyers Extend Santa Rally (cointelegraph.com)
+- Bitcoin taps $50K for first time in two weeks as Santa rally holds (www.tradingview.com)
+- Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 10:48 | 50,482 | 74% | 0.00552 |
 | 12-25 09:48 | 50,293 | 74% | 0.00281 |
 | 12-25 08:47 | 49,887 | 74% | 0.00360 |
 | 12-25 07:49 | 49,576 | 74% | 0.00416 |
@@ -52,4 +53,3 @@ None listed.
 | 12-24 13:47 | 48,625 | 71% | 0.00898 |
 | 12-24 12:48 | 48,389 | 71% | 0.00872 |
 | 12-24 11:47 | 48,213 | 72% | 0.00885 |
-| 12-24 10:48 | 48,282 | 71% | 0.00860 |
