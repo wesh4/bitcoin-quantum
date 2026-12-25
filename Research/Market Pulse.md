@@ -3,32 +3,37 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,699
+- BTC: $49,576
 - Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00463
-- Open interest: $302.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00416
+- Open interest: $297.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 326 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 327 hours (+0.6 SE from a coin flip).
 
 ## Headlines
+- China says no one benefits if Trump signs AI chip export bill (cryptobriefing.com)
+- China reportedly plans to ban Bitcoin mining machines (cryptobriefing.com)
+- Binance warns crypto theft victims against fake asset recovery scams (crypto.news)
 - Bitcoin ETFs Draw $282 Million as Dormant Coins Stir (coinmarketcap.com)
 - Why is Bitcoin price up today? (coinmarketcap.com)
 - Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week (www.tradingview.com)
 - Trump Media Bitcoin (BTC) Wallet Ships 500 BTC to Bybit (coinmarketcap.com)
-- Here’s what happened in crypto today (coinmarketcap.com)
-- Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next? (coinmarketcap.com)
-- Aave Revenue Hits $20.34 Million, Beating the Previous 3 Months Combined (www.tradingview.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act comes into effect (18 January 2027)
+- South Korea’s tokenized securities framework takes effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 07:49 | 49,576 | 74% | 0.00416 |
 | 12-25 06:48 | 49,699 | 74% | 0.00463 |
 | 12-25 05:48 | 49,762 | 74% | 0.00496 |
 | 12-25 04:48 | 49,208 | 73% | 0.00481 |
@@ -52,4 +57,3 @@ None listed.
 | 12-24 10:48 | 48,282 | 71% | 0.00860 |
 | 12-24 09:48 | 48,171 | 71% | 0.00842 |
 | 12-24 08:47 | 48,000 | 71% | 0.00876 |
-| 12-24 07:48 | 47,753 | 71% | 0.00815 |
