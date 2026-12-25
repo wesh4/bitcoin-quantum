@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,657
+- BTC: $49,471
 - Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00648
-- Open interest: $287.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00736
+- Open interest: $285.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 333 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 334 hours (+0.5 SE from a coin flip).
 
 ## Headlines
+- US Spot Bitcoin ETFs Record $108.77 Million Daily Net Inflow (tokenpost.com)
+- Bitcoin’s Biggest Crashes Ranked (finance.yahoo.com)
+- CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings (coinmarketcap.com)
+- Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan (crypto.news)
+- If you invested $1,000 in Bitcoin, gold last Christmas, here’s what it’s worth today (finance.yahoo.com)
+- Coinbase Confirms Exploit Amid $80M Withdrawal Reports (cointelegraph.com)
 - Coinbase confirms exploit on Christmas, says user funds safe (coinmarketcap.com)
-- All I Want for Christmas Is a Bitcoin Bottom (news.bitcoin.com)
-- Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 (finance.yahoo.com)
-- Ray Dalio Predicts Debt Crisis, Urges Ditching Market Timing (news.bitcoin.com)
-- Bitcoin Price Prediction: BTC Gains 11% in a Week as Bulls Target $55,000 (coinmarketcap.com)
-- Why Is Monero Still Valuable After Major Exchange Delistings? (coinmarketcap.com)
-- Bitcoin Price Breaks $50,000 After Whales Add 80,000 BTC (bitcoinist.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 14:48 | 49,471 | 75% | 0.00736 |
 | 12-25 13:48 | 49,657 | 75% | 0.00648 |
 | 12-25 12:47 | 50,271 | 74% | 0.00596 |
 | 12-25 11:48 | 50,294 | 74% | 0.00637 |
@@ -52,4 +53,3 @@ None listed.
 | 12-24 17:48 | 49,742 | 72% | 0.00703 |
 | 12-24 16:48 | 49,848 | 72% | 0.00764 |
 | 12-24 15:48 | 49,202 | 71% | 0.00871 |
-| 12-24 14:48 | 48,634 | 71% | 0.00867 |
