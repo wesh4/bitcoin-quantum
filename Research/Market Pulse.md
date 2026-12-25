@@ -3,16 +3,16 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,838
+- BTC: $49,949
 - Crowd sentiment (LunarCrush): 73% (bullish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00261
-- Open interest: $271.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00390
+- Open interest: $270.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 342 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 343 hours (+0.7 SE from a coin flip).
 
 ## Headlines
 - Citigroup IBIT-linked notes offer 39.7% coupon, filing shows (www.coinspeaker.com)
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 23:48 | 49,949 | 73% | 0.00390 |
 | 12-25 22:48 | 49,838 | 73% | 0.00261 |
 | 12-25 21:48 | 49,684 | 74% | 0.00257 |
 | 12-25 20:49 | 49,368 | 74% | 0.00199 |
@@ -52,4 +53,3 @@ None listed.
 | 12-25 02:48 | 49,389 | 73% | 0.00502 |
 | 12-25 01:48 | 49,459 | 73% | 0.00531 |
 | 12-25 00:47 | 49,287 | 73% | 0.00535 |
-| 12-24 23:48 | 49,274 | 72% | 0.00451 |
