@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,482
+- BTC: $50,294
 - Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00552
-- Open interest: $305.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00637
+- Open interest: $289.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 330 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 331 hours (+0.7 SE from a coin flip).
 
 ## Headlines
-- Google DeepMind researchers find AI agents can vote out cheaters without punishing honest ones (cryptobriefing.com)
-- Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes (coinmarketcap.com)
-- Satoshi’s $51B Bitcoin Fortune Hasn’t Moved in 15 Years (finance.yahoo.com)
-- Adam Back Recommends Schnorr Support and P-521 for Bitcoin Post-Quantum Addresses Binance News on Binance Square (www.binance.com)
-- Bitcoin Price Hits $50,000 on Christmas Day as Buyers Extend Santa Rally (cointelegraph.com)
-- Bitcoin taps $50K for first time in two weeks as Santa rally holds (www.tradingview.com)
-- Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (coinmarketcap.com)
+- Could Zcash Become the Next Bitcoin? Here's What the Numbers Say (coinmarketcap.com)
+- $80m Coinbase withdrawal raises suspicions of another bank heist (crypto.news)
+- Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin (finance.yahoo.com)
+- What happens when you return a Christmas gift paid for in Bitcoin? (coinmarketcap.com)
+- Bitcoin Nears $50,000 as Technicals Temper Crypto Rebound (coinmarketcap.com)
+- Adam Back warns quantum-resistant signatures could squeeze Bitcoin block space (cryptobriefing.com)
+- What Would XRP Be Worth If It Had Bitcoin's Market Cap? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 11:48 | 50,294 | 74% | 0.00637 |
 | 12-25 10:48 | 50,482 | 74% | 0.00552 |
 | 12-25 09:48 | 50,293 | 74% | 0.00281 |
 | 12-25 08:47 | 49,887 | 74% | 0.00360 |
@@ -52,4 +53,3 @@ None listed.
 | 12-24 14:48 | 48,634 | 71% | 0.00867 |
 | 12-24 13:47 | 48,625 | 71% | 0.00898 |
 | 12-24 12:48 | 48,389 | 71% | 0.00872 |
-| 12-24 11:47 | 48,213 | 72% | 0.00885 |
