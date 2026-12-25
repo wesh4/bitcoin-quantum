@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,208
-- Crowd sentiment (LunarCrush): 73% (bullish)
+- BTC: $49,762
+- Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00481
-- Open interest: $279.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00496
+- Open interest: $281.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 324 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 325 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Falls 46.1% in Q4, Its Biggest Quarterly Drop Since Q2 2022 Binance News on Binance Square (www.binance.com)
+- Bitcoin spot ETFs log $282 million in net inflows on Christmas Eve (cryptobriefing.com)
+- Bitcoin and Ethereum options worth $10.83 billion set to expire today (cryptobriefing.com)
+- 1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen (finance.yahoo.com)
 - Sberbank Launches Bitcoin and Ether Trading After Wallet Demand (coinmarketcap.com)
-- Bitcoin falls 46.1% in Q4 2026, its worst quarter since mid-2022 (cryptobriefing.com)
-- Crypto Forecast Review Finds 75% Directional Hit Rate for 2026 (tokenpost.com)
-- Bitcoin Reaches $49,964 Ahead of $9.6 Billion Options Expiry (tokenpost.com)
-- Arthur Hayes Warns of Market Crash, Sees Potential Bitcoin Rally Before AI Bubble Peaks Binance News on Binance Square (www.binance.com)
-- Bitcoin Nears $50,000 as Global Tensions Ease, but Holiday Trading and $9.5 Billion Options Expiry Pose Risks Binance News on Binance Square (www.binance.com)
-- Closing crypto ETFs: your cash-out may differ from the last trading price (coinmarketcap.com)
-- U.S. Market Close｜Major Indexes Post Second Straight Weekly Gain as Big Tech Rallies, Chip Stocks Slide Late Binance News on Binance Square (www.binance.com)
+- Bitcoin to $90K? BitMEX Co-Founder Says the AI Bubble Must Hold Up First (coinmarketcap.com)
+- What Happens to Bitcoin After a Long Dollar Index Streak Ends? (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 05:48 | 49,762 | 74% | 0.00496 |
 | 12-25 04:48 | 49,208 | 73% | 0.00481 |
 | 12-25 03:48 | 49,390 | 74% | 0.00494 |
 | 12-25 02:48 | 49,389 | 73% | 0.00502 |
@@ -53,4 +53,3 @@ None listed.
 | 12-24 08:47 | 48,000 | 71% | 0.00876 |
 | 12-24 07:48 | 47,753 | 71% | 0.00815 |
 | 12-24 06:48 | 47,634 | 71% | 0.00842 |
-| 12-24 05:48 | 47,482 | 71% | 0.00851 |
