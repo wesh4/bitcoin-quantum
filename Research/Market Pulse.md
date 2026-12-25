@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,390
-- Crowd sentiment (LunarCrush): 74% (bullish)
+- BTC: $49,208
+- Crowd sentiment (LunarCrush): 73% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00494
-- Open interest: $278.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00481
+- Open interest: $279.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 323 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 324 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Sberbank Launches Bitcoin and Ether Trading After Wallet Demand (coinmarketcap.com)
+- Bitcoin falls 46.1% in Q4 2026, its worst quarter since mid-2022 (cryptobriefing.com)
 - Crypto Forecast Review Finds 75% Directional Hit Rate for 2026 (tokenpost.com)
 - Bitcoin Reaches $49,964 Ahead of $9.6 Billion Options Expiry (tokenpost.com)
+- Arthur Hayes Warns of Market Crash, Sees Potential Bitcoin Rally Before AI Bubble Peaks Binance News on Binance Square (www.binance.com)
 - Bitcoin Nears $50,000 as Global Tensions Ease, but Holiday Trading and $9.5 Billion Options Expiry Pose Risks Binance News on Binance Square (www.binance.com)
 - Closing crypto ETFs: your cash-out may differ from the last trading price (coinmarketcap.com)
 - U.S. Market Close｜Major Indexes Post Second Straight Weekly Gain as Big Tech Rallies, Chip Stocks Slide Late Binance News on Binance Square (www.binance.com)
-- 6 crypto security questions for 2027 after record hacks (cointelegraph.com)
-- 6 of the biggest crypto security questions this year (coinmarketcap.com)
-- 70,725 Dormant Bitcoin Worth $3.3B Move in 12 Months as December Steals the Show (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 04:48 | 49,208 | 73% | 0.00481 |
 | 12-25 03:48 | 49,390 | 74% | 0.00494 |
 | 12-25 02:48 | 49,389 | 73% | 0.00502 |
 | 12-25 01:48 | 49,459 | 73% | 0.00531 |
@@ -53,4 +54,3 @@ None listed.
 | 12-24 07:48 | 47,753 | 71% | 0.00815 |
 | 12-24 06:48 | 47,634 | 71% | 0.00842 |
 | 12-24 05:48 | 47,482 | 71% | 0.00851 |
-| 12-24 04:48 | 47,116 | 71% | 0.00870 |
