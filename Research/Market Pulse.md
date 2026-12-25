@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 00:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,287
+- BTC: $49,459
 - Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 71
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00535
-- Open interest: $278.2B
+- Galaxy score: 70
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00531
+- Open interest: $279.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 320 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 321 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- VanEck report flags hidden costs in digital asset treasuries (cryptobriefing.com)
+- Hedera (HBAR) Rises 4.95% in 24 Hours: What the Data Shows (coinmarketcap.com)
+- Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox (finance.yahoo.com)
 - Swan CEO Cory Klippsten says he won’t support using Satoshi’s lost Bitcoin (cryptobriefing.com)
 - Saylor says Strategy will stop issuing bonds and using margin loans (cryptobriefing.com)
 - Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% (news.bitcoin.com)
-- Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto (finance.yahoo.com)
-- New US export curbs leave used Nvidia chips with fewer buyers, creating a resale glut (cryptobriefing.com)
-- Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets (cryptobriefing.com)
-- Would anyone pay 0.001 Bitcoin for Christmas dinner? (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 01:48 | 49,459 | 73% | 0.00531 |
 | 12-25 00:47 | 49,287 | 73% | 0.00535 |
 | 12-24 23:48 | 49,274 | 72% | 0.00451 |
 | 12-24 22:48 | 48,862 | 72% | 0.00420 |
@@ -52,4 +52,3 @@ None listed.
 | 12-24 04:48 | 47,116 | 71% | 0.00870 |
 | 12-24 03:48 | 47,048 | 71% | 0.00900 |
 | 12-24 02:48 | 47,124 | 71% | 0.00851 |
-| 12-24 01:47 | 47,070 | 71% | 0.00832 |
