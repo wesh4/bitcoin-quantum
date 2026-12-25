@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-25 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,367
+- BTC: $49,438
 - Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00344
-- Open interest: $275.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00328
+- Open interest: $274.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 337 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 338 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls (finance.yahoo.com)
+- The 10 Most-Hyped Crypto Projects of 2026 (finance.yahoo.com)
+- Bitcoin went mainstream, but can it stay revolutionary? (coinmarketcap.com)
+- Can Bitcoin Retain its Ethos in the Wall Street Era? (cointelegraph.com)
+- Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? (finance.yahoo.com)
+- Stacks adds institutional custody partners and five new sBTC signers (cryptobriefing.com)
 - Glassnode Warns Bitcoin May Retest $41,000 Within Three Months (coinmarketcap.com)
 - Prediction: Can XRP Recover Its 2026 Losses in 2027? (finance.yahoo.com)
-- Bitcoin miners reach 1.5 GW of AI capacity led by CoreWeave (crypto.news)
-- Bitcoin miners reach 1.5 GW of AI capacity as one customer dominates (coinmarketcap.com)
-- Bitcoin Ends 2026 Near $49,000, Down Almost Half, in Crypto's Worst Year Ever (coinmarketcap.com)
-- Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap (coinmarketcap.com)
-- Fidelity’s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They? (finance.yahoo.com)
-- History Suggests That Bitcoin $40,800 Macro Lows Not Yet Safe (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-25 18:47 | 49,438 | 75% | 0.00328 |
 | 12-25 17:48 | 49,367 | 75% | 0.00344 |
 | 12-25 16:48 | 49,356 | 75% | 0.00506 |
 | 12-25 15:48 | 49,254 | 75% | 0.00718 |
@@ -53,4 +54,3 @@ None listed.
 | 12-24 21:48 | 48,489 | 72% | 0.00500 |
 | 12-24 20:48 | 48,385 | 72% | 0.00574 |
 | 12-24 19:48 | 48,349 | 72% | 0.00661 |
-| 12-24 18:48 | 48,614 | 72% | 0.00703 |
