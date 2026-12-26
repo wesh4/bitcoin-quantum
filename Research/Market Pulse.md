@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,973
+- BTC: $48,898
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 41
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00296
-- Open interest: $290.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00176
+- Open interest: $269.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 349 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 350 hours (+0.5 SE from a coin flip).
 
 ## Headlines
+- Bitcoin hits $50K, BitMine halts ETH buys Weekly recap (crypto.news)
+- Bitcoin tops $50K, BitMine stops buying ETH, Coinbase reports theft Weekly recap (coinmarketcap.com)
+- Expert Warns: Don’t Chase This Bitcoin and XRP Pump Blindly. Here’s why (coinmarketcap.com)
 - Bloomberg Intelligence Strategist Holds His $10K Bitcoin Target Since $100K (coinmarketcap.com)
+- Bitcoin Price Prediction: BTC Below $50K, Is Christmas Rally Over? (coinmarketcap.com)
 - Crypto News Dec 26: Is a Bigger Risk Hiding Behind the Calm? (coinmarketcap.com)
 - North Korean hackers breached five Binance staff computers, but the exchange says that didn’t cause the $6 billion heist (cryptobriefing.com)
-- Crypto Indonesia Pagi Ini 26 Desember: Transaksi Kripto AI SKYAI Tembus Rp13,55 Miliar di RI, Kalahkan Ethereum! (coinmarketcap.com)
-- Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup (news.bitcoin.com)
-- Bitcoin Breaks $50K: US Session Roundup, Dec. 25, 2026 (coinmarketcap.com)
-- XRP Reserves Fall: US Session Roundup, Dec. 25, 2026 (coinmarketcap.com)
+- Bitcoin Reclaims $50,000, but Glassnode Says It Could Still Break Below $41,000 Again (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 06:48 | 48,898 | 72% | 0.00176 |
 | 12-26 05:48 | 48,973 | 72% | 0.00296 |
 | 12-26 04:48 | 48,912 | 72% | 0.00206 |
 | 12-26 03:48 | 49,456 | 72% | 0.00284 |
@@ -52,4 +54,3 @@ None listed.
 | 12-25 09:48 | 50,293 | 74% | 0.00281 |
 | 12-25 08:47 | 49,887 | 74% | 0.00360 |
 | 12-25 07:49 | 49,576 | 74% | 0.00416 |
-| 12-25 06:48 | 49,699 | 74% | 0.00463 |
