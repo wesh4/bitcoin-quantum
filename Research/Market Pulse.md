@@ -3,18 +3,19 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 19:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,405
-- Crowd sentiment (LunarCrush): 69% (neutral)
+- BTC: $49,404
+- Crowd sentiment (LunarCrush): 70% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00225
-- Open interest: $264.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00260
+- Open interest: $261.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 363 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 364 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax (coinmarketcap.com)
 - What Would Happen to Bitcoin If China Banned Mining Equipment? (coinmarketcap.com)
 - North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ (www.tradingview.com)
 - Bitcoin's Path Back Above $50K Runs Through the Fed Minutes on Dec. 30 (coinmarketcap.com)
@@ -22,7 +23,6 @@ Next-hour BTC moved the way above/below-median sentiment pointed 52% of 363 hour
 - Bitcoin put premiums fade but remain elevated, Glassnode data shows (cryptobriefing.com)
 - China plans another drastic Bitcoin move after 5 years (finance.yahoo.com)
 - Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? (finance.yahoo.com)
-- US crypto regulation: The year in review and what’s at stake in 2027 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 20:47 | 49,404 | 70% | 0.00260 |
 | 12-26 19:49 | 49,405 | 69% | 0.00225 |
 | 12-26 18:48 | 49,604 | 69% | 0.00235 |
 | 12-26 17:48 | 49,391 | 69% | 0.00300 |
@@ -53,4 +54,3 @@ None listed.
 | 12-25 23:48 | 49,949 | 73% | 0.00390 |
 | 12-25 22:48 | 49,838 | 73% | 0.00261 |
 | 12-25 21:48 | 49,684 | 74% | 0.00257 |
-| 12-25 20:49 | 49,368 | 74% | 0.00199 |
