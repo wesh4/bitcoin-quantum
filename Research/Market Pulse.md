@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,019
-- Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 36
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00058
-- Open interest: $268.5B
+- BTC: $49,233
+- Crowd sentiment (LunarCrush): 70% (neutral)
+- Galaxy score: 41
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00095
+- Open interest: $269.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 354 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 355 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 (coinmarketcap.com)
+- CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch (coinmarketcap.com)
+- We asked ChatGPT what will be the Bitcoin price in 2027; Here's what it said (finbold.com)
+- Ethereum Loses Pennant Support With BitMine Paused at 5% of Its Supply (coinmarketcap.com)
+- Bitcoin ETFs in 2026: Record Outflows and the First Losing Year (news.bitcoin.com)
+- Illegal crypto mining in Russia could mean 5 years in prison (crypto.news)
 - Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash (finance.yahoo.com)
-- Russia Backs 5 Years in Prison for Illegal Bitcoin (BTC) Mining (coinmarketcap.com)
-- Bitdeer Century Huatong Stake Below 1% at Listing, Company Clarifies (coinmarketcap.com)
-- Binance Market Update Bitcoin Slips Back Below $50K as Fed Hike Bets Firm; Retail Buys, Hedge Funds Sell Binance News on Binance Square (www.binance.com)
-- Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash (finance.yahoo.com)
-- Ethereum Price Prediction: Can ETH break $1,650 as whale stakes $193M? (coinmarketcap.com)
-- Bitcoin News Bitcoin Slips Back Below $50,000 After Brief Christmas Day Push; 1 Billion XRP Due From Escrow January 1 Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 11:48 | 49,233 | 70% | 0.00095 |
 | 12-26 10:48 | 49,019 | 71% | 0.00058 |
 | 12-26 09:48 | 48,957 | 71% | 0.00100 |
 | 12-26 08:48 | 49,096 | 72% | 0.00068 |
@@ -52,4 +53,3 @@ None listed.
 | 12-25 14:48 | 49,471 | 75% | 0.00736 |
 | 12-25 13:48 | 49,657 | 75% | 0.00648 |
 | 12-25 12:47 | 50,271 | 74% | 0.00596 |
-| 12-25 11:48 | 50,294 | 74% | 0.00637 |
