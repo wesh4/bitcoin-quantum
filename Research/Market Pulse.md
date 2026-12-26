@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-25 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 00:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,949
+- BTC: $49,867
 - Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 40
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00390
-- Open interest: $270.0B
+- Galaxy score: 54
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00552
+- Open interest: $271.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 343 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 344 hours (+0.6 SE from a coin flip).
 
 ## Headlines
+- XRP Reserves Fall: US Session Roundup, Dec. 25, 2026 (coinmarketcap.com)
+- More Than 167,300 BTC Remain in Taproot UTXOs, With Hyperunit the Largest Holder Binance News on Binance Square (www.binance.com)
+- Satoshi Index 7-Day Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 61% Long on Solana, Down From 90% Last Evening, While Their Bitcoin Positions Are 92% Long (tokenpost.com)
 - Citigroup IBIT-linked notes offer 39.7% coupon, filing shows (www.coinspeaker.com)
 - Russia’s upper house approves prison terms for unregistered Bitcoin miners, pending Putin’s signature (cryptobriefing.com)
 - PCE Release Dates 2027: Full Inflation Calendar (www.weex.com)
 - Coinbase Confirms Christmas Day Exploit After $84.6M Drain (news.bitcoin.com)
-- Two-Thirds of US Crypto ETFs Earn Too Little to Break Even (finance.yahoo.com)
-- Metaplanet’s Major Shareholder Cuts Stake Below 10% after Selling 18.8M Shares (finance.yahoo.com)
-- China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 00:49 | 49,867 | 73% | 0.00552 |
 | 12-25 23:48 | 49,949 | 73% | 0.00390 |
 | 12-25 22:48 | 49,838 | 73% | 0.00261 |
 | 12-25 21:48 | 49,684 | 74% | 0.00257 |
@@ -52,4 +53,3 @@ None listed.
 | 12-25 03:48 | 49,390 | 74% | 0.00494 |
 | 12-25 02:48 | 49,389 | 73% | 0.00502 |
 | 12-25 01:48 | 49,459 | 73% | 0.00531 |
-| 12-25 00:47 | 49,287 | 73% | 0.00535 |
