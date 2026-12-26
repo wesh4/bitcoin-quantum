@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,351
+- BTC: $49,321
 - Crowd sentiment (LunarCrush): 69% (neutral)
-- Galaxy score: 41
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00247
-- Open interest: $264.9B
+- Galaxy score: 54
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00294
+- Open interest: $265.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 358 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 359 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- XRP Holds Near $0.80 as Grok Sees Muted Start to 2027 (coinmarketcap.com)
+- The Final FOMC Minutes Could Set the Tone for 2027: 5 Altcoins Worth Holding if Momentum Returns (coinmarketcap.com)
+- KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year (news.bitcoin.com)
+- ChatGPT builds a $1,000 crypto portfolio for 2027 (finbold.com)
 - Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH (coinmarketcap.com)
+- Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve (cryptoslate.com)
 - XRP Could Gain 400% Against Bitcoin If Price Breaks Above This Trendline (coinmarketcap.com)
-- Adam Back Proposes Bitcoin Post-Quantum Upgrade Compromise With Optional secp256k1 Deprecation Binance News on Binance Square (www.binance.com)
-- Bitcoin $63,000 Price Target Gains Momentum as Christmas Rally Restores Market Confidence (coinmarketcap.com)
-- Bitcoin Wallet AI Scores Fall After Data Flaw Review (coinmarketcap.com)
-- Crypto market has shed $1.2 trillion in 2026, Cointelegraph reports (cryptobriefing.com)
-- Bitcoin Is on Track to Break a Historical Pattern in 2026 (coinmarketcap.com)
-- Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses (cryptoslate.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 15:48 | 49,321 | 69% | 0.00294 |
 | 12-26 14:48 | 49,351 | 69% | 0.00247 |
 | 12-26 13:48 | 49,300 | 70% | 0.00262 |
 | 12-26 12:48 | 49,204 | 70% | 0.00163 |
@@ -53,4 +53,3 @@ None listed.
 | 12-25 18:47 | 49,438 | 75% | 0.00328 |
 | 12-25 17:48 | 49,367 | 75% | 0.00344 |
 | 12-25 16:48 | 49,356 | 75% | 0.00506 |
-| 12-25 15:48 | 49,254 | 75% | 0.00718 |
