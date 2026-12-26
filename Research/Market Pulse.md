@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 19:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,604
+- BTC: $49,405
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00235
-- Open interest: $260.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00225
+- Open interest: $264.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 362 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 363 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- What Would Happen to Bitcoin If China Banned Mining Equipment? (coinmarketcap.com)
+- North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ (www.tradingview.com)
+- Bitcoin's Path Back Above $50K Runs Through the Fed Minutes on Dec. 30 (coinmarketcap.com)
 - CryptoAppsy Targets Real-Time Crypto Tracking Without User Signups (coinmarketcap.com)
+- Bitcoin put premiums fade but remain elevated, Glassnode data shows (cryptobriefing.com)
 - China plans another drastic Bitcoin move after 5 years (finance.yahoo.com)
 - Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? (finance.yahoo.com)
 - US crypto regulation: The year in review and what’s at stake in 2027 (coinmarketcap.com)
-- US Crypto Regulation in 2026 and the Outlook for 2027 (cointelegraph.com)
-- US spot Bitcoin ETFs post first annual net outflow, shedding 133,491 BTC in 2026 (cryptobriefing.com)
-- What Would Another Fed Rate Hike Mean for Crypto & Stocks? (coinmarketcap.com)
-- $104M in Bitcoin Liberated From 761 Casascius Pieces in 2026 (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 19:49 | 49,405 | 69% | 0.00225 |
 | 12-26 18:48 | 49,604 | 69% | 0.00235 |
 | 12-26 17:48 | 49,391 | 69% | 0.00300 |
 | 12-26 16:47 | 49,284 | 69% | 0.00334 |
@@ -53,4 +54,3 @@ None listed.
 | 12-25 22:48 | 49,838 | 73% | 0.00261 |
 | 12-25 21:48 | 49,684 | 74% | 0.00257 |
 | 12-25 20:49 | 49,368 | 74% | 0.00199 |
-| 12-25 19:48 | 49,408 | 74% | 0.00219 |
