@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,959
+- BTC: $49,760
 - Crowd sentiment (LunarCrush): 73% (bullish)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00427
-- Open interest: $269.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00261
+- Open interest: $272.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 345 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 346 hours (+0.6 SE from a coin flip).
 
 ## Headlines
+- North Korean hackers breached five Binance staff computers, but the exchange says that didn’t cause the $6 billion heist (cryptobriefing.com)
 - Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup (news.bitcoin.com)
 - Bitcoin Breaks $50K: US Session Roundup, Dec. 25, 2026 (coinmarketcap.com)
 - XRP Reserves Fall: US Session Roundup, Dec. 25, 2026 (coinmarketcap.com)
 - More Than 167,300 BTC Remain in Taproot UTXOs, With Hyperunit the Largest Holder Binance News on Binance Square (www.binance.com)
+- More Than 167,300 BTC Remain in Taproot UTXOs, With Hyperunit the Largest Holder (www.tradingview.com)
 - Satoshi Index 7-Day Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 61% Long on Solana, Down From 90% Last Evening, While Their Bitcoin Positions Are 92% Long (tokenpost.com)
-- Citigroup IBIT-linked notes offer 39.7% coupon, filing shows (www.coinspeaker.com)
-- Russia’s upper house approves prison terms for unregistered Bitcoin miners, pending Putin’s signature (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 02:48 | 49,760 | 73% | 0.00261 |
 | 12-26 01:48 | 49,959 | 73% | 0.00427 |
 | 12-26 00:49 | 49,867 | 73% | 0.00552 |
 | 12-25 23:48 | 49,949 | 73% | 0.00390 |
@@ -52,4 +53,3 @@ None listed.
 | 12-25 05:48 | 49,762 | 74% | 0.00496 |
 | 12-25 04:48 | 49,208 | 73% | 0.00481 |
 | 12-25 03:48 | 49,390 | 74% | 0.00494 |
-| 12-25 02:48 | 49,389 | 73% | 0.00502 |
