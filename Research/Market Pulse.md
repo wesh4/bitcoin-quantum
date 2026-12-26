@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,957
+- BTC: $49,019
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 37
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00100
-- Open interest: $268.0B
+- Galaxy score: 36
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00058
+- Open interest: $268.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 353 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 354 hours (+0.6 SE from a coin flip).
 
 ## Headlines
+- Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash (finance.yahoo.com)
+- Russia Backs 5 Years in Prison for Illegal Bitcoin (BTC) Mining (coinmarketcap.com)
+- Bitdeer Century Huatong Stake Below 1% at Listing, Company Clarifies (coinmarketcap.com)
+- Binance Market Update Bitcoin Slips Back Below $50K as Fed Hike Bets Firm; Retail Buys, Hedge Funds Sell Binance News on Binance Square (www.binance.com)
+- Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash (finance.yahoo.com)
+- Ethereum Price Prediction: Can ETH break $1,650 as whale stakes $193M? (coinmarketcap.com)
 - Bitcoin News Bitcoin Slips Back Below $50,000 After Brief Christmas Day Push; 1 Billion XRP Due From Escrow January 1 Binance News on Binance Square (www.binance.com)
-- How Does FOMC Affect Bitcoin? What 7 Past Hikes Say About Dec. 9 (www.weex.com)
-- TradFi News Week in Review: Core PCE Hits 3.4% and GDP Grows 4.3% as Fed Hike Bets Firm; Trump Pledges Tighter AI Chip Export Controls Binance News on Binance Square (www.binance.com)
-- Bitcoin Hashrate Falls Below 1 ZH/s as Miners Face Pressure, Analyst Maps Next BTC Targets (coinmarketcap.com)
-- Crypto ETFs draw $51M as Bitcoin rebounds on Christmas Eve (crypto.news)
-- Crypto ETFs draw $51M as Christmas Eve inflows rescue Bitcoin funds (coinmarketcap.com)
-- Binance to move notified users to Bhutan-registered Binance Asia on January 1, 2027 (cryptobriefing.com)
-- Crypto Treasury Companies: Who Is Selling as BTC Nears a Key Level? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 10:48 | 49,019 | 71% | 0.00058 |
 | 12-26 09:48 | 48,957 | 71% | 0.00100 |
 | 12-26 08:48 | 49,096 | 72% | 0.00068 |
 | 12-26 07:49 | 49,000 | 72% | 0.00161 |
@@ -53,4 +53,3 @@ None listed.
 | 12-25 13:48 | 49,657 | 75% | 0.00648 |
 | 12-25 12:47 | 50,271 | 74% | 0.00596 |
 | 12-25 11:48 | 50,294 | 74% | 0.00637 |
-| 12-25 10:48 | 50,482 | 74% | 0.00552 |
