@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 16:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,321
+- BTC: $49,284
 - Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00294
-- Open interest: $265.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00334
+- Open interest: $262.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 359 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 360 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin ETFs head for first year of outflows: $7.45B (cryptonews.com)
+- Forget Altcoins? Stocks and Gold Are Winning Over Crypto Traders (coinmarketcap.com)
+- Reports: BlackRock's IBIT Captures Nearly 90% of Overnight Bitcoin ETF Trading (coinmarketcap.com)
+- XRP Nears Key Breakout Against Bitcoin, Chart Signals Rebound (coinmarketcap.com)
 - XRP Holds Near $0.80 as Grok Sees Muted Start to 2027 (coinmarketcap.com)
+- Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93 (www.tradingview.com)
+- Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? (finance.yahoo.com)
 - The Final FOMC Minutes Could Set the Tone for 2027: 5 Altcoins Worth Holding if Momentum Returns (coinmarketcap.com)
-- KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year (news.bitcoin.com)
-- ChatGPT builds a $1,000 crypto portfolio for 2027 (finbold.com)
-- Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH (coinmarketcap.com)
-- Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve (cryptoslate.com)
-- XRP Could Gain 400% Against Bitcoin If Price Breaks Above This Trendline (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 16:47 | 49,284 | 69% | 0.00334 |
 | 12-26 15:48 | 49,321 | 69% | 0.00294 |
 | 12-26 14:48 | 49,351 | 69% | 0.00247 |
 | 12-26 13:48 | 49,300 | 70% | 0.00262 |
@@ -52,4 +54,3 @@ None listed.
 | 12-25 19:48 | 49,408 | 74% | 0.00219 |
 | 12-25 18:47 | 49,438 | 75% | 0.00328 |
 | 12-25 17:48 | 49,367 | 75% | 0.00344 |
-| 12-25 16:48 | 49,356 | 75% | 0.00506 |
