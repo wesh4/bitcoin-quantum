@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,300
-- Crowd sentiment (LunarCrush): 70% (neutral)
+- BTC: $49,351
+- Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 41
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00262
-- Open interest: $268.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00247
+- Open interest: $264.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 357 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 358 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH (coinmarketcap.com)
+- XRP Could Gain 400% Against Bitcoin If Price Breaks Above This Trendline (coinmarketcap.com)
+- Adam Back Proposes Bitcoin Post-Quantum Upgrade Compromise With Optional secp256k1 Deprecation Binance News on Binance Square (www.binance.com)
+- Bitcoin $63,000 Price Target Gains Momentum as Christmas Rally Restores Market Confidence (coinmarketcap.com)
 - Bitcoin Wallet AI Scores Fall After Data Flaw Review (coinmarketcap.com)
+- Crypto market has shed $1.2 trillion in 2026, Cointelegraph reports (cryptobriefing.com)
 - Bitcoin Is on Track to Break a Historical Pattern in 2026 (coinmarketcap.com)
 - Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses (cryptoslate.com)
-- McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 (news.bitcoin.com)
-- AI could expose cryptographic weaknesses sooner than expected: Fortune (cryptobriefing.com)
-- Bitcoin’s Quantum-Exposed Supply Hits Record Low: But There’s a Catch (coinmarketcap.com)
-- Will Bitcoin Recover in 2027? A Look at Past Market Cycles (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 14:48 | 49,351 | 69% | 0.00247 |
 | 12-26 13:48 | 49,300 | 70% | 0.00262 |
 | 12-26 12:48 | 49,204 | 70% | 0.00163 |
 | 12-26 11:48 | 49,233 | 70% | 0.00095 |
@@ -52,4 +54,3 @@ None listed.
 | 12-25 17:48 | 49,367 | 75% | 0.00344 |
 | 12-25 16:48 | 49,356 | 75% | 0.00506 |
 | 12-25 15:48 | 49,254 | 75% | 0.00718 |
-| 12-25 14:48 | 49,471 | 75% | 0.00736 |
