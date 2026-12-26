@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,096
-- Crowd sentiment (LunarCrush): 72% (bullish)
-- Galaxy score: 41
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00068
-- Open interest: $270.1B
+- BTC: $48,957
+- Crowd sentiment (LunarCrush): 71% (bullish)
+- Galaxy score: 37
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00100
+- Open interest: $268.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 352 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 353 hours (+0.6 SE from a coin flip).
 
 ## Headlines
-- Short interest in BlackRock’s IBIT jumps 55% to a record 79.4 million shares (cryptobriefing.com)
-- Binance Asia to take over user services from Jan. 1 as Bhutan plans advance (coinmarketcap.com)
-- Binance Asia to take over user services from Jan. 1 (crypto.news)
-- Coinbase confirms corporate cash stolen via bug (cryptonews.com)
-- El Salvador buys another Bitcoin, bringing 30-day total to 31 (cryptobriefing.com)
-- Bitcoin’s 45% ten-week slide has only two precedents, analyst says (cryptobriefing.com)
-- NFT sales rise 11.69% to $25.1M as Polygon sales soar (crypto.news)
-- NFT sales rise 11.69% to $25.1M as Polygon surges 173%, CryptoPunks leads (coinmarketcap.com)
+- Bitcoin News Bitcoin Slips Back Below $50,000 After Brief Christmas Day Push; 1 Billion XRP Due From Escrow January 1 Binance News on Binance Square (www.binance.com)
+- How Does FOMC Affect Bitcoin? What 7 Past Hikes Say About Dec. 9 (www.weex.com)
+- TradFi News Week in Review: Core PCE Hits 3.4% and GDP Grows 4.3% as Fed Hike Bets Firm; Trump Pledges Tighter AI Chip Export Controls Binance News on Binance Square (www.binance.com)
+- Bitcoin Hashrate Falls Below 1 ZH/s as Miners Face Pressure, Analyst Maps Next BTC Targets (coinmarketcap.com)
+- Crypto ETFs draw $51M as Bitcoin rebounds on Christmas Eve (crypto.news)
+- Crypto ETFs draw $51M as Christmas Eve inflows rescue Bitcoin funds (coinmarketcap.com)
+- Binance to move notified users to Bhutan-registered Binance Asia on January 1, 2027 (cryptobriefing.com)
+- Crypto Treasury Companies: Who Is Selling as BTC Nears a Key Level? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 09:48 | 48,957 | 71% | 0.00100 |
 | 12-26 08:48 | 49,096 | 72% | 0.00068 |
 | 12-26 07:49 | 49,000 | 72% | 0.00161 |
 | 12-26 06:48 | 48,898 | 72% | 0.00176 |
@@ -53,4 +54,3 @@ None listed.
 | 12-25 12:47 | 50,271 | 74% | 0.00596 |
 | 12-25 11:48 | 50,294 | 74% | 0.00637 |
 | 12-25 10:48 | 50,482 | 74% | 0.00552 |
-| 12-25 09:48 | 50,293 | 74% | 0.00281 |
