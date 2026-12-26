@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 21:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,144
-- Crowd sentiment (LunarCrush): 70% (neutral)
-- Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00255
-- Open interest: $261.6B
+- BTC: $49,154
+- Crowd sentiment (LunarCrush): 71% (bullish)
+- Galaxy score: 37
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00306
+- Open interest: $261.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 365 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 366 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin vs. S&P 500: Has BTC Lost Its Advantage Over Stocks? (coinmarketcap.com)
+- Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 (finance.yahoo.com)
+- Bitcoin’s $9.7B Christmas Options Expiry Wipes Out Bulls Above $50K (coinmarketcap.com)
+- Bitcoin was calmer than chip stocks on 46% of trading days this year, Coinbase says (cryptobriefing.com)
+- Adam Back urges Strategy to spend $3 billion on about 50,000 Bitcoin (cryptobriefing.com)
+- Bitcoin hovers near $50,000 after brief holiday push above the mark (cryptobriefing.com)
+- Coinbase’s Conor Grogan says he cracked an 18-year-old Bitcoin whitepaper puzzle (cryptobriefing.com)
 - WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist (news.bitcoin.com)
-- Glassnode: 1.77 million Bitcoin left quantum-exposed addresses in 30 days (cryptobriefing.com)
-- From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax (coinmarketcap.com)
-- What Would Happen to Bitcoin If China Banned Mining Equipment? (coinmarketcap.com)
-- North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ (www.tradingview.com)
-- Bitcoin's Path Back Above $50K Runs Through the Fed Minutes on Dec. 30 (coinmarketcap.com)
-- CryptoAppsy Targets Real-Time Crypto Tracking Without User Signups (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 22:48 | 49,154 | 71% | 0.00306 |
 | 12-26 21:47 | 49,144 | 70% | 0.00255 |
 | 12-26 20:47 | 49,404 | 70% | 0.00260 |
 | 12-26 19:49 | 49,405 | 69% | 0.00225 |
@@ -52,4 +54,3 @@ None listed.
 | 12-26 01:48 | 49,959 | 73% | 0.00427 |
 | 12-26 00:49 | 49,867 | 73% | 0.00552 |
 | 12-25 23:48 | 49,949 | 73% | 0.00390 |
-| 12-25 22:48 | 49,838 | 73% | 0.00261 |
