@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-26 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-26 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,154
+- BTC: $49,281
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 37
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00306
-- Open interest: $261.5B
+- Galaxy score: 50
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00393
+- Open interest: $260.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 366 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 367 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 (news.bitcoin.com)
+- Bitcoin ETF short interest hits record high, raising questions about a bottom (cryptobriefing.com)
+- El Salvador Adds 31 BTC to Bitcoin Reserves Worth $389 Million (coinmarketcap.com)
+- Is China Coming for the Entire Bitcoin Mining Supply Chain? (coinmarketcap.com)
 - Bitcoin vs. S&P 500: Has BTC Lost Its Advantage Over Stocks? (coinmarketcap.com)
 - Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 (finance.yahoo.com)
 - Bitcoin’s $9.7B Christmas Options Expiry Wipes Out Bulls Above $50K (coinmarketcap.com)
-- Bitcoin was calmer than chip stocks on 46% of trading days this year, Coinbase says (cryptobriefing.com)
-- Adam Back urges Strategy to spend $3 billion on about 50,000 Bitcoin (cryptobriefing.com)
-- Bitcoin hovers near $50,000 after brief holiday push above the mark (cryptobriefing.com)
-- Coinbase’s Conor Grogan says he cracked an 18-year-old Bitcoin whitepaper puzzle (cryptobriefing.com)
-- WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-26 23:48 | 49,281 | 71% | 0.00393 |
 | 12-26 22:48 | 49,154 | 71% | 0.00306 |
 | 12-26 21:47 | 49,144 | 70% | 0.00255 |
 | 12-26 20:47 | 49,404 | 70% | 0.00260 |
@@ -53,4 +53,3 @@ None listed.
 | 12-26 02:48 | 49,760 | 73% | 0.00261 |
 | 12-26 01:48 | 49,959 | 73% | 0.00427 |
 | 12-26 00:49 | 49,867 | 73% | 0.00552 |
-| 12-25 23:48 | 49,949 | 73% | 0.00390 |
