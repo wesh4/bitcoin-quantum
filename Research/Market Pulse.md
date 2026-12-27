@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,781
+- BTC: $49,411
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00264
-- Open interest: $261.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00199
+- Open interest: $262.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 380 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 381 hours (+1.0 SE from a coin flip).
 
 ## Headlines
-- Bitcoin options daily: Open interest at $21.55 billion as $52,000 call leads volume (tokenpost.com)
-- Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 (finance.yahoo.com)
-- Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money (www.tradingview.com)
-- XRP long account share slips 0.14 percentage points as position value holds steady (tokenpost.com)
-- How Government Bitcoin Holdings Became a Market Risk in 2026 (cointelegraph.com)
-- Key facts: Bitcoin Strategy buys 1,500 BTC; Bitmax plans sale; ETFs gain $281.7 million (www.tradingview.com)
-- Bitcoin’s government adoption came with a hefty price tag in 2026 (coinmarketcap.com)
-- Bitcoin Mining Difficulty Falls 5.94% in Second Straight Cut (coinmarketcap.com)
+- Bitcoin Miners Collected Only 912 BTC in Fees by Mid-November, vs 1,720 in 2025 (coinmarketcap.com)
+- NEAR Price Holds $2.24 as Analysts Eye Major Recovery (coinmarketcap.com)
+- Bitcoin Whale Swaps 5,951 BTC for $300M in Ether Over 33 Days (coinmarketcap.com)
+- Bit Digital says cloud, colocation and staking made up about 91% of Q3 revenue (cryptobriefing.com)
+- Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch (coinmarketcap.com)
+- Bitcoin Faces Back-to-Back Losses: Asia Session Roundup (coinmarketcap.com)
+- Bitcoin mining difficulty falls 5.94% in 14th downward adjustment of 2026 (tokenpost.com)
+- Ether outflows reach $36.18 million as $28.45 million moves into dollars (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 13:48 | 49,411 | 71% | 0.00199 |
 | 12-27 12:48 | 49,781 | 71% | 0.00264 |
 | 12-27 11:48 | 49,843 | 71% | 0.00208 |
 | 12-27 10:48 | 49,697 | 71% | 0.00210 |
@@ -53,4 +54,3 @@ None listed.
 | 12-26 16:47 | 49,284 | 69% | 0.00334 |
 | 12-26 15:48 | 49,321 | 69% | 0.00294 |
 | 12-26 14:48 | 49,351 | 69% | 0.00247 |
-| 12-26 13:48 | 49,300 | 70% | 0.00262 |
