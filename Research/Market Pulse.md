@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,943
-- Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00242
-- Open interest: $253.7B
+- BTC: $50,134
+- Crowd sentiment (LunarCrush): 72% (bullish)
+- Galaxy score: 68
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00431
+- Open interest: $255.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 385 hours (+1.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 386 hours (+1.1 SE from a coin flip).
 
 ## Headlines
-- Coinbase Strategist Blames Tax-Loss Selling as BTC Sheds 18% in a Month (coinmarketcap.com)
-- Global Bond Issuance to Hit $22 Trillion: What It Means for Bitcoin and Gold (coinmarketcap.com)
-- Crypto in Your Employer Retirement Plan? Ask These Questions First (finance.yahoo.com)
-- BNB Surpasses 470 USDT with a 0.64% Increase in 24 Hours Binance News on Binance Square (www.binance.com)
-- Bitcoin and Ether ETFs Post $9.27 Billion in 2026 Outflows (tokenpost.com)
-- Bitcoin Nears $51,000 as Breakout Meets Technical Resistance (coinmarketcap.com)
-- Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets (news.bitcoin.com)
+- Bitcoin Price Prediction: Investor Sees BTC Falling to $25,000 in 2027 (coinmarketcap.com)
+- CryptoAppsy Targets Crypto Traders With Alerts, Macro Data, News (coinmarketcap.com)
+- Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More (news.bitcoin.com)
+- The $10B question: Where is crypto safe after 2026? (cointelegraph.com)
+- Bitcoin Short Liquidation Risk Reached $25 Million at $50,625 (tokenpost.com)
+- Metaplanet-Linked Wallet Receives 2,217 Bitcoin (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 18:48 | 50,134 | 72% | 0.00431 |
 | 12-27 17:48 | 49,943 | 71% | 0.00242 |
 | 12-27 16:48 | 49,880 | 71% | 0.00185 |
 | 12-27 15:48 | 49,877 | 71% | 0.00109 |
@@ -52,4 +52,3 @@ None listed.
 | 12-26 21:47 | 49,144 | 70% | 0.00255 |
 | 12-26 20:47 | 49,404 | 70% | 0.00260 |
 | 12-26 19:49 | 49,405 | 69% | 0.00225 |
-| 12-26 18:48 | 49,604 | 69% | 0.00235 |
