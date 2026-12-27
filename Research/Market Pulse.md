@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,759
+- BTC: $49,774
 - Crowd sentiment (LunarCrush): 70% (neutral)
-- Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00143
-- Open interest: $261.2B
+- Galaxy score: 57
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00105
+- Open interest: $261.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 376 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 377 hours (+1.1 SE from a coin flip).
 
 ## Headlines
+- Privacy Coins Had Their Moment In 2026 As Bitcoin Sank (finance.yahoo.com)
+- Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? (www.tradingview.com)
+- Star Xu: Early Life and Net Worth – The OKX Founder Building a Global Cryptocurrency and Web3 Empire (coinmarketcap.com)
+- Viral Altcoin Explodes by 13% as Bitcoin (BTC) Eyes $50K Again: Weekend Watch (coinmarketcap.com)
+- OKX founder says AI has replaced 99% of manual coding, targets 2027 transformation (crypto.news)
+- Bitcoin Price Eyes $57K as Dragonfly Partner Owns Up to His $150K Miss (coinmarketcap.com)
 - Paribu links $13.58M crypto hack to advanced AI that reduced months of analysis to minutes (crypto.news)
 - Bitcoin mining difficulty set to end 2026 lower for the first time since 2010 (cryptobriefing.com)
-- COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit (finance.yahoo.com)
-- Arcus opens wallet-based options trading on crypto and US stocks (cryptobriefing.com)
-- Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On? (www.tradingview.com)
-- Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate (crypto.news)
-- Ethereum Down 47% in 2026, Trailing Bitcoin as Its Extra Risk Stops Paying Off (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 09:48 | 49,774 | 70% | 0.00105 |
 | 12-27 08:47 | 49,759 | 70% | 0.00143 |
 | 12-27 07:49 | 49,556 | 71% | 0.00255 |
 | 12-27 06:48 | 49,295 | 70% | 0.00308 |
@@ -52,4 +54,3 @@ None listed.
 | 12-26 12:48 | 49,204 | 70% | 0.00163 |
 | 12-26 11:48 | 49,233 | 70% | 0.00095 |
 | 12-26 10:48 | 49,019 | 71% | 0.00058 |
-| 12-26 09:48 | 48,957 | 71% | 0.00100 |
