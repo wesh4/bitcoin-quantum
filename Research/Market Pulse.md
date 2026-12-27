@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,843
+- BTC: $49,781
 - Crowd sentiment (LunarCrush): 71% (bullish)
-- Galaxy score: 52
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00208
-- Open interest: $260.5B
+- Galaxy score: 57
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00264
+- Open interest: $261.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 379 hours (+1.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 380 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- Bitcoin options daily: Open interest at $21.55 billion as $52,000 call leads volume (tokenpost.com)
+- Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 (finance.yahoo.com)
+- Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money (www.tradingview.com)
+- XRP long account share slips 0.14 percentage points as position value holds steady (tokenpost.com)
+- How Government Bitcoin Holdings Became a Market Risk in 2026 (cointelegraph.com)
+- Key facts: Bitcoin Strategy buys 1,500 BTC; Bitmax plans sale; ETFs gain $281.7 million (www.tradingview.com)
+- Bitcoin’s government adoption came with a hefty price tag in 2026 (coinmarketcap.com)
 - Bitcoin Mining Difficulty Falls 5.94% in Second Straight Cut (coinmarketcap.com)
-- What Are Sovereign Wealth Funds and How Do They Invest in Digital Assets? (coinmarketcap.com)
-- Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High (coinmarketcap.com)
-- Bitcoin Price Eyes $53,088, but Analysts See More Downside Ahead (coinmarketcap.com)
-- Bitcoin Mining in 2026: A Year of Survival, Innovation and Transformation (news.bitcoin.com)
-- Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness (www.tradingview.com)
-- Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 12:48 | 49,781 | 71% | 0.00264 |
 | 12-27 11:48 | 49,843 | 71% | 0.00208 |
 | 12-27 10:48 | 49,697 | 71% | 0.00210 |
 | 12-27 09:48 | 49,774 | 70% | 0.00105 |
@@ -52,4 +54,3 @@ None listed.
 | 12-26 15:48 | 49,321 | 69% | 0.00294 |
 | 12-26 14:48 | 49,351 | 69% | 0.00247 |
 | 12-26 13:48 | 49,300 | 70% | 0.00262 |
-| 12-26 12:48 | 49,204 | 70% | 0.00163 |
