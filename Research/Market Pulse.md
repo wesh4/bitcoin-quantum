@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,936
-- Crowd sentiment (LunarCrush): 71% (neutral)
+- BTC: $49,541
+- Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00597
-- Open interest: $254.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00545
+- Open interest: $252.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 388 hours (+1.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 389 hours (+1.1 SE from a coin flip).
 
 ## Headlines
-- Bybit froze 604K USDC tied to Coinbase exploit, investigator says (cryptonews.com)
-- Bitcoin jumps 7% in one hour to $50,127, analyst Maartunn reports (cryptobriefing.com)
-- Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown (www.tradingview.com)
-- Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown The Block (www.theblock.co)
-- Bitcoin Has 176,000 Transactions Waiting. Why Does Priority Cost Just 18 Cents? Bitcoinist.com (bitcoinist.com)
-- Bitcoin Price Prediction: Investor Sees BTC Falling to $25,000 in 2027 (coinmarketcap.com)
-- CryptoQuant CEO Warns Hidden Keys Aren't Quantum-Proof as 1.8M BTC Moves (coinmarketcap.com)
-- CryptoAppsy Targets Crypto Traders With Alerts, Macro Data, News (coinmarketcap.com)
+- Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? (coinmarketcap.com)
+- Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever The Block (www.theblock.co)
+- Coinbase Exec Cracks Bitcoin Whitepaper PDFs, Finds No Name (news.bitcoin.com)
+- 5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026 (finance.yahoo.com)
+- MARA & IREN Stock Forecast: Can AI Offset Falling Bitcoin Mining Revenue? (coinmarketcap.com)
+- Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security? (coinmarketcap.com)
+- Antarctic Wallet plans reopening within 24 hours after hack drained about 1,565 ETH (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 21:48 | 49,541 | 72% | 0.00545 |
 | 12-27 20:48 | 49,936 | 71% | 0.00597 |
 | 12-27 19:48 | 50,154 | 71% | 0.00520 |
 | 12-27 18:48 | 50,134 | 72% | 0.00431 |
@@ -53,4 +53,3 @@ None listed.
 | 12-27 00:48 | 49,324 | 70% | 0.00413 |
 | 12-26 23:48 | 49,281 | 71% | 0.00393 |
 | 12-26 22:48 | 49,154 | 71% | 0.00306 |
-| 12-26 21:47 | 49,144 | 70% | 0.00255 |
