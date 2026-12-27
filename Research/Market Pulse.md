@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,324
+- BTC: $49,235
 - Crowd sentiment (LunarCrush): 70% (neutral)
-- Galaxy score: 52
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00413
-- Open interest: $259.3B
+- Galaxy score: 50
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00342
+- Open interest: $259.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 368 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 369 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Halving Returns Turn Negative: Bitcoin US Session Roundup (coinmarketcap.com)
 - Crypto Liquidations Reach $73.2 Million as Long Positions Lead Losses (tokenpost.com)
 - Coinbase Executive Reconstructs Three Bitcoin White Paper PDF Fingerprints (tokenpost.com)
 - From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 (news.bitcoin.com)
 - Bitcoin ETF short interest hits record high, raising questions about a bottom (cryptobriefing.com)
 - El Salvador Adds 31 BTC to Bitcoin Reserves Worth $389 Million (coinmarketcap.com)
 - Is China Coming for the Entire Bitcoin Mining Supply Chain? (coinmarketcap.com)
-- Bitcoin vs. S&P 500: Has BTC Lost Its Advantage Over Stocks? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 01:48 | 49,235 | 70% | 0.00342 |
 | 12-27 00:48 | 49,324 | 70% | 0.00413 |
 | 12-26 23:48 | 49,281 | 71% | 0.00393 |
 | 12-26 22:48 | 49,154 | 71% | 0.00306 |
@@ -52,4 +53,3 @@ None listed.
 | 12-26 04:48 | 48,912 | 72% | 0.00206 |
 | 12-26 03:48 | 49,456 | 72% | 0.00284 |
 | 12-26 02:48 | 49,760 | 73% | 0.00261 |
-| 12-26 01:48 | 49,959 | 73% | 0.00427 |
