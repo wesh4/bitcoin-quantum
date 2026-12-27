@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,774
-- Crowd sentiment (LunarCrush): 70% (neutral)
-- Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00105
-- Open interest: $261.5B
+- BTC: $49,697
+- Crowd sentiment (LunarCrush): 71% (bullish)
+- Galaxy score: 56
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00210
+- Open interest: $260.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 377 hours (+1.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 378 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- Top US crypto stocks post median loss near 45%, tracking Bitcoin’s slide (cryptobriefing.com)
+- Starknet L1 Vote Gets 91% Support for Paying Bitcoin Miners in STRK Binance News on Binance Square (www.binance.com)
+- Starknet L1 vote hits 91% support for paying Bitcoin miners in STRK (crypto.news)
+- Solana co-founder predicts no Fed pivot in 2027, maintains $1 trillion stablecoin forecast (crypto.news)
 - Privacy Coins Had Their Moment In 2026 As Bitcoin Sank (finance.yahoo.com)
 - Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? (www.tradingview.com)
-- Star Xu: Early Life and Net Worth – The OKX Founder Building a Global Cryptocurrency and Web3 Empire (coinmarketcap.com)
-- Viral Altcoin Explodes by 13% as Bitcoin (BTC) Eyes $50K Again: Weekend Watch (coinmarketcap.com)
-- OKX founder says AI has replaced 99% of manual coding, targets 2027 transformation (crypto.news)
-- Bitcoin Price Eyes $57K as Dragonfly Partner Owns Up to His $150K Miss (coinmarketcap.com)
-- Paribu links $13.58M crypto hack to advanced AI that reduced months of analysis to minutes (crypto.news)
-- Bitcoin mining difficulty set to end 2026 lower for the first time since 2010 (cryptobriefing.com)
+- 'Exactly What Satoshi Designed': Scaramucci Explains Bitcoin's Built-In Shock Absorber (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 10:48 | 49,697 | 71% | 0.00210 |
 | 12-27 09:48 | 49,774 | 70% | 0.00105 |
 | 12-27 08:47 | 49,759 | 70% | 0.00143 |
 | 12-27 07:49 | 49,556 | 71% | 0.00255 |
@@ -53,4 +53,3 @@ None listed.
 | 12-26 13:48 | 49,300 | 70% | 0.00262 |
 | 12-26 12:48 | 49,204 | 70% | 0.00163 |
 | 12-26 11:48 | 49,233 | 70% | 0.00095 |
-| 12-26 10:48 | 49,019 | 71% | 0.00058 |
