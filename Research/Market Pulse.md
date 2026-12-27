@@ -3,32 +3,37 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,295
-- Crowd sentiment (LunarCrush): 70% (neutral)
-- Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00308
-- Open interest: $259.8B
+- BTC: $49,556
+- Crowd sentiment (LunarCrush): 71% (bullish)
+- Galaxy score: 59
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00255
+- Open interest: $259.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 374 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 375 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit (finance.yahoo.com)
+- Arcus opens wallet-based options trading on crypto and US stocks (cryptobriefing.com)
+- Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On? (www.tradingview.com)
+- Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate (crypto.news)
+- Ethereum Down 47% in 2026, Trailing Bitcoin as Its Extra Risk Stops Paying Off (coinmarketcap.com)
+- Paribu says AI-assisted attackers took about $13.6 million from its hot wallet (cryptobriefing.com)
 - Bitcoin Realized Price Hits a 363-Day Low of $49,528 (bitcoinist.com)
-- Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months (www.tradingview.com)
-- Avichal Garg Expects Bitcoin at $10M Once Time and Lost Coins Do Their Work (coinmarketcap.com)
-- CZ Explains How Bitcoin Can Survive the Quantum and AI Threat (coinmarketcap.com)
-- Russia's Upper House Backs Up to 5 Years for Illegal Crypto Mining (coinmarketcap.com)
-- BlackRock Bitcoin (BTC) ETF Bleeds $1.42B in December (coinmarketcap.com)
-- Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns (finance.yahoo.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act Effective Date (18 January 2027)
+- South Korea’s tokenized securities framework takes effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Bitcoin Halving Scheduled (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 07:49 | 49,556 | 71% | 0.00255 |
 | 12-27 06:48 | 49,295 | 70% | 0.00308 |
 | 12-27 05:47 | 49,221 | 70% | 0.00333 |
 | 12-27 04:49 | 49,173 | 70% | 0.00297 |
@@ -52,4 +57,3 @@ None listed.
 | 12-26 10:48 | 49,019 | 71% | 0.00058 |
 | 12-26 09:48 | 48,957 | 71% | 0.00100 |
 | 12-26 08:48 | 49,096 | 72% | 0.00068 |
-| 12-26 07:49 | 49,000 | 72% | 0.00161 |
