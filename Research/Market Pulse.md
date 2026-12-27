@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 03:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 04:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,272
+- BTC: $49,173
 - Crowd sentiment (LunarCrush): 70% (neutral)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00272
-- Open interest: $260.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00297
+- Open interest: $258.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 371 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 372 hours (+0.8 SE from a coin flip).
 
 ## Headlines
 - Russia's Upper House Backs Up to 5 Years for Illegal Crypto Mining (coinmarketcap.com)
 - BlackRock Bitcoin (BTC) ETF Bleeds $1.42B in December (coinmarketcap.com)
+- Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns (finance.yahoo.com)
 - Metaplanet Tracked Wallet Holds 25,837 BTC Worth $1.27 Billion Binance News on Binance Square (www.binance.com)
+- Bitcoin Fails to Hold $50,000 as $51,000 Becomes the Key Breakout Test Binance News on Binance Square (www.binance.com)
 - Adam Back proposes optional switch to retire Bitcoin’s current signatures as quantum-safe options arrive (cryptobriefing.com)
 - Halving Returns Turn Negative: Bitcoin US Session Roundup (coinmarketcap.com)
-- Bitcoin’s 11-Year Christmas Rally Has a 0.2% Median Return; Excluding Two Outliers, Average Turns Negative Binance News on Binance Square (www.binance.com)
-- Crypto Liquidations Reach $73.2 Million as Long Positions Lead Losses (tokenpost.com)
-- Coinbase Executive Reconstructs Three Bitcoin White Paper PDF Fingerprints (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 04:49 | 49,173 | 70% | 0.00297 |
 | 12-27 03:49 | 49,272 | 70% | 0.00272 |
 | 12-27 02:48 | 49,173 | 70% | 0.00279 |
 | 12-27 01:48 | 49,235 | 70% | 0.00342 |
@@ -53,4 +53,3 @@ None listed.
 | 12-26 07:49 | 49,000 | 72% | 0.00161 |
 | 12-26 06:48 | 48,898 | 72% | 0.00176 |
 | 12-26 05:48 | 48,973 | 72% | 0.00296 |
-| 12-26 04:48 | 48,912 | 72% | 0.00206 |
