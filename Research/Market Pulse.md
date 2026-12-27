@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 22:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,541
+- BTC: $49,384
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00545
-- Open interest: $252.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00382
+- Open interest: $258.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 389 hours (+1.1 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 390 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 (finance.yahoo.com)
+- What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? (finance.yahoo.com)
+- Bitcoin Mining Difficulty Falls 5.9%, 2026 May Be First Yearly Decline Binance News on Binance Square (www.binance.com)
 - Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? (coinmarketcap.com)
+- Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever (www.tradingview.com)
 - Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever The Block (www.theblock.co)
 - Coinbase Exec Cracks Bitcoin Whitepaper PDFs, Finds No Name (news.bitcoin.com)
 - 5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026 (finance.yahoo.com)
-- MARA & IREN Stock Forecast: Can AI Offset Falling Bitcoin Mining Revenue? (coinmarketcap.com)
-- Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security? (coinmarketcap.com)
-- Antarctic Wallet plans reopening within 24 hours after hack drained about 1,565 ETH (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 22:49 | 49,384 | 72% | 0.00382 |
 | 12-27 21:48 | 49,541 | 72% | 0.00545 |
 | 12-27 20:48 | 49,936 | 71% | 0.00597 |
 | 12-27 19:48 | 50,154 | 71% | 0.00520 |
@@ -52,4 +54,3 @@ None listed.
 | 12-27 01:48 | 49,235 | 70% | 0.00342 |
 | 12-27 00:48 | 49,324 | 70% | 0.00413 |
 | 12-26 23:48 | 49,281 | 71% | 0.00393 |
-| 12-26 22:48 | 49,154 | 71% | 0.00306 |
