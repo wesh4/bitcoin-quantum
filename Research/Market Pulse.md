@@ -3,36 +3,33 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,556
-- Crowd sentiment (LunarCrush): 71% (bullish)
+- BTC: $49,759
+- Crowd sentiment (LunarCrush): 70% (neutral)
 - Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00255
-- Open interest: $259.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00143
+- Open interest: $261.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 375 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 376 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- Paribu links $13.58M crypto hack to advanced AI that reduced months of analysis to minutes (crypto.news)
+- Bitcoin mining difficulty set to end 2026 lower for the first time since 2010 (cryptobriefing.com)
 - COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit (finance.yahoo.com)
 - Arcus opens wallet-based options trading on crypto and US stocks (cryptobriefing.com)
 - Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On? (www.tradingview.com)
 - Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate (crypto.news)
 - Ethereum Down 47% in 2026, Trailing Bitcoin as Its Extra Risk Stops Paying Off (coinmarketcap.com)
-- Paribu says AI-assisted attackers took about $13.6 million from its hot wallet (cryptobriefing.com)
-- Bitcoin Realized Price Hits a 363-Day Low of $49,528 (bitcoinist.com)
 
 ## Upcoming events
-- GENIUS Act Effective Date (18 January 2027)
-- South Korea’s tokenized securities framework takes effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Bitcoin Halving Scheduled (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 08:47 | 49,759 | 70% | 0.00143 |
 | 12-27 07:49 | 49,556 | 71% | 0.00255 |
 | 12-27 06:48 | 49,295 | 70% | 0.00308 |
 | 12-27 05:47 | 49,221 | 70% | 0.00333 |
@@ -56,4 +53,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 53% of 375 hour
 | 12-26 11:48 | 49,233 | 70% | 0.00095 |
 | 12-26 10:48 | 49,019 | 71% | 0.00058 |
 | 12-26 09:48 | 48,957 | 71% | 0.00100 |
-| 12-26 08:48 | 49,096 | 72% | 0.00068 |
