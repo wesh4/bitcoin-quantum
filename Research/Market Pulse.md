@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-27 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,411
+- BTC: $49,899
 - Crowd sentiment (LunarCrush): 71% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00199
-- Open interest: $262.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00122
+- Open interest: $253.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 381 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 382 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- Chainlink says LINK reached more institutions this year through ETFs, brokerages and futures (cryptobriefing.com)
+- The West is building walls. Build your plan B first (coinmarketcap.com)
+- Why Bitcoin Is Only Part of My Plan B for Financial Freedom (cointelegraph.com)
+- North Korean hackers breached Binance staff in $400M FaceStealer campaign: report (crypto.news)
 - Bitcoin Miners Collected Only 912 BTC in Fees by Mid-November, vs 1,720 in 2025 (coinmarketcap.com)
 - NEAR Price Holds $2.24 as Analysts Eye Major Recovery (coinmarketcap.com)
 - Bitcoin Whale Swaps 5,951 BTC for $300M in Ether Over 33 Days (coinmarketcap.com)
-- Bit Digital says cloud, colocation and staking made up about 91% of Q3 revenue (cryptobriefing.com)
-- Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch (coinmarketcap.com)
-- Bitcoin Faces Back-to-Back Losses: Asia Session Roundup (coinmarketcap.com)
-- Bitcoin mining difficulty falls 5.94% in 14th downward adjustment of 2026 (tokenpost.com)
-- Ether outflows reach $36.18 million as $28.45 million moves into dollars (tokenpost.com)
+- Binance Market Update Bitcoin Breaks $50,000 Then Slips, Fed Minutes and Jobs Data Release Upcoming Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-27 14:48 | 49,899 | 71% | 0.00122 |
 | 12-27 13:48 | 49,411 | 71% | 0.00199 |
 | 12-27 12:48 | 49,781 | 71% | 0.00264 |
 | 12-27 11:48 | 49,843 | 71% | 0.00208 |
@@ -53,4 +54,3 @@ None listed.
 | 12-26 17:48 | 49,391 | 69% | 0.00300 |
 | 12-26 16:47 | 49,284 | 69% | 0.00334 |
 | 12-26 15:48 | 49,321 | 69% | 0.00294 |
-| 12-26 14:48 | 49,351 | 69% | 0.00247 |
