@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,211
+- BTC: $48,262
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00034
-- Open interest: $268.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00010
+- Open interest: $266.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 403 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 404 hours (+1.0 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Fails to Maintain the Price Range Above $50,000, Falling Below and Creates Bearish Sentiment Again (coinmarketcap.com)
-- Arthur Hayes Warns Bitcoin Could Face Selling Pressure if AI Bubble Bursts (coinmarketcap.com)
-- GoMining Research: Most countries cracking down on Bitcoin miners have not banned mining (28 Dec) (coinmarketcap.com)
-- Top Investor Says 2027 Will Be Extraordinary for XRP & XRP Ledger. Here’s why (coinmarketcap.com)
-- Bitcoin Price Recovery Faces Pressure as $292B in Realized Losses Set Record (coinmarketcap.com)
-- US Strike on Cuba Clouds Bitcoin’s $50K Outlook (cointelegraph.com)
-- Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (www.tradingview.com)
+- Bitcoin Slips Below $50,000 as Geopolitics, Mt. Gox Weigh (coinmarketcap.com)
+- Vitalik AI Power Warning: Ethereum & Layer 2 Asia Session Roundup (coinmarketcap.com)
+- eCash warns Cashtab breach may have exposed users’ seed phrases (www.tradingview.com)
+- Is Bitcoin a Buy in 2027? (finance.yahoo.com)
+- Bitcoin Faces Bearish Pressure as Long-Term Moving Averages Put $42,000 Support in Focus (coinmarketcap.com)
+- Bitcoin options open interest at $21.26 billion as $65,000 call leads volume (tokenpost.com)
+- Bitcoin futures traders cut long position share by 0.92 percentage points as account share rises (tokenpost.com)
+- North Korea Is Using American AI to Hack People, Not Bitcoin (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 12:48 | 48,262 | 72% | 0.00010 |
 | 12-28 11:48 | 48,211 | 72% | -0.00034 |
 | 12-28 10:48 | 48,159 | 71% | -0.00085 |
 | 12-28 09:47 | 48,325 | 71% | 0.00085 |
@@ -52,4 +54,3 @@ None listed.
 | 12-27 15:48 | 49,877 | 71% | 0.00109 |
 | 12-27 14:48 | 49,899 | 71% | 0.00122 |
 | 12-27 13:48 | 49,411 | 71% | 0.00199 |
-| 12-27 12:48 | 49,781 | 71% | 0.00264 |
