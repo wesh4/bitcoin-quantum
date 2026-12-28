@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,159
-- Crowd sentiment (LunarCrush): 71% (neutral)
+- BTC: $48,211
+- Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00085
-- Open interest: $268.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00034
+- Open interest: $268.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 402 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 403 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (coinmarketcap.com)
-- South Korea’s GOPAX partially resumes crypto services after 52-day halt (coinmarketcap.com)
-- Trust Wallet launches Trade Log & Analysis tool for Perps (cryptobriefing.com)
-- Stablecoin borrowing on Solana hits record $21.87b in 30 days (crypto.news)
-- Bitcoin Closed Just $161 Short of a Breakout That Could Send It to $60,500 (www.tradingview.com)
-- GOPAX partially reopens crypto deposits and withdrawals after 52-day halt (cryptobriefing.com)
-- GOPAX Partially Resumes Crypto Deposits, Withdrawals After 52 Days (cointelegraph.com)
-- GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (coinmarketcap.com)
+- Bitcoin Fails to Maintain the Price Range Above $50,000, Falling Below and Creates Bearish Sentiment Again (coinmarketcap.com)
+- Arthur Hayes Warns Bitcoin Could Face Selling Pressure if AI Bubble Bursts (coinmarketcap.com)
+- GoMining Research: Most countries cracking down on Bitcoin miners have not banned mining (28 Dec) (coinmarketcap.com)
+- Top Investor Says 2027 Will Be Extraordinary for XRP & XRP Ledger. Here’s why (coinmarketcap.com)
+- Bitcoin Price Recovery Faces Pressure as $292B in Realized Losses Set Record (coinmarketcap.com)
+- US Strike on Cuba Clouds Bitcoin’s $50K Outlook (cointelegraph.com)
+- Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 11:48 | 48,211 | 72% | -0.00034 |
 | 12-28 10:48 | 48,159 | 71% | -0.00085 |
 | 12-28 09:47 | 48,325 | 71% | 0.00085 |
 | 12-28 08:48 | 48,279 | 71% | 0.00152 |
@@ -53,4 +53,3 @@ None listed.
 | 12-27 14:48 | 49,899 | 71% | 0.00122 |
 | 12-27 13:48 | 49,411 | 71% | 0.00199 |
 | 12-27 12:48 | 49,781 | 71% | 0.00264 |
-| 12-27 11:48 | 49,843 | 71% | 0.00208 |
