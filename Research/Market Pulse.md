@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,766
-- Crowd sentiment (LunarCrush): 71% (neutral)
+- BTC: $48,408
+- Crowd sentiment (LunarCrush): 68% (bearish)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00103
-- Open interest: $269.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00228
+- Open interest: $269.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 53% of 405 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 406 hours (+1.0 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Falls Below $48,000 After Trump Announces US Strike on Cuba (coinmarketcap.com)
-- Analyst Maps Bitcoin, Ethereum and XRP Targets for 2027 (coinmarketcap.com)
-- Strive Keeps Stacking Bitcoin While Strategy Sits on the Sidelines (coinmarketcap.com)
-- Strive buys 94 more Bitcoin, bringing holdings to 44,444 BTC (cryptobriefing.com)
-- Crypto Market Value Falls 5.64% to $1.76 Trillion as Bitcoin Drops (tokenpost.com)
-- Strategy Made No Bitcoin Trades Last Week as It Raised $300 Million (tokenpost.com)
-- Strategy Holds 855,000 Bitcoin and Repurchases $243 Million in STRC (tokenpost.com)
-- Strategy repurchases $243 million in STRC shares, skips Bitcoin buy (cryptobriefing.com)
+- Bitcoin Eyes a 20% Rally, but Bulls Must Break This Level First (coinmarketcap.com)
+- Strategy Pauses Bitcoin Purchases Amid $243M STRC Buyback (cointelegraph.com)
+- Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (coinmarketcap.com)
+- Why Strategy Stock Tracks Bitcoin Weakness More Than Its Latest Capital Moves (finance.yahoo.com)
+- He Dumps $400,000 of Bitcoin at 69 as It Crashes to a Yearly Low Near $43,000. Booking the Loss Shrinks the Tax on His Social Security (finance.yahoo.com)
+- SUI adds post-quantum signatures to Mainnet ahead of quantum threat (cryptobriefing.com)
+- Bitcoin ETFs Record $141.34 Million in Daily Net Inflows (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 14:48 | 48,408 | 68% | 0.00228 |
 | 12-28 13:48 | 48,766 | 71% | 0.00103 |
 | 12-28 12:48 | 48,262 | 72% | 0.00010 |
 | 12-28 11:48 | 48,211 | 72% | -0.00034 |
@@ -53,4 +53,3 @@ None listed.
 | 12-27 17:48 | 49,943 | 71% | 0.00242 |
 | 12-27 16:48 | 49,880 | 71% | 0.00185 |
 | 12-27 15:48 | 49,877 | 71% | 0.00109 |
-| 12-27 14:48 | 49,899 | 71% | 0.00122 |
