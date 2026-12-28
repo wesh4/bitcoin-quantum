@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,366
+- BTC: $48,282
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00464
-- Open interest: $268.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00483
+- Open interest: $271.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 397 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 398 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Why is Bitcoin price down today after failing at $50K? (crypto.news)
-- Bitcoin ETFs Ended Christmas Week With a Surprise Rebound, BTC Faces Pressure (coinmarketcap.com)
-- Mt. Gox Transfers 34,358 BTC Over the Past Hour Binance News on Binance Square (www.binance.com)
-- Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade (www.tradingview.com)
-- Crypto News Dec 28: Is the Market Quietly Setting Up a Surprise? (coinmarketcap.com)
-- Vitalik Buterin Urges AI Labs to Slow Down Bitcoinist (bitcoinist.com)
-- Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO (www.tradingview.com)
+- The Crypto Movement Did Not Die. It Moved Into a Bank Building. (www.financemagnates.com)
+- Mt. Gox Bitcoin transfers move $1.66b after nearly 7 months of inactivity (coinmarketcap.com)
+- Bitcoin Could Be Near Its Bear-Market Bottom, But History Warns Of Another Possible Dip, Says Analyst Ben Cowen (www.tradingview.com)
+- Mt. Gox Moves $1.66 Billion in Bitcoin as Markets Slip (coinmarketcap.com)
+- Here’s what happened in crypto today (coinmarketcap.com)
+- Ethereum Prepared for a Massive Monthly Reversal, Bull Targets Set for $10,000 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 06:48 | 48,282 | 72% | 0.00483 |
 | 12-28 05:48 | 48,366 | 72% | 0.00464 |
 | 12-28 04:47 | 48,275 | 72% | 0.00409 |
 | 12-28 03:48 | 48,528 | 72% | 0.00337 |
@@ -52,4 +52,3 @@ None listed.
 | 12-27 09:48 | 49,774 | 70% | 0.00105 |
 | 12-27 08:47 | 49,759 | 70% | 0.00143 |
 | 12-27 07:49 | 49,556 | 71% | 0.00255 |
-| 12-27 06:48 | 49,295 | 70% | 0.00308 |
