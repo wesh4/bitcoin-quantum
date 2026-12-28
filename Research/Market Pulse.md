@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 04:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,528
+- BTC: $48,275
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00337
-- Open interest: $267.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00409
+- Open interest: $268.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 395 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 396 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- OpenAI ranks second in pre-IPO perpetual futures volume, CoinGecko data shows (cryptobriefing.com)
+- Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked (finance.yahoo.com)
+- Bank of Korea survey finds 78.3% of financial firms have digital asset teams (cryptobriefing.com)
+- Ethereum Spot ETFs Post $16.7999 Million in Weekly Net Inflows; Grayscale ETH Leads With $42.5809 Million Binance News on Binance Square (www.binance.com)
+- Bitcoin slips below $50K as Christmas rally loses steam (cryptobriefing.com)
+- Bitcoin Slips Below $50K as Post-Christmas Retreat Repeats (cointelegraph.com)
 - Bitcoin slips to $48.5K as Christmas rally loses steam again (coinmarketcap.com)
-- Bitdeer Sells All Weekly Bitcoin Output, Maintains Zero Holdings; Metaplanet Receives 2,272 BTC Binance News on Binance Square (www.binance.com)
-- Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? (www.tradingview.com)
-- Fidelity lifts Strive stake by 71% to $144 million, Bitcoin Treasuries reports (cryptobriefing.com)
-- Wall Street's 2027 Bitcoin Targets Swing From $10,000 to $150,000 After a Year of Outflows Binance News on Binance Square (www.binance.com)
-- Coinbase’s Christmas exploit, Bitcoin’s Santa Rally: Hodler’s Digest (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 04:47 | 48,275 | 72% | 0.00409 |
 | 12-28 03:48 | 48,528 | 72% | 0.00337 |
 | 12-28 02:47 | 48,466 | 72% | 0.00206 |
 | 12-28 01:48 | 48,891 | 72% | 0.00139 |
@@ -51,4 +53,3 @@ None listed.
 | 12-27 07:49 | 49,556 | 71% | 0.00255 |
 | 12-27 06:48 | 49,295 | 70% | 0.00308 |
 | 12-27 05:47 | 49,221 | 70% | 0.00333 |
-| 12-27 04:49 | 49,173 | 70% | 0.00297 |
