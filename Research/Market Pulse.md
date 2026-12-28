@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 09:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,325
+- BTC: $48,159
 - Crowd sentiment (LunarCrush): 71% (neutral)
-- Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00085
-- Open interest: $270.6B
+- Galaxy score: 49
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00085
+- Open interest: $268.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 401 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 402 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Bitcoin price falls below $48K: key events to watch before 2027 (crypto.news)
-- Bitcoin Under Pressure as Trump Raises Prospect of War With Cuba (coinmarketcap.com)
-- Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer (bitcoinist.com)
-- US chip stocks fall in premarket trading on AI chip export bill concerns (cryptobriefing.com)
-- Live Bitcoin Casinos: 13 Lobbies Compared on Studios, Tables and Stake Ranges (coinmarketcap.com)
-- Should You Buy Bitcoin While It's Under $50,000? (finance.yahoo.com)
-- Bitcoin Slides Below $48K After US Military Strikes Cuba (news.bitcoin.com)
+- Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (coinmarketcap.com)
+- South Korea’s GOPAX partially resumes crypto services after 52-day halt (coinmarketcap.com)
+- Trust Wallet launches Trade Log & Analysis tool for Perps (cryptobriefing.com)
+- Stablecoin borrowing on Solana hits record $21.87b in 30 days (crypto.news)
+- Bitcoin Closed Just $161 Short of a Breakout That Could Send It to $60,500 (www.tradingview.com)
+- GOPAX partially reopens crypto deposits and withdrawals after 52-day halt (cryptobriefing.com)
+- GOPAX Partially Resumes Crypto Deposits, Withdrawals After 52 Days (cointelegraph.com)
+- GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 10:48 | 48,159 | 71% | -0.00085 |
 | 12-28 09:47 | 48,325 | 71% | 0.00085 |
 | 12-28 08:48 | 48,279 | 71% | 0.00152 |
 | 12-28 07:49 | 47,697 | 72% | 0.00449 |
@@ -52,4 +54,3 @@ None listed.
 | 12-27 13:48 | 49,411 | 71% | 0.00199 |
 | 12-27 12:48 | 49,781 | 71% | 0.00264 |
 | 12-27 11:48 | 49,843 | 71% | 0.00208 |
-| 12-27 10:48 | 49,697 | 71% | 0.00210 |
