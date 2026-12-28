@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-27 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,138
+- BTC: $49,035
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00255
-- Open interest: $257.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00254
+- Open interest: $258.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 391 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 392 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Government Bitcoin Transfers: US Session Roundup (coinmarketcap.com)
+- Google Restricts Gemini's Ability to Break Encryption as AI Security Risks Grow (coinmarketcap.com)
+- Bitcoin Mining Difficulty Falls 14.6% This Year After Latest Adjustment (tokenpost.com)
+- Satoshi Index Top Crypto Traders by 7-Day Rank on Hyperliquid, Lighter, dYdX and Pacifica Are 94% Long on Bitcoin, While 30-Day Group Is 64% Short (tokenpost.com)
+- Strategy Stock Forecast: What Happens to MSTR If BTC Falls to $40,000? (coinmarketcap.com)
+- What Would Happen to Bitcoin if the U.S. Entered a Recession? (finance.yahoo.com)
 - 2026's Biggest Crypto Winners and Losers: Only 7 Billion-Dollar Coins Made Money (news.bitcoin.com)
-- 21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million (coinmarketcap.com)
-- Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 (finance.yahoo.com)
-- What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? (finance.yahoo.com)
-- Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH (coinmarketcap.com)
-- Bitcoin Mining Difficulty Falls 5.9%, 2026 May Be First Yearly Decline Binance News on Binance Square (www.binance.com)
-- Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 00:48 | 49,035 | 72% | 0.00254 |
 | 12-27 23:48 | 49,138 | 72% | 0.00255 |
 | 12-27 22:49 | 49,384 | 72% | 0.00382 |
 | 12-27 21:48 | 49,541 | 72% | 0.00545 |
@@ -52,4 +53,3 @@ None listed.
 | 12-27 03:49 | 49,272 | 70% | 0.00272 |
 | 12-27 02:48 | 49,173 | 70% | 0.00279 |
 | 12-27 01:48 | 49,235 | 70% | 0.00342 |
-| 12-27 00:48 | 49,324 | 70% | 0.00413 |
