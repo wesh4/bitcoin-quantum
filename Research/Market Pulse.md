@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 18:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,569
+- BTC: $48,491
 - Crowd sentiment (LunarCrush): 71% (neutral)
-- Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00466
-- Open interest: $273.6B
+- Galaxy score: 42
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00522
+- Open interest: $268.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 409 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 410 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Strategy Holds Bitcoin Flat, Spends $243 Million on Preferred Buybacks (coinmarketcap.com)
-- Satoshi Suspect and Bitcoin’s First Public Critic Warned Against NIST Curves 13 Years Ago (news.bitcoin.com)
-- Why Is BTC Down Today? US Strikes on Cuba and China Chip Curbs Hit Bitcoin (coinmarketcap.com)
-- Vietnam Grants First Crypto Exchange Licence, Giving Traders Six Months to Move Onshore (www.financemagnates.com)
-- Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash (decrypt.co)
-- Crypto had a terrible year. Wall Street is pushing ahead anyway. (finance.yahoo.com)
+- Fidelity Receives 2,607 Bitcoin Worth $126.5 Million as BTC Falls Below $48,000 (coinmarketcap.com)
+- CryptoAppsy Targets Round-the-Clock Crypto Tracking on Mobile (coinmarketcap.com)
+- Bitcoin Drops Below $50,000 as Risk Assets Retreat (coinmarketcap.com)
+- BTC Price Analysis: These Are the Levels to Watch If the Sell-Off Deepens (cryptopotato.com)
+- US Dollar Forecast: Can DXY's 8% Rally Push Bitcoin Below $40,000? (coinmarketcap.com)
+- Quantum Advances Push Bitcoin Security Risks Higher (coinmarketcap.com)
+- Coinbase Shares Fall After Christmas-Day Cash Breach (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 18:47 | 48,491 | 71% | 0.00522 |
 | 12-28 17:48 | 48,569 | 71% | 0.00466 |
 | 12-28 16:49 | 48,380 | 71% | 0.00473 |
 | 12-28 15:48 | 48,607 | 72% | 0.00361 |
@@ -51,4 +53,3 @@ None listed.
 | 12-27 21:48 | 49,541 | 72% | 0.00545 |
 | 12-27 20:48 | 49,936 | 71% | 0.00597 |
 | 12-27 19:48 | 50,154 | 71% | 0.00520 |
-| 12-27 18:48 | 50,134 | 72% | 0.00431 |
