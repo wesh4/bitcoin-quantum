@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,408
-- Crowd sentiment (LunarCrush): 68% (bearish)
+- BTC: $48,607
+- Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00228
-- Open interest: $269.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00361
+- Open interest: $269.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 406 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 407 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Eyes a 20% Rally, but Bulls Must Break This Level First (coinmarketcap.com)
-- Strategy Pauses Bitcoin Purchases Amid $243M STRC Buyback (cointelegraph.com)
-- Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (coinmarketcap.com)
-- Why Strategy Stock Tracks Bitcoin Weakness More Than Its Latest Capital Moves (finance.yahoo.com)
-- He Dumps $400,000 of Bitcoin at 69 as It Crashes to a Yearly Low Near $43,000. Booking the Loss Shrinks the Tax on His Social Security (finance.yahoo.com)
-- SUI adds post-quantum signatures to Mainnet ahead of quantum threat (cryptobriefing.com)
-- Bitcoin ETFs Record $141.34 Million in Daily Net Inflows (tokenpost.com)
+- Strategy Halts Bitcoin Purchases, Spends $243 Million on Buyback (coinmarketcap.com)
+- XRP Prepares to Resolve 9-Year Bullish Triangle as Altcoin Dominance Sits 5 Days Away From Confirming Golden Cross (coinmarketcap.com)
+- Why is Strategy stock crashing today? (finbold.com)
+- OpenAI is reportedly running behind its fourth-quarter sales targets (cryptobriefing.com)
+- Bitcoin outlook after US strikes on Cuba: $40K next? (crypto.news)
+- Bitcoin outlook after US strikes on Cuba: Is $40,000 back in play? (coinmarketcap.com)
+- Superplanet Buys More Bitcoin as December Treasury Purchases Rise (coinmarketcap.com)
+- Bitcoin Price Prediction: Could BTC Fall Below $40,000 in Early 2027? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 15:48 | 48,607 | 72% | 0.00361 |
 | 12-28 14:48 | 48,408 | 68% | 0.00228 |
 | 12-28 13:48 | 48,766 | 71% | 0.00103 |
 | 12-28 12:48 | 48,262 | 72% | 0.00010 |
@@ -52,4 +54,3 @@ None listed.
 | 12-27 18:48 | 50,134 | 72% | 0.00431 |
 | 12-27 17:48 | 49,943 | 71% | 0.00242 |
 | 12-27 16:48 | 49,880 | 71% | 0.00185 |
-| 12-27 15:48 | 49,877 | 71% | 0.00109 |
