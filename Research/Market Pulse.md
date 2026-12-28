@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 09:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,279
+- BTC: $48,325
 - Crowd sentiment (LunarCrush): 71% (neutral)
-- Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00152
-- Open interest: $271.9B
+- Galaxy score: 64
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00085
+- Open interest: $270.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 400 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 401 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Mt. Gox Moves 34,358 BTC Worth $1.66 Billion in Major Wallet Transfer (coinmarketcap.com)
-- Two pizzas for 10,000 bitcoins and what that first purchase still teaches (coinmarketcap.com)
-- US Money Supply Is Growing, But Bitcoin Isn’t Biting Yet — Analysts See A Potential 2027–2029 Breakout (finance.yahoo.com)
-- Metaplanet wallets receive 2,272 BTC from QCP Capital (cryptonews.com)
-- Metaplanet-linked wallets receive 2,272 BTC, mostly from QCP Capital (www.tradingview.com)
-- Gopax reopens crypto trading after 52-day freeze (www.coinspeaker.com)
-- Crypto Price Update – Bitcoin, Ethereum, and XRP Decline as MAGMA Leads Crypto Gainers With 52.8% Surge (coinmarketcap.com)
+- Bitcoin price falls below $48K: key events to watch before 2027 (crypto.news)
+- Bitcoin Under Pressure as Trump Raises Prospect of War With Cuba (coinmarketcap.com)
+- Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer (bitcoinist.com)
+- US chip stocks fall in premarket trading on AI chip export bill concerns (cryptobriefing.com)
+- Live Bitcoin Casinos: 13 Lobbies Compared on Studios, Tables and Stake Ranges (coinmarketcap.com)
+- Should You Buy Bitcoin While It's Under $50,000? (finance.yahoo.com)
+- Bitcoin Slides Below $48K After US Military Strikes Cuba (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 09:47 | 48,325 | 71% | 0.00085 |
 | 12-28 08:48 | 48,279 | 71% | 0.00152 |
 | 12-28 07:49 | 47,697 | 72% | 0.00449 |
 | 12-28 06:48 | 48,282 | 72% | 0.00483 |
@@ -52,4 +53,3 @@ None listed.
 | 12-27 12:48 | 49,781 | 71% | 0.00264 |
 | 12-27 11:48 | 49,843 | 71% | 0.00208 |
 | 12-27 10:48 | 49,697 | 71% | 0.00210 |
-| 12-27 09:48 | 49,774 | 70% | 0.00105 |
