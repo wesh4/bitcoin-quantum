@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,891
+- BTC: $48,466
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00139
-- Open interest: $258.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00206
+- Open interest: $267.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 393 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 394 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Coinbase’s Christmas exploit, Bitcoin’s Santa Rally: Hodler’s Digest (cointelegraph.com)
 - BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks Binance News on Binance Square (www.binance.com)
 - Bitcoin draft upgrade could enable post-quantum signatures without soft forks (cryptobriefing.com)
 - Ethereum ETF Inflows: US Session Roundup, Dec. 27, 2026 (coinmarketcap.com)
 - Government Bitcoin Transfers: US Session Roundup (coinmarketcap.com)
 - El Salvador plans to end its $1M Freedom Visa program by December 2026 (cryptobriefing.com)
 - Google Restricts Gemini's Ability to Break Encryption as AI Security Risks Grow (coinmarketcap.com)
-- Bitcoin Mining Difficulty Falls 14.6% This Year After Latest Adjustment (tokenpost.com)
-- Satoshi Index Top Crypto Traders by 7-Day Rank on Hyperliquid, Lighter, dYdX and Pacifica Are 94% Long on Bitcoin, While 30-Day Group Is 64% Short (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 02:47 | 48,466 | 72% | 0.00206 |
 | 12-28 01:48 | 48,891 | 72% | 0.00139 |
 | 12-28 00:48 | 49,035 | 72% | 0.00254 |
 | 12-27 23:48 | 49,138 | 72% | 0.00255 |
@@ -53,4 +53,3 @@ None listed.
 | 12-27 05:47 | 49,221 | 70% | 0.00333 |
 | 12-27 04:49 | 49,173 | 70% | 0.00297 |
 | 12-27 03:49 | 49,272 | 70% | 0.00272 |
-| 12-27 02:48 | 49,173 | 70% | 0.00279 |
