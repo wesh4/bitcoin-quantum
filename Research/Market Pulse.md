@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,462
-- Crowd sentiment (LunarCrush): 69% (neutral)
+- BTC: $48,587
+- Crowd sentiment (LunarCrush): 71% (neutral)
 - Galaxy score: 42
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00503
-- Open interest: $270.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00473
+- Open interest: $290.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 411 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 412 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Ault Says Quantum Fears Miscast Bitcoin’s Real Risk (coinmarketcap.com)
-- Bitflow plans to open-source more of its Bitcoin trading infrastructure through 2027 (cryptobriefing.com)
-- Mt. Gox Wallets Move $1.66 Billion in Bitcoin (coinmarketcap.com)
-- Gold, Bitcoin Face Annual Losses as Tokenized Gold Market Grows (cointelegraph.com)
-- Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (www.tradingview.com)
-- 2,607 BTC Flow Into Fidelity's Bitcoin Fund as Price Dips Below $48,000 (coinmarketcap.com)
-- Country of the Year 2026: The Regions That Had the Biggest Impact on Crypto (news.bitcoin.com)
+- Crypto market outlook: Can Bitcoin reclaim $50K by year-end? (crypto.news)
+- Crypto market outlook: Can Bitcoin reclaim $50K before 2026 ends? (coinmarketcap.com)
+- Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009 (finance.yahoo.com)
+- Mandatory KYC faces backlash over 44.5m exposed records (crypto.news)
+- Mandatory KYC faces fresh calls for repeal after 44.5m records exposed (coinmarketcap.com)
+- Fake Bitget Wallet Tools Could Steal Your Keys Before You Send a Cent (www.tradingview.com)
+- Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock (cryptoslate.com)
+- Satoshi's Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze (cryptopotato.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 20:47 | 48,587 | 71% | 0.00473 |
 | 12-28 19:48 | 48,462 | 69% | 0.00503 |
 | 12-28 18:47 | 48,491 | 71% | 0.00522 |
 | 12-28 17:48 | 48,569 | 71% | 0.00466 |
@@ -52,4 +54,3 @@ None listed.
 | 12-27 23:48 | 49,138 | 72% | 0.00255 |
 | 12-27 22:49 | 49,384 | 72% | 0.00382 |
 | 12-27 21:48 | 49,541 | 72% | 0.00545 |
-| 12-27 20:48 | 49,936 | 71% | 0.00597 |
