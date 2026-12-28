@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 04:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,275
+- BTC: $48,366
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00409
-- Open interest: $268.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00464
+- Open interest: $268.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 396 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 397 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- OpenAI ranks second in pre-IPO perpetual futures volume, CoinGecko data shows (cryptobriefing.com)
-- Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked (finance.yahoo.com)
-- Bank of Korea survey finds 78.3% of financial firms have digital asset teams (cryptobriefing.com)
-- Ethereum Spot ETFs Post $16.7999 Million in Weekly Net Inflows; Grayscale ETH Leads With $42.5809 Million Binance News on Binance Square (www.binance.com)
-- Bitcoin slips below $50K as Christmas rally loses steam (cryptobriefing.com)
-- Bitcoin Slips Below $50K as Post-Christmas Retreat Repeats (cointelegraph.com)
-- Bitcoin slips to $48.5K as Christmas rally loses steam again (coinmarketcap.com)
+- Why is Bitcoin price down today after failing at $50K? (crypto.news)
+- Bitcoin ETFs Ended Christmas Week With a Surprise Rebound, BTC Faces Pressure (coinmarketcap.com)
+- Mt. Gox Transfers 34,358 BTC Over the Past Hour Binance News on Binance Square (www.binance.com)
+- Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade (www.tradingview.com)
+- Crypto News Dec 28: Is the Market Quietly Setting Up a Surprise? (coinmarketcap.com)
+- Vitalik Buterin Urges AI Labs to Slow Down Bitcoinist (bitcoinist.com)
+- Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 05:48 | 48,366 | 72% | 0.00464 |
 | 12-28 04:47 | 48,275 | 72% | 0.00409 |
 | 12-28 03:48 | 48,528 | 72% | 0.00337 |
 | 12-28 02:47 | 48,466 | 72% | 0.00206 |
@@ -52,4 +53,3 @@ None listed.
 | 12-27 08:47 | 49,759 | 70% | 0.00143 |
 | 12-27 07:49 | 49,556 | 71% | 0.00255 |
 | 12-27 06:48 | 49,295 | 70% | 0.00308 |
-| 12-27 05:47 | 49,221 | 70% | 0.00333 |
