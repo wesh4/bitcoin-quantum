@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,262
-- Crowd sentiment (LunarCrush): 72% (bullish)
+- BTC: $48,766
+- Crowd sentiment (LunarCrush): 71% (neutral)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00010
-- Open interest: $266.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00103
+- Open interest: $269.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 404 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 53% of 405 hours (+1.0 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Slips Below $50,000 as Geopolitics, Mt. Gox Weigh (coinmarketcap.com)
-- Vitalik AI Power Warning: Ethereum & Layer 2 Asia Session Roundup (coinmarketcap.com)
-- eCash warns Cashtab breach may have exposed users’ seed phrases (www.tradingview.com)
-- Is Bitcoin a Buy in 2027? (finance.yahoo.com)
-- Bitcoin Faces Bearish Pressure as Long-Term Moving Averages Put $42,000 Support in Focus (coinmarketcap.com)
-- Bitcoin options open interest at $21.26 billion as $65,000 call leads volume (tokenpost.com)
-- Bitcoin futures traders cut long position share by 0.92 percentage points as account share rises (tokenpost.com)
-- North Korea Is Using American AI to Hack People, Not Bitcoin (finance.yahoo.com)
+- Bitcoin Falls Below $48,000 After Trump Announces US Strike on Cuba (coinmarketcap.com)
+- Analyst Maps Bitcoin, Ethereum and XRP Targets for 2027 (coinmarketcap.com)
+- Strive Keeps Stacking Bitcoin While Strategy Sits on the Sidelines (coinmarketcap.com)
+- Strive buys 94 more Bitcoin, bringing holdings to 44,444 BTC (cryptobriefing.com)
+- Crypto Market Value Falls 5.64% to $1.76 Trillion as Bitcoin Drops (tokenpost.com)
+- Strategy Made No Bitcoin Trades Last Week as It Raised $300 Million (tokenpost.com)
+- Strategy Holds 855,000 Bitcoin and Repurchases $243 Million in STRC (tokenpost.com)
+- Strategy repurchases $243 million in STRC shares, skips Bitcoin buy (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 13:48 | 48,766 | 71% | 0.00103 |
 | 12-28 12:48 | 48,262 | 72% | 0.00010 |
 | 12-28 11:48 | 48,211 | 72% | -0.00034 |
 | 12-28 10:48 | 48,159 | 71% | -0.00085 |
@@ -53,4 +54,3 @@ None listed.
 | 12-27 16:48 | 49,880 | 71% | 0.00185 |
 | 12-27 15:48 | 49,877 | 71% | 0.00109 |
 | 12-27 14:48 | 49,899 | 71% | 0.00122 |
-| 12-27 13:48 | 49,411 | 71% | 0.00199 |
