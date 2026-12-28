@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 16:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,380
+- BTC: $48,569
 - Crowd sentiment (LunarCrush): 71% (neutral)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00473
-- Open interest: $269.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00466
+- Open interest: $273.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 408 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 409 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin (decrypt.co)
-- Ethereum Price Prediction: What Happens to ETH if BTC Falls to $40K? (coinmarketcap.com)
-- Strive Keeps Buying Bitcoin as Strategy Pauses Purchases (coinmarketcap.com)
-- Before the bell: Bitcoin's big weekend didn't make it to Monday (finance.yahoo.com)
-- Strategy buys no Bitcoin, spends $242.6M on STRC buyback (cryptonews.com)
-- Changelly launches DeFi swaps by deposit: No wallet connection needed (cointelegraph.com)
-- Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC The Block (www.theblock.co)
-- Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC (www.tradingview.com)
+- Strategy Holds Bitcoin Flat, Spends $243 Million on Preferred Buybacks (coinmarketcap.com)
+- Satoshi Suspect and Bitcoin’s First Public Critic Warned Against NIST Curves 13 Years Ago (news.bitcoin.com)
+- Why Is BTC Down Today? US Strikes on Cuba and China Chip Curbs Hit Bitcoin (coinmarketcap.com)
+- Vietnam Grants First Crypto Exchange Licence, Giving Traders Six Months to Move Onshore (www.financemagnates.com)
+- Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash (decrypt.co)
+- Crypto had a terrible year. Wall Street is pushing ahead anyway. (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 17:48 | 48,569 | 71% | 0.00466 |
 | 12-28 16:49 | 48,380 | 71% | 0.00473 |
 | 12-28 15:48 | 48,607 | 72% | 0.00361 |
 | 12-28 14:48 | 48,408 | 68% | 0.00228 |
@@ -53,4 +52,3 @@ None listed.
 | 12-27 20:48 | 49,936 | 71% | 0.00597 |
 | 12-27 19:48 | 50,154 | 71% | 0.00520 |
 | 12-27 18:48 | 50,134 | 72% | 0.00431 |
-| 12-27 17:48 | 49,943 | 71% | 0.00242 |
