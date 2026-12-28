@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 02:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-28 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,466
+- BTC: $48,528
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00206
-- Open interest: $267.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00337
+- Open interest: $267.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 394 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 395 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Bitcoin slips to $48.5K as Christmas rally loses steam again (coinmarketcap.com)
+- Bitdeer Sells All Weekly Bitcoin Output, Maintains Zero Holdings; Metaplanet Receives 2,272 BTC Binance News on Binance Square (www.binance.com)
+- Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? (www.tradingview.com)
+- Fidelity lifts Strive stake by 71% to $144 million, Bitcoin Treasuries reports (cryptobriefing.com)
+- Wall Street's 2027 Bitcoin Targets Swing From $10,000 to $150,000 After a Year of Outflows Binance News on Binance Square (www.binance.com)
 - Coinbase’s Christmas exploit, Bitcoin’s Santa Rally: Hodler’s Digest (cointelegraph.com)
-- BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks Binance News on Binance Square (www.binance.com)
-- Bitcoin draft upgrade could enable post-quantum signatures without soft forks (cryptobriefing.com)
-- Ethereum ETF Inflows: US Session Roundup, Dec. 27, 2026 (coinmarketcap.com)
-- Government Bitcoin Transfers: US Session Roundup (coinmarketcap.com)
-- El Salvador plans to end its $1M Freedom Visa program by December 2026 (cryptobriefing.com)
-- Google Restricts Gemini's Ability to Break Encryption as AI Security Risks Grow (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-28 03:48 | 48,528 | 72% | 0.00337 |
 | 12-28 02:47 | 48,466 | 72% | 0.00206 |
 | 12-28 01:48 | 48,891 | 72% | 0.00139 |
 | 12-28 00:48 | 49,035 | 72% | 0.00254 |
@@ -52,4 +52,3 @@ None listed.
 | 12-27 06:48 | 49,295 | 70% | 0.00308 |
 | 12-27 05:47 | 49,221 | 70% | 0.00333 |
 | 12-27 04:49 | 49,173 | 70% | 0.00297 |
-| 12-27 03:49 | 49,272 | 70% | 0.00272 |
