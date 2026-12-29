@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,626
+- BTC: $48,226
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00263
-- Open interest: $270.4B
+- Galaxy score: 58
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00297
+- Open interest: $269.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 425 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 426 hours (+1.0 SE from a coin flip).
 
 ## Headlines
-- US Spot Bitcoin ETFs Draw $449 Million, Yet Face Annual Outflow (coinmarketcap.com)
-- Brasil Bitcoin wallets record suspicious $1.83M outflows, SlowMist reports (coinmarketcap.com)
-- Artemis shuts down crypto business following acquisition by Token Terminal (www.tradingview.com)
-- Artemis shuts down crypto business following acquisition by Token Terminal The Block (www.theblock.co)
-- Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls (coinmarketcap.com)
-- Kazakhstan launches strategic Bitcoin mining project to grow national crypto reserve (crypto.news)
-- Kazakhstan launches first strategic crypto mining project, will send a share of mined Bitcoin to state reserve (cryptobriefing.com)
+- BNB price in 2027 and what it would take for Binance Coin to reclaim $600 (coinmarketcap.com)
+- Putin signs law requiring crypto exchanges to withhold investor taxes (coinmarketcap.com)
+- What a prolonged US conflict with Cuba could mean for Bitcoin in 2027 (coinmarketcap.com)
+- Bitcoin’s 2026 Price Prediction Misses — Here’s How Its Biggest Bulls Got It Wrong (www.tradingview.com)
+- How close are quantum computers to becoming a real threat to crypto? (crypto.news)
+- Researchers say plain-English prompts tricked Amazon’s Health AI into exposing its own code (cryptobriefing.com)
+- ZachXBT traces 1,604 Bitcoin worth about $100 million to two extortion crews (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 10:48 | 48,226 | 67% | 0.00297 |
 | 12-29 09:48 | 48,626 | 67% | 0.00263 |
 | 12-29 08:48 | 48,701 | 67% | 0.00356 |
 | 12-29 07:48 | 48,674 | 67% | 0.00411 |
@@ -52,4 +53,3 @@ None listed.
 | 12-28 13:48 | 48,766 | 71% | 0.00103 |
 | 12-28 12:48 | 48,262 | 72% | 0.00010 |
 | 12-28 11:48 | 48,211 | 72% | -0.00034 |
-| 12-28 10:48 | 48,159 | 71% | -0.00085 |
