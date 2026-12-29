@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,992
+- BTC: $48,107
 - Crowd sentiment (LunarCrush): 68% (bearish)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00392
-- Open interest: $271.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00353
+- Open interest: $272.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 437 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 438 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Why Strategy’s Bitcoin Exposure per Share Fell 5% (cointelegraph.com)
+- Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5% (coinmarketcap.com)
+- Buybacks and privacy lifted Hyperliquid, Pump.fun, Zcash and Monero in 2026 (cryptobriefing.com)
 - Bitcoin outlook for 2027 faces Wall Street liquidity risk (crypto.news)
 - Bitcoin outlook for 2027 faces a risk from an unlikely corner of Wall Street (coinmarketcap.com)
 - Claimed Langlands Proof Does Not Describe an Attack on Bitcoin (tokenpost.com)
 - The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? (finance.yahoo.com)
-- Bitcoin Rose After All 3 Binance Deposit Alerts Covering $239M (www.tradingview.com)
-- Analyst sees Bitcoin hitting $80K in 2027 but there's a catch (finance.yahoo.com)
-- Bitcoin mining fees swallow $96,500 as bots fight over 2 BTC (coinmarketcap.com)
-- Bitcoin mining fees swallow $96,500 in 30 seconds (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 22:48 | 48,107 | 68% | 0.00353 |
 | 12-29 21:48 | 47,992 | 68% | 0.00392 |
 | 12-29 20:48 | 47,906 | 68% | 0.00445 |
 | 12-29 19:48 | 47,751 | 68% | 0.00459 |
@@ -53,4 +53,3 @@ None listed.
 | 12-29 01:48 | 48,992 | 70% | 0.00286 |
 | 12-29 00:48 | 48,961 | 70% | 0.00245 |
 | 12-28 23:48 | 49,117 | 70% | 0.00455 |
-| 12-28 22:48 | 48,640 | 71% | 0.00430 |
