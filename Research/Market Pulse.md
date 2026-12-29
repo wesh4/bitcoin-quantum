@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,231
+- BTC: $48,047
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00353
-- Open interest: $272.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00381
+- Open interest: $273.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 430 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 431 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- VanEck Warns Bitcoin Rebounds Often Fade After Sharp Selloffs (coinmarketcap.com)
+- Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First (www.tradingview.com)
+- Metaplanet Opens Registration for Bitcoin Rewards Card in Japan (tokenpost.com)
+- Bitcoin's Christmas Rally Unravels as Risks Mount (www.tradingview.com)
+- Bitcoin Rebounds After Rapid Crash, but Past Recoveries Signal Risk of Retesting Lows (finance.yahoo.com)
 - Metaplanet Backs Nudge, Plans Visa Card With Bitcoin Rewards (coinmarketcap.com)
 - $8 Billion in Bitcoin Trades and Buyers Are Back to Square One Bitcoinist.com (bitcoinist.com)
-- Bitcoin ETFs See $147.8M Inflows as BTC Struggles Below $50K (coinmarketcap.com)
-- Bitcoin Rebound Fails to Shift Whale Short Positions (coinmarketcap.com)
-- TradFi News 10-Year Treasury Yield Heads for First Year-End Above 5% Since 2001 Binance News on Binance Square (www.binance.com)
-- Is Buying the Bitcoin Dip a Myth? VanEck Ran the Numbers on Five Crashes (finance.yahoo.com)
-- Crypto News ZEC Leads Crypto Rebound With 5% Gain as Asian Chip Stocks Rally; Bitcoin Nears $49,200 Binance News on Binance Square (www.binance.com)
+- Binance Market Update AI Stocks Edge Higher Premarket as Bitcoin Slips Back to $48K Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 15:48 | 48,047 | 67% | 0.00381 |
 | 12-29 14:48 | 48,231 | 67% | 0.00353 |
 | 12-29 13:48 | 48,147 | 69% | 0.00346 |
 | 12-29 12:48 | 48,292 | 67% | 0.00332 |
@@ -52,4 +54,3 @@ None listed.
 | 12-28 18:47 | 48,491 | 71% | 0.00522 |
 | 12-28 17:48 | 48,569 | 71% | 0.00466 |
 | 12-28 16:49 | 48,380 | 71% | 0.00473 |
-| 12-28 15:48 | 48,607 | 72% | 0.00361 |
