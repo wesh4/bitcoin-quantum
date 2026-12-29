@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,052
+- BTC: $47,822
 - Crowd sentiment (LunarCrush): 68% (bearish)
-- Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00492
-- Open interest: $278.9B
+- Galaxy score: 59
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00482
+- Open interest: $276.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 433 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 434 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Bitcoin is below its realized price. Is the bottom in? (cryptobriefing.com)
-- Bitcoin faces $45K downside risk as US Treasury yields climb (coinmarketcap.com)
-- Bitcoin faces growing exposure to AI stock volatility and global liquidity risks in 2027: Moon Pursuit Capital (cryptobriefing.com)
-- Bitcoin Price Prediction 2027: Dragonfly’s Haseeb Sees $80K BTC and Altcoin Rally (coinmarketcap.com)
-- Bitcoin Rebound Gains Strength, but Retest Risk Persists (coinmarketcap.com)
-- Analyst Sees BTC at $175K by 2028, but Expects Crypto Winter Through 2027 (coinmarketcap.com)
-- Users Question Exchange Security After North Korea’s $6.95B Crypto Theft (coinmarketcap.com)
-- Brasil Bitcoin suspends platform access as suspected losses top $6.5m (coinmarketcap.com)
+- Brasil Bitcoin Halts Access After $6.7 Million Wallet Outflows (coinmarketcap.com)
+- Bitcoin Gives Up Half Its Christmas Rally as $47K Support Comes Into Focus Binance News on Binance Square (www.binance.com)
+- Bitcoin price risks losing $47K after Christmas rally fades (crypto.news)
+- Bitcoin price gives up half its Christmas rally as $47K support comes into focus (coinmarketcap.com)
+- Argentina bars crypto payments from its $500,000 citizenship-by-investment program (cryptobriefing.com)
+- Solana lending protocol Save shuts down after five years citing AI security risks (cryptobriefing.com)
+- Brazilian crypto exchange Brasil Bitcoin halts operations after suspected $6.7 million hack (cryptobriefing.com)
+- Brasil Bitcoin Hack: $6.7M Drained Across 15 Blockchains (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 18:48 | 47,822 | 68% | 0.00482 |
 | 12-29 17:48 | 48,052 | 68% | 0.00492 |
 | 12-29 16:48 | 48,184 | 67% | 0.00382 |
 | 12-29 15:48 | 48,047 | 67% | 0.00381 |
@@ -53,4 +54,3 @@ None listed.
 | 12-28 21:48 | 48,641 | 71% | 0.00463 |
 | 12-28 20:47 | 48,587 | 71% | 0.00473 |
 | 12-28 19:48 | 48,462 | 69% | 0.00503 |
-| 12-28 18:47 | 48,491 | 71% | 0.00522 |
