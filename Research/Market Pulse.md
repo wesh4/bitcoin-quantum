@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,292
-- Crowd sentiment (LunarCrush): 67% (bearish)
+- BTC: $48,147
+- Crowd sentiment (LunarCrush): 69% (neutral)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00332
-- Open interest: $273.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00346
+- Open interest: $269.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 428 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 429 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Slides as AI Security Fears Test Market Nerves (coinmarketcap.com)
+- Bitcoin whale dormant since 2011 moves 119.5 BTC, sends 28.3 BTC to Cumberland DRW (cryptobriefing.com)
+- Bitcoin Miners in Kazakhstan Now Hand Coins to the State in Exchange for Power (coinmarketcap.com)
+- Kazakhstan Launches Bitcoin Mining Project for State Reserve (coinmarketcap.com)
+- Ikotas Labs discloses BunkerBuster Linux kernel flaw that lets IPv6 traffic slip past firewalls (cryptobriefing.com)
+- Suspected theft hits Brasil Bitcoin as over $6M drains from hot wallets across 15 chains (cryptobriefing.com)
 - Bitcoin Rebound Fails to Halt Capital Outflows, Glassnode Says (coinmarketcap.com)
-- Brasil Bitcoin Faces Investigation Into Suspected $4 Million Theft (tokenpost.com)
-- VanEck’s Sigel says Bitcoin’s post-capitulation returns beat typical gains at six and 12 months (cryptobriefing.com)
-- Artemis Crypto ends operations, shifts focus to social investing (cryptobriefing.com)
-- Kazakhstan Adds Mined Bitcoin to National Crypto Reserve (cointelegraph.com)
-- Kazakhstan adds mined Bitcoin to crypto reserve, minister says (www.tradingview.com)
-- Solv Investigates Restricted Redemption of About 50 Bitcoin (tokenpost.com)
+- Crypto Exchanges Expanded Stock Trading and Payments in 2026 (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 13:48 | 48,147 | 69% | 0.00346 |
 | 12-29 12:48 | 48,292 | 67% | 0.00332 |
 | 12-29 11:48 | 48,355 | 67% | 0.00304 |
 | 12-29 10:48 | 48,226 | 67% | 0.00297 |
@@ -52,4 +54,3 @@ None listed.
 | 12-28 16:49 | 48,380 | 71% | 0.00473 |
 | 12-28 15:48 | 48,607 | 72% | 0.00361 |
 | 12-28 14:48 | 48,408 | 68% | 0.00228 |
-| 12-28 13:48 | 48,766 | 71% | 0.00103 |
