@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,355
+- BTC: $48,292
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00304
-- Open interest: $270.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00332
+- Open interest: $273.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 427 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 428 hours (+1.0 SE from a coin flip).
 
 ## Headlines
-- Crypto Theft Doubled to a Record $10 Billion in 2026. Here Are 3 Ways to Keep Your Crypto Safe. (finance.yahoo.com)
-- ZachXBT explains why he moved from meme coin controversies to crypto crime investigations (coinmarketcap.com)
-- Bitcoin realized cap drops 6.6% in steepest monthly outflow since early 2020, Glassnode says (cryptobriefing.com)
-- Crypto Buybacks and Privacy Coins Stand Out as Bitcoin and XRP Decline (tokenpost.com)
-- Fireblocks CEO says post-quantum shift could affect blockchain throughput and block sizes (cryptobriefing.com)
-- Bitcoin Price Rebound From $40,800 Fails to Stem Realized Cap Drop (cointelegraph.com)
-- Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6% (coinmarketcap.com)
+- Bitcoin Rebound Fails to Halt Capital Outflows, Glassnode Says (coinmarketcap.com)
+- Brasil Bitcoin Faces Investigation Into Suspected $4 Million Theft (tokenpost.com)
+- VanEck’s Sigel says Bitcoin’s post-capitulation returns beat typical gains at six and 12 months (cryptobriefing.com)
+- Artemis Crypto ends operations, shifts focus to social investing (cryptobriefing.com)
+- Kazakhstan Adds Mined Bitcoin to National Crypto Reserve (cointelegraph.com)
+- Kazakhstan adds mined Bitcoin to crypto reserve, minister says (www.tradingview.com)
+- Solv Investigates Restricted Redemption of About 50 Bitcoin (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 12:48 | 48,292 | 67% | 0.00332 |
 | 12-29 11:48 | 48,355 | 67% | 0.00304 |
 | 12-29 10:48 | 48,226 | 67% | 0.00297 |
 | 12-29 09:48 | 48,626 | 67% | 0.00263 |
@@ -52,4 +53,3 @@ None listed.
 | 12-28 15:48 | 48,607 | 72% | 0.00361 |
 | 12-28 14:48 | 48,408 | 68% | 0.00228 |
 | 12-28 13:48 | 48,766 | 71% | 0.00103 |
-| 12-28 12:48 | 48,262 | 72% | 0.00010 |
