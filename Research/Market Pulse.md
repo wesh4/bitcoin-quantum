@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,701
+- BTC: $48,626
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00356
-- Open interest: $269.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00263
+- Open interest: $270.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 424 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 425 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows (coinmarketcap.com)
-- Russia's Crypto Mining Law Has a 5-Year Prison Term. Few Miners Will Ever See It (finance.yahoo.com)
-- State Street raises its Strive stake 42% this year to 1.68 million shares (cryptobriefing.com)
-- Strategy's Bitcoin Holdings per Share Fall 9.6% as Share Count Grows Faster Binance News on Binance Square (www.binance.com)
-- Bitcoin Slips Below $49,000 as ETF Outflows Cloud Demand (coinmarketcap.com)
-- Bitcoin Could Be Near The End Of Crypto Winter, But A Quantum Upgrade May Be Its Next Catalyst, Says VanEck’s Matthew Sigel (www.tradingview.com)
-- STRC Buyback: Why Is Strategy Prioritising It Over Bitcoin? (coinmarketcap.com)
+- US Spot Bitcoin ETFs Draw $449 Million, Yet Face Annual Outflow (coinmarketcap.com)
+- Brasil Bitcoin wallets record suspicious $1.83M outflows, SlowMist reports (coinmarketcap.com)
+- Artemis shuts down crypto business following acquisition by Token Terminal (www.tradingview.com)
+- Artemis shuts down crypto business following acquisition by Token Terminal The Block (www.theblock.co)
+- Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls (coinmarketcap.com)
+- Kazakhstan launches strategic Bitcoin mining project to grow national crypto reserve (crypto.news)
+- Kazakhstan launches first strategic crypto mining project, will send a share of mined Bitcoin to state reserve (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 09:48 | 48,626 | 67% | 0.00263 |
 | 12-29 08:48 | 48,701 | 67% | 0.00356 |
 | 12-29 07:48 | 48,674 | 67% | 0.00411 |
 | 12-29 06:48 | 48,948 | 67% | 0.00450 |
@@ -52,4 +53,3 @@ None listed.
 | 12-28 12:48 | 48,262 | 72% | 0.00010 |
 | 12-28 11:48 | 48,211 | 72% | -0.00034 |
 | 12-28 10:48 | 48,159 | 71% | -0.00085 |
-| 12-28 09:47 | 48,325 | 71% | 0.00085 |
