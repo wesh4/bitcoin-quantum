@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 05:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,182
+- BTC: $49,122
 - Crowd sentiment (LunarCrush): 68% (bearish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00432
-- Open interest: $273.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00417
+- Open interest: $272.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 420 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 421 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Rebounds as ETF Inflows Offset Weak On-Chain Activity (coinmarketcap.com)
+- Spot Bitcoin ETFs Take In $148 Million for Third Day of Inflows (tokenpost.com)
+- Bitcoin Developer Proposes Wallet Standard for BIP-360 Transactions (tokenpost.com)
+- Bitcoin to $30K? Peter Brandt Says a Head-and-Shoulders Top Must Complete First (coinmarketcap.com)
+- Putin signs law imposing up to five years in prison for illegal crypto mining The Block (www.theblock.co)
+- Azerbaijan Crypto Law Bans Bitcoin (BTC) Payments After Final Vote (coinmarketcap.com)
 - Fidelity’s Jurrien Timmer expects Bitcoin to rise with stocks in 2027 (cryptobriefing.com)
 - Putin Makes Illegal Bitcoin (BTC) Mining a Crime, Up to 5 Years in Prison (coinmarketcap.com)
-- Fidelity’s Jurrien Timmer says his $58,000 Bitcoin bottom call was wrong (cryptobriefing.com)
-- Suspected Holder Redeems 103 Casascius Physical Bitcoins in 16 Days, Involving 1,012 BTC Binance News on Binance Square (www.binance.com)
-- Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says (finance.yahoo.com)
-- HYPE Gain Lifts 86-Token Portfolio Above Bitcoin Despite Losses (tokenpost.com)
-- Bitcoin security fears are overblown, Hyperscale Data founder says (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 05:49 | 49,122 | 68% | 0.00417 |
 | 12-29 04:48 | 49,182 | 68% | 0.00432 |
 | 12-29 03:48 | 49,083 | 69% | 0.00483 |
 | 12-29 02:49 | 48,859 | 69% | 0.00328 |
@@ -52,4 +54,3 @@ None listed.
 | 12-28 08:48 | 48,279 | 71% | 0.00152 |
 | 12-28 07:49 | 47,697 | 72% | 0.00449 |
 | 12-28 06:48 | 48,282 | 72% | 0.00483 |
-| 12-28 05:48 | 48,366 | 72% | 0.00464 |
