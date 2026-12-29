@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,822
+- BTC: $47,751
 - Crowd sentiment (LunarCrush): 68% (bearish)
-- Galaxy score: 59
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00482
-- Open interest: $276.1B
+- Galaxy score: 49
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00459
+- Open interest: $274.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 434 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 435 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Brasil Bitcoin Halts Access After $6.7 Million Wallet Outflows (coinmarketcap.com)
-- Bitcoin Gives Up Half Its Christmas Rally as $47K Support Comes Into Focus Binance News on Binance Square (www.binance.com)
-- Bitcoin price risks losing $47K after Christmas rally fades (crypto.news)
-- Bitcoin price gives up half its Christmas rally as $47K support comes into focus (coinmarketcap.com)
-- Argentina bars crypto payments from its $500,000 citizenship-by-investment program (cryptobriefing.com)
-- Solana lending protocol Save shuts down after five years citing AI security risks (cryptobriefing.com)
-- Brazilian crypto exchange Brasil Bitcoin halts operations after suspected $6.7 million hack (cryptobriefing.com)
-- Brasil Bitcoin Hack: $6.7M Drained Across 15 Blockchains (cointelegraph.com)
+- What the claimed Langlands proof does and doesn't mean for crypto security (cryptobriefing.com)
+- One of the World's Top Bitcoin Mining Nations Is Now Mining for the State (decrypt.co)
+- Crypto Liquidations Hit $258 Million. Two Hours Later, Bulls Had It Worse Bitcoinist.com (bitcoinist.com)
+- Binance Hits 340 Million Users. Is That 43% of All Crypto Holders? (www.tradingview.com)
+- Argentina Bars Crypto From Citizenship-by-Investment Program Amid Recession (cointelegraph.com)
+- Argentina rules out crypto payments for citizenship amid economic recession (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 19:48 | 47,751 | 68% | 0.00459 |
 | 12-29 18:48 | 47,822 | 68% | 0.00482 |
 | 12-29 17:48 | 48,052 | 68% | 0.00492 |
 | 12-29 16:48 | 48,184 | 67% | 0.00382 |
@@ -53,4 +52,3 @@ None listed.
 | 12-28 22:48 | 48,640 | 71% | 0.00430 |
 | 12-28 21:48 | 48,641 | 71% | 0.00463 |
 | 12-28 20:47 | 48,587 | 71% | 0.00473 |
-| 12-28 19:48 | 48,462 | 69% | 0.00503 |
