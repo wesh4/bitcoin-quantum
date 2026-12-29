@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-28 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,117
+- BTC: $48,961
 - Crowd sentiment (LunarCrush): 70% (neutral)
 - Galaxy score: 35
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00455
-- Open interest: $290.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00245
+- Open interest: $290.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 415 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 416 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Crypto Liquidations Reach $196.8 Million Across Three Exchanges (tokenpost.com)
+- Hive chairman says strong results get lost when Bitcoin and Nvidia fall (finance.yahoo.com)
+- U.S. Market Close Wall Street Slips as Cuba Strikes Rattle Sentiment, Dollar Strengthens and Commodities Fall Binance News on Binance Square (www.binance.com)
 - Bitcoin rebound is a relief rally as quantum security, rates and AI shape outlook (tokenpost.com)
 - Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further (finance.yahoo.com)
 - Bitcoin and Ethereum slide as US strikes on Cuba heighten geopolitical tensions (cryptobriefing.com)
 - Underdog coin outperforms Bitcoin in 2026 (finance.yahoo.com)
 - Google Moves to Stop Gemini From Helping Users Break Encryption (decrypt.co)
-- If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth? (finance.yahoo.com)
-- 11 Addresses Transfer 119.5 BTC to a New Address After More Than 15 Years Dormant Binance News on Binance Square (www.binance.com)
-- Bitcoin realized losses hit a record $292 billion, topping the 2023 peak (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 00:48 | 48,961 | 70% | 0.00245 |
 | 12-28 23:48 | 49,117 | 70% | 0.00455 |
 | 12-28 22:48 | 48,640 | 71% | 0.00430 |
 | 12-28 21:48 | 48,641 | 71% | 0.00463 |
@@ -53,4 +54,3 @@ None listed.
 | 12-28 03:48 | 48,528 | 72% | 0.00337 |
 | 12-28 02:47 | 48,466 | 72% | 0.00206 |
 | 12-28 01:48 | 48,891 | 72% | 0.00139 |
-| 12-28 00:48 | 49,035 | 72% | 0.00254 |
