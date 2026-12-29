@@ -3,32 +3,36 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,948
+- BTC: $48,674
 - Crowd sentiment (LunarCrush): 67% (bearish)
-- Galaxy score: 64
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00450
-- Open interest: $269.3B
+- Galaxy score: 60
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00411
+- Open interest: $267.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 422 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 423 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Best and Worst Crypto Assets of 2026: Year-to-Date Data on Winners, Losers and the Median Coin (coinmarketcap.com)
-- Bitcoin ETFs draw $449.3m in three days as Fidelity recovers $10b milestone (crypto.news)
-- BlackRock’s IBIT draws $78.11 million as spot Bitcoin ETFs extend inflow streak to three sessions (tokenpost.com)
-- Coinbase hacker spent 19 months preparing for $87.56M exploit, BitOK says (crypto.news)
-- South Korea to allow blockchain trials for banks but excludes stablecoins (crypto.news)
-- Expert Says This is the Final Leg Down for XRP. Here’s What’s Coming (coinmarketcap.com)
-- Why is Bitcoin price recovering today after falling below $48K? (crypto.news)
+- Bitcoin Slips Below $49,000 as ETF Outflows Cloud Demand (coinmarketcap.com)
+- Bitcoin ETFs Attract $148M as Ether ETFs Lose $9.68M (coinmarketcap.com)
+- Strategy Skips Bitcoin Buys, Spends $242.6M on STRC Buyback (news.bitcoin.com)
+- Bitcoin Gained 6%, but These Warning Signs Suggest a Bull Trap (coinmarketcap.com)
+- LBank Review: Is It Safe & Legit to Buy Bitcoin and Crypto in 2026? (decrypt.co)
+- Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? (finance.yahoo.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act provisions automatically take effect (18 January 2027)
+- South Korea’s tokenized securities framework takes effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 07:48 | 48,674 | 67% | 0.00411 |
 | 12-29 06:48 | 48,948 | 67% | 0.00450 |
 | 12-29 05:49 | 49,122 | 68% | 0.00417 |
 | 12-29 04:48 | 49,182 | 68% | 0.00432 |
@@ -52,4 +56,3 @@ None listed.
 | 12-28 10:48 | 48,159 | 71% | -0.00085 |
 | 12-28 09:47 | 48,325 | 71% | 0.00085 |
 | 12-28 08:48 | 48,279 | 71% | 0.00152 |
-| 12-28 07:49 | 47,697 | 72% | 0.00449 |
