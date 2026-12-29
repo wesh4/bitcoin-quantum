@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 02:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,992
-- Crowd sentiment (LunarCrush): 70% (neutral)
-- Galaxy score: 35
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00286
-- Open interest: $291.7B
+- BTC: $48,859
+- Crowd sentiment (LunarCrush): 69% (neutral)
+- Galaxy score: 52
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00328
+- Open interest: $289.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 417 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 418 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- HYPE Gain Lifts 86-Token Portfolio Above Bitcoin Despite Losses (tokenpost.com)
+- Bitcoin security fears are overblown, Hyperscale Data founder says (tokenpost.com)
+- Early Bitcoin addresses move 119.5 BTC after more than 15 years dormant (cryptobriefing.com)
 - U.S. targets crypto scheme promising 3,000% returns (finance.yahoo.com)
 - Iran war disrupted Iranian crypto activity, but Dubai shows no clear crypto exodus to Asia (cryptobriefing.com)
 - The Iran war tested crypto. Here's how Dubai and bitcoin fared (www.cnbc.com)
 - Crypto Liquidations Reach $196.8 Million Across Three Exchanges (tokenpost.com)
 - Hive chairman says strong results get lost when Bitcoin and Nvidia fall (finance.yahoo.com)
-- U.S. Market Close Wall Street Slips as Cuba Strikes Rattle Sentiment, Dollar Strengthens and Commodities Fall Binance News on Binance Square (www.binance.com)
-- Bitcoin rebound is a relief rally as quantum security, rates and AI shape outlook (tokenpost.com)
-- Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 02:49 | 48,859 | 69% | 0.00328 |
 | 12-29 01:48 | 48,992 | 70% | 0.00286 |
 | 12-29 00:48 | 48,961 | 70% | 0.00245 |
 | 12-28 23:48 | 49,117 | 70% | 0.00455 |
@@ -53,4 +54,3 @@ None listed.
 | 12-28 05:48 | 48,366 | 72% | 0.00464 |
 | 12-28 04:47 | 48,275 | 72% | 0.00409 |
 | 12-28 03:48 | 48,528 | 72% | 0.00337 |
-| 12-28 02:47 | 48,466 | 72% | 0.00206 |
