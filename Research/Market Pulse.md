@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,047
+- BTC: $48,184
 - Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00381
-- Open interest: $273.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00382
+- Open interest: $280.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 431 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 432 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- VanEck Warns Bitcoin Rebounds Often Fade After Sharp Selloffs (coinmarketcap.com)
-- Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First (www.tradingview.com)
-- Metaplanet Opens Registration for Bitcoin Rewards Card in Japan (tokenpost.com)
-- Bitcoin's Christmas Rally Unravels as Risks Mount (www.tradingview.com)
-- Bitcoin Rebounds After Rapid Crash, but Past Recoveries Signal Risk of Retesting Lows (finance.yahoo.com)
-- Metaplanet Backs Nudge, Plans Visa Card With Bitcoin Rewards (coinmarketcap.com)
-- $8 Billion in Bitcoin Trades and Buyers Are Back to Square One Bitcoinist.com (bitcoinist.com)
-- Binance Market Update AI Stocks Edge Higher Premarket as Bitcoin Slips Back to $48K Binance News on Binance Square (www.binance.com)
+- Bitcoin Rebound Gains Strength, but Retest Risk Persists (coinmarketcap.com)
+- Users Question Exchange Security After North Korea’s $6.95B Crypto Theft (coinmarketcap.com)
+- Brasil Bitcoin suspends platform access as suspected losses top $6.5m (coinmarketcap.com)
+- Brasil Bitcoin suspends access over suspected $6.5m loss (crypto.news)
+- Glassnode says US spot buyers are absorbing Bitcoin's pullback (cryptobriefing.com)
+- Global Bonds Sell Off Ahead of FOMC Minutes. Why Isn't Bitcoin Following? (finance.yahoo.com)
+- Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 16:48 | 48,184 | 67% | 0.00382 |
 | 12-29 15:48 | 48,047 | 67% | 0.00381 |
 | 12-29 14:48 | 48,231 | 67% | 0.00353 |
 | 12-29 13:48 | 48,147 | 69% | 0.00346 |
@@ -53,4 +53,3 @@ None listed.
 | 12-28 19:48 | 48,462 | 69% | 0.00503 |
 | 12-28 18:47 | 48,491 | 71% | 0.00522 |
 | 12-28 17:48 | 48,569 | 71% | 0.00466 |
-| 12-28 16:49 | 48,380 | 71% | 0.00473 |
