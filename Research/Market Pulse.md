@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 05:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,122
-- Crowd sentiment (LunarCrush): 68% (bearish)
-- Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00417
-- Open interest: $272.1B
+- BTC: $48,948
+- Crowd sentiment (LunarCrush): 67% (bearish)
+- Galaxy score: 64
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00450
+- Open interest: $269.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 421 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 422 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Rebounds as ETF Inflows Offset Weak On-Chain Activity (coinmarketcap.com)
-- Spot Bitcoin ETFs Take In $148 Million for Third Day of Inflows (tokenpost.com)
-- Bitcoin Developer Proposes Wallet Standard for BIP-360 Transactions (tokenpost.com)
-- Bitcoin to $30K? Peter Brandt Says a Head-and-Shoulders Top Must Complete First (coinmarketcap.com)
-- Putin signs law imposing up to five years in prison for illegal crypto mining The Block (www.theblock.co)
-- Azerbaijan Crypto Law Bans Bitcoin (BTC) Payments After Final Vote (coinmarketcap.com)
-- Fidelity’s Jurrien Timmer expects Bitcoin to rise with stocks in 2027 (cryptobriefing.com)
-- Putin Makes Illegal Bitcoin (BTC) Mining a Crime, Up to 5 Years in Prison (coinmarketcap.com)
+- Best and Worst Crypto Assets of 2026: Year-to-Date Data on Winners, Losers and the Median Coin (coinmarketcap.com)
+- Bitcoin ETFs draw $449.3m in three days as Fidelity recovers $10b milestone (crypto.news)
+- BlackRock’s IBIT draws $78.11 million as spot Bitcoin ETFs extend inflow streak to three sessions (tokenpost.com)
+- Coinbase hacker spent 19 months preparing for $87.56M exploit, BitOK says (crypto.news)
+- South Korea to allow blockchain trials for banks but excludes stablecoins (crypto.news)
+- Expert Says This is the Final Leg Down for XRP. Here’s What’s Coming (coinmarketcap.com)
+- Why is Bitcoin price recovering today after falling below $48K? (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 06:48 | 48,948 | 67% | 0.00450 |
 | 12-29 05:49 | 49,122 | 68% | 0.00417 |
 | 12-29 04:48 | 49,182 | 68% | 0.00432 |
 | 12-29 03:48 | 49,083 | 69% | 0.00483 |
@@ -53,4 +53,3 @@ None listed.
 | 12-28 09:47 | 48,325 | 71% | 0.00085 |
 | 12-28 08:48 | 48,279 | 71% | 0.00152 |
 | 12-28 07:49 | 47,697 | 72% | 0.00449 |
-| 12-28 06:48 | 48,282 | 72% | 0.00483 |
