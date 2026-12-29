@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-29 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,147
-- Crowd sentiment (LunarCrush): 69% (neutral)
+- BTC: $48,231
+- Crowd sentiment (LunarCrush): 67% (bearish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00346
-- Open interest: $269.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00353
+- Open interest: $272.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 429 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 430 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Slides as AI Security Fears Test Market Nerves (coinmarketcap.com)
-- Bitcoin whale dormant since 2011 moves 119.5 BTC, sends 28.3 BTC to Cumberland DRW (cryptobriefing.com)
-- Bitcoin Miners in Kazakhstan Now Hand Coins to the State in Exchange for Power (coinmarketcap.com)
-- Kazakhstan Launches Bitcoin Mining Project for State Reserve (coinmarketcap.com)
-- Ikotas Labs discloses BunkerBuster Linux kernel flaw that lets IPv6 traffic slip past firewalls (cryptobriefing.com)
-- Suspected theft hits Brasil Bitcoin as over $6M drains from hot wallets across 15 chains (cryptobriefing.com)
-- Bitcoin Rebound Fails to Halt Capital Outflows, Glassnode Says (coinmarketcap.com)
-- Crypto Exchanges Expanded Stock Trading and Payments in 2026 (tokenpost.com)
+- Metaplanet Backs Nudge, Plans Visa Card With Bitcoin Rewards (coinmarketcap.com)
+- $8 Billion in Bitcoin Trades and Buyers Are Back to Square One Bitcoinist.com (bitcoinist.com)
+- Bitcoin ETFs See $147.8M Inflows as BTC Struggles Below $50K (coinmarketcap.com)
+- Bitcoin Rebound Fails to Shift Whale Short Positions (coinmarketcap.com)
+- TradFi News 10-Year Treasury Yield Heads for First Year-End Above 5% Since 2001 Binance News on Binance Square (www.binance.com)
+- Is Buying the Bitcoin Dip a Myth? VanEck Ran the Numbers on Five Crashes (finance.yahoo.com)
+- Crypto News ZEC Leads Crypto Rebound With 5% Gain as Asian Chip Stocks Rally; Bitcoin Nears $49,200 Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-29 14:48 | 48,231 | 67% | 0.00353 |
 | 12-29 13:48 | 48,147 | 69% | 0.00346 |
 | 12-29 12:48 | 48,292 | 67% | 0.00332 |
 | 12-29 11:48 | 48,355 | 67% | 0.00304 |
@@ -53,4 +53,3 @@ None listed.
 | 12-28 17:48 | 48,569 | 71% | 0.00466 |
 | 12-28 16:49 | 48,380 | 71% | 0.00473 |
 | 12-28 15:48 | 48,607 | 72% | 0.00361 |
-| 12-28 14:48 | 48,408 | 68% | 0.00228 |
