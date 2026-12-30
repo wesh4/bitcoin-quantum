@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,502
+- BTC: $48,399
 - Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00582
-- Open interest: $291.2B
+- Galaxy score: 57
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00496
+- Open interest: $270.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 457 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 458 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Tops $49,000 as Oil Slides and Airlines Advance (coinmarketcap.com)
+- Bitcoin Price Analysis: Panic Selling Has Dried Up, So Why Can’t BTC Break $50K? (cryptopotato.com)
+- Grayscale's Zach Pandl Says BTC Sets Direction but No Longer Picks Winners (coinmarketcap.com)
+- Crypto Market Value Falls 58% From 2025 Peak to $1.8 Trillion (tokenpost.com)
+- Before the bell: Bitcoin's year-end rally never came (finance.yahoo.com)
 - Bitcoin fell 44% in 2026, but a quarter of tokens outperformed as fundamentals shaped returns (tokenpost.com)
-- Bitcoin block weight explains a 38% versus nearly 100% gap (cryptoslate.com)
-- Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? (finance.yahoo.com)
-- Iran’s cabinet gives central bank sole authority over crypto trading (cryptobriefing.com)
-- 26% of tokens beat Bitcoin in 2026, the most in over five years (coinmarketcap.com)
-- 26% of tokens beat Bitcoin in 2026, Grayscale finds (crypto.news)
-- CME lawsuit could force Coinbase to find a new clearinghouse for Bitcoin perpetuals (cryptobriefing.com)
-- Bitcoin’s 20 Millionth Coin Mined in 2026, With 95.9% of 21 Million Issued Binance News on Binance Square (www.binance.com)
+- How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 18:48 | 48,399 | 73% | 0.00496 |
 | 12-30 17:48 | 48,502 | 73% | 0.00582 |
 | 12-30 16:47 | 48,589 | 73% | 0.00643 |
 | 12-30 15:47 | 48,698 | 73% | 0.00763 |
@@ -53,4 +53,3 @@ None listed.
 | 12-29 21:48 | 47,992 | 68% | 0.00392 |
 | 12-29 20:48 | 47,906 | 68% | 0.00445 |
 | 12-29 19:48 | 47,751 | 68% | 0.00459 |
-| 12-29 18:48 | 47,822 | 68% | 0.00482 |
