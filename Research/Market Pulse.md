@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,600
+- BTC: $48,743
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00710
-- Open interest: $293.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00751
+- Open interest: $292.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 450 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 451 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Coinbase Bitcoin Premium Index Records Longest Negative Streak at 98 Days (coinmarketcap.com)
-- Bitcoin Buy Orders Could Help BTC Reclaim $50,000, Glassnode Says (cointelegraph.com)
-- US Court Blocks Kalshi and Coinbase Stock Perpetuals (finance.yahoo.com)
-- Can Bitcoin remain secure as its biggest miners shift toward AI in 2027? (coinmarketcap.com)
-- Crypto Exchange Failures and Shutdowns in 2026: BitMEX Closure, Bitget and Binance Hacks, and MiCA Rules (coinmarketcap.com)
-- Kazakhstan's Reserve Takes 10% of Miners' Bitcoin After Power Costs (coinmarketcap.com)
-- Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 (coinmarketcap.com)
+- Bitcoin Eyes $50,000 as Spot Demand Tests Sell Wall (coinmarketcap.com)
+- Spot Bitcoin ETFs head for first annual net outflows even as Wall Street adds more crypto funds (cryptobriefing.com)
+- Bitcoin's 67.6% Crash Was Its Shallowest in Four Cycles, Binance Research Finds (coinmarketcap.com)
+- U.S. Bitcoin ETFs Recorded About $7 Billion in Net Outflows in 2026 (tokenpost.com)
+- The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits (decrypt.co)
+- Three ways crypto could deepen its ties with Wall Street in 2027 (coinmarketcap.com)
+- Three Ways Crypto May Deepen Its Ties With Wall Street In 2027 (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 11:48 | 48,743 | 72% | 0.00751 |
 | 12-30 10:47 | 48,600 | 72% | 0.00710 |
 | 12-30 09:48 | 48,651 | 72% | 0.00589 |
 | 12-30 08:47 | 48,685 | 72% | 0.00538 |
@@ -52,4 +53,3 @@ None listed.
 | 12-29 14:48 | 48,231 | 67% | 0.00353 |
 | 12-29 13:48 | 48,147 | 69% | 0.00346 |
 | 12-29 12:48 | 48,292 | 67% | 0.00332 |
-| 12-29 11:48 | 48,355 | 67% | 0.00304 |
