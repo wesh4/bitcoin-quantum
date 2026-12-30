@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,685
+- BTC: $48,651
 - Crowd sentiment (LunarCrush): 72% (bullish)
-- Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00538
-- Open interest: $300.8B
+- Galaxy score: 66
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00589
+- Open interest: $297.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 448 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 449 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Crypto Exchange Failures and Shutdowns in 2026: BitMEX Closure, Bitget and Binance Hacks, and MiCA Rules (coinmarketcap.com)
+- Kazakhstan's Reserve Takes 10% of Miners' Bitcoin After Power Costs (coinmarketcap.com)
+- Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 (coinmarketcap.com)
+- Bitcoin Price Must Clear $50,000 With 234,000 BTC Hitting Binance in December (coinmarketcap.com)
+- Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama (www.tradingview.com)
+- Coinbase Exec Finds 20,700 More BTC Tied to Satoshi Nakamoto (news.bitcoin.com)
+- Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? (coinmarketcap.com)
 - MARA questions 117,000 BTC whale accumulation as quantum wallet migrations accelerate (crypto.news)
-- Bitcoin Meets Heavy Selling Near $51,000 as ETF Flows Recover (coinmarketcap.com)
-- FOMC Minutes Today: Why Bitcoin Traders Face a Key Fed Rate Test (coinmarketcap.com)
-- Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m (crypto.news)
-- Coinbase Bitcoin Premium Hits Record 98-Day Negative Streak (coinmarketcap.com)
-- Bukele Rival Vows to Sell All 7,880 El Salvador Bitcoin (BTC) (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 09:48 | 48,651 | 72% | 0.00589 |
 | 12-30 08:47 | 48,685 | 72% | 0.00538 |
 | 12-30 07:49 | 48,623 | 71% | 0.00538 |
 | 12-30 06:48 | 48,586 | 71% | 0.00467 |
@@ -51,4 +54,3 @@ None listed.
 | 12-29 12:48 | 48,292 | 67% | 0.00332 |
 | 12-29 11:48 | 48,355 | 67% | 0.00304 |
 | 12-29 10:48 | 48,226 | 67% | 0.00297 |
-| 12-29 09:48 | 48,626 | 67% | 0.00263 |
