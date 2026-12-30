@@ -3,25 +3,19 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 19:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,338
+- BTC: $48,229
 - Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00398
-- Open interest: $267.9B
+- Galaxy score: 55
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00396
+- Open interest: $267.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 51% of 459 hours (+0.6 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 460 hours (+0.7 SE from a coin flip).
 
 ## Headlines
-- Binance Research's 2026 review finds a new kind of Bitcoin cycle (finance.yahoo.com)
-- Ethereum Researcher Reports Progress in AI Cryptanalysis (cointelegraph.com)
-- Ethereum researcher claims AI advance that could weaken crypto wallet security (coinmarketcap.com)
-- Bitcoin Price Holds Near $48,600 With $49,300 the Line XS.com Says to Watch (coinmarketcap.com)
-- Bitcoin Tops $49,000 as Oil Slides and Airlines Advance (coinmarketcap.com)
-- Bitcoin price slips below $50K as 2022 pattern returns (crypto.news)
-- Bitcoin price struggles below $50K as analyst spots a late 2022 pattern (coinmarketcap.com)
+None this hour.
 
 ## Upcoming events
 None listed.
@@ -29,6 +23,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 20:47 | 48,229 | 73% | 0.00396 |
 | 12-30 19:49 | 48,338 | 73% | 0.00398 |
 | 12-30 18:48 | 48,399 | 73% | 0.00496 |
 | 12-30 17:48 | 48,502 | 73% | 0.00582 |
@@ -52,4 +47,3 @@ None listed.
 | 12-29 23:48 | 48,041 | 68% | 0.00222 |
 | 12-29 22:48 | 48,107 | 68% | 0.00353 |
 | 12-29 21:48 | 47,992 | 68% | 0.00392 |
-| 12-29 20:48 | 47,906 | 68% | 0.00445 |
