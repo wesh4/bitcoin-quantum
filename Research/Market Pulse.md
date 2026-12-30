@@ -3,31 +3,36 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,586
+- BTC: $48,623
 - Crowd sentiment (LunarCrush): 71% (neutral)
 - Galaxy score: 60
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00467
-- Open interest: $296.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00538
+- Open interest: $298.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 446 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 447 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Meets Heavy Selling Near $51,000 as ETF Flows Recover (coinmarketcap.com)
+- Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m (crypto.news)
+- Coinbase Bitcoin Premium Hits Record 98-Day Negative Streak (coinmarketcap.com)
+- Bukele Rival Vows to Sell All 7,880 El Salvador Bitcoin (BTC) (coinmarketcap.com)
+- Metaplanet reduces capital to ¥1 as shareholders approve ¥55.6B restructuring (coinmarketcap.com)
 - Bitcoin Demand in U.S. Stays Weak as Coinbase Discount Hits Record (coinmarketcap.com)
-- Coinbase director’s Bitcoin ledger links 1.117M BTC to Satoshi Nakamoto (crypto.news)
-- Bithumb USDT market to launch with zero fees and 170 USDT daily rewards (coinmarketcap.com)
-- Bitcoin price predictions for 2027 (www.cnbc.com)
-- Bitcoin Rebounds Below $50,000 as Fed Minutes Loom (coinmarketcap.com)
-- Here’s what happened in crypto today (coinmarketcap.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act comes into effect (18 January 2027)
+- South Korea’s tokenized securities framework takes effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Bitcoin Halving Scheduled (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 07:49 | 48,623 | 71% | 0.00538 |
 | 12-30 06:48 | 48,586 | 71% | 0.00467 |
 | 12-30 05:48 | 48,572 | 70% | 0.00387 |
 | 12-30 04:48 | 47,892 | 69% | 0.00259 |
@@ -51,4 +56,3 @@ None listed.
 | 12-29 10:48 | 48,226 | 67% | 0.00297 |
 | 12-29 09:48 | 48,626 | 67% | 0.00263 |
 | 12-29 08:48 | 48,701 | 67% | 0.00356 |
-| 12-29 07:48 | 48,674 | 67% | 0.00411 |
