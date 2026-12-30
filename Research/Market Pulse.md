@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-29 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 00:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,041
+- BTC: $48,136
 - Crowd sentiment (LunarCrush): 68% (bearish)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00222
-- Open interest: $271.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00181
+- Open interest: $271.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 439 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 440 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Strategy's Bitcoin Holdings per Share Fall 5% Despite Purchases (tokenpost.com)
+- Satoshi Index 24-Hour Top Crypto Traders on Hyperliquid, Lighter, dYdX and Pacifica Are 95% Short on Bitcoin, While 7-Day Group Is 80% Long (tokenpost.com)
 - Strategy Prioritizes Preferred Buybacks Over Bitcoin in $1.61 Billion Raise (coinmarketcap.com)
 - BlackRock’s IBIT options near half of Bitcoin options open interest, Glassnode says (cryptobriefing.com)
 - Why Strategy’s Bitcoin Exposure per Share Fell 5% (cointelegraph.com)
 - Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5% (coinmarketcap.com)
 - Buybacks and privacy lifted Hyperliquid, Pump.fun, Zcash and Monero in 2026 (cryptobriefing.com)
-- Bitcoin outlook for 2027 faces Wall Street liquidity risk (crypto.news)
-- Bitcoin outlook for 2027 faces a risk from an unlikely corner of Wall Street (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 00:49 | 48,136 | 68% | 0.00181 |
 | 12-29 23:48 | 48,041 | 68% | 0.00222 |
 | 12-29 22:48 | 48,107 | 68% | 0.00353 |
 | 12-29 21:48 | 47,992 | 68% | 0.00392 |
@@ -52,4 +53,3 @@ None listed.
 | 12-29 03:48 | 49,083 | 69% | 0.00483 |
 | 12-29 02:49 | 48,859 | 69% | 0.00328 |
 | 12-29 01:48 | 48,992 | 70% | 0.00286 |
-| 12-29 00:48 | 48,961 | 70% | 0.00245 |
