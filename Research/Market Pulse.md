@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,670
+- BTC: $48,687
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00789
-- Open interest: $290.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00813
+- Open interest: $288.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 452 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 453 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Bitcoin tests $51,000 resistance as US spot ETFs draw inflows (tokenpost.com)
-- Bitcoin (BTC) Price Faces $49,500 Hurdle on the Road to $100,000 (coinmarketcap.com)
-- Bitcoin long accounts rise 2.95 percentage points as position value share edges up (tokenpost.com)
-- US Spot Bitcoin ETFs Face First Annual Outflow as Withdrawals Top $7B (coinmarketcap.com)
-- Binance Stablecoin Reserves Record $1.9B in December Inflows as Bitcoin Nears $50K Again (coinmarketcap.com)
-- Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve (finance.yahoo.com)
-- From $1.5 Million to $2.7 Trillion: How Crypto Evolved Into a Global Financial Powerhouse (finance.yahoo.com)
-- Key facts: Bitcoin 85% returned; Kazakhstan's 10% reserve share starts; Mt. Gox shifts 34,358 BTC (www.tradingview.com)
+- Riot Platforms extends $573 million bridge loan maturity to February 2027 (cryptobriefing.com)
+- Crypto News 21Shares Closes Nine of 15 U.S. Crypto ETFs Holding $29 Million as Its Bitcoin Fund Tops $1 Billion Binance News on Binance Square (www.binance.com)
+- Satoshi Nakamoto’s Hidden $1 Billion in Bitcoin Uncovered as Adam Back Predicts His Return (finance.yahoo.com)
+- Global liquidity radar: Exchanges post 10,314 BTC net outflow as Asia, U.S. volumes fall (tokenpost.com)
+- Bitcoin Dips as $225M in Crypto Positions Are Liquidated Ahead of Fed Minutes (coinmarketcap.com)
+- Bitcoin Survives 'Going to Zero' Fears as Strategist Calls the Bottom (news.bitcoin.com)
+- Satoshi Nakamoto May Own 20,800 More BTC Than Previously Thought (cryptopotato.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 13:48 | 48,687 | 72% | 0.00813 |
 | 12-30 12:48 | 48,670 | 72% | 0.00789 |
 | 12-30 11:48 | 48,743 | 72% | 0.00751 |
 | 12-30 10:47 | 48,600 | 72% | 0.00710 |
@@ -53,4 +53,3 @@ None listed.
 | 12-29 16:48 | 48,184 | 67% | 0.00382 |
 | 12-29 15:48 | 48,047 | 67% | 0.00381 |
 | 12-29 14:48 | 48,231 | 67% | 0.00353 |
-| 12-29 13:48 | 48,147 | 69% | 0.00346 |
