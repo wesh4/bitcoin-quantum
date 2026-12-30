@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,743
-- Crowd sentiment (LunarCrush): 72% (bullish)
-- Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00532
-- Open interest: $275.1B
+- BTC: $49,912
+- Crowd sentiment (LunarCrush): 73% (bullish)
+- Galaxy score: 63
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00539
+- Open interest: $277.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 462 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 463 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Fed Minutes Signal Higher-for-Longer Rates as Inflation Stalls (coinmarketcap.com)
-- Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market The Block (www.theblock.co)
-- Bitcoin developers reportedly near rough consensus on quantum-safe upgrade, drafts due by February (cryptobriefing.com)
-- Researcher Publishes Patoshi Block List, Estimates More Than 1.12 Million BTC in Unspent Rewards Binance News on Binance Square (www.binance.com)
-- Major crypto ETF issuer is closing most of its U.S. funds (finance.yahoo.com)
-- Fed Minutes Signal Potential for Larger Rate Hikes (cointelegraph.com)
-- Fed officials float larger rate hikes as inflation progress stalls (coinmarketcap.com)
-- Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult (cryptoslate.com)
+- Bitcoin Nears $50,000 After Late Buying Triggers Short Covering (coinmarketcap.com)
+- US Agencies Name Cryptography at Risk From AI Advances (cointelegraph.com)
+- US agencies name cryptographic algorithms at risk from AI advances (coinmarketcap.com)
+- AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT (finance.yahoo.com)
+- How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply? (finance.yahoo.com)
+- Goldman Sachs says Bitcoin shows signs of a late-stage bear market (cryptobriefing.com)
+- Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 23:48 | 49,912 | 73% | 0.00539 |
 | 12-30 22:48 | 49,743 | 72% | 0.00532 |
 | 12-30 21:48 | 48,964 | 72% | 0.00398 |
 | 12-30 20:47 | 48,229 | 73% | 0.00396 |
@@ -53,4 +53,3 @@ None listed.
 | 12-30 02:48 | 48,105 | 69% | 0.00167 |
 | 12-30 01:49 | 48,224 | 69% | 0.00173 |
 | 12-30 00:49 | 48,136 | 68% | 0.00181 |
-| 12-29 23:48 | 48,041 | 68% | 0.00222 |
