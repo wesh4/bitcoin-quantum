@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,651
+- BTC: $48,600
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00589
-- Open interest: $297.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00710
+- Open interest: $293.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 449 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 450 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Coinbase Bitcoin Premium Index Records Longest Negative Streak at 98 Days (coinmarketcap.com)
+- Bitcoin Buy Orders Could Help BTC Reclaim $50,000, Glassnode Says (cointelegraph.com)
+- US Court Blocks Kalshi and Coinbase Stock Perpetuals (finance.yahoo.com)
+- Can Bitcoin remain secure as its biggest miners shift toward AI in 2027? (coinmarketcap.com)
 - Crypto Exchange Failures and Shutdowns in 2026: BitMEX Closure, Bitget and Binance Hacks, and MiCA Rules (coinmarketcap.com)
 - Kazakhstan's Reserve Takes 10% of Miners' Bitcoin After Power Costs (coinmarketcap.com)
 - Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027 (coinmarketcap.com)
-- Bitcoin Price Must Clear $50,000 With 234,000 BTC Hitting Binance in December (coinmarketcap.com)
-- Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama (www.tradingview.com)
-- Coinbase Exec Finds 20,700 More BTC Tied to Satoshi Nakamoto (news.bitcoin.com)
-- Tokyo CPI Jumps Again: Is Bitcoin Facing a BOJ Shock in January? (coinmarketcap.com)
-- MARA questions 117,000 BTC whale accumulation as quantum wallet migrations accelerate (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 10:47 | 48,600 | 72% | 0.00710 |
 | 12-30 09:48 | 48,651 | 72% | 0.00589 |
 | 12-30 08:47 | 48,685 | 72% | 0.00538 |
 | 12-30 07:49 | 48,623 | 71% | 0.00538 |
@@ -53,4 +53,3 @@ None listed.
 | 12-29 13:48 | 48,147 | 69% | 0.00346 |
 | 12-29 12:48 | 48,292 | 67% | 0.00332 |
 | 12-29 11:48 | 48,355 | 67% | 0.00304 |
-| 12-29 10:48 | 48,226 | 67% | 0.00297 |
