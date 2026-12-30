@@ -3,19 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 20:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,229
-- Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 55
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00396
-- Open interest: $267.8B
+- BTC: $48,964
+- Crowd sentiment (LunarCrush): 72% (bullish)
+- Galaxy score: 56
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00398
+- Open interest: $269.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 460 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 461 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-None this hour.
+- Coinbase director reveals Satoshi's real net worth (finance.yahoo.com)
+- Adam Back wants Bitcoin backup signatures to cost one byte until needed (cryptobriefing.com)
+- 21Shares Pulls the Plug on Three More Crypto ETFs With Combined $16.14 Million AUM (coinmarketcap.com)
+- Waystone authors make stronger cryptography optional in Bitcoin upgrade draft (cryptobriefing.com)
+- A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains (cryptoslate.com)
+- James Talarico joins Senate Banking after Bitcoin vote (crypto.news)
+- James Talarico joins Senate Banking Committee after backing Texas Bitcoin reserve (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -23,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 21:48 | 48,964 | 72% | 0.00398 |
 | 12-30 20:47 | 48,229 | 73% | 0.00396 |
 | 12-30 19:49 | 48,338 | 73% | 0.00398 |
 | 12-30 18:48 | 48,399 | 73% | 0.00496 |
@@ -46,4 +53,3 @@ None listed.
 | 12-30 00:49 | 48,136 | 68% | 0.00181 |
 | 12-29 23:48 | 48,041 | 68% | 0.00222 |
 | 12-29 22:48 | 48,107 | 68% | 0.00353 |
-| 12-29 21:48 | 47,992 | 68% | 0.00392 |
