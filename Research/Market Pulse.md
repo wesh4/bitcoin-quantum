@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,892
-- Crowd sentiment (LunarCrush): 69% (neutral)
+- BTC: $48,572
+- Crowd sentiment (LunarCrush): 70% (neutral)
 - Galaxy score: 62
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00259
-- Open interest: $271.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00387
+- Open interest: $293.5B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 444 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 445 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Kazakhstan Adds Mined Bitcoin to National Crypto Reserve (tokenpost.com)
+- Satoshi Nakamoto’s Bitcoin Fortune May Be $1B Bigger Than Estimated, Coinbase Exec Says (www.tradingview.com)
+- Russia Turns Up the Heat on Crypto Miners With New Criminal Penalties (cryptopotato.com)
+- Matthew Sigel Sees a Bitcoin Rally if a Quantum Upgrade Plan Lands Next Month (coinmarketcap.com)
 - Which US Crypto Rules Can the New Congress Undo in 2027? Bitcoinist.com (bitcoinist.com)
 - Coinbase’s Conor Grogan says 20,800 more Bitcoin may belong to Satoshi Nakamoto (cryptobriefing.com)
 - Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back? (www.tradingview.com)
-- YZi Labs buys $1.4 million in BNB Standard shares, lifting stake to almost 21% (cryptobriefing.com)
-- Kazakhstan Is Building a National Bitcoin Reserve Without Buying Bitcoin (coinmarketcap.com)
-- Venezuela Ends Large Wealth Tax, Requires Some Taxpayers to Report Bitcoin and Stablecoins Binance News on Binance Square (www.binance.com)
-- Venezuela Ends Large Wealth Tax, Requires Some Taxpayers to Report Bitcoin and Stablecoins (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 05:48 | 48,572 | 70% | 0.00387 |
 | 12-30 04:48 | 47,892 | 69% | 0.00259 |
 | 12-30 03:47 | 48,087 | 70% | 0.00300 |
 | 12-30 02:48 | 48,105 | 69% | 0.00167 |
@@ -52,4 +53,3 @@ None listed.
 | 12-29 08:48 | 48,701 | 67% | 0.00356 |
 | 12-29 07:48 | 48,674 | 67% | 0.00411 |
 | 12-29 06:48 | 48,948 | 67% | 0.00450 |
-| 12-29 05:49 | 49,122 | 68% | 0.00417 |
