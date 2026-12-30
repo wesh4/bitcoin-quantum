@@ -3,35 +3,32 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 07:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 08:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,623
-- Crowd sentiment (LunarCrush): 71% (neutral)
-- Galaxy score: 60
+- BTC: $48,685
+- Crowd sentiment (LunarCrush): 72% (bullish)
+- Galaxy score: 56
 - Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00538
-- Open interest: $298.1B
+- Open interest: $300.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 447 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 448 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- MARA questions 117,000 BTC whale accumulation as quantum wallet migrations accelerate (crypto.news)
 - Bitcoin Meets Heavy Selling Near $51,000 as ETF Flows Recover (coinmarketcap.com)
+- FOMC Minutes Today: Why Bitcoin Traders Face a Key Fed Rate Test (coinmarketcap.com)
 - Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m (crypto.news)
 - Coinbase Bitcoin Premium Hits Record 98-Day Negative Streak (coinmarketcap.com)
 - Bukele Rival Vows to Sell All 7,880 El Salvador Bitcoin (BTC) (coinmarketcap.com)
-- Metaplanet reduces capital to ¥1 as shareholders approve ¥55.6B restructuring (coinmarketcap.com)
-- Bitcoin Demand in U.S. Stays Weak as Coinbase Discount Hits Record (coinmarketcap.com)
 
 ## Upcoming events
-- GENIUS Act comes into effect (18 January 2027)
-- South Korea’s tokenized securities framework takes effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Bitcoin Halving Scheduled (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 08:47 | 48,685 | 72% | 0.00538 |
 | 12-30 07:49 | 48,623 | 71% | 0.00538 |
 | 12-30 06:48 | 48,586 | 71% | 0.00467 |
 | 12-30 05:48 | 48,572 | 70% | 0.00387 |
@@ -55,4 +52,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 52% of 447 hour
 | 12-29 11:48 | 48,355 | 67% | 0.00304 |
 | 12-29 10:48 | 48,226 | 67% | 0.00297 |
 | 12-29 09:48 | 48,626 | 67% | 0.00263 |
-| 12-29 08:48 | 48,701 | 67% | 0.00356 |
