@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,743
+- BTC: $48,670
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00751
-- Open interest: $292.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00789
+- Open interest: $290.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 451 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 452 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Eyes $50,000 as Spot Demand Tests Sell Wall (coinmarketcap.com)
-- Spot Bitcoin ETFs head for first annual net outflows even as Wall Street adds more crypto funds (cryptobriefing.com)
-- Bitcoin's 67.6% Crash Was Its Shallowest in Four Cycles, Binance Research Finds (coinmarketcap.com)
-- U.S. Bitcoin ETFs Recorded About $7 Billion in Net Outflows in 2026 (tokenpost.com)
-- The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits (decrypt.co)
-- Three ways crypto could deepen its ties with Wall Street in 2027 (coinmarketcap.com)
-- Three Ways Crypto May Deepen Its Ties With Wall Street In 2027 (cointelegraph.com)
+- Bitcoin tests $51,000 resistance as US spot ETFs draw inflows (tokenpost.com)
+- Bitcoin (BTC) Price Faces $49,500 Hurdle on the Road to $100,000 (coinmarketcap.com)
+- Bitcoin long accounts rise 2.95 percentage points as position value share edges up (tokenpost.com)
+- US Spot Bitcoin ETFs Face First Annual Outflow as Withdrawals Top $7B (coinmarketcap.com)
+- Binance Stablecoin Reserves Record $1.9B in December Inflows as Bitcoin Nears $50K Again (coinmarketcap.com)
+- Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve (finance.yahoo.com)
+- From $1.5 Million to $2.7 Trillion: How Crypto Evolved Into a Global Financial Powerhouse (finance.yahoo.com)
+- Key facts: Bitcoin 85% returned; Kazakhstan's 10% reserve share starts; Mt. Gox shifts 34,358 BTC (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 12:48 | 48,670 | 72% | 0.00789 |
 | 12-30 11:48 | 48,743 | 72% | 0.00751 |
 | 12-30 10:47 | 48,600 | 72% | 0.00710 |
 | 12-30 09:48 | 48,651 | 72% | 0.00589 |
@@ -52,4 +54,3 @@ None listed.
 | 12-29 15:48 | 48,047 | 67% | 0.00381 |
 | 12-29 14:48 | 48,231 | 67% | 0.00353 |
 | 12-29 13:48 | 48,147 | 69% | 0.00346 |
-| 12-29 12:48 | 48,292 | 67% | 0.00332 |
