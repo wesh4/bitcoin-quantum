@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 15:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,917
+- BTC: $48,698
 - Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00780
-- Open interest: $292.7B
+- Galaxy score: 66
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00763
+- Open interest: $291.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 454 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 455 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Metaplanet plans Bitcoin rewards card with Nudge (www.coinspeaker.com)
-- Bitcoin to $2.86M? Tech Boss Outlines $60T Scenario as Kazakhstan Builds National Reserve (finance.yahoo.com)
-- If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown (finance.yahoo.com)
-- Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes (www.investopedia.com)
-- Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity (finance.yahoo.com)
-- Binance Market Update US Futures Edge Higher, Bitcoin Recovers $48K Ahead of Fed Minutes Binance News on Binance Square (www.binance.com)
-- Riot Platforms extends $573 million bridge loan maturity to February 2027 (cryptobriefing.com)
-- Crypto News 21Shares Closes Nine of 15 U.S. Crypto ETFs Holding $29 Million as Its Bitcoin Fund Tops $1 Billion Binance News on Binance Square (www.binance.com)
+- Big in Japan, Absent from Trial: GMO Internet Seeks Half a Billion in Damages But CEO Refuses Court Appearance (finance.yahoo.com)
+- Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth (news.bitcoin.com)
+- Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True? (finance.yahoo.com)
+- Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says (www.tradingview.com)
+- Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says (www.theblock.co)
+- Minnesota's Bitcoin (BTC) ATMs Must Vanish From Public View by December 31 (coinmarketcap.com)
+- Abraxas Capital withdraws $142m in Bitcoin from Kraken and Binance (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 15:47 | 48,698 | 73% | 0.00763 |
 | 12-30 14:48 | 48,917 | 73% | 0.00780 |
 | 12-30 13:48 | 48,687 | 72% | 0.00813 |
 | 12-30 12:48 | 48,670 | 72% | 0.00789 |
@@ -53,4 +53,3 @@ None listed.
 | 12-29 18:48 | 47,822 | 68% | 0.00482 |
 | 12-29 17:48 | 48,052 | 68% | 0.00492 |
 | 12-29 16:48 | 48,184 | 67% | 0.00382 |
-| 12-29 15:48 | 48,047 | 67% | 0.00381 |
