@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 19:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,399
+- BTC: $48,338
 - Crowd sentiment (LunarCrush): 73% (bullish)
 - Galaxy score: 57
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00496
-- Open interest: $270.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00398
+- Open interest: $267.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 458 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 51% of 459 hours (+0.6 SE from a coin flip).
 
 ## Headlines
+- Binance Research's 2026 review finds a new kind of Bitcoin cycle (finance.yahoo.com)
+- Ethereum Researcher Reports Progress in AI Cryptanalysis (cointelegraph.com)
+- Ethereum researcher claims AI advance that could weaken crypto wallet security (coinmarketcap.com)
+- Bitcoin Price Holds Near $48,600 With $49,300 the Line XS.com Says to Watch (coinmarketcap.com)
 - Bitcoin Tops $49,000 as Oil Slides and Airlines Advance (coinmarketcap.com)
-- Bitcoin Price Analysis: Panic Selling Has Dried Up, So Why Can’t BTC Break $50K? (cryptopotato.com)
-- Grayscale's Zach Pandl Says BTC Sets Direction but No Longer Picks Winners (coinmarketcap.com)
-- Crypto Market Value Falls 58% From 2025 Peak to $1.8 Trillion (tokenpost.com)
-- Before the bell: Bitcoin's year-end rally never came (finance.yahoo.com)
-- Bitcoin fell 44% in 2026, but a quarter of tokens outperformed as fundamentals shaped returns (tokenpost.com)
-- How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal (finance.yahoo.com)
+- Bitcoin price slips below $50K as 2022 pattern returns (crypto.news)
+- Bitcoin price struggles below $50K as analyst spots a late 2022 pattern (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 19:49 | 48,338 | 73% | 0.00398 |
 | 12-30 18:48 | 48,399 | 73% | 0.00496 |
 | 12-30 17:48 | 48,502 | 73% | 0.00582 |
 | 12-30 16:47 | 48,589 | 73% | 0.00643 |
@@ -52,4 +53,3 @@ None listed.
 | 12-29 22:48 | 48,107 | 68% | 0.00353 |
 | 12-29 21:48 | 47,992 | 68% | 0.00392 |
 | 12-29 20:48 | 47,906 | 68% | 0.00445 |
-| 12-29 19:48 | 47,751 | 68% | 0.00459 |
