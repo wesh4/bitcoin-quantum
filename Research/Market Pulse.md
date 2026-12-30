@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-30 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,964
+- BTC: $49,743
 - Crowd sentiment (LunarCrush): 72% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00398
-- Open interest: $269.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00532
+- Open interest: $275.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 461 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 462 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Coinbase director reveals Satoshi's real net worth (finance.yahoo.com)
-- Adam Back wants Bitcoin backup signatures to cost one byte until needed (cryptobriefing.com)
-- 21Shares Pulls the Plug on Three More Crypto ETFs With Combined $16.14 Million AUM (coinmarketcap.com)
-- Waystone authors make stronger cryptography optional in Bitcoin upgrade draft (cryptobriefing.com)
-- A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains (cryptoslate.com)
-- James Talarico joins Senate Banking after Bitcoin vote (crypto.news)
-- James Talarico joins Senate Banking Committee after backing Texas Bitcoin reserve (coinmarketcap.com)
+- Fed Minutes Signal Higher-for-Longer Rates as Inflation Stalls (coinmarketcap.com)
+- Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market The Block (www.theblock.co)
+- Bitcoin developers reportedly near rough consensus on quantum-safe upgrade, drafts due by February (cryptobriefing.com)
+- Researcher Publishes Patoshi Block List, Estimates More Than 1.12 Million BTC in Unspent Rewards Binance News on Binance Square (www.binance.com)
+- Major crypto ETF issuer is closing most of its U.S. funds (finance.yahoo.com)
+- Fed Minutes Signal Potential for Larger Rate Hikes (cointelegraph.com)
+- Fed officials float larger rate hikes as inflation progress stalls (coinmarketcap.com)
+- Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult (cryptoslate.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-30 22:48 | 49,743 | 72% | 0.00532 |
 | 12-30 21:48 | 48,964 | 72% | 0.00398 |
 | 12-30 20:47 | 48,229 | 73% | 0.00396 |
 | 12-30 19:49 | 48,338 | 73% | 0.00398 |
@@ -52,4 +54,3 @@ None listed.
 | 12-30 01:49 | 48,224 | 69% | 0.00173 |
 | 12-30 00:49 | 48,136 | 68% | 0.00181 |
 | 12-29 23:48 | 48,041 | 68% | 0.00222 |
-| 12-29 22:48 | 48,107 | 68% | 0.00353 |
