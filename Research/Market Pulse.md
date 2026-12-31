@@ -3,16 +3,16 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,614
+- BTC: $49,235
 - Crowd sentiment (LunarCrush): 77% (bullish)
 - Galaxy score: 71
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00013
-- Open interest: $283.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00007
+- Open interest: $278.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 486 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 487 hours (+0.9 SE from a coin flip).
 
 ## Headlines
 - Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026 CNN Business (edition.cnn.com)
@@ -22,7 +22,6 @@ Next-hour BTC moved the way above/below-median sentiment pointed 52% of 486 hour
 - Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle (finance.yahoo.com)
 - Siebert analyst forecasts Strategy could hold 1.04 million Bitcoin by Q3 2027 (cryptobriefing.com)
 - Russia’s crypto tax law puts exchanges on the hook in 2028 (crypto.news)
-- Bitcoin’s quantum upgrade could leave your coins exactly where they are (cryptoslate.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 23:48 | 49,235 | 77% | -0.00007 |
 | 12-31 22:48 | 49,614 | 77% | 0.00013 |
 | 12-31 21:48 | 49,387 | 77% | 0.00126 |
 | 12-31 20:48 | 49,183 | 77% | 0.00129 |
@@ -53,4 +53,3 @@ None listed.
 | 12-31 02:48 | 50,911 | 73% | 0.00825 |
 | 12-31 01:48 | 50,746 | 73% | 0.00700 |
 | 12-31 00:48 | 50,835 | 73% | 0.00620 |
-| 12-30 23:48 | 49,912 | 73% | 0.00539 |
