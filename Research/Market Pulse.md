@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,911
+- BTC: $51,004
 - Crowd sentiment (LunarCrush): 73% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00825
-- Open interest: $285.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00854
+- Open interest: $288.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 466 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 467 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Tops $51,500 as Short Sellers Face $350 Million Wipeout (coinmarketcap.com)
+- Bitcoin Rebounds Above $50,000 as Short Sellers Lose $600 Million Binance News on Binance Square (www.binance.com)
+- Crypto hack losses hit record high in 2026 with overall theft at $10 billion (www.cnbc.com)
+- Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security (www.tradingview.com)
+- Bitcoin Just Recovered Above $50,000. Here’s Why (finance.yahoo.com)
 - Bitcoin Holder Converted at Least 9,500 BTC Into Ether (tokenpost.com)
 - Bitcoin retests $51,000 as $320 million in shorts liquidated in four hours (cryptobriefing.com)
 - Coin Bureau warns Bitcoin is vulnerable to an AI market downturn (tokenpost.com)
-- Bitcoin briefly tops $51K as $350M in shorts liquidated (cointelegraph.com)
-- Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (www.tradingview.com)
-- Bitcoin Price Prediction 2027: How High Could BTC Rise From $51,000? (coinmarketcap.com)
-- Bitcoin Rebounds Above $50,000 as Developers Near Security Agreement Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 03:48 | 51,004 | 73% | 0.00854 |
 | 12-31 02:48 | 50,911 | 73% | 0.00825 |
 | 12-31 01:48 | 50,746 | 73% | 0.00700 |
 | 12-31 00:48 | 50,835 | 73% | 0.00620 |
@@ -52,4 +54,3 @@ None listed.
 | 12-30 06:48 | 48,586 | 71% | 0.00467 |
 | 12-30 05:48 | 48,572 | 70% | 0.00387 |
 | 12-30 04:48 | 47,892 | 69% | 0.00259 |
-| 12-30 03:47 | 48,087 | 70% | 0.00300 |
