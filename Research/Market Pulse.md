@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $51,021
+- BTC: $50,980
 - Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 70
 - Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00798
-- Open interest: $307.8B
+- Open interest: $307.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 475 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 476 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Galaxy Research Head Releases satoshi-blocks v1.2 With Updated Satoshi Block Research Model Binance News on Binance Square (www.binance.com)
+- Bitcoin treasury check: 76 of 89 companies below cost as Strategy posts 31.7% loss (tokenpost.com)
+- Five U.S. agencies warn on the math that protects Bitcoin (finance.yahoo.com)
+- Bitcoin Faces Its First Back-to-Back Annual Losses (finance.yahoo.com)
+- Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot (cryptoslate.com)
 - US Agencies Identify Cryptographic Algorithms Requiring Urgent Upgrades as Bitcoin Faces Quantum Security Pressure (coinmarketcap.com)
+- Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing (finance.yahoo.com)
 - Crypto Got More Rules in 2026, and Less Agreement About Them (coinmarketcap.com)
-- Bitcoin developers publish post-quantum upgrade drafts a month ahead of schedule (cryptobriefing.com)
-- Bitcoin just hit a 26-day high (finance.yahoo.com)
-- Russia’s Largest Bank Opens Bitcoin and Ethereum Trading — Is Sberbank Bringing Crypto to the Masses? (finance.yahoo.com)
-- Ethereum Price Eyes $1,800 as Bitcoin and ETH ETF Inflows Return (coinmarketcap.com)
-- 5 Stories That Shaped 2026 Markets, From SpaceX's IPO to Bitcoin's Bust (www.businessinsider.com)
-- Bitcoin Price Tops $51K as Developers Revise Quantum Upgrade (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 12:48 | 50,980 | 75% | 0.00798 |
 | 12-31 11:48 | 51,021 | 75% | 0.00798 |
 | 12-31 10:48 | 50,889 | 75% | 0.00792 |
 | 12-31 09:48 | 50,786 | 75% | 0.00833 |
@@ -53,4 +54,3 @@ None listed.
 | 12-30 15:47 | 48,698 | 73% | 0.00763 |
 | 12-30 14:48 | 48,917 | 73% | 0.00780 |
 | 12-30 13:48 | 48,687 | 72% | 0.00813 |
-| 12-30 12:48 | 48,670 | 72% | 0.00789 |
