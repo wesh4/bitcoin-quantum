@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 16:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,095
+- BTC: $49,151
 - Crowd sentiment (LunarCrush): 76% (bullish)
-- Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00721
-- Open interest: $300.7B
+- Galaxy score: 60
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00600
+- Open interest: $303.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 480 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 481 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Post-quantum encryption gets White House backing (crypto.news)
+- CK Zheng Sees BTC at $150K by End of 2027, Shrugging Off Quantum Fears (coinmarketcap.com)
+- Ethereum Foundation's AI Breakthrough Cracks ECDLP Benchmark (news.bitcoin.com)
+- Can Bitcoin Hold Above $50,000 Going Into 2027? (finance.yahoo.com)
+- Kazakhstan Starts Adding Locally Mined Bitcoin to National Reserve (tokenpost.com)
+- Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024 (finance.yahoo.com)
 - Bitcoin gets some year-end relief after a historically brutal 2026 (finance.yahoo.com)
 - Strategy Soars 5% as Bitcoin Tops $51,000 After US Agencies Say Encryption Assessment “Has Not Changed” (finance.yahoo.com)
-- Bitcoin developers propose quantum-resistant signatures in Waystone drafts (cryptobriefing.com)
-- How AI and Quantum Fears Crashed Bitcoin in 2026 (finance.yahoo.com)
-- Crypto hacks nearly triple in 2026 as losses hit $8.93B (crypto.news)
-- How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026 (finance.yahoo.com)
-- Crypto hacks nearly triple in 2026 as losses hit $8.93 billion (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 17:48 | 49,151 | 76% | 0.00600 |
 | 12-31 16:49 | 49,095 | 76% | 0.00721 |
 | 12-31 15:48 | 50,223 | 76% | 0.00829 |
 | 12-31 14:48 | 50,906 | 76% | 0.00797 |
@@ -52,4 +54,3 @@ None listed.
 | 12-30 20:47 | 48,229 | 73% | 0.00396 |
 | 12-30 19:49 | 48,338 | 73% | 0.00398 |
 | 12-30 18:48 | 48,399 | 73% | 0.00496 |
-| 12-30 17:48 | 48,502 | 73% | 0.00582 |
