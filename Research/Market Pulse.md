@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,257
-- Crowd sentiment (LunarCrush): 76% (bullish)
+- BTC: $49,183
+- Crowd sentiment (LunarCrush): 77% (bullish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00244
-- Open interest: $285.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00129
+- Open interest: $282.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 483 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 484 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Siebert analyst forecasts Strategy could hold 1.04 million Bitcoin by Q3 2027 (cryptobriefing.com)
+- Russia’s crypto tax law puts exchanges on the hook in 2028 (crypto.news)
 - Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide The Block (www.theblock.co)
+- CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path (finance.yahoo.com)
 - CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments (www.tradingview.com)
 - CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments The Block (www.theblock.co)
 - Matt Corallo Says Freezing Lost BTC Would Undermine Its Value Proposition (coinmarketcap.com)
 - Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027. (finance.yahoo.com)
-- Bitcoin Holds Above $50,000 as U.S. Stocks Slip (coinmarketcap.com)
-- Coinbase Bitcoin Premium Stays Negative for 99 Straight Days, but There's a Catch (cryptopotato.com)
-- Coinbase Bitcoin Premium Stays Negative for 99 Straight Days, but There’s a Catch (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 20:48 | 49,183 | 77% | 0.00129 |
 | 12-31 19:48 | 49,257 | 76% | 0.00244 |
 | 12-31 18:48 | 49,047 | 76% | 0.00324 |
 | 12-31 17:48 | 49,151 | 76% | 0.00600 |
@@ -53,4 +54,3 @@ None listed.
 | 12-30 23:48 | 49,912 | 73% | 0.00539 |
 | 12-30 22:48 | 49,743 | 72% | 0.00532 |
 | 12-30 21:48 | 48,964 | 72% | 0.00398 |
-| 12-30 20:47 | 48,229 | 73% | 0.00396 |
