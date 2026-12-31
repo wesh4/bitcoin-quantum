@@ -3,25 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 05:47 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $51,231
-- Crowd sentiment (LunarCrush): 73% (bullish)
+- BTC: $51,169
+- Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00756
-- Open interest: $285.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00757
+- Open interest: $285.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 468 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 469 hours (+1.0 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Dev Defends Waystone After NSA Warning (cointelegraph.com)
+- Bitcoin dev stands by Waystone compromise despite NSA warning (www.tradingview.com)
+- NSA and CISA Urge to Shift From Vulnerable Elliptic Curves (news.bitcoin.com)
 - Bitcoin 5 December 2026 Low: AI, Elliptic Curves and What Is Actually Known About the Sell-Off (coinmarketcap.com)
 - Bitcoin Tops $51,500 as Short Sellers Face $350 Million Wipeout (coinmarketcap.com)
 - Bitcoin Rebounds Above $50,000 as Short Sellers Lose $600 Million Binance News on Binance Square (www.binance.com)
-- Crypto hack losses hit record high in 2026 with overall theft at $10 billion (www.cnbc.com)
-- Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security (www.tradingview.com)
-- Why These 2 Altcoins Beat Bitcoin in 2026 (www.tradingview.com)
-- Bitcoin Just Recovered Above $50,000. Here’s Why (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 05:47 | 51,169 | 74% | 0.00757 |
 | 12-31 04:48 | 51,231 | 73% | 0.00756 |
 | 12-31 03:48 | 51,004 | 73% | 0.00854 |
 | 12-31 02:48 | 50,911 | 73% | 0.00825 |
@@ -52,4 +52,3 @@ None listed.
 | 12-30 08:47 | 48,685 | 72% | 0.00538 |
 | 12-30 07:49 | 48,623 | 71% | 0.00538 |
 | 12-30 06:48 | 48,586 | 71% | 0.00467 |
-| 12-30 05:48 | 48,572 | 70% | 0.00387 |
