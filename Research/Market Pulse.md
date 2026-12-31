@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,889
+- BTC: $51,021
 - Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00792
-- Open interest: $307.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00798
+- Open interest: $307.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 474 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 475 hours (+1.0 SE from a coin flip).
 
 ## Headlines
-- Bitcoin Active Addresses Hit Lowest Since 2019 Over Christmas (cointelegraph.com)
-- Bitcoin active addresses fall 11% in a week to lowest since 2019 (coinmarketcap.com)
-- Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal (www.tradingview.com)
-- Smarter Web Company lifts Bitcoin holdings to 2,130 BTC with $451K purchase (coinmarketcap.com)
-- Bitcoin Price Bounces Back Despite 21 Consecutive Days of MVRV Warnings (coinmarketcap.com)
-- Why Bitcoin Wallet Bitpie Is Shutting Down in 2027 (coinmarketcap.com)
-- Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch (finance.yahoo.com)
+- US Agencies Identify Cryptographic Algorithms Requiring Urgent Upgrades as Bitcoin Faces Quantum Security Pressure (coinmarketcap.com)
+- Crypto Got More Rules in 2026, and Less Agreement About Them (coinmarketcap.com)
+- Bitcoin developers publish post-quantum upgrade drafts a month ahead of schedule (cryptobriefing.com)
+- Bitcoin just hit a 26-day high (finance.yahoo.com)
+- Russia’s Largest Bank Opens Bitcoin and Ethereum Trading — Is Sberbank Bringing Crypto to the Masses? (finance.yahoo.com)
+- Ethereum Price Eyes $1,800 as Bitcoin and ETH ETF Inflows Return (coinmarketcap.com)
+- 5 Stories That Shaped 2026 Markets, From SpaceX's IPO to Bitcoin's Bust (www.businessinsider.com)
+- Bitcoin Price Tops $51K as Developers Revise Quantum Upgrade (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 11:48 | 51,021 | 75% | 0.00798 |
 | 12-31 10:48 | 50,889 | 75% | 0.00792 |
 | 12-31 09:48 | 50,786 | 75% | 0.00833 |
 | 12-31 08:48 | 51,038 | 74% | 0.00795 |
@@ -52,4 +54,3 @@ None listed.
 | 12-30 14:48 | 48,917 | 73% | 0.00780 |
 | 12-30 13:48 | 48,687 | 72% | 0.00813 |
 | 12-30 12:48 | 48,670 | 72% | 0.00789 |
-| 12-30 11:48 | 48,743 | 72% | 0.00751 |
