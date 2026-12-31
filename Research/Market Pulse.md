@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 20:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 21:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,183
+- BTC: $49,387
 - Crowd sentiment (LunarCrush): 77% (bullish)
-- Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00129
-- Open interest: $282.6B
+- Galaxy score: 71
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00126
+- Open interest: $284.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 484 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 485 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (finance.yahoo.com)
+- Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle (finance.yahoo.com)
 - Siebert analyst forecasts Strategy could hold 1.04 million Bitcoin by Q3 2027 (cryptobriefing.com)
 - Russia’s crypto tax law puts exchanges on the hook in 2028 (crypto.news)
+- Bitcoin’s quantum upgrade could leave your coins exactly where they are (cryptoslate.com)
 - Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide The Block (www.theblock.co)
 - CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path (finance.yahoo.com)
 - CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments (www.tradingview.com)
-- CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments The Block (www.theblock.co)
-- Matt Corallo Says Freezing Lost BTC Would Undermine Its Value Proposition (coinmarketcap.com)
-- Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027. (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 21:48 | 49,387 | 77% | 0.00126 |
 | 12-31 20:48 | 49,183 | 77% | 0.00129 |
 | 12-31 19:48 | 49,257 | 76% | 0.00244 |
 | 12-31 18:48 | 49,047 | 76% | 0.00324 |
@@ -53,4 +54,3 @@ None listed.
 | 12-31 00:48 | 50,835 | 73% | 0.00620 |
 | 12-30 23:48 | 49,912 | 73% | 0.00539 |
 | 12-30 22:48 | 49,743 | 72% | 0.00532 |
-| 12-30 21:48 | 48,964 | 72% | 0.00398 |
