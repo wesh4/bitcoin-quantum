@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,980
-- Crowd sentiment (LunarCrush): 75% (bullish)
+- BTC: $50,822
+- Crowd sentiment (LunarCrush): 76% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00798
-- Open interest: $307.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00802
+- Open interest: $310.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 476 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 477 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Galaxy Research Head Releases satoshi-blocks v1.2 With Updated Satoshi Block Research Model Binance News on Binance Square (www.binance.com)
-- Bitcoin treasury check: 76 of 89 companies below cost as Strategy posts 31.7% loss (tokenpost.com)
-- Five U.S. agencies warn on the math that protects Bitcoin (finance.yahoo.com)
-- Bitcoin Faces Its First Back-to-Back Annual Losses (finance.yahoo.com)
-- Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot (cryptoslate.com)
-- US Agencies Identify Cryptographic Algorithms Requiring Urgent Upgrades as Bitcoin Faces Quantum Security Pressure (coinmarketcap.com)
-- Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing (finance.yahoo.com)
-- Crypto Got More Rules in 2026, and Less Agreement About Them (coinmarketcap.com)
+- Polymarket odds of a quantum-resistant Bitcoin upgrade by June 2027 climb to 35% (cryptobriefing.com)
+- Galaxy researcher revises Satoshi Bitcoin mining estimate (crypto.news)
+- Galaxy researcher revises Satoshi block list with 1.12m Bitcoin unspent (coinmarketcap.com)
+- Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin? (cryptopotato.com)
+- Higher Treasury Yields Keep Pressure on Bitcoin, McGlone Says (coinmarketcap.com)
+- Wall Street liquidity radar: Futures positioning favors shorts as prime trading jumps 69.0% (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 13:48 | 50,822 | 76% | 0.00802 |
 | 12-31 12:48 | 50,980 | 75% | 0.00798 |
 | 12-31 11:48 | 51,021 | 75% | 0.00798 |
 | 12-31 10:48 | 50,889 | 75% | 0.00792 |
@@ -53,4 +52,3 @@ None listed.
 | 12-30 16:47 | 48,589 | 73% | 0.00643 |
 | 12-30 15:47 | 48,698 | 73% | 0.00763 |
 | 12-30 14:48 | 48,917 | 73% | 0.00780 |
-| 12-30 13:48 | 48,687 | 72% | 0.00813 |
