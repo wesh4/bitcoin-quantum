@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,746
+- BTC: $50,911
 - Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00700
-- Open interest: $285.6B
+- Galaxy score: 69
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00825
+- Open interest: $285.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 465 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 466 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Holder Converted at Least 9,500 BTC Into Ether (tokenpost.com)
+- Bitcoin retests $51,000 as $320 million in shorts liquidated in four hours (cryptobriefing.com)
+- Coin Bureau warns Bitcoin is vulnerable to an AI market downturn (tokenpost.com)
+- Bitcoin briefly tops $51K as $350M in shorts liquidated (cointelegraph.com)
+- Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (www.tradingview.com)
 - Bitcoin Price Prediction 2027: How High Could BTC Rise From $51,000? (coinmarketcap.com)
 - Bitcoin Rebounds Above $50,000 as Developers Near Security Agreement Binance News on Binance Square (www.binance.com)
-- Bitcoin Rebounds Above $50,000; Ethereum Gains 3.9% as Fear Index Rises to 19 Binance News on Binance Square (www.binance.com)
-- Bitcoin Developers Recast Waystone to Preserve Legacy Signature Option (coinmarketcap.com)
-- Crypto Liquidations Reach $214.4 Million as Short Positions Dominate (tokenpost.com)
-- US Agencies Press Quantum-Safe Shift, Flagging Bitcoin-Linked Cryptography (coinmarketcap.com)
-- Bitcoin Nears $50,000 After Late Buying Triggers Short Covering (coinmarketcap.com)
-- Five U.S. Institutions Flag Cryptographic Algorithms at Risk Amid AI Advances, Urge Faster Migration (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 02:48 | 50,911 | 73% | 0.00825 |
 | 12-31 01:48 | 50,746 | 73% | 0.00700 |
 | 12-31 00:48 | 50,835 | 73% | 0.00620 |
 | 12-30 23:48 | 49,912 | 73% | 0.00539 |
@@ -53,4 +53,3 @@ None listed.
 | 12-30 05:48 | 48,572 | 70% | 0.00387 |
 | 12-30 04:48 | 47,892 | 69% | 0.00259 |
 | 12-30 03:47 | 48,087 | 70% | 0.00300 |
-| 12-30 02:48 | 48,105 | 69% | 0.00167 |
