@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-30 23:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,912
+- BTC: $50,835
 - Crowd sentiment (LunarCrush): 73% (bullish)
-- Galaxy score: 63
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00539
-- Open interest: $277.7B
+- Galaxy score: 58
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00620
+- Open interest: $278.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 463 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 464 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Developers Recast Waystone to Preserve Legacy Signature Option (coinmarketcap.com)
+- Crypto Liquidations Reach $214.4 Million as Short Positions Dominate (tokenpost.com)
+- US Agencies Press Quantum-Safe Shift, Flagging Bitcoin-Linked Cryptography (coinmarketcap.com)
 - Bitcoin Nears $50,000 After Late Buying Triggers Short Covering (coinmarketcap.com)
+- Five U.S. Institutions Flag Cryptographic Algorithms at Risk Amid AI Advances, Urge Faster Migration (www.tradingview.com)
 - US Agencies Name Cryptography at Risk From AI Advances (cointelegraph.com)
 - US agencies name cryptographic algorithms at risk from AI advances (coinmarketcap.com)
 - AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT (finance.yahoo.com)
-- How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply? (finance.yahoo.com)
-- Goldman Sachs says Bitcoin shows signs of a late-stage bear market (cryptobriefing.com)
-- Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 00:48 | 50,835 | 73% | 0.00620 |
 | 12-30 23:48 | 49,912 | 73% | 0.00539 |
 | 12-30 22:48 | 49,743 | 72% | 0.00532 |
 | 12-30 21:48 | 48,964 | 72% | 0.00398 |
@@ -52,4 +54,3 @@ None listed.
 | 12-30 03:47 | 48,087 | 70% | 0.00300 |
 | 12-30 02:48 | 48,105 | 69% | 0.00167 |
 | 12-30 01:49 | 48,224 | 69% | 0.00173 |
-| 12-30 00:49 | 48,136 | 68% | 0.00181 |
