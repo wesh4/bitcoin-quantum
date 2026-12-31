@@ -3,24 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,822
+- BTC: $50,906
 - Crowd sentiment (LunarCrush): 76% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00802
-- Open interest: $310.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00797
+- Open interest: $308.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 477 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 478 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Kazakhstan’s first strategic Bitcoin mining project goes live, feeding state crypto reserve (cryptobriefing.com)
+- Bither Wallet to Shut Down After a Decade as AI-Era Security Costs Rise (coinmarketcap.com)
+- Missing Tax Details Could Block Crypto Trading and Withdrawals for EU Customers (www.financemagnates.com)
+- Bitcoin price could fall to $40K in Q1 2027, CEO warns (crypto.news)
+- Bitcoin could fall to $40K in Q1 2027 despite Wall Street adoption, CEO says (coinmarketcap.com)
+- Stock Market Today: Futures Point to Lower Open for Major Indexes as Year-End Slump Continues; Bitcoin, Oil Prices Surge (www.investopedia.com)
+- Binance Market Update Copper Miners Rally on Trump Tariff, Bitcoin ETFs Draw Inflows Binance News on Binance Square (www.binance.com)
 - Polymarket odds of a quantum-resistant Bitcoin upgrade by June 2027 climb to 35% (cryptobriefing.com)
-- Galaxy researcher revises Satoshi Bitcoin mining estimate (crypto.news)
-- Galaxy researcher revises Satoshi block list with 1.12m Bitcoin unspent (coinmarketcap.com)
-- Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin? (cryptopotato.com)
-- Higher Treasury Yields Keep Pressure on Bitcoin, McGlone Says (coinmarketcap.com)
-- Wall Street liquidity radar: Futures positioning favors shorts as prime trading jumps 69.0% (tokenpost.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 14:48 | 50,906 | 76% | 0.00797 |
 | 12-31 13:48 | 50,822 | 76% | 0.00802 |
 | 12-31 12:48 | 50,980 | 75% | 0.00798 |
 | 12-31 11:48 | 51,021 | 75% | 0.00798 |
@@ -51,4 +54,3 @@ None listed.
 | 12-30 17:48 | 48,502 | 73% | 0.00582 |
 | 12-30 16:47 | 48,589 | 73% | 0.00643 |
 | 12-30 15:47 | 48,698 | 73% | 0.00763 |
-| 12-30 14:48 | 48,917 | 73% | 0.00780 |
