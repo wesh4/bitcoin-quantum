@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,047
+- BTC: $49,257
 - Crowd sentiment (LunarCrush): 76% (bullish)
 - Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00324
-- Open interest: $303.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00244
+- Open interest: $285.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 482 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 483 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide The Block (www.theblock.co)
+- CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments (www.tradingview.com)
+- CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments The Block (www.theblock.co)
+- Matt Corallo Says Freezing Lost BTC Would Undermine Its Value Proposition (coinmarketcap.com)
+- Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027. (finance.yahoo.com)
 - Bitcoin Holds Above $50,000 as U.S. Stocks Slip (coinmarketcap.com)
 - Coinbase Bitcoin Premium Stays Negative for 99 Straight Days, but There's a Catch (cryptopotato.com)
 - Coinbase Bitcoin Premium Stays Negative for 99 Straight Days, but There’s a Catch (coinmarketcap.com)
-- Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding (cryptoslate.com)
-- Bitcoin on track for worst year since FTX collapse amid hawkish Fed, record ETF outflows, and quantum fears (cryptobriefing.com)
-- Bitcoin miners and crypto treasury firms sell billions in tokens to fund AI data centers (cryptobriefing.com)
-- CleanCore Sells Nearly All of Its Dogecoin Holdings for $33.4 Million (tokenpost.com)
-- Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers (decrypt.co)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 19:48 | 49,257 | 76% | 0.00244 |
 | 12-31 18:48 | 49,047 | 76% | 0.00324 |
 | 12-31 17:48 | 49,151 | 76% | 0.00600 |
 | 12-31 16:49 | 49,095 | 76% | 0.00721 |
@@ -53,4 +54,3 @@ None listed.
 | 12-30 22:48 | 49,743 | 72% | 0.00532 |
 | 12-30 21:48 | 48,964 | 72% | 0.00398 |
 | 12-30 20:47 | 48,229 | 73% | 0.00396 |
-| 12-30 19:49 | 48,338 | 73% | 0.00398 |
