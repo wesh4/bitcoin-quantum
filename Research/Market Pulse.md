@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $50,906
+- BTC: $50,223
 - Crowd sentiment (LunarCrush): 76% (bullish)
 - Galaxy score: 70
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00797
-- Open interest: $308.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00829
+- Open interest: $304.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 478 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 479 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- Kazakhstan’s first strategic Bitcoin mining project goes live, feeding state crypto reserve (cryptobriefing.com)
-- Bither Wallet to Shut Down After a Decade as AI-Era Security Costs Rise (coinmarketcap.com)
-- Missing Tax Details Could Block Crypto Trading and Withdrawals for EU Customers (www.financemagnates.com)
-- Bitcoin price could fall to $40K in Q1 2027, CEO warns (crypto.news)
-- Bitcoin could fall to $40K in Q1 2027 despite Wall Street adoption, CEO says (coinmarketcap.com)
-- Stock Market Today: Futures Point to Lower Open for Major Indexes as Year-End Slump Continues; Bitcoin, Oil Prices Surge (www.investopedia.com)
-- Binance Market Update Copper Miners Rally on Trump Tariff, Bitcoin ETFs Draw Inflows Binance News on Binance Square (www.binance.com)
-- Polymarket odds of a quantum-resistant Bitcoin upgrade by June 2027 climb to 35% (cryptobriefing.com)
+- Crypto hacks nearly triple in 2026 as losses hit $8.93B (crypto.news)
+- Crypto hacks nearly triple in 2026 as losses hit $8.93 billion (coinmarketcap.com)
+- Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) Seeking Alpha (seekingalpha.com)
+- Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (www.tradingview.com)
+- Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next (finance.yahoo.com)
+- The Biggest Crypto Heists of 2026, Led by Binance's Record $6.3B Loss (news.bitcoin.com)
+- Nonprofit Bitcoin wallet shuts down over AI security concerns (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 15:48 | 50,223 | 76% | 0.00829 |
 | 12-31 14:48 | 50,906 | 76% | 0.00797 |
 | 12-31 13:48 | 50,822 | 76% | 0.00802 |
 | 12-31 12:48 | 50,980 | 75% | 0.00798 |
@@ -53,4 +53,3 @@ None listed.
 | 12-30 18:48 | 48,399 | 73% | 0.00496 |
 | 12-30 17:48 | 48,502 | 73% | 0.00582 |
 | 12-30 16:47 | 48,589 | 73% | 0.00643 |
-| 12-30 15:47 | 48,698 | 73% | 0.00763 |
