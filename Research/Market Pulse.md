@@ -3,24 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2026-12-31 05:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2026-12-31 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $51,169
+- BTC: $51,135
 - Crowd sentiment (LunarCrush): 74% (bullish)
-- Galaxy score: 69
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00757
-- Open interest: $285.0B
+- Galaxy score: 65
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00838
+- Open interest: $303.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 469 hours (+1.0 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 470 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- HashKey Moves 8,000 Bitcoin and 80,000 Ether in Wallet Upgrade (tokenpost.com)
+- Bitcoin Rallies 7% to $51,253 as Developers Narrow Differences Over Quantum-Resistant Upgrade Binance News on Binance Square (www.binance.com)
+- $1.2B in Bitcoin transactions uncovered as Cambodia charges North Korean (crypto.news)
+- Bitcoin Tops $51,000 as Short Squeeze Drives Rally (coinmarketcap.com)
+- Why is Bitcoin price rallying, December 31? (crypto.news)
 - Bitcoin Dev Defends Waystone After NSA Warning (cointelegraph.com)
-- Bitcoin dev stands by Waystone compromise despite NSA warning (www.tradingview.com)
-- NSA and CISA Urge to Shift From Vulnerable Elliptic Curves (news.bitcoin.com)
-- Bitcoin 5 December 2026 Low: AI, Elliptic Curves and What Is Actually Known About the Sell-Off (coinmarketcap.com)
-- Bitcoin Tops $51,500 as Short Sellers Face $350 Million Wipeout (coinmarketcap.com)
-- Bitcoin Rebounds Above $50,000 as Short Sellers Lose $600 Million Binance News on Binance Square (www.binance.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 12-31 06:48 | 51,135 | 74% | 0.00838 |
 | 12-31 05:47 | 51,169 | 74% | 0.00757 |
 | 12-31 04:48 | 51,231 | 73% | 0.00756 |
 | 12-31 03:48 | 51,004 | 73% | 0.00854 |
@@ -51,4 +52,3 @@ None listed.
 | 12-30 09:48 | 48,651 | 72% | 0.00589 |
 | 12-30 08:47 | 48,685 | 72% | 0.00538 |
 | 12-30 07:49 | 48,623 | 71% | 0.00538 |
-| 12-30 06:48 | 48,586 | 71% | 0.00467 |
