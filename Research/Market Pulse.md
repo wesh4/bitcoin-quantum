@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 20:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 21:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,853
+- BTC: $47,606
 - Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00261
-- Open interest: $262.4B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00137
+- Open interest: $261.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 508 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 509 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin falls below $48,000 after reports Trump may launch major strikes on Iran (cryptobriefing.com)
+- Crypto Liquidations Reach $79.38 Million Across Three Exchanges (tokenpost.com)
+- Greece sets 10% tax on crypto gains, exempts coin-to-coin swaps (cryptobriefing.com)
+- Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027? (finance.yahoo.com)
 - Bitcoin active addresses fall to lowest level since 2019 as daily transactions jump 37% (cryptobriefing.com)
 - Bitcoin hashrate jumps 14% in one week (cryptobriefing.com)
 - How crypto VC changed in 2026 and how liquid funds traded in a bear market (www.tradingview.com)
 - How crypto VC changed in 2026 and how liquid funds traded in a bear market The Block (www.theblock.co)
-- US government seeks to keep $8.06 million in seized crypto (cryptobriefing.com)
-- FXEmpire Sees BTC at $60K in Q1 2027 as Fear Index Hit a Record Low of 2 (coinmarketcap.com)
-- Robert Kiyosaki Told Followers to Buy the Dip—Then Dumped All His Crypto in 2026 (news.bitcoin.com)
-- Satoshi-era Bitcoin miner moves $714M tied to Craig Wright (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 21:49 | 47,606 | 74% | 0.00137 |
 | 01-01 20:49 | 48,853 | 74% | 0.00261 |
 | 01-01 19:48 | 49,068 | 74% | 0.00331 |
 | 01-01 18:48 | 49,002 | 75% | 0.00355 |
@@ -53,4 +54,3 @@ None listed.
 | 01-01 00:48 | 49,180 | 78% | -0.00166 |
 | 12-31 23:48 | 49,235 | 77% | -0.00007 |
 | 12-31 22:48 | 49,614 | 77% | 0.00013 |
-| 12-31 21:48 | 49,387 | 77% | 0.00126 |
