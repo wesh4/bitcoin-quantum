@@ -3,24 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 15:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $48,932
-- Crowd sentiment (LunarCrush): 75% (bullish)
+- BTC: $49,035
+- Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00323
-- Open interest: $270.5B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00308
+- Open interest: $267.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 503 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 504 hours (+0.9 SE from a coin flip).
 
 ## Headlines
-- ‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR (finance.yahoo.com)
-- The Casualties of 2026’s Crypto Winter as Hundreds of Projects Go Dark (news.bitcoin.com)
-- Bitcoin climbs nearly 6% as developers move closer to quantum-resistant upgrade (cryptobriefing.com)
-- From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year (coinmarketcap.com)
-- Bitcoin Enters 2027 Near Bear-Market Floor, Recovery May Lag (coinmarketcap.com)
-- Bitcoin ETFs post first annual outflow as investors pull $7.3 billion (cryptobriefing.com)
+- What Falling Bitcoin Mining Difficulty Means for Miners, Network Security (cointelegraph.com)
+- Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (www.tradingview.com)
+- U.S. Spot Bitcoin ETFs End 2026 With $7.29 Billion Withdrawn (coinmarketcap.com)
+- Bitcoin fell about 30% after NSA urged faster quantum-resistant switch, and holders are checking their wallets (cryptobriefing.com)
+- DOJ Seeks Forfeiture of $8 Million in Crypto Tied to XRP Theft (tokenpost.com)
+- Who Builds Bitcoin? 1,140 Developers Drive Record Development Activity in 2026 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 16:48 | 49,035 | 74% | 0.00308 |
 | 01-01 15:48 | 48,932 | 75% | 0.00323 |
 | 01-01 14:48 | 48,843 | 75% | 0.00329 |
 | 01-01 13:48 | 49,531 | 75% | 0.00269 |
@@ -51,4 +52,3 @@ None listed.
 | 12-31 19:48 | 49,257 | 76% | 0.00244 |
 | 12-31 18:48 | 49,047 | 76% | 0.00324 |
 | 12-31 17:48 | 49,151 | 76% | 0.00600 |
-| 12-31 16:49 | 49,095 | 76% | 0.00721 |
