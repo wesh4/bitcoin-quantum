@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 00:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 01:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,180
+- BTC: $49,175
 - Crowd sentiment (LunarCrush): 78% (bullish)
-- Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00166
-- Open interest: $278.4B
+- Galaxy score: 72
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00102
+- Open interest: $269.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 488 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 489 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- El Salvador’s Bitcoin Reserves Rise by 89 BTC, but Daily Purchase Claim Remains Unverified Binance News on Binance Square (www.binance.com)
+- El Salvador’s Bitcoin Reserves Rise by 89 BTC, but Daily Purchase Claim Remains Unverified (www.tradingview.com)
 - Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026 CNN Business (edition.cnn.com)
 - Bitcoin miners find 20 blocks in one hour, the fastest pace since 2022 (cryptobriefing.com)
 - Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? (finance.yahoo.com)
 - Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (finance.yahoo.com)
 - Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle (finance.yahoo.com)
-- Siebert analyst forecasts Strategy could hold 1.04 million Bitcoin by Q3 2027 (cryptobriefing.com)
-- Bitcoin Developers Release Draft ‘Waystone’ Quantum-Resistant Upgrade; Existing Holdings Would Require Separate Transfers (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 01:49 | 49,175 | 78% | -0.00102 |
 | 01-01 00:48 | 49,180 | 78% | -0.00166 |
 | 12-31 23:48 | 49,235 | 77% | -0.00007 |
 | 12-31 22:48 | 49,614 | 77% | 0.00013 |
@@ -52,4 +53,3 @@ None listed.
 | 12-31 04:48 | 51,231 | 73% | 0.00756 |
 | 12-31 03:48 | 51,004 | 73% | 0.00854 |
 | 12-31 02:48 | 50,911 | 73% | 0.00825 |
-| 12-31 01:48 | 50,746 | 73% | 0.00700 |
