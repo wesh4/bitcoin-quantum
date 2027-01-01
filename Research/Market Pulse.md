@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 04:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,081
+- BTC: $49,073
 - Crowd sentiment (LunarCrush): 78% (bullish)
-- Galaxy score: 54
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00074
-- Open interest: $271.9B
+- Galaxy score: 30
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00172
+- Open interest: $270.3B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 492 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 493 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Strive added 36,919 Bitcoin in 2026, lifting holdings more than 490% (cryptobriefing.com)
+- Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes (finance.yahoo.com)
 - Schiff’s Silver Call Falters as Bitcoin Slump Deepens (coinmarketcap.com)
 - Is Bitcoin Too Cheap to Ignore at $49,300? (finance.yahoo.com)
 - Bitcoin Heads for First-Ever Back-to-Back Annual Declines, Down About 44% (www.tradingview.com)
 - El Salvador’s Bitcoin Reserves Rise by 89 BTC, but Daily Purchase Claim Remains Unverified Binance News on Binance Square (www.binance.com)
 - El Salvador’s Bitcoin Reserves Rise by 89 BTC, but Daily Purchase Claim Remains Unverified (www.tradingview.com)
-- Adam Back Says Bitcoin Should Apply 128-Bit Security Standard Even to Small Holdings (www.tradingview.com)
-- Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026 CNN Business (edition.cnn.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 05:48 | 49,073 | 78% | 0.00172 |
 | 01-01 04:48 | 49,081 | 78% | 0.00074 |
 | 01-01 03:49 | 49,235 | 78% | -0.00020 |
 | 01-01 02:48 | 49,229 | 77% | -0.00045 |
@@ -52,4 +53,3 @@ None listed.
 | 12-31 08:48 | 51,038 | 74% | 0.00795 |
 | 12-31 07:48 | 51,211 | 74% | 0.00824 |
 | 12-31 06:48 | 51,135 | 74% | 0.00838 |
-| 12-31 05:47 | 51,169 | 74% | 0.00757 |
