@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 18:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 19:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,002
-- Crowd sentiment (LunarCrush): 75% (bullish)
-- Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00355
-- Open interest: $263.1B
+- BTC: $49,068
+- Crowd sentiment (LunarCrush): 74% (bullish)
+- Galaxy score: 56
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00331
+- Open interest: $265.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 506 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 507 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- US government seeks to keep $8.06 million in seized crypto (cryptobriefing.com)
+- FXEmpire Sees BTC at $60K in Q1 2027 as Fear Index Hit a Record Low of 2 (coinmarketcap.com)
+- Robert Kiyosaki Told Followers to Buy the Dip—Then Dumped All His Crypto in 2026 (news.bitcoin.com)
+- Satoshi-era Bitcoin miner moves $714M tied to Craig Wright (crypto.news)
+- Satoshi-era Bitcoin miner moves $714M, revealing a curious link to Craig Wright (coinmarketcap.com)
+- Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows (finance.yahoo.com)
 - Bitcoin Options Positioning Ahead of US Jobs and Inflation Data (coinmarketcap.com)
 - Bitcoin’s oldest wallets moved tens of thousands of BTC in 2026, Galaxy Research says (cryptobriefing.com)
-- Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026 (finance.yahoo.com)
-- Relay begins restoring swaps and bridges after temporary pause (cryptobriefing.com)
-- Bitcoin's Brutal 2026: A Year of Heavy Losses, Capital Flight and Mining Pressure (cryptopotato.com)
-- Has Buying Bitcoin on New Year’s Day Historically Paid Off? (finance.yahoo.com)
-- Crypto Predictions That Missed the Mark in 2026 (cointelegraph.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 19:48 | 49,068 | 74% | 0.00331 |
 | 01-01 18:48 | 49,002 | 75% | 0.00355 |
 | 01-01 17:48 | 49,220 | 75% | 0.00358 |
 | 01-01 16:48 | 49,035 | 74% | 0.00308 |
@@ -52,4 +54,3 @@ None listed.
 | 12-31 22:48 | 49,614 | 77% | 0.00013 |
 | 12-31 21:48 | 49,387 | 77% | 0.00126 |
 | 12-31 20:48 | 49,183 | 77% | 0.00129 |
-| 12-31 19:48 | 49,257 | 76% | 0.00244 |
