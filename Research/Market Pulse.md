@@ -3,36 +3,33 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,299
+- BTC: $49,349
 - Crowd sentiment (LunarCrush): 78% (bullish)
-- Galaxy score: 58
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00188
-- Open interest: $270.9B
+- Galaxy score: 43
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00031
+- Open interest: $270.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 495 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 496 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. (finance.yahoo.com)
+- Bitcoin supply held at a loss hits record 75% as price falls 67.6% from peak (cryptobriefing.com)
+- Bitcoin Breaks Its Historical Cycle With a Painful 43.6% Drop in 2026 (coinmarketcap.com)
+- Coinbase shares drop about 57% in 2026 while Bitcoin falls 44% (cryptobriefing.com)
 - Bitcoin short liquidations hit $20b in 2026 despite 67.6% drawdown (coinmarketcap.com)
-- Adam Back criticizes altcoins over security risks following NSA quantum warning (coinmarketcap.com)
-- Bitcoin trades at a discount on Coinbase for 100 straight days (coinmarketcap.com)
-- Coinbase Bitcoin premium stays negative for 100 days (crypto.news)
-- Brasil Bitcoin Says Customers Will Not Lose Funds After Security Breach as Platform Remains Offline Binance News on Binance Square (www.binance.com)
-- Bitcoin could hit $99K in 2027 if Fed and quantum risks ease: CryptoQuant (crypto.news)
-- Brasil Bitcoin pledges no customer losses after security breach as platform remains offline (coinmarketcap.com)
+- Bitcoin short liquidations hit $20b in 2026 (crypto.news)
+- Adam Back criticizes altcoins over security risks following NSA quantum warning (crypto.news)
 
 ## Upcoming events
-- GENIUS Act provisions automatically take effect (18 January 2027)
-- South Korea’s tokenized securities framework takes effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 08:48 | 49,349 | 78% | 0.00031 |
 | 01-01 07:48 | 49,299 | 78% | 0.00188 |
 | 01-01 06:48 | 49,314 | 78% | 0.00224 |
 | 01-01 05:48 | 49,073 | 78% | 0.00172 |
@@ -56,4 +53,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 52% of 495 hour
 | 12-31 11:48 | 51,021 | 75% | 0.00798 |
 | 12-31 10:48 | 50,889 | 75% | 0.00792 |
 | 12-31 09:48 | 50,786 | 75% | 0.00833 |
-| 12-31 08:48 | 51,038 | 74% | 0.00795 |
