@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 21:49 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 22:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,606
+- BTC: $47,399
 - Crowd sentiment (LunarCrush): 74% (bullish)
 - Galaxy score: 56
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00137
-- Open interest: $261.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00062
+- Open interest: $260.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 509 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 510 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Bitcoin falls below $48,000 after reports Trump may launch major strikes on Iran (cryptobriefing.com)
-- Crypto Liquidations Reach $79.38 Million Across Three Exchanges (tokenpost.com)
-- Greece sets 10% tax on crypto gains, exempts coin-to-coin swaps (cryptobriefing.com)
-- Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027? (finance.yahoo.com)
-- Bitcoin active addresses fall to lowest level since 2019 as daily transactions jump 37% (cryptobriefing.com)
-- Bitcoin hashrate jumps 14% in one week (cryptobriefing.com)
-- How crypto VC changed in 2026 and how liquid funds traded in a bear market (www.tradingview.com)
-- How crypto VC changed in 2026 and how liquid funds traded in a bear market The Block (www.theblock.co)
+- December's Crypto Losses Finally Slowed, but The Industry's Security Nightmare Didn't (cryptopotato.com)
+- Bitcoin Falls Below $48K Amid Unconfirmed Geopolitical Reports (coinmarketcap.com)
+- Crypto market outlook for January 2027: 5 things to watch (crypto.news)
+- Crypto market outlook: 5 things that could shape Bitcoin’s January (coinmarketcap.com)
+- Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000 (finance.yahoo.com)
+- US Spot Bitcoin ETFs Post First Year of Net Outflows, GNCrypto Reports (coinmarketcap.com)
+- Bitcoin opens 2027 below $50,000 amid persistent macro uncertainty (cryptobriefing.com)
+- Stacks says Bond 5 will lift BTC staked on its network by nearly 20% (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 22:48 | 47,399 | 74% | -0.00062 |
 | 01-01 21:49 | 47,606 | 74% | 0.00137 |
 | 01-01 20:49 | 48,853 | 74% | 0.00261 |
 | 01-01 19:48 | 49,068 | 74% | 0.00331 |
@@ -53,4 +54,3 @@ None listed.
 | 01-01 01:49 | 49,175 | 78% | -0.00102 |
 | 01-01 00:48 | 49,180 | 78% | -0.00166 |
 | 12-31 23:48 | 49,235 | 77% | -0.00007 |
-| 12-31 22:48 | 49,614 | 77% | 0.00013 |
