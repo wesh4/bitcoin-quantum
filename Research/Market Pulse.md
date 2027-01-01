@@ -3,24 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 16:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 17:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,035
-- Crowd sentiment (LunarCrush): 74% (bullish)
+- BTC: $49,220
+- Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00308
-- Open interest: $267.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00358
+- Open interest: $268.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 504 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 505 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Crypto Predictions That Missed the Mark in 2026 (cointelegraph.com)
+- Where crypto’s biggest predictions went wrong in 2026 (coinmarketcap.com)
+- Jason Calacanis Says BTC Is Done Making Records, David Sacks Sees a Way Back (coinmarketcap.com)
+- Bitcoin mining difficulty posts its first annual drop in history (cryptobriefing.com)
+- Bitcoin ends 2026 down 43.7%, its worst year since 2022 (finance.yahoo.com)
+- Bitcoin Core 32.2 fixes multisig files older wallets could not open (www.tradingview.com)
 - What Falling Bitcoin Mining Difficulty Means for Miners, Network Security (cointelegraph.com)
-- Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (www.tradingview.com)
-- U.S. Spot Bitcoin ETFs End 2026 With $7.29 Billion Withdrawn (coinmarketcap.com)
-- Bitcoin fell about 30% after NSA urged faster quantum-resistant switch, and holders are checking their wallets (cryptobriefing.com)
-- DOJ Seeks Forfeiture of $8 Million in Crypto Tied to XRP Theft (tokenpost.com)
-- Who Builds Bitcoin? 1,140 Developers Drive Record Development Activity in 2026 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -28,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 17:48 | 49,220 | 75% | 0.00358 |
 | 01-01 16:48 | 49,035 | 74% | 0.00308 |
 | 01-01 15:48 | 48,932 | 75% | 0.00323 |
 | 01-01 14:48 | 48,843 | 75% | 0.00329 |
@@ -51,4 +53,3 @@ None listed.
 | 12-31 20:48 | 49,183 | 77% | 0.00129 |
 | 12-31 19:48 | 49,257 | 76% | 0.00244 |
 | 12-31 18:48 | 49,047 | 76% | 0.00324 |
-| 12-31 17:48 | 49,151 | 76% | 0.00600 |
