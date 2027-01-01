@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 05:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,073
+- BTC: $49,314
 - Crowd sentiment (LunarCrush): 78% (bullish)
 - Galaxy score: 30
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00172
-- Open interest: $270.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00224
+- Open interest: $270.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 493 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 494 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Strive added 36,919 Bitcoin in 2026, lifting holdings more than 490% (cryptobriefing.com)
-- Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes (finance.yahoo.com)
-- Schiff’s Silver Call Falters as Bitcoin Slump Deepens (coinmarketcap.com)
-- Is Bitcoin Too Cheap to Ignore at $49,300? (finance.yahoo.com)
-- Bitcoin Heads for First-Ever Back-to-Back Annual Declines, Down About 44% (www.tradingview.com)
-- El Salvador’s Bitcoin Reserves Rise by 89 BTC, but Daily Purchase Claim Remains Unverified Binance News on Binance Square (www.binance.com)
-- El Salvador’s Bitcoin Reserves Rise by 89 BTC, but Daily Purchase Claim Remains Unverified (www.tradingview.com)
+- Franklin Templeton Unit Says AI Could Identify Satoshi by 2027 (coinmarketcap.com)
+- Strive’s Bitcoin holdings grew nearly sixfold in 2026, tracker says (coinmarketcap.com)
+- Whale opens $37.7m Ethereum long after nearly $9m profit on Bitcoin trade (coinmarketcap.com)
+- Ethereum whale opens $37.7m long after $8.97m Bitcoin profit (crypto.news)
+- Bitcoin and Ethereum in January 2027: 4 Dates to Watch (finance.yahoo.com)
+- Why is Bitcoin price down today, January 1? (crypto.news)
+- Bitcoin News: Can 2027 End the Two Year Losing Streak for BTC? (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 06:48 | 49,314 | 78% | 0.00224 |
 | 01-01 05:48 | 49,073 | 78% | 0.00172 |
 | 01-01 04:48 | 49,081 | 78% | 0.00074 |
 | 01-01 03:49 | 49,235 | 78% | -0.00020 |
@@ -52,4 +53,3 @@ None listed.
 | 12-31 09:48 | 50,786 | 75% | 0.00833 |
 | 12-31 08:48 | 51,038 | 74% | 0.00795 |
 | 12-31 07:48 | 51,211 | 74% | 0.00824 |
-| 12-31 06:48 | 51,135 | 74% | 0.00838 |
