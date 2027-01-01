@@ -3,16 +3,16 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 10:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,460
+- BTC: $49,489
 - Crowd sentiment (LunarCrush): 77% (bullish)
 - Galaxy score: 43
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00037
-- Open interest: $268.3B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00024
+- Open interest: $268.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 498 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 499 hours (+0.9 SE from a coin flip).
 
 ## Headlines
 - Bitcoin AHR999 index stays below 0.3 for 44 consecutive days (coinmarketcap.com)
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 11:48 | 49,489 | 77% | -0.00024 |
 | 01-01 10:47 | 49,460 | 77% | -0.00037 |
 | 01-01 09:48 | 49,502 | 77% | -0.00029 |
 | 01-01 08:48 | 49,349 | 78% | 0.00031 |
@@ -52,4 +53,3 @@ None listed.
 | 12-31 14:48 | 50,906 | 76% | 0.00797 |
 | 12-31 13:48 | 50,822 | 76% | 0.00802 |
 | 12-31 12:48 | 50,980 | 75% | 0.00798 |
-| 12-31 11:48 | 51,021 | 75% | 0.00798 |
