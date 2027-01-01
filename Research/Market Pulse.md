@@ -3,26 +3,24 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,531
+- BTC: $48,843
 - Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 43
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00269
-- Open interest: $270.8B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00329
+- Open interest: $265.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 501 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 502 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (coinmarketcap.com)
-- Bitcoin News Bitcoin Closes 2026 Down About 44%, Its First Two-Year Losing Streak on Record Binance News on Binance Square (www.binance.com)
-- Crypto News Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000 Binance News on Binance Square (www.binance.com)
-- Wave Digital's Rajiv Sawhney Says BTC Is a Risk Signal, Not a Safe Haven (coinmarketcap.com)
-- Bitcoin options open interest at $598.18 million for Jan. 8 expiry, with calls slightly ahead (tokenpost.com)
-- Mt. Gox Extends Bitcoin Repayments to 2027: How Much BTC Could Still Hit the Market? (coinmarketcap.com)
-- Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months (finance.yahoo.com)
-- Bitcoin Starts 2027 Below $50K After 43.6% Annual Loss (cointelegraph.com)
+- From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year (coinmarketcap.com)
+- Bitcoin Enters 2027 Near Bear-Market Floor, Recovery May Lag (coinmarketcap.com)
+- Bitcoin ETFs post first annual outflow as investors pull $7.3 billion (cryptobriefing.com)
+- Inflation didn't stop cash beating Bitcoin (finance.yahoo.com)
+- Bitcoin Slips Below $50,000 as Rate Fears Weigh (coinmarketcap.com)
+- Bitcoin price struggles below $50,000 after ETF outflows (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -30,6 +28,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 14:48 | 48,843 | 75% | 0.00329 |
 | 01-01 13:48 | 49,531 | 75% | 0.00269 |
 | 01-01 12:48 | 49,368 | 77% | 0.00077 |
 | 01-01 11:48 | 49,489 | 77% | -0.00024 |
@@ -53,4 +52,3 @@ None listed.
 | 12-31 17:48 | 49,151 | 76% | 0.00600 |
 | 12-31 16:49 | 49,095 | 76% | 0.00721 |
 | 12-31 15:48 | 50,223 | 76% | 0.00829 |
-| 12-31 14:48 | 50,906 | 76% | 0.00797 |
