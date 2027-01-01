@@ -3,7 +3,7 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 03:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 03:49 UTC by the hourly research run. Headlines are shown as published, never rated.
 
 - BTC: $49,235
 - Crowd sentiment (LunarCrush): 78% (bullish)
@@ -29,7 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
-| 01-01 03:48 | 49,235 | 78% | -0.00020 |
+| 01-01 03:49 | 49,235 | 78% | -0.00020 |
 | 01-01 02:48 | 49,229 | 77% | -0.00045 |
 | 01-01 01:49 | 49,175 | 78% | -0.00102 |
 | 01-01 00:48 | 49,180 | 78% | -0.00166 |
