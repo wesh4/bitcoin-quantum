@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,349
-- Crowd sentiment (LunarCrush): 78% (bullish)
+- BTC: $49,502
+- Crowd sentiment (LunarCrush): 77% (bullish)
 - Galaxy score: 43
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00031
-- Open interest: $270.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00029
+- Open interest: $269.4B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 496 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 497 hours (+0.9 SE from a coin flip).
 
 ## Headlines
+- Can Sui price reclaim $1 in 2027 as Bitcoin-backed lending expands? (coinmarketcap.com)
+- Bitcoin Price Could Drift Toward $43K Support as Iran Strike Fears Grow (coinmarketcap.com)
+- Bitcoin Price Prediction: Could BTC Double in 2027 Despite Quantum Computing Risks? (coinmarketcap.com)
 - Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. (finance.yahoo.com)
 - Bitcoin supply held at a loss hits record 75% as price falls 67.6% from peak (cryptobriefing.com)
 - Bitcoin Breaks Its Historical Cycle With a Painful 43.6% Drop in 2026 (coinmarketcap.com)
 - Coinbase shares drop about 57% in 2026 while Bitcoin falls 44% (cryptobriefing.com)
 - Bitcoin short liquidations hit $20b in 2026 despite 67.6% drawdown (coinmarketcap.com)
-- Bitcoin short liquidations hit $20b in 2026 (crypto.news)
-- Adam Back criticizes altcoins over security risks following NSA quantum warning (crypto.news)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 09:48 | 49,502 | 77% | -0.00029 |
 | 01-01 08:48 | 49,349 | 78% | 0.00031 |
 | 01-01 07:48 | 49,299 | 78% | 0.00188 |
 | 01-01 06:48 | 49,314 | 78% | 0.00224 |
@@ -52,4 +54,3 @@ None listed.
 | 12-31 12:48 | 50,980 | 75% | 0.00798 |
 | 12-31 11:48 | 51,021 | 75% | 0.00798 |
 | 12-31 10:48 | 50,889 | 75% | 0.00792 |
-| 12-31 09:48 | 50,786 | 75% | 0.00833 |
