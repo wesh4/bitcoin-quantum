@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,368
-- Crowd sentiment (LunarCrush): 77% (bullish)
+- BTC: $49,531
+- Crowd sentiment (LunarCrush): 75% (bullish)
 - Galaxy score: 43
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00077
-- Open interest: $268.9B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00269
+- Open interest: $270.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 500 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 501 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (coinmarketcap.com)
+- Bitcoin News Bitcoin Closes 2026 Down About 44%, Its First Two-Year Losing Streak on Record Binance News on Binance Square (www.binance.com)
+- Crypto News Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000 Binance News on Binance Square (www.binance.com)
+- Wave Digital's Rajiv Sawhney Says BTC Is a Risk Signal, Not a Safe Haven (coinmarketcap.com)
+- Bitcoin options open interest at $598.18 million for Jan. 8 expiry, with calls slightly ahead (tokenpost.com)
 - Mt. Gox Extends Bitcoin Repayments to 2027: How Much BTC Could Still Hit the Market? (coinmarketcap.com)
+- Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months (finance.yahoo.com)
 - Bitcoin Starts 2027 Below $50K After 43.6% Annual Loss (cointelegraph.com)
-- Bitcoin starts 2027 below $50K as economist warns of familiar risks (www.tradingview.com)
-- Bitcoin (BTC) ETF Outflows Hit $1.54B in December, Sealing a $7.29B Loss (coinmarketcap.com)
-- Bitcoin top trader long accounts rise 9.96 percentage points as position share increases (tokenpost.com)
-- Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released (www.tradingview.com)
-- When Will Bitcoin Recover? Two Reports Point to the Same Month (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 13:48 | 49,531 | 75% | 0.00269 |
 | 01-01 12:48 | 49,368 | 77% | 0.00077 |
 | 01-01 11:48 | 49,489 | 77% | -0.00024 |
 | 01-01 10:47 | 49,460 | 77% | -0.00037 |
@@ -52,4 +54,3 @@ None listed.
 | 12-31 16:49 | 49,095 | 76% | 0.00721 |
 | 12-31 15:48 | 50,223 | 76% | 0.00829 |
 | 12-31 14:48 | 50,906 | 76% | 0.00797 |
-| 12-31 13:48 | 50,822 | 76% | 0.00802 |
