@@ -3,32 +3,37 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 06:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,314
+- BTC: $49,299
 - Crowd sentiment (LunarCrush): 78% (bullish)
-- Galaxy score: 30
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00224
-- Open interest: $270.1B
+- Galaxy score: 58
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00188
+- Open interest: $270.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 494 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 495 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Franklin Templeton Unit Says AI Could Identify Satoshi by 2027 (coinmarketcap.com)
-- Strive’s Bitcoin holdings grew nearly sixfold in 2026, tracker says (coinmarketcap.com)
-- Whale opens $37.7m Ethereum long after nearly $9m profit on Bitcoin trade (coinmarketcap.com)
-- Ethereum whale opens $37.7m long after $8.97m Bitcoin profit (crypto.news)
-- Bitcoin and Ethereum in January 2027: 4 Dates to Watch (finance.yahoo.com)
-- Why is Bitcoin price down today, January 1? (crypto.news)
-- Bitcoin News: Can 2027 End the Two Year Losing Streak for BTC? (coinmarketcap.com)
+- Bitcoin short liquidations hit $20b in 2026 despite 67.6% drawdown (coinmarketcap.com)
+- Adam Back criticizes altcoins over security risks following NSA quantum warning (coinmarketcap.com)
+- Bitcoin trades at a discount on Coinbase for 100 straight days (coinmarketcap.com)
+- Coinbase Bitcoin premium stays negative for 100 days (crypto.news)
+- Brasil Bitcoin Says Customers Will Not Lose Funds After Security Breach as Platform Remains Offline Binance News on Binance Square (www.binance.com)
+- Bitcoin could hit $99K in 2027 if Fed and quantum risks ease: CryptoQuant (crypto.news)
+- Brasil Bitcoin pledges no customer losses after security breach as platform remains offline (coinmarketcap.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act provisions automatically take effect (18 January 2027)
+- South Korea’s tokenized securities framework takes effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 07:48 | 49,299 | 78% | 0.00188 |
 | 01-01 06:48 | 49,314 | 78% | 0.00224 |
 | 01-01 05:48 | 49,073 | 78% | 0.00172 |
 | 01-01 04:48 | 49,081 | 78% | 0.00074 |
@@ -52,4 +57,3 @@ None listed.
 | 12-31 10:48 | 50,889 | 75% | 0.00792 |
 | 12-31 09:48 | 50,786 | 75% | 0.00833 |
 | 12-31 08:48 | 51,038 | 74% | 0.00795 |
-| 12-31 07:48 | 51,211 | 74% | 0.00824 |
