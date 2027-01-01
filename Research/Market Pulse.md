@@ -3,25 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-01 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-01 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $49,489
+- BTC: $49,368
 - Crowd sentiment (LunarCrush): 77% (bullish)
 - Galaxy score: 43
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00024
-- Open interest: $268.1B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00077
+- Open interest: $268.9B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 499 hours (+0.9 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 500 hours (+0.8 SE from a coin flip).
 
 ## Headlines
-- Bitcoin AHR999 index stays below 0.3 for 44 consecutive days (coinmarketcap.com)
-- Can Sui price reclaim $1 in 2027 as Bitcoin-backed lending expands? (coinmarketcap.com)
-- Why Is Crypto Market Down Today? Liquidations Rattle Bitcoin (coinmarketcap.com)
-- Bitcoin Price Could Drift Toward $43K Support as Iran Strike Fears Grow (coinmarketcap.com)
-- Bitcoin Price Prediction: Could BTC Double in 2027 Despite Quantum Computing Risks? (coinmarketcap.com)
-- Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. (finance.yahoo.com)
-- Bitcoin supply held at a loss hits record 75% as price falls 67.6% from peak (cryptobriefing.com)
+- Mt. Gox Extends Bitcoin Repayments to 2027: How Much BTC Could Still Hit the Market? (coinmarketcap.com)
+- Bitcoin Starts 2027 Below $50K After 43.6% Annual Loss (cointelegraph.com)
+- Bitcoin starts 2027 below $50K as economist warns of familiar risks (www.tradingview.com)
+- Bitcoin (BTC) ETF Outflows Hit $1.54B in December, Sealing a $7.29B Loss (coinmarketcap.com)
+- Bitcoin top trader long accounts rise 9.96 percentage points as position share increases (tokenpost.com)
+- Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released (www.tradingview.com)
+- When Will Bitcoin Recover? Two Reports Point to the Same Month (finance.yahoo.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-01 12:48 | 49,368 | 77% | 0.00077 |
 | 01-01 11:48 | 49,489 | 77% | -0.00024 |
 | 01-01 10:47 | 49,460 | 77% | -0.00037 |
 | 01-01 09:48 | 49,502 | 77% | -0.00029 |
@@ -52,4 +53,3 @@ None listed.
 | 12-31 15:48 | 50,223 | 76% | 0.00829 |
 | 12-31 14:48 | 50,906 | 76% | 0.00797 |
 | 12-31 13:48 | 50,822 | 76% | 0.00802 |
-| 12-31 12:48 | 50,980 | 75% | 0.00798 |
