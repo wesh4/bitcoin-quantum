@@ -3,36 +3,34 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-02 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-02 08:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,779
+- BTC: $46,776
 - Crowd sentiment (LunarCrush): 72% (neutral)
-- Galaxy score: 66
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00003
-- Open interest: $277.7B
+- Galaxy score: 67
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00097
+- Open interest: $276.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 519 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 520 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Bitcoin falls 4.3% in a week, but is the 2022 bottom repeating? (coinmarketcap.com)
+- Bitcoin falls 4.3% as 2022 bottom pattern resurfaces (crypto.news)
+- Bitcoin ETFs draw $156m in final week as December losses top $1.5b (coinmarketcap.com)
+- Bitcoin ETFs draw $156m as December outflows top $1.5b (crypto.news)
+- Alby Shuts Down Systems After Hackers Breach Its Bitcoin Wallet Service Binance News on Binance Square (www.binance.com)
+- Alby shuts down systems after hackers breach Bitcoin wallet service (coinmarketcap.com)
+- Alby shuts down Bitcoin wallet systems after breach (crypto.news)
 - Bitcoin Drops Below $47,000 as Iran Strikes Rattle Markets (coinmarketcap.com)
-- Bitcoin Price Analysis: Is $40K Next for BTC as US-Iran Tensions Explode? (coinmarketcap.com)
-- Bitdeer sells 280.3 BTC as Bitcoin reserves stay empty (crypto.news)
-- Bitdeer mines 280 Bitcoin in a week but keeps none of it (coinmarketcap.com)
-- Arthur Hayes dumps entire portfolio weeks after doubling down on crypto (coinmarketcap.com)
-- Arthur Hayes dumps entire portfolio as Iran war escalates (crypto.news)
-- Crypto VC funding: Metaplanet backs Nudge, Koto raises (crypto.news)
 
 ## Upcoming events
-- GENIUS Act provisions automatically take effect (18 January 2027)
-- South Korea’s Tokenized Securities Framework Takes Effect (4 February 2027)
-- Full FCA Crypto Regime Takes Effect (25 October 2027)
-- Scheduled Bitcoin Halving (13 April 2028)
-- GENIUS Act safe-harbor expires (18 July 2028)
+None listed.
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-02 08:48 | 46,776 | 72% | 0.00097 |
 | 01-02 07:48 | 46,779 | 72% | 0.00003 |
 | 01-02 06:47 | 46,885 | 72% | -0.00126 |
 | 01-02 05:48 | 46,734 | 72% | -0.00315 |
@@ -56,4 +54,3 @@ Next-hour BTC moved the way above/below-median sentiment pointed 52% of 519 hour
 | 01-01 11:48 | 49,489 | 77% | -0.00024 |
 | 01-01 10:47 | 49,460 | 77% | -0.00037 |
 | 01-01 09:48 | 49,502 | 77% | -0.00029 |
-| 01-01 08:48 | 49,349 | 78% | 0.00031 |
