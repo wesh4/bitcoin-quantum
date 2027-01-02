@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-02 01:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-02 02:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,126
-- Crowd sentiment (LunarCrush): 74% (bullish)
+- BTC: $47,260
+- Crowd sentiment (LunarCrush): 73% (bullish)
 - Galaxy score: 49
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00510
-- Open interest: $263.7B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00678
+- Open interest: $280.8B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 513 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 514 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Falls to $47,000 After Reported U.S., Israel Strikes on Iran (coinmarketcap.com)
+- Could $5,000 in Avalanche or Solana Become $25,000 by 2030? (finance.yahoo.com)
 - Bitcoin US Session Roundup: Quantum Exposure, Market Losses and Software Fix (coinmarketcap.com)
 - Bitcoin sinks below $47,000 as US, Israel resume military strikes against Iran (cryptobriefing.com)
 - Bitcoin(BTC) Drops Below 47,000 USDT with a 4.97% Decrease in 24 Hours Binance News on Binance Square (www.binance.com)
 - Coinbase’s Bitcoin Premium Index logs record 100-day negative streak (cryptobriefing.com)
 - USDT Share Hits Record as Stablecoin Momentum Weakens (coinmarketcap.com)
 - US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery (www.tradingview.com)
-- Metaplanet has bought 9,080 Bitcoin in 2026 including US subsidiary purchases, BTCtreasuries says (cryptobriefing.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-02 02:48 | 47,260 | 73% | -0.00678 |
 | 01-02 01:48 | 47,126 | 74% | -0.00510 |
 | 01-02 00:48 | 46,658 | 74% | -0.00438 |
 | 01-01 23:48 | 47,218 | 74% | -0.00152 |
@@ -52,4 +54,3 @@ None listed.
 | 01-01 05:48 | 49,073 | 78% | 0.00172 |
 | 01-01 04:48 | 49,081 | 78% | 0.00074 |
 | 01-01 03:49 | 49,235 | 78% | -0.00020 |
-| 01-01 02:48 | 49,229 | 77% | -0.00045 |
