@@ -3,26 +3,25 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-02 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-02 14:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,045
-- Crowd sentiment (LunarCrush): 72% (neutral)
+- BTC: $46,727
+- Crowd sentiment (LunarCrush): 71% (neutral)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00055
-- Open interest: $278.0B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00006
+- Open interest: $277.2B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 525 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 526 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin ETF Outflows Slow Sharply as Selling Pressure Eases (coinmarketcap.com)
+- The Great Bitcoin ATM Retreat of 2026: How 12,327 Machines Disappeared (news.bitcoin.com)
+- Binance Market Update Iran Strikes Lift Oil, Hit Bitcoin and Stock Perps Binance News on Binance Square (www.binance.com)
 - Bitcoin ETF Selling Falls 75%. Is a Relief Coming? (finance.yahoo.com)
 - Alby confirms Bitcoin drained from some cloud wallets, urges linked self-hosted hubs to shut down (cryptobriefing.com)
 - Wall Street liquidity radar: U.S. bitcoin discount narrows as Prime volume falls 53.5% (tokenpost.com)
 - Why BTC Fell 9% From Its New Year's Eve Peak: Trump Strikes Iran Again (coinmarketcap.com)
-- Why Do Crypto Investors Move to Treasury Bills During War? (coinmarketcap.com)
-- Bitcoin News Bitcoin Falls to $47,000 After U.S. Strikes on Iran as Oil Contracts Jump Toward $95 Binance News on Binance Square (www.binance.com)
-- Bitcoin News Today: How Far Did BTC Fall Amid New Iran Strikes? (coinmarketcap.com)
-- Key facts: Bitcoin ETFs drew $156M; developers eyed quantum upgrade; Strategy bought 182,500 BTC (www.tradingview.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +29,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-02 14:48 | 46,727 | 71% | 0.00006 |
 | 01-02 13:48 | 47,045 | 72% | -0.00055 |
 | 01-02 12:48 | 46,962 | 71% | -0.00133 |
 | 01-02 11:48 | 47,094 | 71% | -0.00065 |
@@ -53,4 +53,3 @@ None listed.
 | 01-01 17:48 | 49,220 | 75% | 0.00358 |
 | 01-01 16:48 | 49,035 | 74% | 0.00308 |
 | 01-01 15:48 | 48,932 | 75% | 0.00323 |
-| 01-01 14:48 | 48,843 | 75% | 0.00329 |
