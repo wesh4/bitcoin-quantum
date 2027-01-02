@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-02 09:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-02 10:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,974
-- Crowd sentiment (LunarCrush): 72% (neutral)
+- BTC: $47,090
+- Crowd sentiment (LunarCrush): 71% (neutral)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00040
-- Open interest: $278.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00010
+- Open interest: $277.1B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 521 hours (+0.7 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 522 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- El Salvador adds another Bitcoin, bringing reserves to 7,883 (cryptobriefing.com)
 - Two public companies dump $200m in Bitcoin as one takes a 50% loss (coinmarketcap.com)
 - Two public companies sell $200m in Bitcoin as one loses 50% (crypto.news)
+- Arthur Hayes Dumps Entire Portfolio as Bitcoin Falls Below $50K (coinmarketcap.com)
 - What It Would Take for BTC to Reclaim $55,000 With Miners Like Bitdeer Selling (coinmarketcap.com)
 - Satoshi Index Top Crypto Traders' HYPE Long Share at 28%, Down From 74%, as Bitcoin Stays 93% Short on Hyperliquid, Lighter, dYdX and Pacifica (tokenpost.com)
 - What We Know About New US-Iran Attacks: ‘Mother of All Bombs’ Used, Oil Surges, Bitcoin Slides (coinmarketcap.com)
 - What We Know About New US-Iran Attacks: 'Mother of All Bombs' Used, Oil Surges, Bitcoin Slides (cryptopotato.com)
-- Why Is Crypto Down Today? Iran War Strikes Hit Bitcoin Price (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-02 10:48 | 47,090 | 71% | 0.00010 |
 | 01-02 09:48 | 46,974 | 72% | 0.00040 |
 | 01-02 08:48 | 46,776 | 72% | 0.00097 |
 | 01-02 07:48 | 46,779 | 72% | 0.00003 |
@@ -52,4 +54,3 @@ None listed.
 | 01-01 13:48 | 49,531 | 75% | 0.00269 |
 | 01-01 12:48 | 49,368 | 77% | 0.00077 |
 | 01-01 11:48 | 49,489 | 77% | -0.00024 |
-| 01-01 10:47 | 49,460 | 77% | -0.00037 |
