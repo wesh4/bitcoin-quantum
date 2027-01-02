@@ -3,25 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-02 11:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-02 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $47,094
+- BTC: $46,962
 - Crowd sentiment (LunarCrush): 71% (neutral)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00065
-- Open interest: $278.2B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00133
+- Open interest: $278.6B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 523 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 524 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin News Bitcoin Falls to $47,000 After U.S. Strikes on Iran as Oil Contracts Jump Toward $95 Binance News on Binance Square (www.binance.com)
+- Key facts: Bitcoin ETFs drew $156M; developers eyed quantum upgrade; Strategy bought 182,500 BTC (www.tradingview.com)
+- Bitcoin Mining Difficulty Fell 14.6% in 2026 as Miners Signed AI Deals (tokenpost.com)
+- Whale Swaps $512 Million in Bitcoin for Ether Since October (tokenpost.com)
 - AML Crypto helps freeze $170K after $1.6M exchange hack (crypto.news)
 - Why Is the Crypto Market Down Today as Bitcoin Drops Below $47K? (coinmarketcap.com)
 - Ether Beats Bitcoin in Seven of 14 Recovery Signals, Study Finds (tokenpost.com)
 - What to Expect From US Crypto Regulation in 2027 as Democrats Take Over Congress (news.bitcoin.com)
-- CME Bitcoin Gap Explained: Does 24/7 Futures Trading End It? (coinmarketcap.com)
-- Study Finds ETH Led Only 7 of 14 Bitcoin Recoveries Since 2015 (coinmarketcap.com)
-- How the US-Iran War Could Impact the Crypto Market in 2027 (coinmarketcap.com)
 
 ## Upcoming events
 None listed.
@@ -29,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-02 12:48 | 46,962 | 71% | -0.00133 |
 | 01-02 11:48 | 47,094 | 71% | -0.00065 |
 | 01-02 10:48 | 47,090 | 71% | 0.00010 |
 | 01-02 09:48 | 46,974 | 72% | 0.00040 |
@@ -52,4 +54,3 @@ None listed.
 | 01-01 15:48 | 48,932 | 75% | 0.00323 |
 | 01-01 14:48 | 48,843 | 75% | 0.00329 |
 | 01-01 13:48 | 49,531 | 75% | 0.00269 |
-| 01-01 12:48 | 49,368 | 77% | 0.00077 |
