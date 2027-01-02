@@ -3,33 +3,37 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-02 06:47 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-02 07:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,885
+- BTC: $46,779
 - Crowd sentiment (LunarCrush): 72% (neutral)
-- Galaxy score: 51
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00126
-- Open interest: $281.0B
+- Galaxy score: 66
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): 0.00003
+- Open interest: $277.7B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 518 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 519 hours (+0.7 SE from a coin flip).
 
 ## Headlines
+- Bitcoin Drops Below $47,000 as Iran Strikes Rattle Markets (coinmarketcap.com)
+- Bitcoin Price Analysis: Is $40K Next for BTC as US-Iran Tensions Explode? (coinmarketcap.com)
+- Bitdeer sells 280.3 BTC as Bitcoin reserves stay empty (crypto.news)
+- Bitdeer mines 280 Bitcoin in a week but keeps none of it (coinmarketcap.com)
+- Arthur Hayes dumps entire portfolio weeks after doubling down on crypto (coinmarketcap.com)
+- Arthur Hayes dumps entire portfolio as Iran war escalates (crypto.news)
 - Crypto VC funding: Metaplanet backs Nudge, Koto raises (crypto.news)
-- Crypto VC funding: Metaplanet backs Nudge, Koto closes seed round (coinmarketcap.com)
-- Mt. Gox moves $1.66B, Korea blocks Upbit deal, US sets stablecoin rules Weekly recap (coinmarketcap.com)
-- Mt. Gox moves $1.66B, Korea blocks Upbit deal Weekly recap (crypto.news)
-- Tom Lee Sees Fed Pivot Lifting Stocks, Crypto (coinmarketcap.com)
-- Bitcoin Price Falls to $47,000 After US and Israel Strikes on Iran (coinmarketcap.com)
-- Bitcoin Opens 2027 at $47K as GBTC Leads $7.29B in Annual ETF Outflows (coinmarketcap.com)
-- Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending (finance.yahoo.com)
 
 ## Upcoming events
-None listed.
+- GENIUS Act provisions automatically take effect (18 January 2027)
+- South Korea’s Tokenized Securities Framework Takes Effect (4 February 2027)
+- Full FCA Crypto Regime Takes Effect (25 October 2027)
+- Scheduled Bitcoin Halving (13 April 2028)
+- GENIUS Act safe-harbor expires (18 July 2028)
 
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-02 07:48 | 46,779 | 72% | 0.00003 |
 | 01-02 06:47 | 46,885 | 72% | -0.00126 |
 | 01-02 05:48 | 46,734 | 72% | -0.00315 |
 | 01-02 04:48 | 46,962 | 73% | -0.00496 |
@@ -53,4 +57,3 @@ None listed.
 | 01-01 10:47 | 49,460 | 77% | -0.00037 |
 | 01-01 09:48 | 49,502 | 77% | -0.00029 |
 | 01-01 08:48 | 49,349 | 78% | 0.00031 |
-| 01-01 07:48 | 49,299 | 78% | 0.00188 |
