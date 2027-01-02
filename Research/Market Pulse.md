@@ -3,26 +3,26 @@ tags: [research, market]
 ---
 # Market pulse
 
-Updated 2027-01-02 12:48 UTC by the hourly research run. Headlines are shown as published, never rated.
+Updated 2027-01-02 13:48 UTC by the hourly research run. Headlines are shown as published, never rated.
 
-- BTC: $46,962
-- Crowd sentiment (LunarCrush): 71% (neutral)
+- BTC: $47,045
+- Crowd sentiment (LunarCrush): 72% (neutral)
 - Galaxy score: 67
-- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00133
-- Open interest: $278.6B
+- Funding rate (blended across exchanges, as CoinMarketCap reports it): -0.00055
+- Open interest: $278.0B
 
 ## Does the crowd lead price?
-Next-hour BTC moved the way above/below-median sentiment pointed 52% of 524 hours (+0.8 SE from a coin flip).
+Next-hour BTC moved the way above/below-median sentiment pointed 52% of 525 hours (+0.8 SE from a coin flip).
 
 ## Headlines
+- Bitcoin ETF Selling Falls 75%. Is a Relief Coming? (finance.yahoo.com)
+- Alby confirms Bitcoin drained from some cloud wallets, urges linked self-hosted hubs to shut down (cryptobriefing.com)
+- Wall Street liquidity radar: U.S. bitcoin discount narrows as Prime volume falls 53.5% (tokenpost.com)
+- Why BTC Fell 9% From Its New Year's Eve Peak: Trump Strikes Iran Again (coinmarketcap.com)
+- Why Do Crypto Investors Move to Treasury Bills During War? (coinmarketcap.com)
 - Bitcoin News Bitcoin Falls to $47,000 After U.S. Strikes on Iran as Oil Contracts Jump Toward $95 Binance News on Binance Square (www.binance.com)
+- Bitcoin News Today: How Far Did BTC Fall Amid New Iran Strikes? (coinmarketcap.com)
 - Key facts: Bitcoin ETFs drew $156M; developers eyed quantum upgrade; Strategy bought 182,500 BTC (www.tradingview.com)
-- Bitcoin Mining Difficulty Fell 14.6% in 2026 as Miners Signed AI Deals (tokenpost.com)
-- Whale Swaps $512 Million in Bitcoin for Ether Since October (tokenpost.com)
-- AML Crypto helps freeze $170K after $1.6M exchange hack (crypto.news)
-- Why Is the Crypto Market Down Today as Bitcoin Drops Below $47K? (coinmarketcap.com)
-- Ether Beats Bitcoin in Seven of 14 Recovery Signals, Study Finds (tokenpost.com)
-- What to Expect From US Crypto Regulation in 2027 as Democrats Take Over Congress (news.bitcoin.com)
 
 ## Upcoming events
 None listed.
@@ -30,6 +30,7 @@ None listed.
 ## Last 24 samples
 | Time (UTC) | BTC | Sentiment | Funding |
 |---|---|---|---|
+| 01-02 13:48 | 47,045 | 72% | -0.00055 |
 | 01-02 12:48 | 46,962 | 71% | -0.00133 |
 | 01-02 11:48 | 47,094 | 71% | -0.00065 |
 | 01-02 10:48 | 47,090 | 71% | 0.00010 |
@@ -53,4 +54,3 @@ None listed.
 | 01-01 16:48 | 49,035 | 74% | 0.00308 |
 | 01-01 15:48 | 48,932 | 75% | 0.00323 |
 | 01-01 14:48 | 48,843 | 75% | 0.00329 |
-| 01-01 13:48 | 49,531 | 75% | 0.00269 |
